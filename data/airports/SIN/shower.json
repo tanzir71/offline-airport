@@ -1,0 +1,122 @@
+{
+  "SIN:shower:t1": {
+    "id": "SIN:shower:t1",
+    "airport": "SIN",
+    "category": "shower",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Showers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Transit hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Sample price 20 SGD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Towels included",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Showers, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Showers, price: Sample price 20 SGD",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, price: Sample price 20 SGD. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Showers, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Showers, summary: Towels included",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, summary: Towels included. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

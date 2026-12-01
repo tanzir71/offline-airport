@@ -1,0 +1,122 @@
+{
+  "LHR:shower:t5-arrivals": {
+    "id": "LHR:shower:t5-arrivals",
+    "airport": "LHR",
+    "category": "shower",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Arrivals lounge showers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals lounge",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Lounge access",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "05:00–14:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Lounge access needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge showers, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge showers, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge showers, price: Lounge access",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge showers, price: Lounge access. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge showers, hours: 05:00–14:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge showers, hours: 05:00–14:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge showers, summary: Lounge access needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge showers, summary: Lounge access needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "PEK:sim_kiosk:t3": {
+    "id": "PEK:sim_kiosk:t3",
+    "airport": "PEK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "SIM counter",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "08:00–22:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-23",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "Sample: from 100 CNY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-23",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-23",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Passport needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-23",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-23T09:00:00Z",
+        "quote": "Sample text: SIM counter, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-23T09:00:00Z",
+        "quote": "Sample text: SIM counter, hours: 08:00–22:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, hours: 08:00–22:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-23T09:00:00Z",
+        "quote": "Sample text: SIM counter, price: Sample: from 100 CNY",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, price: Sample: from 100 CNY. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-23T09:00:00Z",
+        "quote": "Sample text: SIM counter, id needed: Passport",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, id needed: Passport. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-23T09:00:00Z",
+        "quote": "Sample text: SIM counter, summary: Passport needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, summary: Passport needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

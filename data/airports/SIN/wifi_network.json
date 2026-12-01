@@ -1,0 +1,182 @@
+{
+  "SIN:wifi_network:changi": {
+    "id": "SIN:wifi_network:changi",
+    "airport": "SIN",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "#WiFi@Changi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "both",
+      "near": null,
+      "zone_text": "Terminal-wide network",
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "#WiFi@Changi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-17",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "click_through",
+            "requires_local_phone": false
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-17",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-17",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "time_limit_minutes": {
+        "value": null,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "password": {
+        "value": null,
+        "scope": "none",
+        "credential_source": [],
+        "expected_rotation": "per_user",
+        "status": "not_applicable",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "All terminals · free · no account",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-17",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [],
+      "lookalike_ssids_reported": [],
+      "note": "The real login page only asks you to tap Connect Now. It never asks for an email or social media password."
+    },
+    "steps": [
+      {
+        "text": "Join the network and wait for the login page."
+      },
+      {
+        "text": "Tap Connect Now. No account needed."
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-17T09:00:00Z",
+        "quote": "#WiFi@Changi",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. #WiFi@Changi. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-17T09:00:00Z",
+        "quote": "Sample text: #WiFi@Changi, auth type: captive_portal",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: #WiFi@Changi, auth type: captive_portal. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-17T09:00:00Z",
+        "quote": "Sample text: #WiFi@Changi, access methods: [{\"method\":\"click_through\",\"requires_local_phone\":false}]",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: #WiFi@Changi, access methods: [{\"method\":\"click_through\",\"requires_local_phone\":false}]. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-17T09:00:00Z",
+        "quote": "Sample text: #WiFi@Changi, cost: free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: #WiFi@Changi, cost: free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-17T09:00:00Z",
+        "quote": "Sample text: #WiFi@Changi, summary: All terminals · free · no account",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: #WiFi@Changi, summary: All terminals · free · no account. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

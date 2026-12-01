@@ -1,0 +1,218 @@
+{
+  "DEL:toilet:t3-arrivals": {
+    "id": "DEL:toilet:t3-arrivals",
+    "airport": "DEL",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, T3 arrivals",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  },
+  "DEL:toilet:t3-gate10": {
+    "id": "DEL:toilet:t3-gate10",
+    "airport": "DEL",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near gate 10",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate 10",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-24",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Step-free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-24",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-24T09:00:00Z",
+        "quote": "Sample text: Toilets near gate 10, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near gate 10, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-24T09:00:00Z",
+        "quote": "Sample text: Toilets near gate 10, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near gate 10, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-24T09:00:00Z",
+        "quote": "Sample text: Toilets near gate 10, summary: Step-free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near gate 10, summary: Step-free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

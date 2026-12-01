@@ -1,0 +1,314 @@
+{
+  "LHR:metro:elizabeth": {
+    "id": "LHR:metro:elizabeth",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Elizabeth line",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L-1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:55",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "05:20",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 13.90 GBP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "summary": {
+        "value": "Last train 23:55 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, last departure: 23:55",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, last departure: 23:55. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, first departure: 05:20",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, first departure: 05:20. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, fare: Sample fare 13.90 GBP",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, fare: Sample fare 13.90 GBP. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Elizabeth line, summary: Last train 23:55 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Elizabeth line, summary: Last train 23:55 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  },
+  "LHR:metro:piccadilly": {
+    "id": "LHR:metro:piccadilly",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Piccadilly line",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L-1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:45",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "05:15",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 5.80 GBP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Last train 23:45 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Piccadilly line, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Piccadilly line, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Piccadilly line, last departure: 23:45",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Piccadilly line, last departure: 23:45. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Piccadilly line, first departure: 05:15",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Piccadilly line, first departure: 05:15. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Piccadilly line, fare: Sample fare 5.80 GBP",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Piccadilly line, fare: Sample fare 5.80 GBP. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Piccadilly line, summary: Last train 23:45 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Piccadilly line, summary: Last train 23:45 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

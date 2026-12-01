@@ -1,0 +1,122 @@
+{
+  "SIN:currency_exchange:t3": {
+    "id": "SIN:currency_exchange:t3",
+    "airport": "SIN",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Currency exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "rates": {
+        "value": "Compare with the ATM",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Currency exchange, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Currency exchange, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Currency exchange, rates: Compare with the ATM",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, rates: Compare with the ATM. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Currency exchange, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

@@ -1,0 +1,568 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "record.schema.json",
+  "title": "Record",
+  "description": "One place or service at one airport. Every fact is a claim with its own status, check date and evidence.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "airport",
+    "category",
+    "lifecycle",
+    "name",
+    "location",
+    "claims",
+    "evidence"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "airport": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "category": {
+      "enum": [
+        "atm",
+        "sim_kiosk",
+        "toilet",
+        "taxi",
+        "metro",
+        "bus",
+        "currency_exchange",
+        "prayer_room",
+        "restaurant",
+        "water",
+        "wifi_network",
+        "lounge",
+        "shower",
+        "pharmacy",
+        "luggage_storage",
+        "charging",
+        "rest_zone"
+      ]
+    },
+    "lifecycle": {
+      "enum": [
+        "active",
+        "closed",
+        "moved"
+      ]
+    },
+    "superseded_by": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+    },
+    "sample": {
+      "type": "boolean"
+    },
+    "name": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "lang"
+      ],
+      "properties": {
+        "value": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "lang": {
+          "type": "string",
+          "minLength": 1
+        },
+        "local": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        }
+      }
+    },
+    "location": {
+      "$ref": "#/$defs/location"
+    },
+    "claims": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "safety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "verification",
+        "expected_portal_domain",
+        "portal_asks_for",
+        "lookalike_ssids_reported"
+      ],
+      "properties": {
+        "verification": {
+          "enum": [
+            "official",
+            "venue_signage",
+            "crowd_reported"
+          ]
+        },
+        "expected_portal_domain": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "portal_asks_for": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "lookalike_ssids_reported": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        }
+      }
+    },
+    "steps": {
+      "type": "array",
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "text"
+        ],
+        "properties": {
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 200
+          },
+          "where": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^ev[0-9]+$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/evidence"
+      }
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attempt"
+      }
+    },
+    "history_ref": {
+      "type": "string",
+      "minLength": 1
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "archived_url",
+        "retrieved_at",
+        "quote",
+        "method",
+        "verifier"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "archived_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://web\\.archive\\.org/web/\\d{4,14}[a-z_]*/https?://"
+        },
+        "archive_status": {
+          "enum": [
+            "ok",
+            "failed",
+            "not_archived"
+          ]
+        },
+        "retrieved_at": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        "quote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 300
+        },
+        "quote_lang": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "quote_translation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "snippet": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "method": {
+          "enum": [
+            "on_site_observation",
+            "official_site",
+            "official_app",
+            "airline_or_operator",
+            "osm",
+            "user_report",
+            "third_party_review",
+            "forum_or_social"
+          ]
+        },
+        "verifier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "agent",
+                "person",
+                "crowd"
+              ]
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "run": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            }
+          }
+        },
+        "sample": {
+          "const": true
+        }
+      }
+    },
+    "alternate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "rank",
+        "evidence"
+      ],
+      "properties": {
+        "value": {},
+        "rank": {
+          "enum": [
+            "preferred",
+            "normal",
+            "deprecated"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "status",
+        "check_date",
+        "evidence"
+      ],
+      "properties": {
+        "value": {},
+        "rank": {
+          "enum": [
+            "preferred",
+            "normal",
+            "deprecated"
+          ]
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "unverified",
+            "stale",
+            "disputed",
+            "not_applicable"
+          ]
+        },
+        "alternates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/alternate"
+          }
+        },
+        "check_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "scope": {
+          "enum": [
+            "none",
+            "public_posted",
+            "customer"
+          ]
+        },
+        "credential_source": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "sms",
+              "kiosk",
+              "ticket",
+              "signage",
+              "staff",
+              "receipt",
+              "passport"
+            ]
+          }
+        },
+        "expected_rotation": {
+          "enum": [
+            "per_user",
+            "daily",
+            "weekly",
+            "monthly",
+            "rarely",
+            "unknown"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "check_date": {
+                "type": "string"
+              },
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "disputed"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "alternates"
+            ],
+            "properties": {
+              "alternates": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "location": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "terminal",
+        "level",
+        "side",
+        "near",
+        "zone_text",
+        "geo"
+      ],
+      "properties": {
+        "terminal": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "level": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "side": {
+          "enum": [
+            "airside",
+            "landside",
+            "both",
+            null
+          ]
+        },
+        "near": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 60
+        },
+        "zone_text": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 80
+        },
+        "geo": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "lat",
+            "lon",
+            "precision_m"
+          ],
+          "properties": {
+            "lat": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "lon": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "precision_m": {
+              "type": "number",
+              "exclusiveMinimum": 0
+            }
+          }
+        },
+        "confidence": {
+          "enum": [
+            "low",
+            "high"
+          ]
+        }
+      }
+    },
+    "attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "url",
+        "outcome",
+        "ts"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri"
+        },
+        "outcome": {
+          "enum": [
+            "unreachable",
+            "robots_disallow",
+            "bot_protection",
+            "paywalled",
+            "older_than_current",
+            "ambiguous_location",
+            "no_information_found",
+            "suspected_injection"
+          ]
+        },
+        "ts": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

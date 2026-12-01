@@ -1,0 +1,383 @@
+{
+  "IST:wifi_network:iga-wifi": {
+    "id": "IST:wifi_network:iga-wifi",
+    "airport": "IST",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "IGA WiFi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": null,
+      "side": "both",
+      "near": null,
+      "zone_text": "Terminal-wide network",
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "IGA WiFi",
+        "rank": "preferred",
+        "status": "disputed",
+        "alternates": [
+          {
+            "value": "IGA FREE WiFi",
+            "rank": "normal",
+            "evidence": [
+              "ev3"
+            ]
+          }
+        ],
+        "check_date": "2026-12-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "status": "verified",
+        "check_date": "2026-12-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "sms_otp",
+            "requires_local_phone": "unknown"
+          },
+          {
+            "method": "passport_kiosk",
+            "kiosk_locations": []
+          }
+        ],
+        "status": "verified",
+        "check_date": "2026-12-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "status": "verified",
+        "check_date": "2026-12-01",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "time_limit_minutes": {
+        "value": null,
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "password": {
+        "value": null,
+        "scope": "none",
+        "credential_source": [
+          "sms",
+          "kiosk"
+        ],
+        "expected_rotation": "per_user",
+        "status": "not_applicable",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Terminal-wide · free · login page",
+        "status": "verified",
+        "check_date": "2026-12-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "phone",
+        "passport_kiosk"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "The real login page asks only for a phone number or a passport scan. It never asks for an email or social media password."
+    },
+    "steps": [
+      {
+        "text": "Join the network and wait for the login page."
+      },
+      {
+        "text": "Turkish number: enter it, then the SMS code."
+      },
+      {
+        "text": "No Turkish number: scan your passport at a Wi-Fi kiosk. It shows a code.",
+        "where": "Arrivals · Wi-Fi kiosks"
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261201090000/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-01T09:00:00Z",
+        "quote": "Scan your passport at an IGA WiFi kiosk",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Unlimited Free Internet. IGA WiFi. Login via mobile phone. Scan your passport at an IGA WiFi kiosk.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code",
+          "run": "gh-actions/RUN_ID"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261201090000/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-01T09:00:00Z",
+        "quote": "Login via mobile phone",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Unlimited Free Internet. IGA WiFi. Login via mobile phone. Scan your passport at an IGA WiFi kiosk.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code",
+          "run": "gh-actions/RUN_ID"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.sleepinginairports.net/guides/istanbul-airport-guide.htm",
+        "archived_url": null,
+        "archive_status": "failed",
+        "retrieved_at": "2026-12-01T09:04:00Z",
+        "quote": "IGA FREE WiFi",
+        "quote_lang": "en",
+        "method": "third_party_review",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code",
+          "run": "gh-actions/RUN_ID"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261201090000/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-01T09:00:00Z",
+        "quote": "Unlimited Free Internet",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Unlimited Free Internet. IGA WiFi. Login via mobile phone. Scan your passport at an IGA WiFi kiosk.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code",
+          "run": "gh-actions/RUN_ID"
+        },
+        "sample": true
+      }
+    },
+    "attempts": [
+      {
+        "field": "time_limit_minutes",
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "outcome": "no_information_found",
+        "ts": "2026-12-01T09:01:00Z"
+      }
+    ],
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:wifi_network:tk-wifi": {
+    "id": "IST:wifi_network:tk-wifi",
+    "airport": "IST",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "TK WiFi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "Airline passengers",
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "TK WiFi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "ticket_login"
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "time_limit_minutes": {
+        "value": null,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "password": {
+        "value": null,
+        "scope": "none",
+        "credential_source": [
+          "ticket"
+        ],
+        "expected_rotation": "per_user",
+        "status": "not_applicable",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Airline passengers · ticket, seat and surname",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "ticket",
+        "seat",
+        "surname"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "The real login page asks for a ticket, seat and surname. It never asks for an email or social media password."
+    },
+    "steps": [
+      {
+        "text": "Join the network and wait for the login page."
+      },
+      {
+        "text": "Enter your ticket number, seat and surname."
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "TK WiFi",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. TK WiFi. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: TK WiFi, auth type: captive_portal",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: TK WiFi, auth type: captive_portal. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: TK WiFi, access methods: [{\"method\":\"ticket_login\"}]",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: TK WiFi, access methods: [{\"method\":\"ticket_login\"}]. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: TK WiFi, cost: free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: TK WiFi, cost: free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: TK WiFi, summary: Airline passengers · ticket, seat and surname",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: TK WiFi, summary: Airline passengers · ticket, seat and surname. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

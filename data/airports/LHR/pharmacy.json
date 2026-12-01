@@ -1,0 +1,98 @@
+{
+  "LHR:pharmacy:t5": {
+    "id": "LHR:pharmacy:t5",
+    "airport": "LHR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–22:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Closes at 22:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-07T09:00:00Z",
+        "quote": "Sample text: Pharmacy, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-07T09:00:00Z",
+        "quote": "Sample text: Pharmacy, hours: 06:00–22:30",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, hours: 06:00–22:30. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-07T09:00:00Z",
+        "quote": "Sample text: Pharmacy, summary: Closes at 22:30",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, summary: Closes at 22:30. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

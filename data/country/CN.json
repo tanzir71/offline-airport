@@ -1,0 +1,186 @@
+{
+  "iso2": "CN",
+  "name": "China",
+  "demonym": "Chinese",
+  "sample": true,
+  "currency": "CNY",
+  "language": {
+    "code": "zh",
+    "name": "中文",
+    "dir": "ltr"
+  },
+  "essentials": "SIM rules, 110, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "110",
+          "for": "police"
+        },
+        {
+          "number": "120",
+          "for": "ambulance"
+        },
+        {
+          "number": "119",
+          "for": "fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-11",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Types A, C and I, 220 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-05-15",
+      "evidence": [
+        "ev2"
+      ]
+    },
+    "sim_rules": {
+      "value": "Passport needed, real-name registration",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-01",
+      "evidence": [
+        "ev3"
+      ]
+    },
+    "ride_hailing": {
+      "value": "Book in Alipay or WeChat",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-10-17",
+      "evidence": [
+        "ev4"
+      ]
+    },
+    "tipping": {
+      "value": "Not expected",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev5"
+      ]
+    },
+    "wifi_rule": {
+      "value": "Public Wi-Fi needs a phone number or passport",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-06",
+      "evidence": [
+        "ev6"
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "id": "take_me",
+      "text": "请送我到这个地址。",
+      "en": "Please take me to this address."
+    },
+    {
+      "id": "meter",
+      "text": "请打表，谢谢。",
+      "en": "Could you turn on the meter?"
+    }
+  ],
+  "evidence": {
+    "ev1": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-11T09:00:00Z",
+      "quote": "Sample text: 110 police, 120 ambulance, 119 fire",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 110 police, 120 ambulance, 119 fire.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev2": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-05-15T09:00:00Z",
+      "quote": "Sample text: Types A, C and I, 220 V",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Types A, C and I, 220 V.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev3": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-01T09:00:00Z",
+      "quote": "Sample text: Passport needed, real-name registration",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Passport needed, real-name registration.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev4": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-10-17T09:00:00Z",
+      "quote": "Sample text: Book in Alipay or WeChat",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Book in Alipay or WeChat.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev5": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: Not expected",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Not expected.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev6": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-06T09:00:00Z",
+      "quote": "Sample text: Public Wi-Fi needs a phone number or passport",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Public Wi-Fi needs a phone number or passport.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    }
+  }
+}

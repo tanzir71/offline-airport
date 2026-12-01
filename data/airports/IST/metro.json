@@ -1,0 +1,194 @@
+{
+  "IST:metro:m11": {
+    "id": "IST:metro:m11",
+    "airport": "IST",
+    "category": "metro",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Metro M11 to Gayrettepe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L-2",
+      "side": null,
+      "near": null,
+      "zone_text": "Metro · M11",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "00:58",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "06:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 60 TRY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Gayrettepe, for M2",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev6"
+        ]
+      },
+      "summary": {
+        "value": "Last train 00:58",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev7"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.metro.istanbul/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: M11 last train 00:58",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: M11 last train 00:58. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.metro.istanbul/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, first departure: 06:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, first departure: 06:00. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.metro.istanbul/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, fare: Sample fare 60 TRY",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, fare: Sample fare 60 TRY. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.metro.istanbul/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, routes: Gayrettepe, for M2",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, routes: Gayrettepe, for M2. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev7": {
+        "url": "https://www.metro.istanbul/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-28T09:00:00Z",
+        "quote": "Sample text: Metro M11 to Gayrettepe, summary: Last train 00:58",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Metro M11 to Gayrettepe, summary: Last train 00:58. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "LHR:water:t5-a7": {
+    "id": "LHR:water:t5-a7",
+    "airport": "LHR",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate A7",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Drinking water, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Drinking water, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Drinking water, type: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, type: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Drinking water, summary: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, summary: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

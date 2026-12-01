@@ -1,0 +1,218 @@
+{
+  "IST:currency_exchange:arrivals": {
+    "id": "IST:currency_exchange:arrivals",
+    "airport": "IST",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Currency exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "rates": {
+        "value": "Rates usually worse than ATMs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Rates usually worse than ATMs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-02T09:00:00Z",
+        "quote": "Sample text: Currency exchange, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-02T09:00:00Z",
+        "quote": "Sample text: Currency exchange, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-02T09:00:00Z",
+        "quote": "Sample text: Currency exchange, rates: Rates usually worse than ATMs",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, rates: Rates usually worse than ATMs. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-02T09:00:00Z",
+        "quote": "Sample text: Currency exchange, summary: Rates usually worse than ATMs",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Currency exchange, summary: Rates usually worse than ATMs. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:currency_exchange:departures": {
+    "id": "IST:currency_exchange:departures",
+    "airport": "IST",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Exchange desk, departures",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Closed overnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Exchange desk, departures, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Exchange desk, departures, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Exchange desk, departures, hours: 06:00–23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Exchange desk, departures, hours: 06:00–23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Exchange desk, departures, summary: Closed overnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Exchange desk, departures, summary: Closed overnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

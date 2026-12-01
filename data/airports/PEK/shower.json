@@ -1,0 +1,98 @@
+{
+  "PEK:shower:t3": {
+    "id": "PEK:shower:t3",
+    "airport": "PEK",
+    "category": "shower",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Showers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L4",
+      "side": "airside",
+      "near": null,
+      "zone_text": "E concourse",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Lounge access",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Lounge access needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-04",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-04T09:00:00Z",
+        "quote": "Sample text: Showers, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-04T09:00:00Z",
+        "quote": "Sample text: Showers, price: Lounge access",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, price: Lounge access. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-04T09:00:00Z",
+        "quote": "Sample text: Showers, summary: Lounge access needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, summary: Lounge access needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "SIN:luggage_storage:t3": {
+    "id": "SIN:luggage_storage:t3",
+    "airport": "SIN",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Luggage storage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "Sample price 10 SGD a day",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Luggage storage, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Luggage storage, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Luggage storage, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Luggage storage, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Luggage storage, price: Sample price 10 SGD a day",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Luggage storage, price: Sample price 10 SGD a day. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Luggage storage, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Luggage storage, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

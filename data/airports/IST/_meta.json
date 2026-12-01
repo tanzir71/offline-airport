@@ -1,0 +1,146 @@
+{
+  "iata": "IST",
+  "name": "Istanbul Airport",
+  "short_name": "Istanbul",
+  "city": "Istanbul",
+  "country": "TR",
+  "tz": "Europe/Istanbul",
+  "sample": true,
+  "terminals": [
+    "main"
+  ],
+  "levels": [
+    "L-2",
+    "L-1",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "gates": [
+    "A1-A22",
+    "B1-B22",
+    "D1-D22",
+    "E1-E15",
+    "F1-F22",
+    "G1-G15"
+  ],
+  "bbox": [
+    28.68,
+    41.22,
+    28.84,
+    41.34
+  ],
+  "same_city": [
+    {
+      "iata": "SAW",
+      "name": "Istanbul Sabiha Gökçen"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "International arrivals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: IGA WiFi",
+        "text": "Log in with an SMS code. No Turkish number? A passport kiosk prints a code.",
+        "text_wide": "SMS code, or a passport kiosk prints one if you have no Turkish number.",
+        "short": "SMS or passport kiosk",
+        "where": "Arrivals hall · Kiosks after customs",
+        "where_wide": "Arrivals · Wi-Fi kiosks",
+        "warning": "Airport SIM desks cost 2–3× city prices. An eSIM bought before you fly is cheaper.",
+        "warning_short": "SIM desks cost 2–3× city prices.",
+        "refs": [
+          {
+            "record_id": "IST:wifi_network:iga-wifi",
+            "field": "ssid"
+          },
+          {
+            "record_id": "IST:wifi_network:iga-wifi",
+            "field": "access_methods"
+          }
+        ],
+        "disputed_label": "Network name disputed"
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs after customs",
+        "text": "Several bank ATMs line the arrivals exits. Card payment is accepted almost everywhere.",
+        "text_wide": "Choose to be charged in TRY when the ATM asks.",
+        "short": "ATMs after customs",
+        "where": "L1 · Landside · Arrivals exits",
+        "where_wide": "L1 · Landside · Exits",
+        "warning": "If an ATM or card terminal offers your home currency, decline. It costs 6–7% more.",
+        "warning_short": "Home-currency conversion costs 6–7% more.",
+        "refs": [
+          {
+            "record_id": "IST:atm:arrivals-exits",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Metro M11 to Gayrettepe",
+        "text": "Last train 00:58. Official taxis wait at the rank outside arrivals and use the meter.",
+        "text_wide": "Official taxis at the rank outside arrivals, metered.",
+        "short": "Metro or taxi rank",
+        "where": "L-2 · Metro · M11 platforms",
+        "where_wide": "L-2 · Metro · M11",
+        "warning": "Ignore ride offers inside the hall. Use the rank or the metro.",
+        "warning_short": "Ignore ride offers inside the hall.",
+        "refs": [
+          {
+            "record_id": "IST:metro:m11",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "IST:metro:m11",
+            "field": "fare"
+          },
+          {
+            "record_id": "IST:taxi:official-rank",
+            "field": "fare"
+          }
+        ],
+        "title_wide": "Metro M11, last train 00:58"
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "23:00",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "Metro M11",
+      "ref": {
+        "record_id": "IST:metro:m11",
+        "field": "last_departure"
+      },
+      "allow_minutes": 25
+    },
+    "alternatives": [
+      {
+        "record_id": "IST:taxi:official-rank",
+        "title": "Official taxi rank",
+        "text": "Outside arrivals, all night. Metered."
+      },
+      {
+        "record_id": "IST:bus:airport-bus",
+        "title": "Airport bus",
+        "text": "Night departures to the city. Check the board."
+      }
+    ],
+    "open_all_night": [
+      "IST:pharmacy:arrivals",
+      "IST:restaurant:food-court-landside",
+      "IST:rest_zone:overnight"
+    ]
+  },
+  "nearest": [
+    "IST:prayer_room:multifaith-arrivals",
+    "IST:toilet:arrivals-exit-11",
+    "IST:water:baggage-hall",
+    "IST:currency_exchange:arrivals",
+    "IST:sim_kiosk:arrivals-desk",
+    "IST:taxi:official-rank"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "iata": "LHR",
+  "name": "London Heathrow",
+  "short_name": "London Heathrow",
+  "city": "London",
+  "country": "GB",
+  "tz": "Europe/London",
+  "sample": true,
+  "terminals": [
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ],
+  "levels": [
+    "L-1",
+    "L0",
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "gates": [
+    "A1-A26",
+    "B1-B48",
+    "C50-C66"
+  ],
+  "bbox": [
+    -0.51,
+    51.45,
+    -0.41,
+    51.49
+  ],
+  "same_city": [
+    {
+      "iata": "LGW",
+      "name": "London Gatwick"
+    },
+    {
+      "iata": "STN",
+      "name": "London Stansted"
+    },
+    {
+      "iata": "LTN",
+      "name": "London Luton"
+    },
+    {
+      "iata": "LCY",
+      "name": "London City"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "International arrivals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: _Heathrow Wi-Fi",
+        "text": "Register with an email address on the login page. No UK number needed.",
+        "short": "Email registration",
+        "where": "All terminals",
+        "warning": "SIM machines in arrivals cost more than an eSIM bought before you fly.",
+        "refs": [
+          {
+            "record_id": "LHR:wifi_network:heathrow",
+            "field": "ssid"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in arrivals",
+        "text": "Bank ATMs stand in every arrivals hall. Contactless works on trains and buses.",
+        "short": "ATMs in arrivals",
+        "where": "L0 · Landside · Arrivals hall",
+        "warning": "If an ATM or card terminal offers your home currency, decline. It costs 6–7% more.",
+        "warning_short": "Home-currency conversion costs 6–7% more.",
+        "refs": [
+          {
+            "record_id": "LHR:atm:t5-arrivals",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Elizabeth line to London",
+        "text": "Last train 23:55 (sample). Black cabs wait at the rank outside arrivals and use the meter.",
+        "short": "Train or black cab",
+        "where": "L-1 · Station",
+        "warning": "Ignore ride offers inside the hall. Use the rank or a booked car.",
+        "refs": [
+          {
+            "record_id": "LHR:metro:elizabeth",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "LHR:taxi:t5-rank",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "23:00",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "Elizabeth line",
+      "ref": {
+        "record_id": "LHR:metro:elizabeth",
+        "field": "last_departure"
+      },
+      "allow_minutes": 30
+    },
+    "alternatives": [
+      {
+        "record_id": "LHR:taxi:t5-rank",
+        "title": "Black cab rank",
+        "text": "Outside arrivals, all night. Metered."
+      },
+      {
+        "record_id": "LHR:bus:n9",
+        "title": "Night bus",
+        "text": "Runs all night to central London."
+      }
+    ],
+    "open_all_night": [
+      "LHR:taxi:t5-rank",
+      "LHR:atm:t5-arrivals"
+    ]
+  },
+  "nearest": [
+    "LHR:toilet:t5-arrivals",
+    "LHR:atm:t5-arrivals",
+    "LHR:pharmacy:t5",
+    "LHR:taxi:t5-rank"
+  ]
+}

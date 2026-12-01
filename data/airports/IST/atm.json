@@ -1,0 +1,482 @@
+{
+  "IST:atm:airside-food": {
+    "id": "IST:atm:airside-food",
+    "airport": "IST",
+    "category": "atm",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "ATM, food court",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Food court",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-25",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "One machine",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-25",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-25T09:00:00Z",
+        "quote": "Sample text: ATM, food court, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM, food court, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-25T09:00:00Z",
+        "quote": "Sample text: ATM, food court, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM, food court, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-25T09:00:00Z",
+        "quote": "Sample text: ATM, food court, summary: One machine",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM, food court, summary: One machine. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:atm:arrivals-exits": {
+    "id": "IST:atm:arrivals-exits",
+    "airport": "IST",
+    "category": "atm",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Bank ATMs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals exits",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Several banks",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "fees": {
+        "value": "Decline home-currency conversion",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Several banks side by side",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: Bank ATMs, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bank ATMs, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: Bank ATMs, operator: Several banks",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bank ATMs, operator: Several banks. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: Bank ATMs, fees: Decline home-currency conversion",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bank ATMs, fees: Decline home-currency conversion. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: Bank ATMs, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bank ATMs, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: Bank ATMs, summary: Several banks side by side",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bank ATMs, summary: Several banks side by side. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:atm:departures": {
+    "id": "IST:atm:departures",
+    "airport": "IST",
+    "category": "atm",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "ATMs, departures",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Several banks",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-14",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-14",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Several banks",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-14",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-14T09:00:00Z",
+        "quote": "Sample text: ATMs, departures, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATMs, departures, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-14T09:00:00Z",
+        "quote": "Sample text: ATMs, departures, operator: Several banks",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATMs, departures, operator: Several banks. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-14T09:00:00Z",
+        "quote": "Sample text: ATMs, departures, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATMs, departures, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-14T09:00:00Z",
+        "quote": "Sample text: ATMs, departures, summary: Several banks",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATMs, departures, summary: Several banks. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:atm:exit-13": {
+    "id": "IST:atm:exit-13",
+    "airport": "IST",
+    "category": "atm",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "ATM by exit 13",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": "Exit 13",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sample bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Beside the prayer room",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-19",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: ATM by exit 13, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM by exit 13, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: ATM by exit 13, operator: Sample bank",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM by exit 13, operator: Sample bank. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: ATM by exit 13, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM by exit 13, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-19T09:00:00Z",
+        "quote": "Sample text: ATM by exit 13, summary: Beside the prayer room",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: ATM by exit 13, summary: Beside the prayer room. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

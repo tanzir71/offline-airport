@@ -1,0 +1,242 @@
+{
+  "SIN:water:t1-c": {
+    "id": "SIN:water:t1-c",
+    "airport": "SIN",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water near C20",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate C20",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Hot and cold",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Hot and cold",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water near C20, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near C20, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water near C20, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near C20, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water near C20, type: Hot and cold",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near C20, type: Hot and cold. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water near C20, summary: Hot and cold",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near C20, summary: Hot and cold. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  },
+  "SIN:water:t3-arrivals": {
+    "id": "SIN:water:t3-arrivals",
+    "airport": "SIN",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water, arrivals",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-03",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water, arrivals, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, arrivals, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water, arrivals, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, arrivals, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water, arrivals, type: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, arrivals, type: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-03T09:00:00Z",
+        "quote": "Sample text: Drinking water, arrivals, summary: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, arrivals, summary: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

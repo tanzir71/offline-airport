@@ -4,8 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 const REGULAR = [
   'airplane-landing', 'airplane-in-flight', 'magnifying-glass', 'share-network', 'export', 'toilet', 'shield-check',
   'warning', 'download-simple', 'check', 'caret-right', 'caret-down', 'arrow-left', 'moon', 'sun', 'taxi', 'bus', 'pill',
-  'fork-knife', 'clock', 'wifi-high', 'money', 'train-simple', 'arrows-left-right', 'sim-card', 'drop',
-  'hands-praying', 'suitcase-rolling', 'baby', 'couch', 'plus', 'qr-code', 'github-logo', 'map-pin', 'translate',
+  'fork-knife', 'clock', 'wifi-high', 'money', 'subway', 'train-simple', 'arrows-left-right', 'sim-card', 'drop',
+  'hands-praying', 'suitcase-rolling', 'baby', 'armchair', 'plus', 'qr-code', 'github-logo', 'map-pin', 'translate',
   'phone', 'terminal-window', 'x', 'trash', 'link-simple', 'copy', 'shower', 'battery-charging', 'pencil-simple',
   'arrow-clockwise', 'plug', 'camera', 'gear-six', 'file', 'paper-plane-tilt', 'upload-simple', 'info', 'bed', 'arrow-up-right',
 ];

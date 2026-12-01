@@ -1,0 +1,513 @@
+{
+  "IST:prayer_room:airside-b": {
+    "id": "IST:prayer_room:airside-b",
+    "airport": "IST",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Prayer room, B pier",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate B5",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "ablution": {
+        "value": "Inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Ablution inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Prayer room, B pier, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, B pier, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Prayer room, B pier, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, B pier, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Prayer room, B pier, ablution: Inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, B pier, ablution: Inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Prayer room, B pier, summary: Ablution inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, B pier, summary: Ablution inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:prayer_room:airside-f": {
+    "id": "IST:prayer_room:airside-f",
+    "airport": "IST",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Prayer room, F pier",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate F9",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "ablution": {
+        "value": "Inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Ablution inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-22",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Prayer room, F pier, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, F pier, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Prayer room, F pier, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, F pier, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Prayer room, F pier, ablution: Inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, F pier, ablution: Inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-22T09:00:00Z",
+        "quote": "Sample text: Prayer room, F pier, summary: Ablution inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, F pier, summary: Ablution inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:prayer_room:multifaith-arrivals": {
+    "id": "IST:prayer_room:multifaith-arrivals",
+    "airport": "IST",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Multifaith prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": "Exit 13",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "ablution": {
+        "value": "Next door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "step_free": {
+        "value": "Yes, lift from L2",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-14",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "qibla": {
+        "value": null,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Ablution next door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "description": {
+        "value": "Separate areas for men and women. Shoe racks at the door. Ablution room is next door, not inside.",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, is here: yes. End of sample snapshot.",
+        "method": "on_site_observation",
+        "verifier": {
+          "kind": "crowd",
+          "name": "3 travellers"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.openstreetmap.org/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "religion=multifaith · opening_hours=24/7",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. religion=multifaith · opening_hours=24/7. End of sample snapshot.",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, ablution: Next door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, ablution: Next door. End of sample snapshot.",
+        "method": "on_site_observation",
+        "verifier": {
+          "kind": "crowd",
+          "name": "3 travellers"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-14T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, step-free access: Yes, lift from L2",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, step-free access: Yes, lift from L2. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, summary: Ablution next door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, summary: Ablution next door. End of sample snapshot.",
+        "method": "on_site_observation",
+        "verifier": {
+          "kind": "crowd",
+          "name": "3 travellers"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, description: Separate areas for men and women. Shoe racks at the door. Ablution room is next door, not inside.",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, description: Separate areas for men and women. Shoe racks at the door. Ablution room is next door, not inside.. End of sample snapshot.",
+        "method": "on_site_observation",
+        "verifier": {
+          "kind": "crowd",
+          "name": "3 travellers"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:prayer_room:transfer": {
+    "id": "IST:prayer_room:transfer",
+    "airport": "IST",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Transfer hall prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Transfer hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-18",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Near the transfer desks",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-18",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-18T09:00:00Z",
+        "quote": "Sample text: Transfer hall prayer room, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Transfer hall prayer room, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-18T09:00:00Z",
+        "quote": "Sample text: Transfer hall prayer room, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Transfer hall prayer room, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-18T09:00:00Z",
+        "quote": "Sample text: Transfer hall prayer room, summary: Near the transfer desks",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Transfer hall prayer room, summary: Near the transfer desks. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

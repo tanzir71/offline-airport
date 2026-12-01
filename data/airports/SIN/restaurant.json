@@ -1,0 +1,242 @@
+{
+  "SIN:restaurant:t2-food": {
+    "id": "SIN:restaurant:t2-food",
+    "airport": "SIN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Food hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": "L3",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Public area",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Halal, vegetarian, vegan",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Food hall, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food hall, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Food hall, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food hall, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Food hall, dietary: Halal, vegetarian, vegan",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food hall, dietary: Halal, vegetarian, vegan. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Food hall, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food hall, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  },
+  "SIN:restaurant:t3-canteen": {
+    "id": "SIN:restaurant:t3-canteen",
+    "airport": "SIN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Staff canteen, open to all",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L-1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Car park level",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "07:00–21:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Halal, vegetarian",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Cheaper than the terminal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Staff canteen, open to all, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Staff canteen, open to all, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Staff canteen, open to all, hours: 07:00–21:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Staff canteen, open to all, hours: 07:00–21:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Staff canteen, open to all, dietary: Halal, vegetarian",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Staff canteen, open to all, dietary: Halal, vegetarian. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Staff canteen, open to all, summary: Cheaper than the terminal",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Staff canteen, open to all, summary: Cheaper than the terminal. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

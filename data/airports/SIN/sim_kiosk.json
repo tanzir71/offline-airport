@@ -1,0 +1,146 @@
+{
+  "SIN:sim_kiosk:t3": {
+    "id": "SIN:sim_kiosk:t3",
+    "airport": "SIN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "SIM counter",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "Sample: tourist SIM from 12 SGD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Passport needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: SIM counter, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: SIM counter, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: SIM counter, price: Sample: tourist SIM from 12 SGD",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, price: Sample: tourist SIM from 12 SGD. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: SIM counter, id needed: Passport",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, id needed: Passport. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: SIM counter, summary: Passport needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM counter, summary: Passport needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

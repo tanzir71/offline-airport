@@ -1,0 +1,117 @@
+{
+  "iata": "DEL",
+  "name": "Delhi Indira Gandhi",
+  "short_name": "Delhi",
+  "city": "Delhi",
+  "country": "IN",
+  "tz": "Asia/Kolkata",
+  "sample": true,
+  "terminals": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "levels": [
+    "L-2",
+    "L1",
+    "L2",
+    "L3"
+  ],
+  "gates": [
+    "1-62"
+  ],
+  "bbox": [
+    77.06,
+    28.53,
+    77.14,
+    28.59
+  ],
+  "same_city": [],
+  "arrival_card": {
+    "subtitle": "International arrivals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: GMR FREE WIFI",
+        "text": "Login needs an Indian number. No Indian number? Get a code at a kiosk with your passport.",
+        "short": "Kiosk code with passport",
+        "where": "T3 · Arrivals · Wi-Fi kiosk",
+        "warning": "SIM activation can take hours. Set up an eSIM before you fly.",
+        "refs": [
+          {
+            "record_id": "DEL:wifi_network:gmr",
+            "field": "ssid"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in arrivals",
+        "text": "Bank ATMs stand in the arrivals hall. Many shops take only UPI or cash.",
+        "short": "ATMs in arrivals",
+        "where": "T3 · L1 · Landside · Arrivals hall",
+        "warning": "If an ATM or card terminal offers your home currency, decline. It costs 6–7% more.",
+        "warning_short": "Home-currency conversion costs 6–7% more.",
+        "refs": [
+          {
+            "record_id": "DEL:atm:t3-arrivals",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Airport Express metro",
+        "text": "Last train 23:30 (sample). Prepaid taxis: pay at the police booth, keep the slip until you arrive.",
+        "short": "Metro or prepaid taxi",
+        "where": "T3 · L-2 · Metro station",
+        "warning": "Ignore ride offers inside the hall. Use the prepaid booth.",
+        "refs": [
+          {
+            "record_id": "DEL:metro:airport-express",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "DEL:taxi:t3-prepaid",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "22:30",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "Airport Express",
+      "ref": {
+        "record_id": "DEL:metro:airport-express",
+        "field": "last_departure"
+      },
+      "allow_minutes": 40
+    },
+    "alternatives": [
+      {
+        "record_id": "DEL:taxi:t3-prepaid",
+        "title": "Prepaid taxi booth",
+        "text": "Outside arrivals, all night."
+      },
+      {
+        "record_id": "DEL:bus:city",
+        "title": "City bus",
+        "text": "Hourly overnight (sample)."
+      }
+    ],
+    "open_all_night": [
+      "DEL:pharmacy:t3",
+      "DEL:restaurant:t3-food",
+      "DEL:rest_zone:t3"
+    ]
+  },
+  "nearest": [
+    "DEL:toilet:t3-arrivals",
+    "DEL:atm:t3-arrivals",
+    "DEL:pharmacy:t3",
+    "DEL:taxi:t3-prepaid"
+  ]
+}

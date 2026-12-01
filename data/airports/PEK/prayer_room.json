@@ -1,0 +1,98 @@
+{
+  "PEK:prayer_room:t3": {
+    "id": "PEK:prayer_room:t3",
+    "airport": "PEK",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L4",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–22:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-18",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Ask at the information desk",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-18",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-18T09:00:00Z",
+        "quote": "Sample text: Prayer room, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-18T09:00:00Z",
+        "quote": "Sample text: Prayer room, hours: 06:00–22:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, hours: 06:00–22:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-18T09:00:00Z",
+        "quote": "Sample text: Prayer room, summary: Ask at the information desk",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, summary: Ask at the information desk. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

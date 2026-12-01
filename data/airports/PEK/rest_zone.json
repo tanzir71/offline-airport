@@ -1,0 +1,98 @@
+{
+  "PEK:rest_zone:t3": {
+    "id": "PEK:rest_zone:t3",
+    "airport": "PEK",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Hourly lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": "Paid by the hour",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Paid by the hour",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-31T09:00:00Z",
+        "quote": "Sample text: Hourly lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Hourly lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-31T09:00:00Z",
+        "quote": "Sample text: Hourly lounge, overnight rules: Paid by the hour",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Hourly lounge, overnight rules: Paid by the hour. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-31T09:00:00Z",
+        "quote": "Sample text: Hourly lounge, summary: Paid by the hour",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Hourly lounge, summary: Paid by the hour. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

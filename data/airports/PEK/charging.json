@@ -1,0 +1,98 @@
+{
+  "PEK:charging:t3": {
+    "id": "PEK:charging:t3",
+    "airport": "PEK",
+    "category": "charging",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Charging points",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate E8",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "type": {
+        "value": "Type A, C and I, USB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Type A, C, I and USB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-08T09:00:00Z",
+        "quote": "Sample text: Charging points, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-08T09:00:00Z",
+        "quote": "Sample text: Charging points, type: Type A, C and I, USB",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, type: Type A, C and I, USB. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-08T09:00:00Z",
+        "quote": "Sample text: Charging points, summary: Type A, C, I and USB",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, summary: Type A, C, I and USB. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

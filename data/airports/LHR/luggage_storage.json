@@ -1,0 +1,122 @@
+{
+  "LHR:luggage_storage:t5": {
+    "id": "LHR:luggage_storage:t5",
+    "airport": "LHR",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Left luggage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "Sample price 15 GBP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Closes at 23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Left luggage, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Left luggage, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Left luggage, hours: 06:00–23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Left luggage, hours: 06:00–23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Left luggage, price: Sample price 15 GBP",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Left luggage, price: Sample price 15 GBP. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Left luggage, summary: Closes at 23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Left luggage, summary: Closes at 23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

@@ -1,0 +1,314 @@
+{
+  "IST:sim_kiosk:arrivals-2": {
+    "id": "IST:sim_kiosk:arrivals-2",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Second SIM desk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Exit 8",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "07:00–23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "2–3× city prices",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Passport needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Second SIM desk, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Second SIM desk, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Second SIM desk, hours: 07:00–23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Second SIM desk, hours: 07:00–23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Second SIM desk, price: 2–3× city prices",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Second SIM desk, price: 2–3× city prices. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Second SIM desk, id needed: Passport",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Second SIM desk, id needed: Passport. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Second SIM desk, summary: Passport needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Second SIM desk, summary: Passport needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:sim_kiosk:arrivals-desk": {
+    "id": "IST:sim_kiosk:arrivals-desk",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Mobile SIM desk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "disputed",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev2"
+        ],
+        "alternates": [
+          {
+            "value": "08:00–22:00",
+            "rank": "normal",
+            "evidence": [
+              "ev3"
+            ]
+          }
+        ]
+      },
+      "price": {
+        "value": "2–3× city prices",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "summary": {
+        "value": "Hours unclear",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Mobile SIM desk, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Mobile SIM desk, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Mobile SIM desk, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Mobile SIM desk, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.sleepinginairports.net/",
+        "archived_url": null,
+        "archive_status": "failed",
+        "retrieved_at": "2026-10-22T09:04:00Z",
+        "quote": "Sample text: SIM desks close at 22:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM desks close at 22:00.",
+        "method": "third_party_review",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Mobile SIM desk, price: 2–3× city prices",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Mobile SIM desk, price: 2–3× city prices. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Mobile SIM desk, id needed: Passport",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Mobile SIM desk, id needed: Passport. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: Mobile SIM desk, summary: Hours unclear",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Mobile SIM desk, summary: Hours unclear. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

@@ -1,0 +1,321 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "airport-meta.schema.json",
+  "title": "Airport metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "iata",
+    "name",
+    "short_name",
+    "city",
+    "country",
+    "tz",
+    "terminals",
+    "levels",
+    "gates",
+    "bbox",
+    "same_city",
+    "arrival_card",
+    "night_plan",
+    "nearest"
+  ],
+  "properties": {
+    "iata": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "short_name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "city": {
+      "type": "string",
+      "minLength": 1
+    },
+    "country": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "tz": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z_]+/[A-Za-z_/]+$"
+    },
+    "sample": {
+      "type": "boolean"
+    },
+    "terminals": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "minItems": 1
+    },
+    "levels": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^L-?\\d+$"
+      },
+      "minItems": 1
+    },
+    "gates": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "^[A-Z]?\\d+-[A-Z]?\\d+$"
+      }
+    },
+    "bbox": {
+      "type": "array",
+      "items": {
+        "type": "number"
+      },
+      "minItems": 4,
+      "maxItems": 4
+    },
+    "same_city": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "iata",
+          "name"
+        ],
+        "properties": {
+          "iata": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "arrival_card": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "subtitle",
+        "steps"
+      ],
+      "properties": {
+        "subtitle": {
+          "type": "string",
+          "minLength": 1
+        },
+        "steps": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "kind",
+              "title",
+              "text",
+              "short",
+              "where",
+              "warning",
+              "refs"
+            ],
+            "properties": {
+              "kind": {
+                "enum": [
+                  "connect",
+                  "pay",
+                  "ride"
+                ]
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "title_wide": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 60
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "text_wide": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 200
+              },
+              "short": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "where": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "where_wide": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 80
+              },
+              "warning": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 160
+              },
+              "warning_short": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 100
+              },
+              "disputed_label": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 40
+              },
+              "refs": {
+                "type": "array",
+                "minItems": 1,
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "record_id",
+                    "field"
+                  ],
+                  "properties": {
+                    "record_id": {
+                      "type": "string",
+                      "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+                    },
+                    "field": {
+                      "type": "string",
+                      "minLength": 1
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "night_plan": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "after",
+        "headline",
+        "last_train",
+        "alternatives",
+        "open_all_night"
+      ],
+      "properties": {
+        "after": {
+          "type": "string",
+          "pattern": "^\\d{2}:\\d{2}$"
+        },
+        "headline": {
+          "type": "string",
+          "minLength": 1
+        },
+        "last_train": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": false,
+          "required": [
+            "line",
+            "ref",
+            "allow_minutes"
+          ],
+          "properties": {
+            "line": {
+              "type": "string",
+              "minLength": 1
+            },
+            "ref": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "record_id",
+                "field"
+              ],
+              "properties": {
+                "record_id": {
+                  "type": "string",
+                  "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+                },
+                "field": {
+                  "type": "string",
+                  "minLength": 1
+                }
+              }
+            },
+            "allow_minutes": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "alternatives": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "record_id",
+              "title",
+              "text"
+            ],
+            "properties": {
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "title": {
+                "type": "string",
+                "minLength": 1
+              },
+              "text": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        },
+        "open_all_night": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        }
+      }
+    },
+    "nearest": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+      }
+    }
+  }
+}

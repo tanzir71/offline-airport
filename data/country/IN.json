@@ -1,0 +1,178 @@
+{
+  "iso2": "IN",
+  "name": "India",
+  "demonym": "Indian",
+  "sample": true,
+  "currency": "INR",
+  "language": {
+    "code": "hi",
+    "name": "हिन्दी",
+    "dir": "ltr"
+  },
+  "essentials": "SIM rules, 112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "police, ambulance, fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-11",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Types C, D and M, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-05-15",
+      "evidence": [
+        "ev2"
+      ]
+    },
+    "sim_rules": {
+      "value": "Passport, visa copy and photo. Activation can take a day.",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-01",
+      "evidence": [
+        "ev3"
+      ]
+    },
+    "ride_hailing": {
+      "value": "Widely used, pick-up zones signed",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-10-17",
+      "evidence": [
+        "ev4"
+      ]
+    },
+    "tipping": {
+      "value": "5–10% in restaurants",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev5"
+      ]
+    },
+    "wifi_rule": {
+      "value": "Public Wi-Fi needs a phone number",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-06",
+      "evidence": [
+        "ev6"
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "id": "take_me",
+      "text": "कृपया मुझे इस पते पर ले चलिए।",
+      "en": "Please take me to this address."
+    },
+    {
+      "id": "meter",
+      "text": "कृपया मीटर चालू कर दीजिए।",
+      "en": "Could you turn on the meter?"
+    }
+  ],
+  "evidence": {
+    "ev1": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-11T09:00:00Z",
+      "quote": "Sample text: 112 police, ambulance, fire",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 112 police, ambulance, fire.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev2": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-05-15T09:00:00Z",
+      "quote": "Sample text: Types C, D and M, 230 V",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Types C, D and M, 230 V.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev3": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-01T09:00:00Z",
+      "quote": "Sample text: Passport, visa copy and photo. Activation can take a day.",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Passport, visa copy and photo. Activation can take a day..",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev4": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-10-17T09:00:00Z",
+      "quote": "Sample text: Widely used, pick-up zones signed",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Widely used, pick-up zones signed.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev5": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: 5–10% in restaurants",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 5–10% in restaurants.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev6": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-06T09:00:00Z",
+      "quote": "Sample text: Public Wi-Fi needs a phone number",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Public Wi-Fi needs a phone number.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "unit": "days",
+  "note": "Time-to-live per category and field. Verified up to half of it, Aging up to all of it, then Stale. Design values, not measurements.",
+  "ttl": {
+    "*": { "*": 365, "existence": 365, "hours": 120, "price": 90, "fare": 90, "step_free": 270, "summary": 365, "description": 365 },
+    "atm": { "existence": 365, "operator": 365, "fees": 90 },
+    "sim_kiosk": { "existence": 180, "hours": 120, "price": 90, "id_needed": 180 },
+    "toilet": { "existence": 912, "baby_changing": 912 },
+    "taxi": { "existence": 730, "fare": 90, "payment": 180 },
+    "metro": { "existence": 730, "first_departure": 180, "last_departure": 180, "routes": 180, "fare": 90 },
+    "bus": { "existence": 730, "first_departure": 180, "last_departure": 180, "routes": 180, "fare": 90 },
+    "currency_exchange": { "existence": 180, "hours": 120, "rates": 90 },
+    "prayer_room": { "existence": 912, "ablution": 912, "qibla": 912 },
+    "restaurant": { "existence": 180, "hours": 120, "dietary": 180, "price": 90 },
+    "water": { "existence": 912, "working": 160 },
+    "wifi_network": { "*": 180, "ssid": 180, "auth_type": 180, "access_methods": 180, "cost": 180, "time_limit_minutes": 180, "password": 30 },
+    "lounge": { "existence": 180, "access": 180, "price": 90 },
+    "shower": { "existence": 912, "price": 90 },
+    "pharmacy": { "existence": 180 },
+    "luggage_storage": { "existence": 180, "price": 90 },
+    "charging": { "existence": 365, "type": 365 },
+    "rest_zone": { "existence": 912, "overnight_rules": 180 },
+    "country": { "*": 365, "emergency": 730, "plugs": 1825, "sim_rules": 180, "ride_hailing": 180, "tipping": 730, "wifi_rule": 180 },
+    "airport": { "*": 730 }
+  }
+}

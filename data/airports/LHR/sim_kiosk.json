@@ -1,0 +1,146 @@
+{
+  "LHR:sim_kiosk:t5": {
+    "id": "LHR:sim_kiosk:t5",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "SIM vending machine",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Baggage hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "price": {
+        "value": "Sample: from 20 GBP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "id_needed": {
+        "value": "None",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "No ID needed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: SIM vending machine, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM vending machine, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: SIM vending machine, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM vending machine, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: SIM vending machine, price: Sample: from 20 GBP",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM vending machine, price: Sample: from 20 GBP. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: SIM vending machine, id needed: None",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM vending machine, id needed: None. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: SIM vending machine, summary: No ID needed",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: SIM vending machine, summary: No ID needed. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

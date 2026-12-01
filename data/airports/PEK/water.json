@@ -1,0 +1,122 @@
+{
+  "PEK:water:t3": {
+    "id": "PEK:water:t3",
+    "airport": "PEK",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate E10",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-01",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Hot and cold",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-01",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Hot and cold",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-01T09:00:00Z",
+        "quote": "Sample text: Drinking water, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-01T09:00:00Z",
+        "quote": "Sample text: Drinking water, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-01T09:00:00Z",
+        "quote": "Sample text: Drinking water, type: Hot and cold",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, type: Hot and cold. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-01T09:00:00Z",
+        "quote": "Sample text: Drinking water, summary: Hot and cold",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, summary: Hot and cold. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

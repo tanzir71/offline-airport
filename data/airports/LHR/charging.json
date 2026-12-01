@@ -1,0 +1,98 @@
+{
+  "LHR:charging:t5": {
+    "id": "LHR:charging:t5",
+    "airport": "LHR",
+    "category": "charging",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Charging points",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate A10",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "type": {
+        "value": "Type G sockets, USB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-14",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Type G and USB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-14",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-14T09:00:00Z",
+        "quote": "Sample text: Charging points, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-14T09:00:00Z",
+        "quote": "Sample text: Charging points, type: Type G sockets, USB",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, type: Type G sockets, USB. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-14T09:00:00Z",
+        "quote": "Sample text: Charging points, summary: Type G and USB",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, summary: Type G and USB. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "DEL:prayer_room:t3": {
+    "id": "DEL:prayer_room:t3",
+    "airport": "DEL",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate 14",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Multifaith",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-04",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-04T09:00:00Z",
+        "quote": "Sample text: Prayer room, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-04T09:00:00Z",
+        "quote": "Sample text: Prayer room, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-04T09:00:00Z",
+        "quote": "Sample text: Prayer room, summary: Multifaith",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Prayer room, summary: Multifaith. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

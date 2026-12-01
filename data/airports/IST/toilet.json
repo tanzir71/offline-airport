@@ -1,0 +1,921 @@
+{
+  "IST:toilet:arrivals-exit-11": {
+    "id": "IST:toilet:arrivals-exit-11",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, step-free",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Exit 11",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, step-free, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, step-free, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, step-free, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, step-free, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, step-free, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, step-free, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, step-free, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, step-free, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:baggage-hall": {
+    "id": "IST:toilet:baggage-hall",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, baggage hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Baggage hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Before customs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-11",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, baggage hall, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, baggage hall, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, baggage hall, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, baggage hall, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, baggage hall, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, baggage hall, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-11T09:00:00Z",
+        "quote": "Sample text: Toilets, baggage hall, summary: Before customs",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, baggage hall, summary: Before customs. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:gate-a5": {
+    "id": "IST:toilet:gate-a5",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near A5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate A5",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Toilets near A5, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A5, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Toilets near A5, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A5, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Toilets near A5, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A5, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Toilets near A5, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A5, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:gate-b8": {
+    "id": "IST:toilet:gate-b8",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near B8",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate B8",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Toilets near B8, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B8, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Toilets near B8, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B8, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Toilets near B8, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B8, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Toilets near B8, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B8, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:gate-d4": {
+    "id": "IST:toilet:gate-d4",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near D4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate D4",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-02T09:00:00Z",
+        "quote": "Sample text: Toilets near D4, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near D4, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-02T09:00:00Z",
+        "quote": "Sample text: Toilets near D4, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near D4, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-02T09:00:00Z",
+        "quote": "Sample text: Toilets near D4, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near D4, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-02T09:00:00Z",
+        "quote": "Sample text: Toilets near D4, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near D4, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:gate-f12": {
+    "id": "IST:toilet:gate-f12",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near F12",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate F12",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F12, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F12, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F12, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F12, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F12, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F12, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F12, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F12, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:gate-g3": {
+    "id": "IST:toilet:gate-g3",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near G3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate G3",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-15",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": false,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-15",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "No baby changing",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-15",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-15T09:00:00Z",
+        "quote": "Sample text: Toilets near G3, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near G3, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-15T09:00:00Z",
+        "quote": "Sample text: Toilets near G3, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near G3, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-15T09:00:00Z",
+        "quote": "Sample text: Toilets near G3, baby changing: no",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near G3, baby changing: no. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-05-15T09:00:00Z",
+        "quote": "Sample text: Toilets near G3, summary: No baby changing",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near G3, summary: No baby changing. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:toilet:metro": {
+    "id": "IST:toilet:metro",
+    "airport": "IST",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, metro level",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Metro",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": null,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Beside the ticket machines",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Toilets, metro level, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, metro level, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Toilets, metro level, summary: Beside the ticket machines",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, metro level, summary: Beside the ticket machines. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

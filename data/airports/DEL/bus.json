@@ -1,0 +1,146 @@
+{
+  "DEL:bus:city": {
+    "id": "DEL:bus:city",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "City bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus bay",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Hourly overnight (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-03T09:00:00Z",
+        "quote": "Sample text: City bus, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-03T09:00:00Z",
+        "quote": "Sample text: City bus, last departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus, last departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-03T09:00:00Z",
+        "quote": "Sample text: City bus, first departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus, first departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-03T09:00:00Z",
+        "quote": "Sample text: City bus, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-03T09:00:00Z",
+        "quote": "Sample text: City bus, summary: Hourly overnight (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus, summary: Hourly overnight (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "LHR:restaurant:t5-cafe": {
+    "id": "LHR:restaurant:t5-cafe",
+    "airport": "LHR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Café, arrivals",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "05:00–23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Vegetarian, vegan",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Closes at 23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-17T09:00:00Z",
+        "quote": "Sample text: Café, arrivals, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Café, arrivals, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-17T09:00:00Z",
+        "quote": "Sample text: Café, arrivals, hours: 05:00–23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Café, arrivals, hours: 05:00–23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-17T09:00:00Z",
+        "quote": "Sample text: Café, arrivals, dietary: Vegetarian, vegan",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Café, arrivals, dietary: Vegetarian, vegan. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-17T09:00:00Z",
+        "quote": "Sample text: Café, arrivals, summary: Closes at 23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Café, arrivals, summary: Closes at 23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

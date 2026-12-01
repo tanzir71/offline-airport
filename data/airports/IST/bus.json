@@ -1,0 +1,434 @@
+{
+  "IST:bus:airport-bus": {
+    "id": "IST:bus:airport-bus",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Airport bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 250 TRY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Taksim, Aksaray, Beşiktaş",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev6"
+        ]
+      },
+      "summary": {
+        "value": "Night departures to the city",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-29",
+        "evidence": [
+          "ev7"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, last departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, last departure: Runs all night. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, first departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, first departure: Runs all night. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, fare: Sample fare 250 TRY",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, fare: Sample fare 250 TRY. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, routes: Taksim, Aksaray, Beşiktaş",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, routes: Taksim, Aksaray, Beşiktaş. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, hours: 24 h. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev7": {
+        "url": "https://hava.ist/en",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-29T09:00:00Z",
+        "quote": "Sample text: Airport bus, summary: Night departures to the city",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport bus, summary: Night departures to the city. End of sample snapshot.",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:bus:h-city": {
+    "id": "IST:bus:h-city",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "City bus H lines",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "05:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Last bus 23:30 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-28T09:00:00Z",
+        "quote": "Sample text: City bus H lines, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus H lines, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-28T09:00:00Z",
+        "quote": "Sample text: City bus H lines, last departure: 23:30",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus H lines, last departure: 23:30. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-28T09:00:00Z",
+        "quote": "Sample text: City bus H lines, first departure: 05:30",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus H lines, first departure: 05:30. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-28T09:00:00Z",
+        "quote": "Sample text: City bus H lines, summary: Last bus 23:30 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City bus H lines, summary: Last bus 23:30 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:bus:intercity": {
+    "id": "IST:bus:intercity",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Intercity coaches",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Coach bays",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "22:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "07:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Last coach 22:00 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Intercity coaches, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Intercity coaches, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Intercity coaches, last departure: 22:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Intercity coaches, last departure: 22:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Intercity coaches, first departure: 07:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Intercity coaches, first departure: 07:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-04T09:00:00Z",
+        "quote": "Sample text: Intercity coaches, summary: Last coach 22:00 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Intercity coaches, summary: Last coach 22:00 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

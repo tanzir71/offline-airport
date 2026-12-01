@@ -1,0 +1,570 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "changeset.schema.json",
+  "title": "Change set",
+  "description": "The one ingestion format. There is no delete operation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema",
+    "airport",
+    "created",
+    "author",
+    "ops"
+  ],
+  "properties": {
+    "schema": {
+      "const": "changeset/v1"
+    },
+    "airport": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "created": {
+      "type": "string",
+      "minLength": 1,
+      "format": "date-time"
+    },
+    "author": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "name"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "agent",
+            "person",
+            "crowd"
+          ]
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        }
+      }
+    },
+    "base": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 80
+    },
+    "still_due": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "ops": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "oneOf": [
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "field",
+              "evidence"
+            ],
+            "properties": {
+              "op": {
+                "const": "confirm"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {},
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "field",
+              "value",
+              "evidence"
+            ],
+            "properties": {
+              "op": {
+                "const": "set"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {},
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "record"
+            ],
+            "properties": {
+              "op": {
+                "const": "add_record"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {},
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "value",
+              "evidence"
+            ],
+            "properties": {
+              "op": {
+                "const": "set_lifecycle"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {
+                "enum": [
+                  "active",
+                  "closed",
+                  "moved"
+                ]
+              },
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "field",
+              "value",
+              "evidence"
+            ],
+            "properties": {
+              "op": {
+                "const": "add_alternate"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {},
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          },
+          {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "op",
+              "record_id",
+              "field",
+              "note"
+            ],
+            "properties": {
+              "op": {
+                "const": "report_failure"
+              },
+              "record_id": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+              },
+              "field": {
+                "type": "string",
+                "minLength": 1,
+                "pattern": "^[a-z][a-z0-9_]*$"
+              },
+              "value": {},
+              "record": {
+                "$ref": "record.schema.json"
+              },
+              "expect": {
+                "type": "object",
+                "additionalProperties": false,
+                "properties": {
+                  "value": {},
+                  "check_date": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+                  },
+                  "lifecycle": {
+                    "enum": [
+                      "active",
+                      "closed",
+                      "moved"
+                    ]
+                  }
+                }
+              },
+              "evidence": {
+                "$ref": "#/$defs/evidence"
+              },
+              "note": {
+                "type": "string",
+                "minLength": 1,
+                "maxLength": 300
+              }
+            }
+          }
+        ]
+      }
+    },
+    "attempts": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/attempt"
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "archived_url",
+        "retrieved_at",
+        "quote",
+        "method",
+        "verifier"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "archived_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://web\\.archive\\.org/web/\\d{4,14}[a-z_]*/https?://"
+        },
+        "archive_status": {
+          "enum": [
+            "ok",
+            "failed",
+            "not_archived"
+          ]
+        },
+        "retrieved_at": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        "quote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 300
+        },
+        "quote_lang": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "quote_translation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "snippet": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "method": {
+          "enum": [
+            "on_site_observation",
+            "official_site",
+            "official_app",
+            "airline_or_operator",
+            "osm",
+            "user_report",
+            "third_party_review",
+            "forum_or_social"
+          ]
+        },
+        "verifier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "agent",
+                "person",
+                "crowd"
+              ]
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "run": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            }
+          }
+        },
+        "sample": {
+          "const": true
+        }
+      }
+    },
+    "attempt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "field",
+        "url",
+        "outcome",
+        "ts"
+      ],
+      "properties": {
+        "record_id": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}:(atm|sim_kiosk|toilet|taxi|metro|bus|currency_exchange|prayer_room|restaurant|water|wifi_network|lounge|shower|pharmacy|luggage_storage|charging|rest_zone):[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "field": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri"
+        },
+        "outcome": {
+          "enum": [
+            "unreachable",
+            "robots_disallow",
+            "bot_protection",
+            "paywalled",
+            "older_than_current",
+            "ambiguous_location",
+            "no_information_found",
+            "suspected_injection"
+          ]
+        },
+        "ts": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        }
+      }
+    }
+  }
+}

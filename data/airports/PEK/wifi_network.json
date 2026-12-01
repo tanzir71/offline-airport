@@ -1,0 +1,215 @@
+{
+  "PEK:wifi_network:airport-free": {
+    "id": "PEK:wifi_network:airport-free",
+    "airport": "PEK",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "AIRPORT-FREE-WIFI-NEW",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "both",
+      "near": null,
+      "zone_text": "Terminal-wide network",
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "AIRPORT-FREE-WIFI-NEW",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "sms_otp",
+            "requires_local_phone": "unknown"
+          },
+          {
+            "method": "passport_kiosk",
+            "kiosk_locations": [
+              "Arrivals hall"
+            ]
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "time_limit_minutes": {
+        "value": 300,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "password": {
+        "value": null,
+        "scope": "none",
+        "credential_source": [
+          "sms",
+          "kiosk"
+        ],
+        "expected_rotation": "per_user",
+        "status": "not_applicable",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Free · SMS code or passport kiosk",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-05",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "phone",
+        "passport_kiosk"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "The real login page asks for a phone number or kiosk code. It never asks for an email or social media password."
+    },
+    "steps": [
+      {
+        "text": "Join the network and wait for the login page."
+      },
+      {
+        "text": "Chinese number: enter it, then the SMS code."
+      },
+      {
+        "text": "No Chinese number: scan your passport at a kiosk. The printed code lasts five hours.",
+        "where": "T3 · Arrivals · Wi-Fi kiosks"
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "AIRPORT-FREE-WIFI-NEW",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. AIRPORT-FREE-WIFI-NEW. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "Sample text: AIRPORT-FREE-WIFI-NEW, auth type: captive_portal",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: AIRPORT-FREE-WIFI-NEW, auth type: captive_portal. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "Sample text: AIRPORT-FREE-WIFI-NEW, access methods: [{\"method\":\"sms_otp\",\"requires_local_phone\":\"unknown\"},{\"method\":\"passport_kiosk\",\"kiosk_locations\":[\"Arrivals hall\"]}]",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: AIRPORT-FREE-WIFI-NEW, access methods: [{\"method\":\"sms_otp\",\"requires_local_phone\":\"unknown\"},{\"method\":\"passport_kiosk\",\"kiosk_locations\":[\"Arrivals hall\"]}]. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "Sample text: AIRPORT-FREE-WIFI-NEW, cost: free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: AIRPORT-FREE-WIFI-NEW, cost: free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "Sample text: AIRPORT-FREE-WIFI-NEW, time limit minutes: 300",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: AIRPORT-FREE-WIFI-NEW, time limit minutes: 300. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-05T09:00:00Z",
+        "quote": "Sample text: AIRPORT-FREE-WIFI-NEW, summary: Free · SMS code or passport kiosk",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: AIRPORT-FREE-WIFI-NEW, summary: Free · SMS code or passport kiosk. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

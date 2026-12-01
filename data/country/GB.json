@@ -1,0 +1,182 @@
+{
+  "iso2": "GB",
+  "name": "United Kingdom",
+  "demonym": "UK",
+  "sample": true,
+  "currency": "GBP",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "dir": "ltr"
+  },
+  "essentials": "SIM rules, 999, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "999",
+          "for": "police, ambulance, fire"
+        },
+        {
+          "number": "112",
+          "for": "same service"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-09-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type G, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-05-15",
+      "evidence": [
+        "ev2"
+      ]
+    },
+    "sim_rules": {
+      "value": "No ID for prepaid",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev3"
+      ]
+    },
+    "ride_hailing": {
+      "value": "Licensed private hire, pick-up in car parks",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev4"
+      ]
+    },
+    "tipping": {
+      "value": "10–12% if service is not included",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-07-04",
+      "evidence": [
+        "ev5"
+      ]
+    },
+    "wifi_rule": {
+      "value": "No ID needed",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev6"
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "id": "take_me",
+      "text": "Please take me to this address.",
+      "en": "Please take me to this address."
+    },
+    {
+      "id": "meter",
+      "text": "Could you turn on the meter?",
+      "en": "Could you turn on the meter?"
+    }
+  ],
+  "evidence": {
+    "ev1": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-09-02T09:00:00Z",
+      "quote": "Sample text: 999 police, ambulance, fire, 112 same service",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 999 police, ambulance, fire, 112 same service.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev2": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-05-15T09:00:00Z",
+      "quote": "Sample text: Type G, 230 V",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Type G, 230 V.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev3": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: No ID for prepaid",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: No ID for prepaid.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev4": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: Licensed private hire, pick-up in car parks",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Licensed private hire, pick-up in car parks.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev5": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-07-04T09:00:00Z",
+      "quote": "Sample text: 10–12% if service is not included",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 10–12% if service is not included.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev6": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: No ID needed",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: No ID needed.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    }
+  }
+}

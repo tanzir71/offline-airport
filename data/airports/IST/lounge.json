@@ -1,0 +1,386 @@
+{
+  "IST:lounge:airline-business": {
+    "id": "IST:lounge:airline-business",
+    "airport": "IST",
+    "category": "lounge",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Airline business lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Mezzanine",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Business class, status",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Business class and status",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Airline business lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airline business lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Airline business lounge, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airline business lounge, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Airline business lounge, access: Business class, status",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airline business lounge, access: Business class, status. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Airline business lounge, summary: Business class and status",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airline business lounge, summary: Business class and status. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:lounge:landside": {
+    "id": "IST:lounge:landside",
+    "airport": "IST",
+    "category": "lounge",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Arrivals lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "07:00–23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Pay at the door, some cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-21T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-21T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge, hours: 07:00–23:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge, hours: 07:00–23:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-21T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge, access: Pay at the door, some cards",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge, access: Pay at the door, some cards. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-21T09:00:00Z",
+        "quote": "Sample text: Arrivals lounge, summary: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Arrivals lounge, summary: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:lounge:pay-in": {
+    "id": "IST:lounge:pay-in",
+    "airport": "IST",
+    "category": "lounge",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pay-in lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Mezzanine",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "price": {
+        "value": "Sample price 55 EUR",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-23",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, access: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, access: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, price: Sample price 55 EUR",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, price: Sample price 55 EUR. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-23T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, summary: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, summary: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

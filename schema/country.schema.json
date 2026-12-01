@@ -1,0 +1,373 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "country.schema.json",
+  "title": "Country essentials",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "iso2",
+    "name",
+    "demonym",
+    "currency",
+    "language",
+    "essentials",
+    "claims",
+    "phrases",
+    "evidence"
+  ],
+  "properties": {
+    "iso2": {
+      "type": "string",
+      "pattern": "^[A-Z]{2}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "demonym": {
+      "type": "string",
+      "minLength": 1
+    },
+    "sample": {
+      "type": "boolean"
+    },
+    "currency": {
+      "type": "string",
+      "pattern": "^[A-Z]{3}$"
+    },
+    "language": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "code",
+        "name",
+        "dir"
+      ],
+      "properties": {
+        "code": {
+          "type": "string",
+          "minLength": 1
+        },
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dir": {
+          "enum": [
+            "ltr",
+            "rtl"
+          ]
+        }
+      }
+    },
+    "essentials": {
+      "type": "string",
+      "minLength": 1
+    },
+    "claims": {
+      "type": "object",
+      "required": [
+        "emergency",
+        "plugs",
+        "sim_rules",
+        "ride_hailing",
+        "tipping"
+      ],
+      "additionalProperties": {
+        "$ref": "#/$defs/claim"
+      }
+    },
+    "phrases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "text",
+          "en"
+        ],
+        "properties": {
+          "id": {
+            "enum": [
+              "take_me",
+              "meter"
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1
+          },
+          "en": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "evidence": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/evidence"
+      }
+    }
+  },
+  "$defs": {
+    "evidence": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "url",
+        "archived_url",
+        "retrieved_at",
+        "quote",
+        "method",
+        "verifier"
+      ],
+      "properties": {
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "format": "uri",
+          "pattern": "^https?://"
+        },
+        "archived_url": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^https://web\\.archive\\.org/web/\\d{4,14}[a-z_]*/https?://"
+        },
+        "archive_status": {
+          "enum": [
+            "ok",
+            "failed",
+            "not_archived"
+          ]
+        },
+        "retrieved_at": {
+          "type": "string",
+          "minLength": 1,
+          "format": "date-time"
+        },
+        "quote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "maxLength": 300
+        },
+        "quote_lang": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[a-z]{2,3}(-[A-Za-z0-9]+)*$"
+        },
+        "quote_translation": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "snippet": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        },
+        "method": {
+          "enum": [
+            "on_site_observation",
+            "official_site",
+            "official_app",
+            "airline_or_operator",
+            "osm",
+            "user_report",
+            "third_party_review",
+            "forum_or_social"
+          ]
+        },
+        "verifier": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "kind",
+            "name"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "agent",
+                "person",
+                "crowd"
+              ]
+            },
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            },
+            "run": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            }
+          }
+        },
+        "sample": {
+          "const": true
+        }
+      }
+    },
+    "alternate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "rank",
+        "evidence"
+      ],
+      "properties": {
+        "value": {},
+        "rank": {
+          "enum": [
+            "preferred",
+            "normal",
+            "deprecated"
+          ]
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "claim": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "value",
+        "status",
+        "check_date",
+        "evidence"
+      ],
+      "properties": {
+        "value": {},
+        "rank": {
+          "enum": [
+            "preferred",
+            "normal",
+            "deprecated"
+          ]
+        },
+        "status": {
+          "enum": [
+            "verified",
+            "unverified",
+            "stale",
+            "disputed",
+            "not_applicable"
+          ]
+        },
+        "alternates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/alternate"
+          }
+        },
+        "check_date": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "evidence": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "uniqueItems": true
+        },
+        "scope": {
+          "enum": [
+            "none",
+            "public_posted",
+            "customer"
+          ]
+        },
+        "credential_source": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "sms",
+              "kiosk",
+              "ticket",
+              "signage",
+              "staff",
+              "receipt",
+              "passport"
+            ]
+          }
+        },
+        "expected_rotation": {
+          "enum": [
+            "per_user",
+            "daily",
+            "weekly",
+            "monthly",
+            "rarely",
+            "unknown"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "verified"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "properties": {
+              "check_date": {
+                "type": "string"
+              },
+              "evidence": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "disputed"
+              }
+            },
+            "required": [
+              "status"
+            ]
+          },
+          "then": {
+            "required": [
+              "alternates"
+            ],
+            "properties": {
+              "alternates": {
+                "minItems": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

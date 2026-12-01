@@ -1,0 +1,146 @@
+{
+  "PEK:bus:night": {
+    "id": "PEK:bus:night",
+    "airport": "PEK",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Airport night bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-08",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-08",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-08",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Meets late flights (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-08",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-08T09:00:00Z",
+        "quote": "Sample text: Airport night bus, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport night bus, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-08T09:00:00Z",
+        "quote": "Sample text: Airport night bus, last departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport night bus, last departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-08T09:00:00Z",
+        "quote": "Sample text: Airport night bus, first departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport night bus, first departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-08T09:00:00Z",
+        "quote": "Sample text: Airport night bus, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport night bus, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-08T09:00:00Z",
+        "quote": "Sample text: Airport night bus, summary: Meets late flights (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport night bus, summary: Meets late flights (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

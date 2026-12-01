@@ -1,0 +1,127 @@
+{
+  "iata": "SIN",
+  "name": "Singapore Changi",
+  "short_name": "Singapore Changi",
+  "city": "Singapore",
+  "country": "SG",
+  "tz": "Asia/Singapore",
+  "sample": true,
+  "terminals": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "levels": [
+    "L-2",
+    "L-1",
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "gates": [
+    "A1-A21",
+    "B1-B22",
+    "C1-C26",
+    "D30-D49",
+    "E1-E28",
+    "F30-F60",
+    "G1-G21"
+  ],
+  "bbox": [
+    103.96,
+    1.32,
+    104.02,
+    1.38
+  ],
+  "same_city": [],
+  "arrival_card": {
+    "subtitle": "International arrivals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: #WiFi@Changi",
+        "text": "Tap Connect Now on the login page. No account and no phone number needed.",
+        "short": "Tap to connect",
+        "where": "All terminals",
+        "warning": "Unofficial networks copy the name. Match the sign before you join.",
+        "refs": [
+          {
+            "record_id": "SIN:wifi_network:changi",
+            "field": "ssid"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in arrivals",
+        "text": "Bank ATMs stand in every arrivals hall. Cards are accepted almost everywhere.",
+        "short": "ATMs in arrivals",
+        "where": "L1 · Landside · Arrivals hall",
+        "warning": "If an ATM or card terminal offers your home currency, decline. It costs 6–7% more.",
+        "warning_short": "Home-currency conversion costs 6–7% more.",
+        "refs": [
+          {
+            "record_id": "SIN:atm:t3-arrivals",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "MRT to the city",
+        "text": "Last train 23:18 (sample). Taxis wait at the stand outside arrivals and use the meter.",
+        "short": "MRT or taxi stand",
+        "where": "L-2 · Between T2 and T3",
+        "warning": "Metered fares carry an airport surcharge. It is on the meter.",
+        "refs": [
+          {
+            "record_id": "SIN:metro:changi-mrt",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "SIN:taxi:t3-stand",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "22:30",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "MRT",
+      "ref": {
+        "record_id": "SIN:metro:changi-mrt",
+        "field": "last_departure"
+      },
+      "allow_minutes": 30
+    },
+    "alternatives": [
+      {
+        "record_id": "SIN:taxi:t3-stand",
+        "title": "Taxi stand",
+        "text": "Outside arrivals, all night. Metered."
+      },
+      {
+        "record_id": "SIN:bus:city",
+        "title": "City buses",
+        "text": "Stop around midnight. Check the board."
+      }
+    ],
+    "open_all_night": [
+      "SIN:restaurant:t2-food",
+      "SIN:luggage_storage:t3",
+      "SIN:rest_zone:t1"
+    ]
+  },
+  "nearest": [
+    "SIN:toilet:t3-arrivals",
+    "SIN:water:t3-arrivals",
+    "SIN:atm:t3-arrivals",
+    "SIN:sim_kiosk:t3",
+    "SIN:taxi:t3-stand"
+  ]
+}

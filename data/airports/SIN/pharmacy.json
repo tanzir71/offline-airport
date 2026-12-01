@@ -1,0 +1,98 @@
+{
+  "SIN:pharmacy:t3": {
+    "id": "SIN:pharmacy:t3",
+    "airport": "SIN",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Closes at midnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-04",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-04T09:00:00Z",
+        "quote": "Sample text: Pharmacy, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-04T09:00:00Z",
+        "quote": "Sample text: Pharmacy, hours: 06:00–00:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, hours: 06:00–00:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-04T09:00:00Z",
+        "quote": "Sample text: Pharmacy, summary: Closes at midnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, summary: Closes at midnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

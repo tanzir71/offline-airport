@@ -1,0 +1,146 @@
+{
+  "DEL:taxi:t3-prepaid": {
+    "id": "DEL:taxi:t3-prepaid",
+    "airport": "DEL",
+    "category": "taxi",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Police prepaid taxi booth",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Outside arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "Prepaid slip",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-14",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash, UPI",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-14",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-14",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid · all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-14",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-14T09:00:00Z",
+        "quote": "Sample text: Police prepaid taxi booth, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Police prepaid taxi booth, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-14T09:00:00Z",
+        "quote": "Sample text: Police prepaid taxi booth, fare: Prepaid slip",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Police prepaid taxi booth, fare: Prepaid slip. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-14T09:00:00Z",
+        "quote": "Sample text: Police prepaid taxi booth, payment: Cash, UPI",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Police prepaid taxi booth, payment: Cash, UPI. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-14T09:00:00Z",
+        "quote": "Sample text: Police prepaid taxi booth, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Police prepaid taxi booth, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-14T09:00:00Z",
+        "quote": "Sample text: Police prepaid taxi booth, summary: Prepaid · all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Police prepaid taxi booth, summary: Prepaid · all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

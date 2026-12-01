@@ -1,0 +1,146 @@
+{
+  "LHR:taxi:t5-rank": {
+    "id": "LHR:taxi:t5-rank",
+    "airport": "LHR",
+    "category": "taxi",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Black cab rank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals forecourt",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "Metered",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cards and cash",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Metered · all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Black cab rank, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Black cab rank, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Black cab rank, fare: Metered",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Black cab rank, fare: Metered. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Black cab rank, payment: Cards and cash",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Black cab rank, payment: Cards and cash. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Black cab rank, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Black cab rank, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Black cab rank, summary: Metered · all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Black cab rank, summary: Metered · all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

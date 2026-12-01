@@ -1,0 +1,178 @@
+{
+  "iso2": "TR",
+  "name": "Türkiye",
+  "demonym": "Turkish",
+  "sample": true,
+  "currency": "TRY",
+  "language": {
+    "code": "tr",
+    "name": "Türkçe",
+    "dir": "ltr"
+  },
+  "essentials": "SIM rules, 112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "police, ambulance, fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-11",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Types C and F, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-05-15",
+      "evidence": [
+        "ev2"
+      ]
+    },
+    "sim_rules": {
+      "value": "Passport needed. Phones used over 120 days must be registered.",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-01",
+      "evidence": [
+        "ev3"
+      ]
+    },
+    "ride_hailing": {
+      "value": "Apps book licensed taxis",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-10-17",
+      "evidence": [
+        "ev4"
+      ]
+    },
+    "tipping": {
+      "value": "About 10% in restaurants, round up for taxis",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-08-03",
+      "evidence": [
+        "ev5"
+      ]
+    },
+    "wifi_rule": {
+      "value": "Public Wi-Fi identifies users by phone or passport",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-11-06",
+      "evidence": [
+        "ev6"
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "id": "take_me",
+      "text": "Lütfen beni bu adrese götürün.",
+      "en": "Please take me to this address."
+    },
+    {
+      "id": "meter",
+      "text": "Taksimetreyi açar mısınız?",
+      "en": "Could you turn on the meter?"
+    }
+  ],
+  "evidence": {
+    "ev1": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-11T09:00:00Z",
+      "quote": "Sample text: 112 police, ambulance, fire",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: 112 police, ambulance, fire.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev2": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-05-15T09:00:00Z",
+      "quote": "Sample text: Types C and F, 230 V",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Types C and F, 230 V.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev3": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-01T09:00:00Z",
+      "quote": "Sample text: Passport needed. Phones used over 120 days must be registered.",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Passport needed. Phones used over 120 days must be registered..",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev4": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-10-17T09:00:00Z",
+      "quote": "Sample text: Apps book licensed taxis",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Apps book licensed taxis.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev5": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-08-03T09:00:00Z",
+      "quote": "Sample text: About 10% in restaurants, round up for taxis",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: About 10% in restaurants, round up for taxis.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    },
+    "ev6": {
+      "url": "https://en.wikivoyage.org/",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-11-06T09:00:00Z",
+      "quote": "Sample text: Public Wi-Fi identifies users by phone or passport",
+      "quote_lang": "en",
+      "snippet": "Sample snapshot for design. Sample text: Public Wi-Fi identifies users by phone or passport.",
+      "method": "third_party_review",
+      "verifier": {
+        "kind": "agent",
+        "name": "claude-code"
+      },
+      "sample": true
+    }
+  }
+}

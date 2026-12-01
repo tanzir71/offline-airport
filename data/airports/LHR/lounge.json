@@ -1,0 +1,122 @@
+{
+  "LHR:lounge:t2-pay": {
+    "id": "LHR:lounge:t2-pay",
+    "airport": "LHR",
+    "category": "lounge",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pay-in lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": "L4",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Lounge level",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "05:00–22:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-13",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, hours: 05:00–22:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, hours: 05:00–22:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, access: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, access: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-13T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, summary: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, summary: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

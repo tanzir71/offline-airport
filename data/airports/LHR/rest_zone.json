@@ -1,0 +1,98 @@
+{
+  "LHR:rest_zone:t5": {
+    "id": "LHR:rest_zone:t5",
+    "airport": "LHR",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Quiet seating",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate A20",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": "Airside closes overnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Airside closes overnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Quiet seating, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Quiet seating, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Quiet seating, overnight rules: Airside closes overnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Quiet seating, overnight rules: Airside closes overnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Quiet seating, summary: Airside closes overnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Quiet seating, summary: Airside closes overnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

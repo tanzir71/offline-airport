@@ -1,0 +1,482 @@
+{
+  "IST:water:baggage-hall": {
+    "id": "IST:water:baggage-hall",
+    "airport": "IST",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Baggage hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-04",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Bottle filler",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-04",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-04T09:00:00Z",
+        "quote": "Sample text: Drinking water, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-04T09:00:00Z",
+        "quote": "Sample text: Drinking water, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-04T09:00:00Z",
+        "quote": "Sample text: Drinking water, type: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, type: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-04T09:00:00Z",
+        "quote": "Sample text: Drinking water, summary: Bottle filler",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water, summary: Bottle filler. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:water:gate-b12": {
+    "id": "IST:water:gate-b12",
+    "airport": "IST",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water near B12",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate B12",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Drinking water near B12, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near B12, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Drinking water near B12, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near B12, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Drinking water near B12, type: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near B12, type: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Drinking water near B12, summary: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near B12, summary: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:water:gate-d8": {
+    "id": "IST:water:gate-d8",
+    "airport": "IST",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water near D8",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate D8",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-17",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-17",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-17",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-17T09:00:00Z",
+        "quote": "Sample text: Drinking water near D8, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near D8, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-17T09:00:00Z",
+        "quote": "Sample text: Drinking water near D8, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near D8, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-17T09:00:00Z",
+        "quote": "Sample text: Drinking water near D8, type: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near D8, type: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-17T09:00:00Z",
+        "quote": "Sample text: Drinking water near D8, summary: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near D8, summary: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:water:gate-f6": {
+    "id": "IST:water:gate-f6",
+    "airport": "IST",
+    "category": "water",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Drinking water near F6",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate F6",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "working": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "type": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Fountain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-14",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Drinking water near F6, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near F6, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Drinking water near F6, in service: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near F6, in service: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Drinking water near F6, type: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near F6, type: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-06-14T09:00:00Z",
+        "quote": "Sample text: Drinking water near F6, summary: Fountain",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Drinking water near F6, summary: Fountain. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

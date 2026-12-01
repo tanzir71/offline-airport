@@ -1,0 +1,482 @@
+{
+  "IST:restaurant:airside-food": {
+    "id": "IST:restaurant:airside-food",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Food court, airside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Centre",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Halal, vegetarian, vegan",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-01",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Food court, airside, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, airside, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Food court, airside, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, airside, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Food court, airside, dietary: Halal, vegetarian, vegan",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, airside, dietary: Halal, vegetarian, vegan. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-01T09:00:00Z",
+        "quote": "Sample text: Food court, airside, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, airside, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:restaurant:bakery": {
+    "id": "IST:restaurant:bakery",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Bakery",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Closes at midnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Bakery, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bakery, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Bakery, hours: 06:00–00:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bakery, hours: 06:00–00:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-07-24T09:00:00Z",
+        "quote": "Sample text: Bakery, summary: Closes at midnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Bakery, summary: Closes at midnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:restaurant:food-court-landside": {
+    "id": "IST:restaurant:food-court-landside",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Food court",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Exit 13",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-21",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Halal, vegetarian",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-21",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "price": {
+        "value": "Sample: meals from 350 TRY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-21",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-21",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-21T09:00:00Z",
+        "quote": "Sample text: Food court, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-21T09:00:00Z",
+        "quote": "Sample text: Food court, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-21T09:00:00Z",
+        "quote": "Sample text: Food court, dietary: Halal, vegetarian",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, dietary: Halal, vegetarian. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-21T09:00:00Z",
+        "quote": "Sample text: Food court, price: Sample: meals from 350 TRY",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, price: Sample: meals from 350 TRY. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-21T09:00:00Z",
+        "quote": "Sample text: Food court, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Food court, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:restaurant:kahve": {
+    "id": "IST:restaurant:kahve",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Kahve Durağı (sample café)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "airside",
+      "near": "Gate F4",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "05:00–01:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "dietary": {
+        "value": "Vegetarian",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Café with posted Wi-Fi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-13",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: Kahve Durağı (sample café), is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Kahve Durağı (sample café), is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: Kahve Durağı (sample café), hours: 05:00–01:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Kahve Durağı (sample café), hours: 05:00–01:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: Kahve Durağı (sample café), dietary: Vegetarian",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Kahve Durağı (sample café), dietary: Vegetarian. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-13T09:00:00Z",
+        "quote": "Sample text: Kahve Durağı (sample café), summary: Café with posted Wi-Fi",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Kahve Durağı (sample café), summary: Café with posted Wi-Fi. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

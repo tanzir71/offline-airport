@@ -1,0 +1,160 @@
+{
+  "IST:rest_zone:airside": {
+    "id": "IST:rest_zone:airside",
+    "airport": "IST",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Rest zone",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate D10",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": "Open to transfer passengers",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-30",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Reclining seats",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-30",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-30T09:00:00Z",
+        "quote": "Sample text: Rest zone, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Rest zone, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-30T09:00:00Z",
+        "quote": "Sample text: Rest zone, overnight rules: Open to transfer passengers",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Rest zone, overnight rules: Open to transfer passengers. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-30T09:00:00Z",
+        "quote": "Sample text: Rest zone, summary: Reclining seats",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Rest zone, summary: Reclining seats. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:rest_zone:overnight": {
+    "id": "IST:rest_zone:overnight",
+    "airport": "IST",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Overnight seating",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": null,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      },
+      "summary": {
+        "value": "Rules not confirmed",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": []
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-30T09:00:00Z",
+        "quote": "Sample text: Overnight seating, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Overnight seating, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

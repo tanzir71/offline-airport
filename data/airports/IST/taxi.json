@@ -1,0 +1,218 @@
+{
+  "IST:taxi:departures-drop": {
+    "id": "IST:taxi:departures-drop",
+    "airport": "IST",
+    "category": "taxi",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Taxi drop-off",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures kerb",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Drop-off only",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Taxi drop-off, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Taxi drop-off, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-02T09:00:00Z",
+        "quote": "Sample text: Taxi drop-off, summary: Drop-off only",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Taxi drop-off, summary: Drop-off only. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:taxi:official-rank": {
+    "id": "IST:taxi:official-rank",
+    "airport": "IST",
+    "category": "taxi",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Official taxi rank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Outside arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "Metered",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash, some cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Metered · all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-16",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Official taxi rank, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Official taxi rank, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Official taxi rank, fare: Metered",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Official taxi rank, fare: Metered. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Official taxi rank, payment: Cash, some cards",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Official taxi rank, payment: Cash, some cards. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Official taxi rank, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Official taxi rank, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-16T09:00:00Z",
+        "quote": "Sample text: Official taxi rank, summary: Metered · all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Official taxi rank, summary: Metered · all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

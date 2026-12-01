@@ -1,0 +1,123 @@
+{
+  "iata": "PEK",
+  "name": "Beijing Capital",
+  "short_name": "Beijing Capital",
+  "city": "Beijing",
+  "country": "CN",
+  "tz": "Asia/Shanghai",
+  "sample": true,
+  "terminals": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "levels": [
+    "L1",
+    "L2",
+    "L3",
+    "L4"
+  ],
+  "gates": [
+    "C1-C57",
+    "D1-D20",
+    "E1-E60"
+  ],
+  "bbox": [
+    116.55,
+    40.04,
+    116.63,
+    40.11
+  ],
+  "same_city": [
+    {
+      "iata": "PKX",
+      "name": "Beijing Daxing"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "International arrivals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: AIRPORT-FREE-WIFI-NEW",
+        "text": "SMS login suits Chinese numbers. No Chinese number? A passport kiosk prints a code.",
+        "short": "Passport kiosk",
+        "where": "T3 · Arrivals · Wi-Fi kiosks",
+        "warning": "Many foreign apps do not load on local networks. Set up roaming or an eSIM before you fly.",
+        "refs": [
+          {
+            "record_id": "PEK:wifi_network:airport-free",
+            "field": "ssid"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in arrivals",
+        "text": "ATMs take foreign cards. Link a card to Alipay or WeChat before you fly.",
+        "short": "ATMs, mobile pay",
+        "where": "T3 · L2 · Landside · Arrivals hall",
+        "warning": "If an ATM or card terminal offers your home currency, decline. It costs 6–7% more.",
+        "warning_short": "Home-currency conversion costs 6–7% more.",
+        "refs": [
+          {
+            "record_id": "PEK:atm:t3-arrivals",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Capital Airport Express",
+        "text": "Last train 23:10 (sample). Official taxis wait at the rank and use the meter.",
+        "short": "Train or taxi rank",
+        "where": "T3 · L2 · Station",
+        "warning": "Ignore ride offers inside the hall. Use the rank.",
+        "refs": [
+          {
+            "record_id": "PEK:metro:capital-express",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "PEK:taxi:t3-rank",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "22:00",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "Airport Express",
+      "ref": {
+        "record_id": "PEK:metro:capital-express",
+        "field": "last_departure"
+      },
+      "allow_minutes": 45
+    },
+    "alternatives": [
+      {
+        "record_id": "PEK:taxi:t3-rank",
+        "title": "Official taxi rank",
+        "text": "Outside arrivals, all night. Metered."
+      },
+      {
+        "record_id": "PEK:bus:night",
+        "title": "Night bus",
+        "text": "Meets late flights (sample)."
+      }
+    ],
+    "open_all_night": [
+      "PEK:atm:t3-arrivals",
+      "PEK:taxi:t3-rank"
+    ]
+  },
+  "nearest": [
+    "PEK:toilet:t3-arrivals",
+    "PEK:atm:t3-arrivals",
+    "PEK:sim_kiosk:t3",
+    "PEK:taxi:t3-rank"
+  ]
+}

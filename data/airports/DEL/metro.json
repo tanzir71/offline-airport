@@ -1,0 +1,170 @@
+{
+  "DEL:metro:airport-express": {
+    "id": "DEL:metro:airport-express",
+    "airport": "DEL",
+    "category": "metro",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Airport Express metro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Metro station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "04:45",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 60 INR",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "summary": {
+        "value": "Last train 23:30 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-24",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, last departure: 23:30",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, last departure: 23:30. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, first departure: 04:45",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, first departure: 04:45. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, fare: Sample fare 60 INR",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, fare: Sample fare 60 INR. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-24T09:00:00Z",
+        "quote": "Sample text: Airport Express metro, summary: Last train 23:30 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Airport Express metro, summary: Last train 23:30 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

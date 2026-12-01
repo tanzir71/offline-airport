@@ -1,0 +1,170 @@
+{
+  "PEK:metro:capital-express": {
+    "id": "PEK:metro:capital-express",
+    "airport": "PEK",
+    "category": "metro",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Capital Airport Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:10",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "06:22",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Sample fare 25 CNY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "summary": {
+        "value": "Last train 23:10 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, last departure: 23:10",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, last departure: 23:10. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, first departure: 06:22",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, first departure: 06:22. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, fare: Sample fare 25 CNY",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, fare: Sample fare 25 CNY. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev6": {
+        "url": "https://en.bcia.com.cn/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-15T09:00:00Z",
+        "quote": "Sample text: Capital Airport Express, summary: Last train 23:10 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Capital Airport Express, summary: Last train 23:10 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/PEK.jsonl"
+  }
+}

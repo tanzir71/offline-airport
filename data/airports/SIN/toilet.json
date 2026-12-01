@@ -1,0 +1,338 @@
+{
+  "SIN:toilet:t1-b12": {
+    "id": "SIN:toilet:t1-b12",
+    "airport": "SIN",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near B12",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate B12",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets near B12, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B12, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets near B12, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B12, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets near B12, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B12, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets near B12, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near B12, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  },
+  "SIN:toilet:t2-f50": {
+    "id": "SIN:toilet:t2-f50",
+    "airport": "SIN",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near F50",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate F50",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Step-free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F50, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F50, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F50, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F50, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Toilets near F50, summary: Step-free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near F50, summary: Step-free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  },
+  "SIN:toilet:t3-arrivals": {
+    "id": "SIN:toilet:t3-arrivals",
+    "airport": "SIN",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, T3 arrivals",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-06",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-06T09:00:00Z",
+        "quote": "Sample text: Toilets, T3 arrivals, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T3 arrivals, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

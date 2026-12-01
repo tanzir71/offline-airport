@@ -1,0 +1,194 @@
+{
+  "IST:charging:arrivals": {
+    "id": "IST:charging:arrivals",
+    "airport": "IST",
+    "category": "charging",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Charging points",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "type": {
+        "value": "USB-A, type F sockets",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "USB and type F sockets",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging points, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging points, type: USB-A, type F sockets",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, type: USB-A, type F sockets. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging points, summary: USB and type F sockets",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging points, summary: USB and type F sockets. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:charging:gate-b": {
+    "id": "IST:charging:gate-b",
+    "airport": "IST",
+    "category": "charging",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Charging seats",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate B12",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "type": {
+        "value": "USB-A",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "USB at the seats",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-07",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging seats, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging seats, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging seats, type: USB-A",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging seats, type: USB-A. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-07T09:00:00Z",
+        "quote": "Sample text: Charging seats, summary: USB at the seats",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Charging seats, summary: USB at the seats. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

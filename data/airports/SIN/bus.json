@@ -1,0 +1,122 @@
+{
+  "SIN:bus:city": {
+    "id": "SIN:bus:city",
+    "airport": "SIN",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "City buses",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L-2",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus bay",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "23:50",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "05:45",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Last bus 23:50 (sample)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-22",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: City buses, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City buses, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: City buses, last departure: 23:50",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City buses, last departure: 23:50. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: City buses, first departure: 05:45",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City buses, first departure: 05:45. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-22T09:00:00Z",
+        "quote": "Sample text: City buses, summary: Last bus 23:50 (sample)",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: City buses, summary: Last bus 23:50 (sample). End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

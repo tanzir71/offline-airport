@@ -1,0 +1,122 @@
+{
+  "IST:shower:airside": {
+    "id": "IST:shower:airside",
+    "airport": "IST",
+    "category": "shower",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Showers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Mezzanine",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Sample price 20 EUR",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Towels included",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-12",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Showers, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Showers, price: Sample price 20 EUR",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, price: Sample price 20 EUR. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Showers, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-12T09:00:00Z",
+        "quote": "Sample text: Showers, summary: Towels included",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Showers, summary: Towels included. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

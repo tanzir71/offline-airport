@@ -1,0 +1,146 @@
+{
+  "LHR:bus:n9": {
+    "id": "LHR:bus:n9",
+    "airport": "LHR",
+    "category": "bus",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Night bus to central London",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus stop 7",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-24",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-24",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-24",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Runs all night",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-24",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-24T09:00:00Z",
+        "quote": "Sample text: Night bus to central London, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Night bus to central London, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-24T09:00:00Z",
+        "quote": "Sample text: Night bus to central London, last departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Night bus to central London, last departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-24T09:00:00Z",
+        "quote": "Sample text: Night bus to central London, first departure: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Night bus to central London, first departure: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-24T09:00:00Z",
+        "quote": "Sample text: Night bus to central London, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Night bus to central London, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev5": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-08-24T09:00:00Z",
+        "quote": "Sample text: Night bus to central London, summary: Runs all night",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Night bus to central London, summary: Runs all night. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

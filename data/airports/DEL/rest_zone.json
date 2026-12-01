@@ -1,0 +1,98 @@
+{
+  "DEL:rest_zone:t3": {
+    "id": "DEL:rest_zone:t3",
+    "airport": "DEL",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Sleeping pods",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": "Paid by the hour",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-26",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Paid by the hour",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-26",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-26T09:00:00Z",
+        "quote": "Sample text: Sleeping pods, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Sleeping pods, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-26T09:00:00Z",
+        "quote": "Sample text: Sleeping pods, overnight rules: Paid by the hour",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Sleeping pods, overnight rules: Paid by the hour. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-26T09:00:00Z",
+        "quote": "Sample text: Sleeping pods, summary: Paid by the hour",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Sleeping pods, summary: Paid by the hour. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

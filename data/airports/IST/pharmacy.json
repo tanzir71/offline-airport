@@ -1,0 +1,194 @@
+{
+  "IST:pharmacy:airside": {
+    "id": "IST:pharmacy:airside",
+    "airport": "IST",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pharmacy, airside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate D2",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00–00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Closes at midnight",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Pharmacy, airside, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, airside, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Pharmacy, airside, hours: 06:00–00:00",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, airside, hours: 06:00–00:00. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-12T09:00:00Z",
+        "quote": "Sample text: Pharmacy, airside, summary: Closes at midnight",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, airside, summary: Closes at midnight. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  },
+  "IST:pharmacy:arrivals": {
+    "id": "IST:pharmacy:arrivals",
+    "airport": "IST",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "main",
+      "level": "L1",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-22",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Open 24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-22",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-22T09:00:00Z",
+        "quote": "Sample text: Pharmacy, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-22T09:00:00Z",
+        "quote": "Sample text: Pharmacy, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-22T09:00:00Z",
+        "quote": "Sample text: Pharmacy, summary: Open 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pharmacy, summary: Open 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/IST.jsonl"
+  }
+}

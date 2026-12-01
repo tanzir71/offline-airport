@@ -1,0 +1,242 @@
+{
+  "SIN:prayer_room:t1-b12": {
+    "id": "SIN:prayer_room:t1-b12",
+    "airport": "SIN",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Multifaith prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L2",
+      "side": "airside",
+      "near": "B12",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "ablution": {
+        "value": "Next door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Ablution next door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-25",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, ablution: Next door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, ablution: Next door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-25T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, summary: Ablution next door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, summary: Ablution next door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  },
+  "SIN:prayer_room:t3": {
+    "id": "SIN:prayer_room:t3",
+    "airport": "SIN",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Multifaith prayer room, T3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L3",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Departures hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "ablution": {
+        "value": "Inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Ablution inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-11-09",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, T3, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, T3, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, T3, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, T3, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, T3, ablution: Inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, T3, ablution: Inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-11-09T09:00:00Z",
+        "quote": "Sample text: Multifaith prayer room, T3, summary: Ablution inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Multifaith prayer room, T3, summary: Ablution inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}

@@ -1,0 +1,218 @@
+{
+  "LHR:toilet:t5-a10": {
+    "id": "LHR:toilet:t5-a10",
+    "airport": "LHR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets near A10",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L2",
+      "side": "airside",
+      "near": "Gate A10",
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-04",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Step-free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-04",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-02-04T09:00:00Z",
+        "quote": "Sample text: Toilets near A10, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A10, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-02-04T09:00:00Z",
+        "quote": "Sample text: Toilets near A10, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A10, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-02-04T09:00:00Z",
+        "quote": "Sample text: Toilets near A10, summary: Step-free",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets near A10, summary: Step-free. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  },
+  "LHR:toilet:t5-arrivals": {
+    "id": "LHR:toilet:t5-arrivals",
+    "airport": "LHR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Toilets, T5 arrivals",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": "L0",
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "step_free": {
+        "value": "Yes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-27",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-27",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Baby changing inside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-27",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-27T09:00:00Z",
+        "quote": "Sample text: Toilets, T5 arrivals, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T5 arrivals, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-27T09:00:00Z",
+        "quote": "Sample text: Toilets, T5 arrivals, step-free access: Yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T5 arrivals, step-free access: Yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-27T09:00:00Z",
+        "quote": "Sample text: Toilets, T5 arrivals, baby changing: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T5 arrivals, baby changing: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.heathrow.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-09-27T09:00:00Z",
+        "quote": "Sample text: Toilets, T5 arrivals, summary: Baby changing inside",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Toilets, T5 arrivals, summary: Baby changing inside. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/LHR.jsonl"
+  }
+}

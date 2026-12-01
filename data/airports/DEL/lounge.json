@@ -1,0 +1,122 @@
+{
+  "DEL:lounge:t3-pay": {
+    "id": "DEL:lounge:t3-pay",
+    "airport": "DEL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Pay-in lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Lounge level",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Pay at the door, some cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Pay at the door",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-26T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-26T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, hours: 24 h",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, hours: 24 h. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-26T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, access: Pay at the door, some cards",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, access: Pay at the door, some cards. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-26T09:00:00Z",
+        "quote": "Sample text: Pay-in lounge, summary: Pay at the door",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Pay-in lounge, summary: Pay at the door. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/DEL.jsonl"
+  }
+}

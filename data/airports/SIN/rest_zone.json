@@ -1,0 +1,98 @@
+{
+  "SIN:rest_zone:t1": {
+    "id": "SIN:rest_zone:t1",
+    "airport": "SIN",
+    "category": "rest_zone",
+    "lifecycle": "active",
+    "sample": true,
+    "name": {
+      "value": "Snooze area",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L3",
+      "side": "airside",
+      "near": null,
+      "zone_text": "Transit hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "overnight_rules": {
+        "value": "Open to transit passengers",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Reclining chairs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Snooze area, is here: yes",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Snooze area, is here: yes. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Snooze area, overnight rules: Open to transit passengers",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Snooze area, overnight rules: Open to transit passengers. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-10-27T09:00:00Z",
+        "quote": "Sample text: Snooze area, summary: Reclining chairs",
+        "quote_lang": "en",
+        "snippet": "Sample snapshot for design. Sample text: Snooze area, summary: Reclining chairs. End of sample snapshot.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-code"
+        },
+        "sample": true
+      }
+    },
+    "history_ref": "changelog/SIN.jsonl"
+  }
+}
