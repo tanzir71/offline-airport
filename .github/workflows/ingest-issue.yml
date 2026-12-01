@@ -1,0 +1,100 @@
+# Turns a discovery issue into a pull request. A person still has to merge it.
+# The job that reads the issue has no write access. The job that can write never reads the issue.
+name: Ingest a discovery
+
+on:
+  issues:
+    types: [opened, edited]
+
+permissions: {}
+
+concurrency:
+  group: ingest-${{ github.event.issue.number }}
+  cancel-in-progress: true
+
+jobs:
+  read:
+    name: Read and check
+    if: github.event.issue.state == 'open' && contains(github.event.issue.body, '### Payload') && contains(github.event.issue.body, 'discovery/v1')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    outputs:
+      found: ${{ steps.make.outputs.found }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - id: form
+        uses: stefanbuck/github-issue-parser@cb6e97157cbf851e3a393ff8d57c93a484cc323f # v3.2.5
+        with:
+          template-path: .github/ISSUE_TEMPLATE/discovery.yml
+      - id: make
+        name: Make a change set
+        env:
+          FORM: ${{ steps.form.outputs.jsonString }}
+          ISSUE: ${{ github.event.issue.number }}
+        run: |
+          set -euo pipefail
+          printf '%s' "$FORM" > "$RUNNER_TEMP/form.json"
+          npx tsx scripts/ingest-issue.ts "$RUNNER_TEMP/form.json" "$ISSUE" "$RUNNER_TEMP/out"
+          if [ -d "$RUNNER_TEMP/out/patches" ]; then
+            cp -r "$RUNNER_TEMP/out/patches" .
+            npm run validate -- --verbose
+            echo "found=yes" >> "$GITHUB_OUTPUT"
+          else
+            echo "found=no" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: discovery
+          path: ${{ runner.temp }}/out
+          retention-days: 7
+
+  propose:
+    name: Open a pull request
+    needs: read
+    if: needs.read.outputs.found == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      pull-requests: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: discovery
+          path: ${{ runner.temp }}/out
+      - name: Commit the change set
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE: ${{ github.event.issue.number }}
+          BASE: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          branch="discovery/issue-$ISSUE"
+          if [ -z "$(git ls-remote --heads origin "$branch")" ]; then new=yes; else new=no; fi
+          git switch -c "$branch"
+          find "$RUNNER_TEMP/out/patches" -type f -name "*-issue-$ISSUE.json" -size -512k | while read -r f; do
+            to="${f#"$RUNNER_TEMP/out/"}"
+            if ! printf '%s' "$to" | grep -Eq '^patches/[A-Z]{3}/[0-9]{4}-[0-9]{2}-[0-9]{2}-issue-[0-9]+\.json$'; then echo "Unexpected path"; exit 1; fi
+            mkdir -p "$(dirname "$to")"
+            cp "$f" "$to"
+            git add "$to"
+          done
+          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m "Discovery from issue $ISSUE"
+          git push --force origin "$branch"
+          if [ "$new" = yes ]; then
+            gh pr create --base "$BASE" --head "$branch" --title "Discovery from issue $ISSUE" --body-file "$RUNNER_TEMP/out/summary.md"
+            gh issue comment "$ISSUE" --body "Thank you. Your report is now a pull request, and a person will look at it."
+          else
+            gh pr edit "$branch" --body-file "$RUNNER_TEMP/out/summary.md"
+          fi

@@ -1,0 +1,342 @@
+{
+  "schema": "oa-queue/v1",
+  "sample": true,
+  "generated": "2026-12-01",
+  "tasks": [
+    {
+      "id": "IST-1",
+      "airport": "IST",
+      "fields": [
+        {
+          "record_id": "IST:currency_exchange:arrivals",
+          "field": "rates",
+          "status": "stale",
+          "check_date": "2026-05-02",
+          "ttl_days": 90,
+          "overdue_days": 123,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:lounge:pay-in",
+          "field": "price",
+          "status": "stale",
+          "check_date": "2026-08-23",
+          "ttl_days": 90,
+          "overdue_days": 10,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:wifi_network:iga-wifi",
+          "field": "ssid",
+          "status": "disputed",
+          "check_date": "2026-12-01",
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": [
+            "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+            "https://www.sleepinginairports.net/guides/istanbul-airport-guide.htm"
+          ]
+        },
+        {
+          "record_id": "IST:wifi_network:iga-wifi",
+          "field": "time_limit_minutes",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "IST:wifi_network:tk-wifi",
+          "field": "time_limit_minutes",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "IST:currency_exchange:arrivals",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-05-02",
+          "ttl_days": 120,
+          "overdue_days": 93,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:atm:airside-food",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-05-25",
+          "ttl_days": 120,
+          "overdue_days": 70,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:currency_exchange:arrivals",
+          "field": "existence",
+          "status": "stale",
+          "check_date": "2026-05-02",
+          "ttl_days": 180,
+          "overdue_days": 33,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:luggage_storage:departures",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-07-14",
+          "ttl_days": 120,
+          "overdue_days": 20,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:restaurant:bakery",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-07-24",
+          "ttl_days": 120,
+          "overdue_days": 10,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:water:gate-f6",
+          "field": "working",
+          "status": "stale",
+          "check_date": "2026-06-14",
+          "ttl_days": 160,
+          "overdue_days": 10,
+          "sources": [
+            "https://www.istairport.com/en/"
+          ]
+        },
+        {
+          "record_id": "IST:prayer_room:multifaith-arrivals",
+          "field": "qibla",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 912,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "IST:rest_zone:overnight",
+          "field": "overnight_rules",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "IST:rest_zone:overnight",
+          "field": "summary",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 365,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "IST:sim_kiosk:arrivals-desk",
+          "field": "hours",
+          "status": "disputed",
+          "check_date": "2026-10-22",
+          "ttl_days": 120,
+          "overdue_days": 0,
+          "sources": [
+            "https://www.istairport.com/en/",
+            "https://www.sleepinginairports.net/"
+          ]
+        },
+        {
+          "record_id": "IST:toilet:metro",
+          "field": "step_free",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 270,
+          "overdue_days": 0,
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "LHR-1",
+      "airport": "LHR",
+      "fields": [
+        {
+          "record_id": "LHR:currency_exchange:t5",
+          "field": "rates",
+          "status": "stale",
+          "check_date": "2026-05-15",
+          "ttl_days": 90,
+          "overdue_days": 110,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:shower:t5-arrivals",
+          "field": "price",
+          "status": "stale",
+          "check_date": "2026-07-04",
+          "ttl_days": 90,
+          "overdue_days": 60,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:metro:piccadilly",
+          "field": "fare",
+          "status": "stale",
+          "check_date": "2026-07-24",
+          "ttl_days": 90,
+          "overdue_days": 40,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:sim_kiosk:t5",
+          "field": "price",
+          "status": "stale",
+          "check_date": "2026-08-13",
+          "ttl_days": 90,
+          "overdue_days": 20,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:wifi_network:heathrow",
+          "field": "time_limit_minutes",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": []
+        },
+        {
+          "record_id": "LHR:atm:t2-arrivals",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-05-05",
+          "ttl_days": 120,
+          "overdue_days": 90,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:currency_exchange:t5",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-05-15",
+          "ttl_days": 120,
+          "overdue_days": 80,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:shower:t5-arrivals",
+          "field": "hours",
+          "status": "stale",
+          "check_date": "2026-07-04",
+          "ttl_days": 120,
+          "overdue_days": 30,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:toilet:t5-a10",
+          "field": "step_free",
+          "status": "stale",
+          "check_date": "2026-02-04",
+          "ttl_days": 270,
+          "overdue_days": 30,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        },
+        {
+          "record_id": "LHR:currency_exchange:t5",
+          "field": "existence",
+          "status": "stale",
+          "check_date": "2026-05-15",
+          "ttl_days": 180,
+          "overdue_days": 20,
+          "sources": [
+            "https://www.heathrow.com/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "PEK-1",
+      "airport": "PEK",
+      "fields": [
+        {
+          "record_id": "PEK:shower:t3",
+          "field": "price",
+          "status": "stale",
+          "check_date": "2026-06-04",
+          "ttl_days": 90,
+          "overdue_days": 90,
+          "sources": [
+            "https://en.bcia.com.cn/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "DEL-1",
+      "airport": "DEL",
+      "fields": [
+        {
+          "record_id": "DEL:shower:t3",
+          "field": "price",
+          "status": "stale",
+          "check_date": "2026-08-24",
+          "ttl_days": 90,
+          "overdue_days": 9,
+          "sources": [
+            "https://www.newdelhiairport.in/"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "SIN-1",
+      "airport": "SIN",
+      "fields": [
+        {
+          "record_id": "SIN:wifi_network:changi",
+          "field": "time_limit_minutes",
+          "status": "unverified",
+          "check_date": null,
+          "ttl_days": 180,
+          "overdue_days": 0,
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

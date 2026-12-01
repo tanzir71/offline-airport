@@ -1,0 +1,50 @@
+name: A discovery
+description: Something you found at an airport. The app fills this in for you.
+title: "[IATA] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Check the text below, then submit. Issues are public and carry your GitHub name.
+        Please leave out names, phone numbers, and any password that is not posted for everyone to see.
+  - type: input
+    id: airport
+    attributes:
+      label: Airport
+      description: Three-letter code
+      placeholder: IST
+    validations:
+      required: true
+  - type: input
+    id: category
+    attributes:
+      label: Category
+      placeholder: Wi-Fi network
+    validations:
+      required: true
+  - type: input
+    id: month
+    attributes:
+      label: Month
+      description: When you saw it. The month is enough.
+      placeholder: 2026-12
+  - type: textarea
+    id: summary
+    attributes:
+      label: Summary
+      description: What is there, and where
+    validations:
+      required: true
+  - type: textarea
+    id: payload
+    attributes:
+      label: Payload
+      description: Filled in by the app. Leave it as it is. If you are writing by hand, leave it empty.
+      render: json
+  - type: checkboxes
+    id: agree
+    attributes:
+      label: Before you submit
+      options:
+        - label: I saw this myself, or I can point to a public page. I publish it under the ODbL.
+          required: true

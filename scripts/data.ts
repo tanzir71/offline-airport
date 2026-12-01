@@ -1,7 +1,7 @@
 /* Shared file access for the data scripts. */
 import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
-import type { AirportMeta, AirportRecord, CountryPack } from '../src/lib/types';
+import type { AirportMeta, AirportRecord, Claim, CountryPack } from '../src/lib/types';
 
 export const ROOT = resolve(import.meta.dirname, '..');
 export const read = (p: string) => readFileSync(resolve(ROOT, p), 'utf8');
@@ -11,8 +11,26 @@ export const list = (p: string, ext = '.json') => (exists(p) ? readdirSync(resol
 export const airports = () => readdirSync(resolve(ROOT, 'data/airports')).filter((d) => /^[A-Z]{3}$/.test(d)).sort();
 export const metaOf = (iata: string) => json<AirportMeta>(`data/airports/${iata}/_meta.json`);
 export const categoryFiles = (iata: string) => list(`data/airports/${iata}`).filter((f) => f !== '_meta.json');
+/** Wi-Fi passwords that a venue posts publicly. They live in a file of their own so that taking one down never touches anything else. */
+export type Secrets = Record<string, Claim>;
+export const secretsPath = (iata: string) => `data/secrets/${iata}.wifi.json`;
+export const secretsOf = (iata: string): Secrets => (exists(secretsPath(iata)) ? json<Secrets>(secretsPath(iata)) : {});
 export function recordsOf(iata: string): Record<string, AirportRecord> {
-  return Object.assign({}, ...categoryFiles(iata).map((f) => json<Record<string, AirportRecord>>(`data/airports/${iata}/${f}`)));
+  const recs: Record<string, AirportRecord> = Object.assign({}, ...categoryFiles(iata).map((f) => json<Record<string, AirportRecord>>(`data/airports/${iata}/${f}`)));
+  for (const [id, c] of Object.entries(secretsOf(iata))) if (recs[id]) recs[id].claims.password = c;
+  return recs;
+}
+/** The opposite of the merge above: what goes into the record, and what goes into the secrets file. */
+export function splitSecrets(recs: Record<string, AirportRecord>): { records: Record<string, AirportRecord>; secrets: Secrets } {
+  const records = structuredClone(recs);
+  const secrets: Secrets = {};
+  for (const id of Object.keys(records).sort()) {
+    const p = records[id]!.claims.password;
+    if (!p || p.value === null) continue;
+    secrets[id] = p;
+    records[id]!.claims.password = { ...p, value: null, status: 'not_applicable', check_date: null, evidence: [] };
+  }
+  return { records, secrets };
 }
 export const countries = () => list('data/country').map((f) => json<CountryPack>(`data/country/${f}`));
 /** Canonical formatting. CI fails if a data file differs from it. */

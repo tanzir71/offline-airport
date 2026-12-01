@@ -1,0 +1,41 @@
+name: A takedown request
+description: For venues, rights holders, and anyone named in the data.
+title: "Takedown: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        We answer and act within 72 hours. See TAKEDOWN.md.
+
+        **This issue is public.** Do not put a password, a phone number or a document in it. To stay out of public view, use Security, Report a vulnerability.
+  - type: input
+    id: airport
+    attributes:
+      label: Airport
+      placeholder: IST
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: What should be removed
+      description: The place and field, without repeating the value
+      placeholder: Wi-Fi password of the café near gate F4
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Who is asking
+      options:
+        - The venue
+        - The airport or an airline
+        - Someone named in the data
+        - Someone else
+    validations:
+      required: true
+  - type: textarea
+    id: reason
+    attributes:
+      label: Reason
+      description: Optional for a Wi-Fi password

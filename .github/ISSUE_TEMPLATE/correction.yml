@@ -1,0 +1,47 @@
+name: A correction
+description: Something in the data is wrong or out of date.
+title: "[IATA] Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A correction needs something to go on: an official page, a sign you saw, or a ticket machine. Forum posts are a lead, not proof.
+  - type: input
+    id: airport
+    attributes:
+      label: Airport
+      placeholder: IST
+    validations:
+      required: true
+  - type: input
+    id: record
+    attributes:
+      label: Place
+      description: Its name in the app, or its id if you know it
+      placeholder: IST:wifi_network:iga-wifi
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A link to an official page, or "seen on site" with the month
+    validations:
+      required: true
+  - type: textarea
+    id: quote
+    attributes:
+      label: Quote
+      description: The exact words on the page or sign, up to 300 characters

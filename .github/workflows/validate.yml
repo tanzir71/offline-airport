@@ -1,0 +1,80 @@
+# Checks every pull request. Runs without secrets, so it is safe on pull requests from forks.
+name: Validate
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: validate-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  scope:
+    name: Scope
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - name: A change set comes alone
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          git diff --name-only -z "$BASE...HEAD" > changed
+          if ! tr '\0' '\n' < changed | grep -q '^patches/'; then exit 0; fi
+          if tr '\0' '\n' < changed | grep -E '^(\.github/|\.claude/|scripts/|schema/|data/|AGENTS\.md$|CLAUDE\.md$|GEMINI\.md$|package(-lock)?\.json$)'; then
+            echo "::error title=E_PROTECTED_PATH::A pull request with a change set may not touch the files listed above."
+            exit 1
+          fi
+
+  data:
+    name: Schema and quotes
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - name: Schema, boundary, vocabularies, evidence, nothing deleted
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+        run: npm run validate -- --base-ref "$BASE" --report validate-report.json --verbose
+      - name: Every quote is on its archived page
+        run: npm run quote-check -- --report quote-report.json
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: reports
+          path: '*-report.json'
+          if-no-files-found: ignore
+          retention-days: 14
+
+  app:
+    name: Build and tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
