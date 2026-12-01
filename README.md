@@ -41,7 +41,7 @@ Run the agent that browses without any tokens. Its only output is a file.
 | Merge | A person decides |
 | Publish | `pages.yml` applies the change set, rebuilds the packs, deploys, then runs the offline test on the live site |
 
-Pull requests made from issues are opened by a bot, so GitHub does not start the checks on them by itself. They were checked before the pull request was made. To run them again, close and reopen it.
+Pull requests made from issues are opened by a bot, so GitHub holds the checks until a maintainer approves them on the pull request. The change set was already validated before the pull request was made.
 
 ## Layout
 | Path | |
