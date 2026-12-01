@@ -7,7 +7,7 @@ const REGULAR = [
   'fork-knife', 'clock', 'wifi-high', 'money', 'subway', 'train-simple', 'arrows-left-right', 'sim-card', 'drop',
   'hands-praying', 'suitcase-rolling', 'baby', 'armchair', 'plus', 'qr-code', 'github-logo', 'map-pin', 'translate',
   'phone', 'terminal-window', 'x', 'trash', 'link-simple', 'copy', 'shower', 'battery-charging', 'pencil-simple',
-  'arrow-clockwise', 'plug', 'camera', 'gear-six', 'file', 'paper-plane-tilt', 'upload-simple', 'info', 'bed', 'arrow-up-right',
+  'arrow-clockwise', 'plug', 'camera', 'gear-six', 'file', 'paper-plane-tilt', 'upload-simple', 'info', 'bed', 'arrow-up-right', 'car', 'dots-three', 'eraser', 'share-fat',
 ];
 const FILL = ['airplane-landing', 'magnifying-glass', 'share-network', 'export', 'moon', 'phone', 'shield-check'];
 

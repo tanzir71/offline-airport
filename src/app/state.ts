@@ -28,10 +28,15 @@ export interface State {
   settings: { theme: 'auto' | 'day' | 'night'; onboarded: boolean; airport: string | null; deviceName: string };
   storage: { persisted: boolean | null; used: number; free: number } | null;
   update: (() => void) | null;
+  install: (() => Promise<void>) | null;
+  sheet: Sheet | null;
+  toast: string | null;
+  pick: string[];
 }
+export type Sheet = { kind: 'evidence' | 'correct'; id: string; field: string } | { kind: 'discovery'; id: string };
 const initial: State = {
   ready: false, conn: 'unknown', manifest: null, index: null, packs: {}, countries: {}, fx: null, base: {}, records: {}, overlay: [], outbox: [], trips: [],
-  downloads: {}, settings: { theme: 'auto', onboarded: false, airport: null, deviceName: 'this-phone' }, storage: null, update: null,
+  downloads: {}, settings: { theme: 'auto', onboarded: false, airport: null, deviceName: 'this-phone' }, storage: null, update: null, install: null, sheet: null, toast: null, pick: [],
 };
 let state = initial;
 const subs = new Set<() => void>();

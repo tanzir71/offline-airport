@@ -200,7 +200,7 @@
           "type": "string",
           "minLength": 1,
           "format": "uri",
-          "pattern": "^https?://"
+          "pattern": "^(https?://|oa:on-site$)"
         },
         "archived_url": {
           "type": [

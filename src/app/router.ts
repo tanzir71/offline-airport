@@ -21,7 +21,14 @@ export function useRoute(): Route {
 }
 
 export const go = (hash: string) => { location.hash = hash; };
-export function back(fallback: string) {
-  if (history.length > 1 && sessionStorage.getItem('oa-nav')) history.back();
+
+/* Remembers in-app steps, so the back arrow never leaves the app by accident. */
+const trail: string[] = [];
+export function remember(raw: string): void {
+  if (trail.at(-1) === raw) return;
+  if (trail.at(-2) === raw) trail.pop(); else trail.push(raw);
+}
+export function back(fallback: string): void {
+  if (trail.length > 1) history.back();
   else location.hash = fallback;
 }

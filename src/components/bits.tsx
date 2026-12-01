@@ -11,7 +11,7 @@ export function IconTile({ icon, tone = 'neutral' }: { icon: IconName; tone?: 'n
 }
 
 export interface ButtonProps {
-  kind?: 'primary' | 'secondary' | 'ghost';
+  kind?: 'primary' | 'secondary' | 'ghost' | 'danger';
   size?: 'l' | 'm' | 'xl' | 'field';
   icon?: IconName;
   block?: boolean;

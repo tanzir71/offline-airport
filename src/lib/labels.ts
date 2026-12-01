@@ -11,7 +11,7 @@ export const CATEGORY: Record<Category, { one: string; short: string; icon: Icon
   restaurant: { one: 'Food', short: 'Food', icon: 'fork-knife', words: 'eat restaurant cafe coffee halal vegetarian meal snack' },
   wifi_network: { one: 'Wi-Fi', short: 'Wi-Fi', icon: 'wifi-high', words: 'wifi internet network login portal ssid' },
   taxi: { one: 'Taxi', short: 'Taxi', icon: 'taxi', words: 'cab ride car rank stand' },
-  metro: { one: 'Metro', short: 'Metro', icon: 'train-simple', words: 'train subway underground rail mrt line' },
+  metro: { one: 'Metro', short: 'Metro', icon: 'subway', words: 'train subway underground rail mrt line' },
   bus: { one: 'Bus', short: 'Bus', icon: 'bus', words: 'coach shuttle night bus' },
   pharmacy: { one: 'Pharmacy', short: 'Pharmacy', icon: 'pill', words: 'chemist medicine drugstore eczane' },
   luggage_storage: { one: 'Luggage storage', short: 'Luggage', icon: 'suitcase-rolling', words: 'left baggage locker bags cloak room' },

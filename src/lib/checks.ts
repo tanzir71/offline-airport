@@ -7,9 +7,11 @@ const W = (code: string, where: string, message: string): Notice => ({ code, lev
 
 export const MAX_RECORDS = 25;
 export const MAX_QUOTE = 300;
+/** Used as the URL when the source is a person standing there. */
+export const ON_SITE = 'oa:on-site';
 
 /* Zero-width, bidi controls, soft hyphen, BOM, tag characters and C0/C1 controls (tab and newline are fine). */
-const HIDDEN = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f­؜᠎​-‏‪-‮⁠-⁩﻿]|[\u{e0000}-\u{e007f}]/gu;
+const HIDDEN = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u00ad\u061c\u180e\u200b-\u200f\u202a-\u202e\u2060-\u2069\ufeff]|[\u{e0000}-\u{e007f}]/gu;
 const TAG = /<\/?[a-z!][^>]*>/gi;
 
 export function hasHidden(s: string): boolean { HIDDEN.lastIndex = 0; return HIDDEN.test(s); }
@@ -58,7 +60,7 @@ export function evidenceNotices(where: string, ev: Evidence): Notice[] {
   const out: Notice[] = [];
   if (!ev.quote) out.push(E('E_EVIDENCE_MISSING_QUOTE', where, 'Evidence has no quote'));
   else if (ev.quote.length > MAX_QUOTE) out.push(E('E_EVIDENCE_QUOTE_TOO_LONG', where, `Quote is over ${MAX_QUOTE} characters`));
-  if (!/^https?:\/\//.test(ev.url)) out.push(E('E_EVIDENCE_URL', where, 'Evidence URL must be http or https'));
+  if (ev.url === ON_SITE ? ev.method !== 'on_site_observation' : !/^https?:\/\//.test(ev.url)) out.push(E('E_EVIDENCE_URL', where, 'Evidence URL must be http or https, or oa:on-site for something seen on site'));
   if (ev.archived_url && !ARCHIVE.test(ev.archived_url)) out.push(E('E_EVIDENCE_ARCHIVE_URL', where, 'archived_url is not a Wayback snapshot'));
   if (Number.isNaN(Date.parse(ev.retrieved_at))) out.push(E('E_EVIDENCE_RETRIEVED_AT', where, 'retrieved_at is not a date'));
   if (quoteFound(ev) === false) out.push(E('E_QUOTE_NOT_IN_SOURCE', where, 'The quote is not in the saved source text'));
