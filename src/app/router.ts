@@ -13,7 +13,8 @@ export function parseHash(hash: string): Route {
 export function useRoute(): Route {
   const [route, set] = useState(() => parseHash(location.hash));
   useEffect(() => {
-    const on = () => { set(parseHash(location.hash)); window.scrollTo(0, 0); };
+    let last = route.path.join('/');
+    const on = () => { const r = parseHash(location.hash); set(r); if (r.path.join('/') !== last) { last = r.path.join('/'); window.scrollTo(0, 0); } };
     addEventListener('hashchange', on);
     return () => removeEventListener('hashchange', on);
   }, []);

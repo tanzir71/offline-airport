@@ -13,6 +13,7 @@ export interface ReviewItem {
   cut: boolean;
   host: string;
   quote: boolean | null;
+  disputed: boolean;
   errors: Notice[];
   warnings: Notice[];
 }
@@ -54,17 +55,17 @@ export function reviewChangeSet(json: unknown, meta: AirportMeta | null, records
     if (!op) {
       const missing = bad?.evidence && !(bad.evidence as { quote?: unknown }).quote;
       const label = typeof bad?.record_id === 'string' ? describe({ op: 'confirm', record_id: bad.record_id, field: typeof bad.field === 'string' ? bad.field : undefined }, records[bad.record_id]).label : `Operation ${index + 1}`;
-      review.items.push({ index, op: null, label, oldText: '—', newText: '', cut: false, host: '', quote: null, warnings: [], errors: missing ? [{ code: 'E_EVIDENCE_MISSING_QUOTE', level: 'error', where: `/ops/${index}`, message: 'no quote given, so it was not applied.' }] : one.notices });
+      review.items.push({ index, op: null, label, oldText: '—', newText: '', cut: false, host: '', quote: null, disputed: false, warnings: [], errors: missing ? [{ code: 'E_EVIDENCE_MISSING_QUOTE', level: 'error', where: `/ops/${index}`, message: 'no quote given, so it was not applied.' }] : one.notices });
       return;
     }
     const notices = changeSetNotices({ ...head, ops: [op] }, meta, records).filter((n) => !['E_AIRPORT_UNKNOWN'].includes(n.code)).map((n) => ({ ...n, where: n.where.replace('/ops/0', `/ops/${index}`) }));
-    review.items.push({ index, op, ...describe(op, records[op.record_id]), host: host(op.evidence?.url), quote: op.evidence ? quoteFound(op.evidence) : null, errors: notices.filter((n) => n.level === 'error'), warnings: notices.filter((n) => n.level === 'warning') });
+    review.items.push({ index, op, ...describe(op, records[op.record_id]), host: host(op.evidence?.url), quote: op.evidence ? quoteFound(op.evidence) : null, disputed: (op.op === 'confirm' || op.op === 'set') && records[op.record_id]?.claims[op.field ?? '']?.status === 'disputed', errors: notices.filter((n) => n.level === 'error'), warnings: notices.filter((n) => n.level === 'warning') });
   });
   review.changeSet = { ...head, ops: review.items.filter((i) => i.op && !i.errors.length).map((i) => i.op!) };
   return review;
 }
-/** A quote that could not be checked starts as "keep mine". */
-export const defaultTake = (i: ReviewItem): 'mine' | 'theirs' => (i.errors.length || (i.op?.evidence && i.quote !== true) || i.op?.op === 'report_failure' ? 'mine' : 'theirs');
+/** A quote that could not be checked, or a claim that is already disputed, starts as "keep mine". */
+export const defaultTake = (i: ReviewItem): 'mine' | 'theirs' => (i.errors.length || i.disputed || (i.op?.evidence && i.quote !== true) || i.op?.op === 'report_failure' ? 'mine' : 'theirs');
 export const editsFrom = (r: Review, take: Record<number, 'mine' | 'theirs'>, base: Record<string, AirportRecord>, now: Date): OverlayEdit[] =>
   r.items.filter((i) => i.op && !i.errors.length && take[i.index] === 'theirs').map((i) => makeEdit(i.op!, base[i.op!.record_id], 'agent', r.author, now));
 export const accepted = (r: Review, take: Record<number, 'mine' | 'theirs'>): ChangeSet | null => r.changeSet && { ...r.changeSet, ops: r.items.filter((i) => i.op && !i.errors.length && take[i.index] === 'theirs').map((i) => i.op!) };

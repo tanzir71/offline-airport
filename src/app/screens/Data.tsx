@@ -192,7 +192,7 @@ export function Agent({ iata: want }: { iata: string | null }) {
     setError('');
     try {
       const json = extractJson(text);
-      await setSetting('review', json);
+      await setSetting('review', { json, imported: new Date().toISOString() });
       go(`/airport/${iata}/review`);
     } catch (e) { setError((e as Error).message); }
   };
@@ -229,20 +229,21 @@ export function Agent({ iata: want }: { iata: string | null }) {
 }
 
 /* ---- M17 ---- */
-export function useReview(iata: string): { review: Review | null; loaded: boolean; take: Record<number, 'mine' | 'theirs'>; setTake: (i: number, t: 'mine' | 'theirs') => void; apply: () => Promise<void>; exportPr: () => void; count: number; discard: () => Promise<void> } {
+export function useReview(iata: string): { review: Review | null; loaded: boolean; imported: string | null; take: Record<number, 'mine' | 'theirs'>; setTake: (i: number, t: 'mine' | 'theirs') => void; apply: () => Promise<void>; exportPr: () => void; count: number; discard: () => Promise<void> } {
   const s = useStore((x) => x);
   const [json, setJson] = useState<unknown>(undefined);
+  const [imported, setImported] = useState<string | null>(null);
   const [take, set] = useState<Record<number, 'mine' | 'theirs'>>({});
-  useEffect(() => { void getSetting('review').then((j) => setJson(j ?? null)); }, []);
+  useEffect(() => { void getSetting<{ json: unknown; imported: string }>('review').then((j) => { setJson(j?.json ?? null); setImported(j?.imported ?? null); }); }, []);
   const review = json ? reviewChangeSet(json, metaOf(s, iata), s.records[iata] ?? {}) : null;
   useEffect(() => { if (review) set(Object.fromEntries(review.items.map((i) => [i.index, defaultTake(i)]))); }, [json, s.ready]);
   const picked = Object.fromEntries((review?.items ?? []).map((i) => [i.index, take[i.index] ?? defaultTake(i)]));
   const edits = review && !review.fatal.length ? editsFrom(review, picked, s.base[iata] ?? {}, new Date()) : [];
   const discard = async () => { await delSetting('review'); setJson(null); };
   return {
-    review, loaded: json !== undefined, take: picked, count: edits.length, discard,
+    review, loaded: json !== undefined, imported, take: picked, count: edits.length, discard,
     setTake: (i, t) => set({ ...picked, [i]: t }),
-    apply: async () => { await putEdits(edits); await discard(); toast(`Applied ${edits.length} ${edits.length === 1 ? 'change' : 'changes'} on this phone.`); go(`/airport/${iata}`); },
+    apply: async () => { await putEdits(edits); await discard(); toast(`Applied ${edits.length} ${edits.length === 1 ? 'change' : 'changes'} on this device.`); go(`/airport/${iata}`); },
     exportPr: () => { const cs = review && accepted(review, picked); if (cs?.ops.length) saveFile(`changeset-${iata}.json`, `${JSON.stringify(cs satisfies ChangeSet, null, 2)}\n`); else toast('Take at least one change first.'); },
   };
 }

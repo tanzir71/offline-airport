@@ -34,16 +34,23 @@ export const valueOf = (s: State, ref: FieldRef): Claim | undefined => s.records
 
 export const active = (s: State, iata: string): MergedRecord[] => Object.values(s.records[iata] ?? {}).filter((r) => r.lifecycle === 'active');
 
-/** A pack is as good as its arrival card and its age. */
+/** Share of saved facts that are inside the first half of their time-to-live and undisputed. */
+export function factsFresh(s: State, iata: string, now: Date): number {
+  let n = 0, ok = 0;
+  for (const r of active(s, iata)) for (const f of Object.keys(r.claims)) {
+    const x = claimFresh(r, f, now);
+    if (x) { n++; if (x.status === 'verified') ok++; }
+  }
+  return n ? Math.round((ok / n) * 100) : 0;
+}
+/** A pack is as good as its facts, and no better than its last check. */
 export function packHealth(s: State, p: SavedPack, now: Date): { status: 'verified' | 'aging' | 'stale'; word: string; label: string } {
   const days = Math.floor((now.getTime() - Date.parse(p.verified_at)) / 86_400_000);
-  const refs = p.meta.arrival_card.steps.flatMap((x) => x.refs).map((f) => claimFresh(s.records[p.iata]?.[f.record_id], f.field, now));
-  const bad = refs.filter((f) => f?.status === 'stale').length, old = refs.filter((f) => f?.status === 'aging').length;
-  if (days > 60 || bad > refs.length / 2) return { status: 'stale', word: 'STALE', label: 'Needs a re-check' };
-  if (days > 21 || bad > 0 || old >= refs.length / 2) return { status: 'aging', word: 'AGING', label: days > 21 ? `Checked ${days} d ago` : 'Some facts aging' };
+  const pct = factsFresh(s, p.iata, now);
+  if (days > 60 || pct < 40) return { status: 'stale', word: 'STALE', label: days > 60 ? `Checked ${days} d ago` : `${pct}% of facts fresh` };
+  if (days > 21 || pct < 75) return { status: 'aging', word: 'AGING', label: days > 21 ? `Checked ${days} d ago` : `${pct}% of facts fresh` };
   return { status: 'verified', word: 'VERIFIED', label: days === 0 ? 'Verified today' : `Verified ${days} d ago` };
 }
-export const packLine = (p: SavedPack): string => p.verified_at;
 
 export function metaOf(s: State, iata: string | null | undefined) { return iata ? s.packs[iata]?.meta ?? null : null; }
 export const airportName = (s: State, iata: string) => s.packs[iata]?.meta.name ?? s.index?.airports.find((a) => a.iata === iata)?.name ?? iata;
