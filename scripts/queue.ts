@@ -59,3 +59,4 @@ if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) 
   writeFileSync(resolve(ROOT, 'tasks/queue.json'), format({ schema: 'oa-queue/v1', sample: true, generated: now.toISOString().slice(0, 10), tasks }));
   console.log(`${tasks.length} tasks, ${due.length} fields due`);
 }
+// touched by the test
