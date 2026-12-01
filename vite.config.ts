@@ -44,12 +44,15 @@ export default defineConfig({
       injectManifest: {
         globDirectory: 'dist',
         // App shell only: no landing page, no airport data (packs are saved by the download loop).
-        globPatterns: ['app/**/*.{html,webmanifest,png,svg}', 'assets/app-*.{js,css}', 'assets/shared-*.{js,css}', 'assets/*.worker-*.js', 'assets/*.woff2', 'assets/*.svg'],
-        globIgnores: ['**/landing-*'],
+        globPatterns: ['app/**/*.{html,js,webmanifest,png,svg}', 'assets/**/*.{js,css,woff2,svg}'],
+        globIgnores: ['**/landing-*', 'app/sw.js'],
+        manifestTransforms: [(entries) => ({ manifest: entries.map((e) => ({ ...e, url: base + e.url })) })],
       },
       devOptions: { enabled: false },
     }),
   ],
+  // A dedicated worker is controlled by the service worker whose scope matches its own URL, so it must live under /app/ to load offline.
+  worker: { format: 'es', rollupOptions: { output: { entryFileNames: 'app/[name]-[hash].js', chunkFileNames: 'app/[name]-[hash].js' } } },
   build: {
     target: 'es2022',
     assetsInlineLimit: 0,
