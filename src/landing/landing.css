@@ -47,7 +47,8 @@ body { overflow-x: clip; }
 /* Utility bar 24:323 */
 .util { background: var(--bg-inverse); color: rgba(var(--ivory), 0.7); font: 400 0.6875rem/1.3636 var(--font-mono); text-transform: uppercase; }
 .util .wrap { display: flex; justify-content: space-between; align-items: center; gap: 24px; min-height: 32px; }
-.util p { display: flex; align-items: center; white-space: pre; }
+/* One line. A part that does not fit wraps below and is cut off, so it never pushes the page wide. */
+.util p { display: flex; flex-wrap: wrap; align-items: center; align-content: flex-start; min-width: 0; height: 1.3636em; overflow: hidden; white-space: pre; }
 .util p span + span::before { content: '  ·  '; }
 .util .asis { text-transform: none; }
 .util .right { color: rgba(var(--ivory), 0.56); }
