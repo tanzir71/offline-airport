@@ -2,8 +2,18 @@ import { defineConfig, type Plugin } from 'vite';
 import preact from '@preact/preset-vite';
 import { VitePWA } from 'vite-plugin-pwa';
 import { resolve } from 'node:path';
+import { fillLanding } from './scripts/landing';
 
 const base = process.env.BASE_PATH ?? '/';
+// GitHub Actions sets GITHUB_REPOSITORY, so a fork's build links to the fork.
+const repo = process.env.VITE_REPO ?? process.env.GITHUB_REPOSITORY ?? null;
+if (repo) process.env.VITE_REPO = repo;
+
+/** Static landing page: numbers, board and icons are written into index.html before Vite reads it. */
+const landing = (): Plugin => ({
+  name: 'oa-landing',
+  transformIndexHtml: { order: 'pre', handler: (html, ctx) => (ctx.path === '/index.html' ? fillLanding(html, { repo }) : html) },
+});
 
 /** Strict CSP, injected at build only so Vite's dev client keeps working. */
 function csp(): Plugin {
@@ -33,6 +43,7 @@ export default defineConfig({
   base,
   plugins: [
     preact(),
+    landing(),
     csp(),
     VitePWA({
       strategies: 'injectManifest',

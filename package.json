@@ -35,10 +35,12 @@
     "dev": "tsx scripts/build-packs.ts && vite",
     "build": "tsx scripts/build-packs.ts && tsc && vite build",
     "preview": "vite preview --port 4173 --strictPort",
+    "pretest": "tsx scripts/build-packs.ts",
     "test": "vitest run",
     "e2e": "playwright test",
     "validate": "tsx scripts/validate.ts",
     "tokens": "tsx scripts/build-tokens.ts",
-    "icons": "tsx scripts/build-icons.ts"
+    "icons": "tsx scripts/build-icons.ts",
+    "shots": "tsx scripts/landing-shots.ts"
   }
 }
