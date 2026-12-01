@@ -1,0 +1,70 @@
+{
+  "schema": "changeset/v1",
+  "airport": "IST",
+  "created": "2026-12-01T21:56:16.972Z",
+  "author": {
+    "kind": "crowd",
+    "name": "issue-2"
+  },
+  "ops": [
+    {
+      "op": "add_record",
+      "record_id": "IST:water:sample-fountain",
+      "record": {
+        "id": "IST:water:sample-fountain",
+        "airport": "IST",
+        "category": "water",
+        "lifecycle": "active",
+        "name": {
+          "value": "Sample fountain",
+          "lang": "und"
+        },
+        "location": {
+          "terminal": "main",
+          "level": "L3",
+          "side": "airside",
+          "near": "Gate F4",
+          "zone_text": null,
+          "geo": null,
+          "confidence": "low"
+        },
+        "claims": {
+          "existence": {
+            "value": true,
+            "rank": "preferred",
+            "status": "verified",
+            "check_date": "2026-12-01",
+            "evidence": [
+              "ev1"
+            ]
+          },
+          "summary": {
+            "value": "Cold",
+            "rank": "preferred",
+            "status": "verified",
+            "check_date": "2026-12-01",
+            "evidence": [
+              "ev1"
+            ]
+          }
+        },
+        "evidence": {
+          "ev1": {
+            "url": "oa:on-site",
+            "archived_url": null,
+            "archive_status": "not_archived",
+            "retrieved_at": "2026-12-01T00:00:00Z",
+            "quote": "Seen on site: Sample fountain. Cold",
+            "quote_lang": "en",
+            "snippet": "Seen on site: Sample fountain. Cold",
+            "method": "on_site_observation",
+            "verifier": {
+              "kind": "person",
+              "name": "traveller"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
