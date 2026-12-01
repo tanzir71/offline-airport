@@ -122,9 +122,10 @@ test('a link and a QR code carry discoveries to a second profile, offline', asyn
   await expect(code).toBeVisible();
 
   // Film the code: the second profile sees it through a fake camera.
-  await a.page.setViewportSize({ width: 600, height: 900 });
-  const shot = await code.screenshot();
-  const frame = await sharp({ create: { width: 640, height: 480, channels: 3, background: '#ffffff' } }).composite([{ input: await sharp(shot).resize(440, 440, { fit: 'contain', background: '#fff', kernel: 'nearest' }).png().toBuffer() }]).jpeg({ quality: 96 }).toBuffer();
+  const svg = await code.evaluate((e) => ({ xml: new XMLSerializer().serializeToString(e), n: (e as SVGSVGElement).viewBox.baseVal.width }));
+  const size = svg.n * Math.floor(860 / svg.n);
+  const drawn = await sharp(Buffer.from(svg.xml.replace('<svg ', `<svg width="${size}" height="${size}" `))).flatten({ background: '#fff' }).png().toBuffer();
+  const frame = await sharp({ create: { width: 1280, height: 960, channels: 3, background: '#ffffff' } }).composite([{ input: drawn }]).blur(0.6).jpeg({ quality: 90 }).toBuffer();
   const video = test.info().outputPath('qr.mjpeg');
   writeFileSync(video, Buffer.concat(Array(30).fill(frame)));
   const cam = await chromium.launch({ args: ['--use-fake-ui-for-media-stream', '--use-fake-device-for-media-stream', `--use-file-for-fake-video-capture=${video}`] });
