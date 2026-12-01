@@ -75,6 +75,12 @@ export interface TextProps { value: string; onInput: (v: string) => void; mono?:
 export function Text({ value, onInput, mono, children, type = 'text', ...rest }: TextProps) {
   return <span class={`input ${mono ? 'mono' : ''}`}><input {...({ ...rest, type } as object)} autocapitalize="off" spellcheck={false} value={value} onInput={(e) => onInput(e.currentTarget.value)} />{children}</span>;
 }
+/** Reads the picked file and clears the input, so picking the same file again still counts. */
+export function pickedFile(e: { currentTarget: HTMLInputElement }): File | undefined {
+  const f = e.currentTarget.files?.[0];
+  e.currentTarget.value = '';
+  return f;
+}
 export function Segment<T extends string>({ value, options, onPick, size, label }: { value: T; options: [T, string][]; onPick: (v: T) => void; size?: 's'; label: string }) {
   return (
     <div class="segment" data-size={size} role="group" aria-label={label}>

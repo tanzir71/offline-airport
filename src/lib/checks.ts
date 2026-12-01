@@ -97,6 +97,7 @@ export function recordNotices(r: AirportRecord, meta: AirportMeta): Notice[] {
     if (c.status === 'disputed' && !c.alternates?.length) out.push(E('E_DISPUTE_NO_ALTERNATE', at, 'A disputed claim needs an alternate value'));
     if (c.status === 'unverified' && c.check_date) out.push(W('W_UNVERIFIED_WITH_DATE', at, 'An unverified claim has a check date'));
     if (field === 'password') out.push(...passwordNotices(at, c));
+    if (field === 'ssid') for (const v of [c.value, ...(c.alternates ?? []).map((a) => a.value)]) out.push(...ssidNotices(at, v));
   }
   for (const [k, ev] of Object.entries(r.evidence)) out.push(...evidenceNotices(`${r.id}@${k}`, ev));
   out.push(...textNotices(r.id, r));
@@ -110,6 +111,12 @@ export function passwordNotices(at: string, c: { value: Json; scope?: string; ev
   if (!c.evidence.length) return [E('E_PASSWORD_NO_EVIDENCE', at, 'A posted password needs evidence of the sign')];
   return [];
 }
+
+const HOTSPOT = /iphone|ipad|androidap|^direct-|^(galaxy|redmi|huawei|pixel|oneplus|oppo|vivo)[ _-]?[a-z]?\d|hotspot|mi ?phone/i;
+const STAFF = /(^|[^a-z])(staff|crew|employees?|personnel|personel|corporate|internal|backoffice|ops|pos|iot|cctv)([^a-z]|$)/i;
+/** Staff, operations and personal hotspot networks are never stored, not even their names. */
+export const privateNetwork = (ssid: string): boolean => HOTSPOT.test(ssid) || STAFF.test(ssid);
+export const ssidNotices = (at: string, v: Json | undefined): Notice[] => (typeof v === 'string' && privateNetwork(v) ? [E('E_WIFI_PRIVATE_NETWORK', at, 'Staff networks and personal hotspots are never stored')] : []);
 
 /* ---- change sets ---- */
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
@@ -151,6 +158,13 @@ function shapeEvidence(v: unknown, at: string, bad: (w: string, m: string) => vo
   if (v.archived_url !== null && typeof v.archived_url !== 'string') bad(`${at}/archived_url`, 'archived_url must be text or null');
   if (!isObj(v.verifier) || typeof v.verifier.name !== 'string') bad(`${at}/verifier`, 'verifier needs kind and name');
 }
+const textOrNull = (v: unknown) => v === undefined || v === null || typeof v === 'string';
+const texts = (v: unknown) => Array.isArray(v) && v.every((x) => typeof x === 'string');
+const STATUSES = ['verified', 'unverified', 'stale', 'disputed', 'not_applicable'];
+export function shapeClaim(c: unknown, at: string, bad: (w: string, m: string) => void): void {
+  if (!isObj(c) || !('value' in c) || !texts(c.evidence) || !STATUSES.includes(String(c.status)) || !textOrNull(c.check_date)) return bad(at, 'claim needs value, status, check_date and evidence');
+  if (c.alternates !== undefined && !(Array.isArray(c.alternates) && c.alternates.every((a) => isObj(a) && 'value' in a && texts(a.evidence)))) bad(`${at}/alternates`, 'alternates must be a list of values with evidence');
+}
 function shapeRecord(v: unknown, at: string, bad: (w: string, m: string) => void): void {
   if (!isObj(v)) return bad(at, 'record must be an object');
   if (typeof v.id !== 'string' || !ID.test(v.id)) bad(`${at}/id`, 'not a record id');
@@ -158,8 +172,16 @@ function shapeRecord(v: unknown, at: string, bad: (w: string, m: string) => void
   if (!SET_LIFECYCLE.includes(String(v.lifecycle))) bad(`${at}/lifecycle`, 'unknown lifecycle');
   if (!isObj(v.name) || typeof v.name.value !== 'string') bad(`${at}/name`, 'name needs a value');
   if (!isObj(v.location)) bad(`${at}/location`, 'location must be an object');
+  else {
+    const l = v.location;
+    for (const k of ['terminal', 'level', 'near', 'zone_text']) if (!textOrNull(l[k])) bad(`${at}/location/${k}`, 'must be text or null');
+    if (![undefined, null, 'airside', 'landside', 'both'].includes(l.side as never)) bad(`${at}/location/side`, 'must be airside, landside, both or null');
+    if (l.geo !== undefined && l.geo !== null && !(isObj(l.geo) && Number.isFinite(l.geo.lat) && Number.isFinite(l.geo.lon))) bad(`${at}/location/geo`, 'geo needs lat and lon');
+  }
   if (!isObj(v.claims)) bad(`${at}/claims`, 'claims must be an object');
-  else for (const [k, c] of Object.entries(v.claims)) if (!isObj(c) || !('value' in c) || !Array.isArray(c.evidence)) bad(`${at}/claims/${k}`, 'claim needs value, status, check_date and evidence');
+  else for (const [k, c] of Object.entries(v.claims)) shapeClaim(c, `${at}/claims/${k}`, bad);
+  if (v.steps !== undefined && !(Array.isArray(v.steps) && v.steps.every((s) => isObj(s) && typeof s.text === 'string' && textOrNull(s.where)))) bad(`${at}/steps`, 'steps must be a list of texts');
+  if (v.safety !== undefined && !(isObj(v.safety) && textOrNull(v.safety.note))) bad(`${at}/safety`, 'safety must be an object');
   if (!isObj(v.evidence)) bad(`${at}/evidence`, 'evidence must be an object');
   else for (const [k, e] of Object.entries(v.evidence)) shapeEvidence(e, `${at}/evidence/${k}`, bad);
 }
@@ -189,6 +211,7 @@ export function changeSetNotices(cs: ChangeSet, meta: AirportMeta | null, record
       if (prev && op.evidence.retrieved_at.slice(0, 10) < prev) out.push(E('E_EVIDENCE_OLDER', at, 'Evidence is older than the current check'));
     }
     if (op.field === 'password' && op.op !== 'confirm' && op.op !== 'report_failure') out.push(E('E_PASSWORD_NOT_POSTED', at, 'Change sets cannot set Wi-Fi passwords'));
+    if (op.field === 'ssid') out.push(...ssidNotices(at, op.value));
     if (op.op === 'confirm' && op.field && !cur.claims[op.field]) out.push(E('E_FIELD_UNKNOWN', at, `${op.field} does not exist`));
     if (op.expect && 'value' in op.expect && op.field) {
       const now = cur.claims[op.field]?.value ?? null;

@@ -1,6 +1,6 @@
 import { quickHash, stable } from './hash';
 import { publicKey, sign, verify } from './keys';
-import { cleanDeep, hasHidden, hasHtml, ON_SITE, strings } from './checks';
+import { cleanDeep, hasHidden, hasHtml, ON_SITE, privateNetwork, strings } from './checks';
 import { CATEGORIES, type AirportRecord, type Category, type ChangeOp, type Claim, type Evidence, type Json } from './types';
 
 /** Something the traveller found. Dated to the month and signed by this device's key. */
@@ -48,7 +48,7 @@ export function draft(i: DraftInput, records: Record<string, AirportRecord>, now
   const c = cleanDeep(i);
   const title = c.title.trim();
   if (!title) throw new RefusedError('Give it a name first.');
-  if (c.wifi?.sharing === 'personal') throw new RefusedError('Personal and staff networks are never stored or shared.');
+  if (c.wifi && (c.wifi.sharing === 'personal' || privateNetwork(title))) throw new RefusedError('Personal and staff networks are never stored or shared.');
   const posted = c.wifi?.sharing === 'posted' && c.wifi.password ? c.wifi.password : undefined;
   const wifi = c.wifi ? { ssid: title, sharing: c.wifi.sharing as 'posted' | 'customer', ...(posted ? { password: posted } : {}) } : undefined;
 
@@ -84,6 +84,19 @@ export function draft(i: DraftInput, records: Record<string, AirportRecord>, now
   return { ...base, op: { op: 'add_record', record_id: recordId, record }, ...(wifi ? { wifi } : {}) };
 }
 
+/** What leaves this device is dated to the month. Your own copy keeps the day, so freshness counts from when you saw it. */
+export function localOp(op: ChangeOp, now: Date): ChangeOp {
+  const at = now.toISOString();
+  const day = (ev: Evidence): Evidence => (ev.url === ON_SITE ? { ...ev, retrieved_at: at } : ev);
+  const c = structuredClone(op);
+  if (c.evidence) c.evidence = day(c.evidence);
+  if (c.record) {
+    c.record.evidence = Object.fromEntries(Object.entries(c.record.evidence).map(([k, e]) => [k, day(e)]));
+    for (const x of Object.values(c.record.claims)) if (x.check_date) x.check_date = at.slice(0, 10);
+  }
+  return c;
+}
+
 /** A one-tap report on something already in the data. */
 export function draftOp(r: AirportRecord, op: ChangeOp, title: string, note: string, now: Date, id: string): Unsigned {
   const l = r.location;
@@ -113,7 +126,7 @@ export function parsePayload(v: unknown): PublicDiscovery[] {
     const ok = d && d.schema === 'discovery/v1' && str(d.id, 40) && /^[0-9a-f-]{8,40}$/.test(d.id) && /^[A-Z]{3}$/.test(d.airport) && CATEGORIES.includes(d.category) && /^\d{4}-\d{2}$/.test(d.month) &&
       str(d.title, 120) && d.title && str(d.note, 500) && w && orNull(w.level, 12) && orNull(w.near, 60) && orNull(w.terminal, 20) && [null, 'airside', 'landside'].includes(w.side as never) && str(d.key, 64) && str(d.sig, 128) &&
       (d.op === null || (typeof d.op === 'object' && str(d.op.record_id, 120) && d.op.record_id.startsWith(`${d.airport}:`))) &&
-      (d.wifi === undefined || (str(d.wifi.ssid, 64) && ['posted', 'customer'].includes(d.wifi.sharing) && (d.wifi.password === undefined || (d.wifi.sharing === 'posted' && str(d.wifi.password, 64)))));
+      (d.wifi === undefined || (str(d.wifi.ssid, 64) && !privateNetwork(d.wifi.ssid) && ['posted', 'customer'].includes(d.wifi.sharing) && (d.wifi.password === undefined || (d.wifi.sharing === 'posted' && str(d.wifi.password, 64)))));
     if (!ok) throw new Error('This link holds nothing this app can read.');
     for (const [, s] of strings(d)) if (hasHidden(s) || hasHtml(s)) throw new Error('This link contains hidden characters and was refused.');
     const { id, schema, airport, category, month, title, note, where, op, wifi, key, sig } = d;

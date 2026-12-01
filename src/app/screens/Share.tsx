@@ -3,10 +3,10 @@ import { useEffect, useMemo, useState } from 'preact/hooks';
 import { Icon } from '../../components/Icon';
 import { Button, Chip, DataStatus, IconTile, LocationSign } from '../../components/bits';
 import { changeSetNotices, parseChangeSet, type Notice } from '../../lib/checks';
-import { draft, parsePayload, publicOf, RefusedError, signed, verifyDiscovery, type Discovery, type DiscoveryWhere, type PublicDiscovery } from '../../lib/discovery';
+import { draft, localOp, parsePayload, publicOf, RefusedError, signed, verifyDiscovery, type Discovery, type DiscoveryWhere, type PublicDiscovery } from '../../lib/discovery';
 import { issueLink } from '../../lib/issue';
 import { CATEGORY, signText } from '../../lib/labels';
-import { makeEdit } from '../../lib/overlay';
+import { makeEdit, type MergedRecord } from '../../lib/overlay';
 import { stripPhoto } from '../../lib/photo';
 import { Qr, QR_COMFORT, QR_MAX } from '../../lib/qr';
 import { REPO } from '../../lib/repo';
@@ -17,10 +17,10 @@ import { parseWifi, wifiCode } from '../../lib/wifi';
 import { markOpened, putDiscovery, putEdits, toast, uuid } from '../act';
 import { LazyScanner } from '../LazyScanner';
 import { go } from '../router';
-import { currentAirport, metaOf } from '../select';
-import { get, set, useStore } from '../state';
+import { claimFresh, currentAirport, metaOf } from '../select';
+import { get, set, useNow, useStore } from '../state';
 import { flush } from '../sync';
-import { Box, Field, Head, Item, Over, Screen, Segment, Sheet, Text, TopBar } from '../ui';
+import { Box, Field, Head, Item, Over, pickedFile, Screen, Segment, Sheet, Text, TopBar } from '../ui';
 
 const KINDS: [Category, string][] = [['wifi_network', 'Wi-Fi'], ['atm', 'ATM'], ['water', 'Water'], ['prayer_room', 'Prayer'], ['toilet', 'Toilet'], ['restaurant', 'Food'], ['charging', 'Charging']];
 export const whereText = (w: DiscoveryWhere): string => signText({ location: { ...w, terminal: w.terminal, zone_text: null, geo: null } } as unknown as AirportRecord);
@@ -60,11 +60,12 @@ export function AddDiscovery({ kind }: { kind: string | null }) {
   };
   const save = async () => {
     try {
-      const u = draft({ airport: iata, category: cat, title, note, where, ...(wifi ? { wifi: { ssid: title, password, sharing } } : {}) }, s.records[iata] ?? {}, new Date(), uuid());
+      const now = new Date();
+      const u = draft({ airport: iata, category: cat, title, note, where, ...(wifi ? { wifi: { ssid: title, password, sharing } } : {}) }, s.records[iata] ?? {}, now, uuid());
       const d = await signed(u);
       if (photo) d.local = { photo };
       await putDiscovery(d);
-      if (d.op) await putEdits([makeEdit(d.op, s.base[iata]?.[d.op.record_id], 'you', 'you', new Date())]);
+      if (d.op) await putEdits([makeEdit(localOp(d.op, now), s.base[iata]?.[d.op.record_id], 'you', 'you', now)]);
       toast('Saved to the outbox. Nothing is sent until you choose.');
       go('/share');
     } catch (e) { setError(e instanceof RefusedError ? e.message : 'That could not be saved on this phone.'); }
@@ -113,7 +114,7 @@ export function AddDiscovery({ kind }: { kind: string | null }) {
         <label class="dashed">
           {preview ? <img class="thumb" src={preview} alt="Your photo" /> : <Icon name="plus" size={20} />}
           <span class="t-body-s grow">{photo ? 'Photo added. It stays on this phone.' : 'Add a photo of the sign. Location data is removed and it stays on this phone.'}</span>
-          <input class="visually-hidden" type="file" accept="image/*" capture="environment" onChange={(e) => { const f = e.currentTarget.files?.[0]; if (f) void stripPhoto(f).then(setPhoto, () => setError('That photo could not be read.')); }} />
+          <input class="visually-hidden" type="file" accept="image/*" capture="environment" onChange={(e) => { const f = pickedFile(e); if (f) void stripPhoto(f).then(setPhoto, () => setError('That photo could not be read.')); }} />
         </label>
         {error && <div role="alert"><Box tone="stale" icon="warning">{error}</Box></div>}
         <Button size="xl" block type="submit">Save to outbox</Button>
@@ -195,13 +196,15 @@ export function DiscoverySheet({ d, onClose, onDelete }: { d: Discovery; onClose
 }
 
 /* ---- M13 ---- */
-interface JoinNet { id: string; name: string; password: string | null; posted: boolean; note: string }
+interface JoinNet { id: string; name: string; password: string | null; posted: boolean; note: string; age: string; stale: boolean }
 export function Friend({ wifi, tab }: { wifi: string | null; tab: string | null }) {
   const s = useStore((x) => x);
+  const now = useNow();
+  const ageOf = (r: MergedRecord | undefined) => { const f = r && claimFresh(r, 'password', now); return { age: f?.label.toLowerCase() ?? '', stale: f?.status === 'stale' }; };
   const nets: JoinNet[] = [
-    ...s.outbox.filter((d) => d.wifi).map((d) => ({ id: d.id, name: d.wifi!.ssid, password: d.wifi!.password ?? null, posted: d.wifi!.sharing === 'posted', note: d.note })),
+    ...s.outbox.filter((d) => d.wifi).map((d) => ({ id: d.id, name: d.wifi!.ssid, password: d.wifi!.password ?? null, posted: d.wifi!.sharing === 'posted', note: d.note, ...ageOf(d.op ? s.records[d.airport]?.[d.op.record_id] : undefined) })),
     ...Object.values(s.records).flatMap((m) => Object.values(m)).filter((r) => r.category === 'wifi_network' && r.claims.password?.scope === 'public_posted' && typeof r.claims.password.value === 'string' && !s.outbox.some((d) => d.op?.record_id === r.id))
-      .map((r) => ({ id: r.id, name: String(r.claims.ssid?.value ?? r.name.value), password: String(r.claims.password!.value), posted: true, note: '' })),
+      .map((r) => ({ id: r.id, name: String(r.claims.ssid?.value ?? r.name.value), password: String(r.claims.password!.value), posted: true, note: '', ...ageOf(r) })),
   ];
   const list = s.outbox;
   const [mode, setMode] = useState<'wifi' | 'found'>(tab === 'found' || (!nets.length && list.length) ? 'found' : 'wifi');
@@ -232,9 +235,10 @@ export function Friend({ wifi, tab }: { wifi: string | null; tab: string | null 
             {nets.length > 1 && <span class="input"><select aria-label="Network" value={net.id} onChange={(e) => setPick(e.currentTarget.value)}>{nets.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}</select></span>}
             {code ? (
               <>
-                <div class="qr-card"><Qr text={code} label={`Code to join ${net.name}`} /><h1 class="t-h2">{net.name}</h1><span class="t-mono-s">{wifiCode(net.name, null).replace('T:nopass', net.password ? 'T:WPA' : 'T:nopass').replace(/;;$/, net.password ? ';P:••••;;' : ';;')}</span></div>
+                <div class="qr-card" data-stale={net.stale || undefined}><Qr text={code} label={`Code to join ${net.name}`} /><h1 class="t-h2">{net.name}</h1><span class="t-mono-s">{wifiCode(net.name, null).replace('T:nopass', net.password ? 'T:WPA' : 'T:nopass').replace(/;;$/, net.password ? ';P:••••;;' : ';;')}</span></div>
                 <p class="t-body-m c2 center">Their camera joins the network directly. They don’t need this app.</p>
-                <Box tone="aging" icon="shield-check">Shown because the venue posts this password publicly. For customer-only networks, friends see how to get it instead.</Box>
+                {net.stale && <Box tone="stale" icon="warning">Posted passwords change often. This one was {net.age}. Look at the sign again before you use it.</Box>}
+                <Box tone="aging" icon="shield-check">{net.password ? 'Shown because the venue posts this password publicly. For customer-only networks, friends see how to get it instead.' : 'An open network: there is no password to share.'}</Box>
               </>
             ) : (
               <>

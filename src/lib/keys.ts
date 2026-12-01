@@ -3,19 +3,24 @@ import { db } from './db';
 import { fromB64url, toB64url } from './b64';
 
 const ALG = 'Ed25519';
-let cached: CryptoKeyPair | null | undefined;
+let pending: Promise<CryptoKeyPair | null> | undefined;
 
 /** Null when this browser has no Ed25519. Discoveries are then stored unsigned and say so. */
-export async function deviceKey(): Promise<CryptoKeyPair | null> {
-  if (cached !== undefined) return cached;
+export function deviceKey(): Promise<CryptoKeyPair | null> {
+  return (pending ??= load().catch((e) => { pending = undefined; throw e; }));
+}
+async function load(): Promise<CryptoKeyPair | null> {
   const d = await db();
-  let pair = await d.get('keys', 'device');
-  if (!pair) {
-    try { pair = (await crypto.subtle.generateKey(ALG, false, ['sign', 'verify'])) as CryptoKeyPair; } catch { cached = null; return null; }
-    await d.put('keys', pair, 'device');
-  }
-  cached = pair;
-  return pair;
+  const have = await d.get('keys', 'device');
+  if (have) return have;
+  let pair: CryptoKeyPair;
+  try { pair = (await crypto.subtle.generateKey(ALG, false, ['sign', 'verify'])) as CryptoKeyPair; } catch { return null; }
+  // Another tab may have made one meanwhile: the first one stored wins.
+  const tx = d.transaction('keys', 'readwrite');
+  const first = await tx.store.get('device');
+  if (!first) await tx.store.put(pair, 'device');
+  await tx.done;
+  return first ?? pair;
 }
 export async function publicKey(): Promise<string> {
   const p = await deviceKey();

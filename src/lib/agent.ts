@@ -22,7 +22,7 @@ export function dueFields(records: Record<string, MergedRecord>, ttl: TtlTable, 
 /** "wifi.ssid": short enough for a pill. */
 export const dueLabel = (d: Due) => `${d.record_id.split(':')[1]!.replace('wifi_network', 'wifi').replace('currency_exchange', 'exchange').replace('sim_kiosk', 'sim_desk').replace('_room', '').replace('_storage', '')}.${d.field.replace('time_limit_minutes', 'time_limit').replace('last_departure', 'last_train')}`;
 
-export interface Bundle { text: string; bytes: number; preview: string[] }
+export interface Bundle { text: string; json: string; bytes: number; preview: string[] }
 /** Overlay values are included as "yours" without author, key or device: nothing personal leaves. */
 export function buildTask(meta: AirportMeta, base: Record<string, MergedRecord>, overlay: OverlayEdit[], due: Due[], now: Date, full = false): Bundle {
   const pick = due.slice(0, 25);
@@ -47,7 +47,7 @@ export function buildTask(meta: AirportMeta, base: Record<string, MergedRecord>,
   const head = `# Verify ${meta.iata} · ${pick.length} ${pick.length === 1 ? 'field' : 'fields'} due`;
   const text = `${head}\n\n${BRIEF}\n\n## Current values\n\n\`\`\`json\n${JSON.stringify(bundle, null, 1)}\n\`\`\`\n\nReturn changeset.json only.\n`;
   return {
-    text, bytes: new TextEncoder().encode(text).length,
+    text, json: JSON.stringify({ ...bundle, brief: BRIEF }, null, 1), bytes: new TextEncoder().encode(text).length,
     preview: [head, '', 'R1  Quote, then claim. No quote, no change.', 'R4  Never delete. Mark closed or moved.', 'R5  Sources disagree? Keep both, mark disputed.', 'R6  Never bypass CAPTCHA or logins.', '', 'allow  official airport pages, OSM, Overture', 'deny   Google Maps, review sites, Reddit text', 'return changeset.json · schema v1'],
   };
 }

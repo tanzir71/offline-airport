@@ -19,7 +19,7 @@ import { go } from '../router';
 import { currentAirport, metaOf, openEvidence } from '../select';
 import { changed, get, recheckAll, remove, requestPersist, saveSettings, TTL, useNow, useStore } from '../state';
 import { eraseFork, getFork, saveFork, syncFork } from '../sync';
-import { Box, Field, Head, Item, Over, Screen, Segment, Text, TopBar } from '../ui';
+import { Box, Field, Head, Item, Over, pickedFile, Screen, Segment, Text, TopBar } from '../ui';
 
 export const CREDIT = 'Data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation · OurAirports. Design sample data.';
 
@@ -156,7 +156,7 @@ export function ImportBackup() {
     <Screen bare gap={16}>
       <TopBar to="/data" title="Import a backup" code="Works offline" />
       <Head title={b ? `${rows.length} ${rows.length === 1 ? 'difference' : 'differences'}` : 'Choose a backup file'} text={b ? `Made ${dayMonthTime(b.created)}. Nothing changes until you apply it.` : 'A file made with “Export offline pack”. Every pack inside is checked against its fingerprint.'} />
-      <label class="dashed"><Icon name="file" size={20} /><span class="t-body-s grow">{b ? 'Choose a different file' : 'Choose a file'}</span><input class="visually-hidden" type="file" accept=".json,application/json" aria-label="Backup file" onChange={(e) => void read(e.currentTarget.files?.[0])} /></label>
+      <label class="dashed"><Icon name="file" size={20} /><span class="t-body-s grow">{b ? 'Choose a different file' : 'Choose a file'}</span><input class="visually-hidden" type="file" accept=".json,application/json" aria-label="Backup file" onChange={(e) => void read(pickedFile(e))} /></label>
       {error && <div role="alert"><Box tone="stale" icon="warning">{error}</Box></div>}
       {b && !rows.length && <Box tone="fresh" icon="check" title="Nothing to import">Everything in this file is already on this phone.</Box>}
       {groups.map((g) => (
@@ -214,7 +214,7 @@ export function Agent({ iata: want }: { iata: string | null }) {
       {paste && (
         <form class="card pad" onSubmit={(e) => { e.preventDefault(); void open(); }}>
           <Field label="The agent’s answer"><span class="input mono"><textarea rows={6} spellcheck={false} value={text} onInput={(e) => setText(e.currentTarget.value)} placeholder="changeset.json" /></span></Field>
-          <label class="dashed"><Icon name="file" size={20} /><span class="t-body-s grow">Or choose changeset.json</span><input class="visually-hidden" type="file" accept=".json,application/json,.txt" aria-label="Change set file" onChange={(e) => { const f = e.currentTarget.files?.[0]; if (f) void f.text().then(setText); }} /></label>
+          <label class="dashed"><Icon name="file" size={20} /><span class="t-body-s grow">Or choose changeset.json</span><input class="visually-hidden" type="file" accept=".json,application/json,.txt" aria-label="Change set file" onChange={(e) => { const f = pickedFile(e); if (f) void f.text().then(setText); }} /></label>
           {error && <div role="alert"><Box tone="stale" icon="warning">{error}</Box></div>}
           <Button size="field" block type="submit" disabled={!text.trim()}>Review changes</Button>
         </form>
@@ -222,7 +222,7 @@ export function Agent({ iata: want }: { iata: string | null }) {
       <p class="t-body-s c3 center">{bytes(task.bytes)} · includes the schema, the rules and current values. No personal data.</p>
       <div class="btns">
         <Button kind="ghost" size="field" icon="file" onClick={() => saveFile(`verify-${iata}.txt`, task.text, 'text/plain')}>Save as a file</Button>
-        <Button kind="ghost" size="field" icon="terminal-window" onClick={() => saveFile(`agent-bundle-${iata}.json`, buildTask(meta, s.base[iata] ?? {}, s.overlay, due, now, true).text.replace(/^[\s\S]*?```json\n([\s\S]*?)\n```[\s\S]*$/, '$1'))}>Whole airport as JSON</Button>
+        <Button kind="ghost" size="field" icon="terminal-window" onClick={() => saveFile(`agent-bundle-${iata}.json`, buildTask(meta, s.base[iata] ?? {}, s.overlay, due, now, true).json)}>Whole airport as JSON</Button>
       </div>
     </Screen>
   );

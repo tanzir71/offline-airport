@@ -1,11 +1,11 @@
 /* One JSON file: packs, corrections, trips, outbox and settings. No keys, no tokens, no photos. */
-import { cleanDeep, hasHidden } from './checks';
+import { cleanDeep, hasHidden, parseChangeSet, passwordNotices, shapeClaim, ssidNotices } from './checks';
 import { db, type SavedPack, type Trip } from './db';
-import type { Discovery } from './discovery';
+import { parsePayload, type Discovery } from './discovery';
 import { quickHash, sha256 } from './hash';
 import { fieldLabel, valueText } from './labels';
 import { dataUrl } from './net';
-import type { OverlayEdit } from './overlay';
+import { fieldOf, type OverlayEdit } from './overlay';
 import { SHARDS } from './packs';
 import { tripDate } from './time';
 import type { AirportPack, AirportRecord, CountryPack, FxSnapshot } from './types';
@@ -48,6 +48,25 @@ export async function makeBackup(s: Local, now: Date): Promise<Backup> {
 export class BackupError extends Error {}
 const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 'object' && !Array.isArray(v);
 
+/* A backup is a file from anywhere, so each part passes the same checks as a change set or a share link. */
+function okEdit(e: OverlayEdit): boolean {
+  if (!isObj(e) || !isObj(e.op) || typeof e.record_id !== 'string' || typeof e.updatedAt !== 'string' || Number.isNaN(Date.parse(e.updatedAt)) || !['you', 'agent', 'friend'].includes(e.source) || typeof e.author !== 'string') return false;
+  const airport = e.record_id.slice(0, 3);
+  if (e.airport !== airport || e.op.record_id !== e.record_id || e.field !== fieldOf(e.op) || e.key !== `${e.record_id}#${e.field}`) return false;
+  if (!parseChangeSet({ schema: 'changeset/v1', airport, created: e.updatedAt, author: { kind: 'person', name: 'backup' }, ops: [e.op] }).changeSet) return false;
+  const p = e.op.record?.claims.password;
+  return !(p && passwordNotices('', p).length) && !ssidNotices('', e.op.record?.claims.ssid?.value).length && !(e.op.field === 'ssid' && ssidNotices('', e.op.value).length) && !(e.op.op === 'set' && e.op.field === 'password');
+}
+const optional = (v: unknown, t: string) => v === undefined || typeof v === t;
+const okTrip = (t: Trip) => isObj(t) && typeof t.id === 'string' && /^[A-Z]{3}$/.test(t.iata) && /^\d{4}-\d{2}-\d{2}$/.test(t.date) && /^\d{2}:\d{2}$/.test(t.time) && optional(t.layover_h, 'number') && optional(t.address, 'string') && optional(t.address_note, 'string');
+const okDiscovery = (d: Omit<Discovery, 'local'>) => { try { return isObj(d) && parsePayload({ v: 1, d: [d] }).length === 1 && !hasHidden(JSON.stringify(d)); } catch { return false; } };
+function okCountry(code: string, c: CountryPack): boolean {
+  if (!/^[A-Z]{2}$/.test(code) || !isObj(c) || c.iso2 !== code || typeof c.name !== 'string' || typeof c.demonym !== 'string' || typeof c.currency !== 'string' || !isObj(c.language) || typeof c.language.code !== 'string' || !isObj(c.claims) || !isObj(c.evidence) || !Array.isArray(c.phrases)) return false;
+  let ok = !hasHidden(JSON.stringify(c)) && c.phrases.every((p) => isObj(p) && typeof p.text === 'string' && typeof p.en === 'string');
+  for (const x of Object.values(c.claims)) shapeClaim(x, '', () => { ok = false; });
+  return ok;
+}
+
 /** Parses an untrusted file. Every pack must match the fingerprint it was saved under, or the file is refused. */
 export async function readBackup(text: string): Promise<Backup> {
   if (text.length > 40_000_000) throw new BackupError('That file is too large to be a backup.');
@@ -61,9 +80,11 @@ export async function readBackup(text: string): Promise<Backup> {
     const pack = JSON.parse(p.text) as AirportPack;
     if (pack.schema !== 'airport-pack/v1' || pack.meta.iata !== iata) throw new BackupError(`The ${iata} pack in this file is damaged.`);
   }
-  b.overlay = b.overlay.filter((e) => isObj(e) && typeof e.key === 'string' && typeof e.record_id === 'string' && /^[A-Z]{3}:/.test(e.record_id) && typeof e.field === 'string' && e.key === `${e.record_id}#${e.field}` && isObj(e.op) && typeof e.updatedAt === 'string').map(cleanDeep);
-  b.trips = b.trips.filter((t) => isObj(t) && typeof t.id === 'string' && /^[A-Z]{3}$/.test(t.iata) && /^\d{4}-\d{2}-\d{2}$/.test(t.date) && /^\d{2}:\d{2}$/.test(t.time)).map((t) => cleanDeep({ ...t, checks: isObj(t.checks) ? t.checks : {} }) as Trip);
-  b.outbox = b.outbox.filter((d) => isObj(d) && d.schema === 'discovery/v1' && typeof d.id === 'string' && !hasHidden(JSON.stringify(d)));
+  b.overlay = b.overlay.filter(okEdit).map(cleanDeep);
+  b.trips = b.trips.filter(okTrip).map((t) => cleanDeep({ ...t, checks: isObj(t.checks) ? t.checks : {} }) as Trip);
+  b.outbox = b.outbox.filter(okDiscovery).map((d) => ({ ...d, state: d.state === 'opened' ? 'opened' : 'waiting' }));
+  b.countries = Object.fromEntries(Object.entries(b.countries).filter(([k, c]) => okCountry(k, c)));
+  b.fx = isObj(b.fx) && typeof b.fx.date === 'string' && isObj(b.fx.rates) && Object.values(b.fx.rates).every(Number.isFinite) ? b.fx : null;
   return b;
 }
 
@@ -119,10 +140,10 @@ export async function applyBackup(b: Backup, rows: DiffRow[], s: Local): Promise
     const rec = tx.objectStore('records');
     for (const k of await rec.index('airport').getAllKeys(iata)) void rec.delete(k);
     for (const r of Object.values(pack.records)) void rec.put(r);
-    const saved: SavedPack = { ...p.saved, meta: pack.meta };
+    const saved: SavedPack = { ...p.saved, country: pack.meta.country, meta: pack.meta };
     void tx.objectStore('settings').put(saved, `pack:${iata}`);
-    const c = b.countries[p.saved.country];
-    if (c && !s.countries[p.saved.country]) void tx.objectStore('settings').put(c, `country:${p.saved.country}`);
+    const cc = pack.meta.country, c = b.countries[cc];
+    if (c && !s.countries[cc]) void tx.objectStore('settings').put(c, `country:${cc}`);
   }
   if (b.fx && (!s.fx || b.fx.date > s.fx.date)) void tx.objectStore('settings').put(b.fx, 'fx');
   for (const e of b.overlay) if (take.has(`edit:${e.key}`)) void tx.objectStore('overlay').put(e);

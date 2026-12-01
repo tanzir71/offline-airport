@@ -224,6 +224,7 @@ function Detail({ r }: { r: MergedRecord }) {
       {typeof desc === 'string' ? <p class="t-body-m">{desc}</p> : summaryOf(r) && <p class="t-body-m">{summaryOf(r)}</p>}
       {disputes(r).map((d) => <div key={d.field} class="box" data-tone="disputed"><Icon name="warning" size={20} /><div class="col grow g2"><span class="t-label-s tone">{d.title}</span><span class="t-body-s">{d.text}</span></div></div>)}
       {r.steps?.map((st, i) => <div key={i} class="row top"><span class="num">{i + 1}</span><span class="col grow g4" style={{ alignItems: 'flex-start' }}><span class="t-body-s c1">{st.text}</span>{st.where && <LocationSign where={st.where} />}</span></div>)}
+      {r.safety?.note && <div class="box"><Icon name="shield-check" size={20} /><span class="t-body-s grow">{r.safety.note}</span></div>}
       <Fields r={r} />
       {ev && (
         <>
