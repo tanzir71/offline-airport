@@ -8,7 +8,9 @@ test('landing page: clean console, real numbers, no sideways scroll, opens the a
     await page.setViewportSize({ width, height: 900 });
     await page.goto('./');
     await expect(page.getByRole('heading', { level: 1, name: 'Land with answers, not a signal.' })).toBeVisible();
-    expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), `overflow at ${width}`).toBeLessThanOrEqual(0);
+    await page.evaluate(() => document.fonts.ready);
+    // Names what sticks out, so that a failure says where to look.
+    expect(await page.evaluate(() => document.documentElement.scrollWidth <= innerWidth ? [] : [...document.querySelectorAll('body *')].filter((e) => e.getBoundingClientRect().right > innerWidth + 0.5).map((e) => `${e.tagName}.${e.className} ${Math.round(e.getBoundingClientRect().right - innerWidth)}px ${getComputedStyle(e).position} ${(e.textContent ?? '').trim().slice(0, 40)}`)), `sticks out at ${width}`).toEqual([]);
   }
   const text = await page.locator('body').innerText();
   expect(text).not.toContain('{{');
