@@ -1,0 +1,57 @@
+{
+  "$comment": "Pulled from Figma file IYRluDE0T5TeKbzonXD4DN, collection OA Color (4:2), modes Day and Night, plus text styles. Run `npm run tokens` after editing.",
+  "color": {
+    "day": {
+      "bg/canvas": "#f2f2ef", "bg/surface": "#ffffff", "bg/sunken": "#e9e9e5", "bg/inverse": "#111418",
+      "line/default": "#e4e4df", "line/strong": "#cdcdc6",
+      "text/primary": "#111418", "text/secondary": "#50565f", "text/tertiary": "#8a8f97", "text/inverse": "#f2f2ef",
+      "sign/bg": "#25292e", "sign/fg": "#ffc72c",
+      "action/primary": "#111418", "action/on-primary": "#ffffff",
+      "status/fresh": "#1f7a52", "status/fresh-bg": "#e4f0e8",
+      "status/aging": "#9a6510", "status/aging-bg": "#f6ecd6",
+      "status/stale": "#b0402b", "status/stale-bg": "#f6e2db",
+      "status/unknown": "#6e747d", "status/unknown-bg": "#ebebe7",
+      "status/disputed": "#5a4cb0", "status/disputed-bg": "#eae7f6",
+      "link": "#1f4fcc"
+    },
+    "night": {
+      "bg/canvas": "#0b0e12", "bg/surface": "#13171d", "bg/sunken": "#07090c", "bg/inverse": "#f2f2ef",
+      "line/default": "#1e242c", "line/strong": "#2c333d",
+      "text/primary": "#eceef1", "text/secondary": "#a6adb7", "text/tertiary": "#6d7580", "text/inverse": "#111418",
+      "sign/bg": "#25292e", "sign/fg": "#ffc72c",
+      "action/primary": "#f2f2ef", "action/on-primary": "#111418",
+      "status/fresh": "#55c08c", "status/fresh-bg": "#0f231a",
+      "status/aging": "#e7b45a", "status/aging-bg": "#251e10",
+      "status/stale": "#ee8a73", "status/stale-bg": "#2a1712",
+      "status/unknown": "#8d959f", "status/unknown-bg": "#171b21",
+      "status/disputed": "#a99ef0", "status/disputed-bg": "#1b1830",
+      "link": "#8fb0ff"
+    },
+    "constant": {
+      "board/bg": "#0c0e11", "board/flap": "#1a1d22", "board/hinge": "#050607", "board/char": "#f3eee4",
+      "board/amber": "#f5a623", "board/green": "#5ed39a", "board/red": "#ff7a62", "board/violet": "#b3a8ff", "board/dim": "#6e737b"
+    }
+  },
+  "elevation": {
+    "1": "0 1px 2px 0 rgba(18, 20, 26, 0.04), 0 8px 24px -4px rgba(18, 20, 26, 0.06)"
+  },
+  "type": {
+    "display-hero": { "family": "sans", "weight": 300, "size": 50, "line": 54, "tracking": -2.5 },
+    "display-l": { "family": "sans", "weight": 300, "size": 34, "line": 40, "tracking": -2 },
+    "display-m": { "family": "sans", "weight": 400, "size": 26, "line": 31, "tracking": -1.5 },
+    "h1": { "family": "sans", "weight": 500, "size": 20, "line": 26, "tracking": -1 },
+    "h2": { "family": "sans", "weight": 500, "size": 16, "line": 22, "tracking": -0.3 },
+    "h3": { "family": "sans", "weight": 600, "size": 14, "line": 19, "tracking": 0 },
+    "body-l": { "family": "sans", "weight": 400, "size": 15, "line": 23, "tracking": 0 },
+    "body-m": { "family": "sans", "weight": 400, "size": 14, "line": 20, "tracking": 0 },
+    "body-s": { "family": "sans", "weight": 400, "size": 12, "line": 17, "tracking": 0.2 },
+    "label-m": { "family": "sans", "weight": 500, "size": 14, "line": 18, "tracking": 0 },
+    "label-s": { "family": "sans", "weight": 500, "size": 12, "line": 16, "tracking": 0.3 },
+    "overline": { "family": "sans", "weight": 600, "size": 10, "line": 14, "tracking": 16, "upper": true },
+    "sign": { "family": "sans", "weight": 600, "size": 11, "line": 14, "tracking": 5, "upper": true },
+    "mono-m": { "family": "mono", "weight": 400, "size": 13, "line": 18, "tracking": 0 },
+    "mono-s": { "family": "mono", "weight": 400, "size": 11, "line": 15, "tracking": 0 },
+    "code-xl": { "family": "mono", "weight": 500, "size": 30, "line": 32, "tracking": -1 },
+    "code-m": { "family": "mono", "weight": 500, "size": 16, "line": 20, "tracking": 0 }
+  }
+}

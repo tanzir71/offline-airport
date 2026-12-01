@@ -1,0 +1,97 @@
+import type { ComponentChildren, TargetedMouseEvent } from 'preact';
+import { Icon, type IconName } from './Icon';
+import { Freshness, type FreshnessProps } from './Freshness';
+
+export function LocationSign({ where }: { where: string }) {
+  return <span class="sign">{where}</span>;
+}
+
+export function IconTile({ icon, tone = 'neutral' }: { icon: IconName; tone?: 'neutral' | 'sign' }) {
+  return <span class="tile" data-tone={tone}><Icon name={icon} size={18} /></span>;
+}
+
+export interface ButtonProps {
+  kind?: 'primary' | 'secondary' | 'ghost';
+  size?: 'l' | 'm' | 'xl' | 'field';
+  icon?: IconName;
+  block?: boolean;
+  href?: string;
+  external?: boolean;
+  disabled?: boolean;
+  type?: 'button' | 'submit';
+  onClick?: (e: TargetedMouseEvent<HTMLElement>) => void;
+  children: ComponentChildren;
+  class?: string;
+}
+
+export function Button({ kind = 'primary', size = 'l', icon, block, href, external, disabled, type = 'button', onClick, children, class: cls = '' }: ButtonProps) {
+  const inner = (
+    <>
+      {icon && <Icon name={icon} size={size === 'm' ? 14 : 16} />}
+      {children}
+    </>
+  );
+  const common = { class: `btn ${cls}`, 'data-kind': kind, 'data-size': size, 'data-block': block || undefined };
+  if (href) {
+    return <a {...common} href={href} onClick={onClick} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inner}</a>;
+  }
+  return <button {...common} type={type} disabled={disabled} onClick={onClick}>{inner}</button>;
+}
+
+export function Chip({ on, onClick, children }: { on?: boolean; onClick?: () => void; children: ComponentChildren }) {
+  return <button type="button" class="chip" data-on={on ? 'true' : 'false'} aria-pressed={!!on} onClick={onClick}>{children}</button>;
+}
+
+const STATUS_ICON = { ready: 'shield-check', portal: 'warning', updating: 'download-simple', online: 'check', none: 'info' } as const;
+export type DataState = keyof typeof STATUS_ICON;
+
+export function DataStatus({ state, children }: { state: DataState; children: ComponentChildren }) {
+  return (
+    <span class="status" data-state={state} role="status">
+      <Icon name={STATUS_ICON[state]} size={14} />
+      <span>{children}</span>
+    </span>
+  );
+}
+
+export function CheckRow({ done, title, sub, onToggle }: { done: boolean; title: string; sub?: string; onToggle?: () => void }) {
+  return (
+    <button type="button" class="check-row" role="checkbox" aria-checked={done} onClick={onToggle}>
+      <span class="check-box">{done && <Icon name="check" size={12} />}</span>
+      <span class="text">
+        <span class="title">{title}</span>
+        {sub && <span class="sub">{sub}</span>}
+      </span>
+    </button>
+  );
+}
+
+export interface PlaceRowProps {
+  icon: IconName;
+  title: string;
+  where?: string;
+  fresh?: FreshnessProps;
+  meta?: string;
+  href?: string;
+  tone?: 'neutral' | 'sign';
+  selected?: boolean;
+}
+
+export function PlaceRow({ icon, title, where, fresh, meta, href, tone, selected }: PlaceRowProps) {
+  return (
+    <div class="place-row" aria-current={selected ? 'true' : undefined}>
+      <IconTile icon={icon} tone={tone} />
+      <div class="body">
+        <h3 class="title">{href ? <a href={href}>{title}</a> : title}</h3>
+        {where && <LocationSign where={where} />}
+        {(fresh || meta) && (
+          <div class="meta">
+            {fresh && <Freshness {...fresh} about={fresh.about ?? title} />}
+            {meta && <span class="meta-text">{meta}</span>}
+          </div>
+        )}
+      </div>
+      <Icon name="caret-right" size={16} />
+    </div>
+  );
+}

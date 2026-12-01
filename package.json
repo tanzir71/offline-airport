@@ -1,0 +1,43 @@
+{
+  "name": "offline-airport",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "dependencies": {
+    "@zxing/browser": "^0.2.1",
+    "@zxing/library": "^0.23.0",
+    "idb": "^8.0.4",
+    "minisearch": "^7.2.0",
+    "preact": "^11.2.0",
+    "qrcode-generator": "^2.0.4"
+  },
+  "devDependencies": {
+    "@fontsource/albert-sans": "^5.3.0",
+    "@fontsource/geist-mono": "^5.3.0",
+    "@phosphor-icons/core": "^2.1.1",
+    "@playwright/test": "^1.65.1",
+    "@preact/preset-vite": "^2.10.6",
+    "@types/node": "^26.6.11",
+    "ajv": "^8.20.0",
+    "ajv-formats": "^3.0.1",
+    "fake-indexeddb": "^6.2.8",
+    "sharp": "^0.35.6",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2",
+    "workbox-precaching": "^7.4.1"
+  },
+  "scripts": {
+    "dev": "tsx scripts/build-packs.ts && vite",
+    "build": "tsx scripts/build-packs.ts && tsc && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "validate": "tsx scripts/validate.ts",
+    "tokens": "tsx scripts/build-tokens.ts",
+    "icons": "tsx scripts/build-icons.ts"
+  }
+}
