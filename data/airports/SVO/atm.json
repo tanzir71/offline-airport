@@ -1,0 +1,356 @@
+{
+  "SVO:atm:osm-n13398530424": {
+    "id": "SVO:atm:osm-n13398530424",
+    "airport": "SVO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Sberbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.980702,
+        "lon": 37.408094,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sberbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13398530424",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Сбербанк; brand:en=Sberbank; brand:wikidata=Q205012; level=0; operator=Сбербанк; operator:wikidata=Q205012",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q205012",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sberbank",
+        "quote_lang": "en",
+        "snippet": "Q205012; label (en): Sberbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:atm:osm-n13398530425": {
+    "id": "SVO:atm:osm-n13398530425",
+    "airport": "SVO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Gazprombank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.980699,
+        "lon": 37.408082,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Gazprombank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13398530425",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Газпромбанк; brand:en=Gazprombank; brand:wikidata=Q1924338; level=0; operator=Газпромбанк; operator:wikidata=Q1924338",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1924338",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Gazprombank",
+        "quote_lang": "en",
+        "snippet": "Q1924338; label (en): Gazprombank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:atm:osm-n13398530426": {
+    "id": "SVO:atm:osm-n13398530426",
+    "airport": "SVO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, T-Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.980697,
+        "lon": 37.408068,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "T-Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-01",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13398530426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Т-Банк; brand:en=T-Bank; brand:wikidata=Q4457878; level=0; opening_hours=24/7",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:atm:osm-n6833080607": {
+    "id": "SVO:atm:osm-n6833080607",
+    "airport": "SVO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.962304,
+        "lon": 37.405256,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ПАО Банк \"ФК Открытие\"",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6833080607",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=2; opening_hours=24/7; operator=ПАО Банк \"ФК Открытие\"; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:atm:osm-n9221096702": {
+    "id": "SVO:atm:osm-n9221096702",
+    "airport": "SVO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.967761,
+        "lon": 37.43342,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "09:00-18:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Банк \"ВБРР\" (АО)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9221096702",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ВБРР; opening_hours=09:00-18:00; operator=Банк \"ВБРР\" (АО)",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "AUH:water:osm-n11236763291": {
+    "id": "AUH:water:osm-n11236763291",
+    "airport": "AUH",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 9",
+      "geo": {
+        "lat": 24.428772,
+        "lon": 54.646836,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-03",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11236763291",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=customers; fee=no; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:water:osm-n4510368504": {
+    "id": "AUH:water:osm-n4510368504",
+    "airport": "AUH",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.420199,
+        "lon": 54.658091,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4510368504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:water:osm-n4741812925": {
+    "id": "AUH:water:osm-n4741812925",
+    "airport": "AUH",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 56",
+      "geo": {
+        "lat": 24.430041,
+        "lon": 54.642146,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4741812925",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; level=0",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

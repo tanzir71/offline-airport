@@ -1,0 +1,533 @@
+{
+  "PHL:lounge:ovt-122804783b614aea": {
+    "id": "PHL:lounge:ovt-122804783b614aea",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "American Airlines Admirals Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A6A",
+      "geo": {
+        "lat": 39.873733,
+        "lon": -75.247338,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.873733/-75.247338",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "American Airlines Admirals Club",
+        "quote_lang": "en",
+        "snippet": "name: American Airlines Admirals Club; category: airport_lounge; confidence: 0.769; sources: meta; id: 12280478-3b61-4aea-85b1-7da7cd5e80de",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-1f242bc3ca2d4be5": {
+    "id": "PHL:lounge:ovt-1f242bc3ca2d4be5",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Admirals Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.875993,
+        "lon": -75.243422,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875993/-75.243422",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Admirals Club",
+        "quote_lang": "en",
+        "snippet": "name: Admirals Club; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: 1f242bc3-ca2d-4be5-9c1e-f605bf50f2de",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-965fa903b2794fcc": {
+    "id": "PHL:lounge:ovt-965fa903b2794fcc",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "American Express Centurion Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.875212,
+        "lon": -75.247676,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875212/-75.247676",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "American Express Centurion Lounge",
+        "quote_lang": "en",
+        "snippet": "name: American Express Centurion Lounge; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: 965fa903-b279-4fcc-be4a-42edc91e1f29",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-969eafecd1414e0d": {
+    "id": "PHL:lounge:ovt-969eafecd1414e0d",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "USO",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 39.878158,
+        "lon": -75.23891,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.878158/-75.23891",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "USO",
+        "quote_lang": "en",
+        "snippet": "name: USO; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: 969eafec-d141-4e0d-bd95-aab60adcbd59",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-b3378b98f073445e": {
+    "id": "PHL:lounge:ovt-b3378b98f073445e",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Phili Airport US Air VIP Sky Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B4",
+      "geo": {
+        "lat": 39.875278,
+        "lon": -75.243801,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875278/-75.243801",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Phili Airport US Air VIP Sky Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Phili Airport US Air VIP Sky Lounge; category: airport_lounge; confidence: 0.701; sources: meta; id: b3378b98-f073-445e-bfa7-e37cab762077",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-c258fe8f73ed4da3": {
+    "id": "PHL:lounge:ovt-c258fe8f73ed4da3",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "British Airways Lounge, Philadephia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.875377,
+        "lon": -75.247821,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875377/-75.247821",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "British Airways Lounge, Philadephia",
+        "quote_lang": "en",
+        "snippet": "name: British Airways Lounge, Philadephia; category: airport_lounge; confidence: 0.855; sources: meta; id: c258fe8f-73ed-4da3-b474-acf911019c66",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-e1057f82d1fa49a7": {
+    "id": "PHL:lounge:ovt-e1057f82d1fa49a7",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "American Airlines Admirals Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F12",
+      "geo": {
+        "lat": 39.880625,
+        "lon": -75.237318,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880625/-75.237318",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "American Airlines Admirals Club",
+        "quote_lang": "en",
+        "snippet": "name: American Airlines Admirals Club; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: e1057f82-d1fa-49a7-96b2-f3b6e1902781",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-eab9066a0dad41ac": {
+    "id": "PHL:lounge:ovt-eab9066a0dad41ac",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Minute Suites",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 39.875775,
+        "lon": -75.244301,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875775/-75.244301",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Minute Suites",
+        "quote_lang": "en",
+        "snippet": "name: Minute Suites; brand: Minute Suites; category: airport_lounge; confidence: 0.981; sources: meta, Overture-signals; id: eab9066a-0dad-41ac-88f2-4a35cbd3c734",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:lounge:ovt-eca8ae716a044b42": {
+    "id": "PHL:lounge:ovt-eca8ae716a044b42",
+    "airport": "PHL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Delta Sky Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.877247,
+        "lon": -75.240831,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.877247/-75.240831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Delta Sky Club",
+        "quote_lang": "en",
+        "snippet": "name: Delta Sky Club; brand: Delta Air Lines; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: eca8ae71-6a04-4b42-9bbd-d44e950a4002",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

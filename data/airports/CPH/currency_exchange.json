@@ -1,0 +1,179 @@
+{
+  "CPH:currency_exchange:ovt-099dab11c3144f8a": {
+    "id": "CPH:currency_exchange:ovt-099dab11c3144f8a",
+    "airport": "CPH",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "FOREX",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.62882,
+        "lon": 12.64552,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.62882/12.64552",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "FOREX",
+        "quote_lang": "en",
+        "snippet": "name: FOREX; category: currency_exchange; confidence: 0.997; sources: PinMeTo; id: 099dab11-c314-4f8a-973b-43152427dd06",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:currency_exchange:ovt-2552d682339844af": {
+    "id": "CPH:currency_exchange:ovt-2552d682339844af",
+    "airport": "CPH",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Change Money Copenhagen Airport | Prosegur Change",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.62951,
+        "lon": 12.639227,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.62951/12.639227",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Change Money Copenhagen Airport | Prosegur Change",
+        "quote_lang": "en",
+        "snippet": "name: Change Money Copenhagen Airport | Prosegur Change; category: currency_exchange; confidence: 0.999; sources: Uberall; id: 2552d682-3398-44af-aa17-1348854716a8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:currency_exchange:ovt-88b825967da54690": {
+    "id": "CPH:currency_exchange:ovt-88b825967da54690",
+    "airport": "CPH",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Amex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628565,
+        "lon": 12.650678,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628565/12.650678",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Amex",
+        "quote_lang": "en",
+        "snippet": "name: Amex; category: currency_exchange; confidence: 0.689; sources: meta, BrightQuery; id: 88b82596-7da5-4690-8a87-7f742da92d1a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

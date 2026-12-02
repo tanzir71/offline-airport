@@ -1,0 +1,120 @@
+{
+  "BOG:pharmacy:ovt-168332275405422d": {
+    "id": "BOG:pharmacy:ovt-168332275405422d",
+    "airport": "BOG",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Droguería Colsubsidio",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 6",
+      "geo": {
+        "lat": 4.694002,
+        "lon": -74.134993,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/4.694002/-74.134993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "Droguería Colsubsidio",
+        "quote_lang": "en",
+        "snippet": "name: Droguería Colsubsidio; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 16833227-5405-422d-a374-cb925ca6bebc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:pharmacy:ovt-5be4b6837682479b": {
+    "id": "BOG:pharmacy:ovt-5be4b6837682479b",
+    "airport": "BOG",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Droguería Colsubsidio",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698633,
+        "lon": -74.142117,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/4.698633/-74.142117",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "Droguería Colsubsidio",
+        "quote_lang": "en",
+        "snippet": "name: Droguería Colsubsidio; category: pharmacy; confidence: 0.966; sources: Microsoft; id: 5be4b683-7682-479b-8163-da8eb78e9f81",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "ATH:metro:osm-n361456404": {
+    "id": "ATH:metro:osm-n361456404",
+    "airport": "ATH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport",
+      "lang": "en",
+      "local": "Αεροδρόμιο"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.936977,
+        "lon": 23.944807,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Athens Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-30",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/361456404",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; int_name=Athens Airport (AIA); network=Προαστιακός Αθήνας;Μετρό Αθήνας; operator=Διεθνής Αερολιμένας Αθηνών; operator:wikidata=Q25067937; public_transport=station; station=subway;train; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q336488",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Athens Metro",
+        "quote_lang": "en",
+        "snippet": "Q336488; label (en): Athens Metro; label: Μετρό Αθήνας",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

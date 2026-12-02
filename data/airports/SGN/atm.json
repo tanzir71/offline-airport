@@ -1,0 +1,619 @@
+{
+  "SGN:atm:osm-n11542871688": {
+    "id": "SGN:atm:osm-n11542871688",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sacombank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816064,
+        "lon": 106.664661,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sacombank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542871688",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Sacombank; brand:wikidata=Q6123772; operator=Sacombank; operator:wikidata=Q6123772",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q6123772",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sacombank",
+        "quote_lang": "en",
+        "snippet": "Q6123772; label (en): Sacombank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n11542871689": {
+    "id": "SGN:atm:osm-n11542871689",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Techcombank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816689,
+        "lon": 106.663919,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Techcombank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542871689",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Techcombank; brand:wikidata=Q10541776; operator=Techcombank; operator:wikidata=Q10541776",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q10541776",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Techcombank",
+        "quote_lang": "en",
+        "snippet": "Q10541776; label (en): Techcombank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n12684240606": {
+    "id": "SGN:atm:osm-n12684240606",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BIDV",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.813456,
+        "lon": 106.662516,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BIDV",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12684240606",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=BIDV",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n12684240607": {
+    "id": "SGN:atm:osm-n12684240607",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, MSB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.813456,
+        "lon": 106.662533,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MSB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12684240607",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=MSB",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n12684240608": {
+    "id": "SGN:atm:osm-n12684240608",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Shinhan Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.81348,
+        "lon": 106.662536,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shinhan Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12684240608",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=Shinhan Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n12684240609": {
+    "id": "SGN:atm:osm-n12684240609",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Vietcombank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.8135,
+        "lon": 106.662541,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Vietcombank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12684240609",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=Vietcombank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n12684240610": {
+    "id": "SGN:atm:osm-n12684240610",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Vietinbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.8135,
+        "lon": 106.662518,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Vietinbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12684240610",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=Vietinbank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n2991928133": {
+    "id": "SGN:atm:osm-n2991928133",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vietcombank, Shinhan Bank, HSBC ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816152,
+        "lon": 106.664726,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Vietcombank ATM",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2991928133",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Vietcombank ATM",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:atm:osm-n2991929633": {
+    "id": "SGN:atm:osm-n2991929633",
+    "airport": "SGN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BIDV",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.815883,
+        "lon": 106.663574,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BIDV",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2991929633",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; opening_hours=24/7; operator=BIDV",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

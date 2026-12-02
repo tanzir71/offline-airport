@@ -1,0 +1,61 @@
+{
+  "MSP:prayer_room:ovt-4c1da48a57fd4afe": {
+    "id": "MSP:prayer_room:ovt-4c1da48a57fd4afe",
+    "airport": "MSP",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "St. Paul, MN",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.873532,
+        "lon": -93.22844,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.873532/-93.22844",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "St. Paul, MN",
+        "quote_lang": "en",
+        "snippet": "name: St. Paul, MN; category: religious_organization; confidence: 0.972; sources: meta, Overture-signals; id: 4c1da48a-57fd-4afe-b956-b895ef956585",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "AUH:bus:osm-n12449778001": {
+    "id": "AUH:bus:osm-n12449778001",
+    "airport": "AUH",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bus station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.449923,
+        "lon": 54.63125,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12449778001",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

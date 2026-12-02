@@ -1,0 +1,61 @@
+{
+  "TPA:sim_kiosk:ovt-f60b43c94c9347e6": {
+    "id": "TPA:sim_kiosk:ovt-f60b43c94c9347e6",
+    "airport": "TPA",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Accent-tel Usa",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 27.967789,
+        "lon": -82.537254,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/27.967789/-82.537254",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:15.305Z",
+        "quote": "Accent-tel Usa",
+        "quote_lang": "en",
+        "snippet": "name: Accent-tel Usa; category: telecommunications_company; confidence: 0.92; sources: BrightQuery, Overture-signals; id: f60b43c9-4c93-47e6-a99f-8c67c10d9d34",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,630 @@
+{
+  "BKK:atm:osm-n11540062269": {
+    "id": "BKK:atm:osm-n11540062269",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krungsri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.695703,
+        "lon": 100.751873,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062269",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062270": {
+    "id": "BKK:atm:osm-n11540062270",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krungsri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.696381,
+        "lon": 100.751913,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062270",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062271": {
+    "id": "BKK:atm:osm-n11540062271",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krung Thai Bank",
+      "lang": "en",
+      "local": "Krungthai Bank ATM"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.695654,
+        "lon": 100.753326,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Krungthai Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062271",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกรุงไทย; brand:en=Krung Thai Bank; brand:wikidata=Q962865; operator=ธนาคารกรุงไทย; operator:wikidata=Q962865",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q962865",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Krungthai Bank",
+        "quote_lang": "en",
+        "snippet": "Q962865; label (en): Krungthai Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062272": {
+    "id": "BKK:atm:osm-n11540062272",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kasikorn",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.69562,
+        "lon": 100.753665,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062272",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062273": {
+    "id": "BKK:atm:osm-n11540062273",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "KTB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.694043,
+        "lon": 100.751326,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Krungthai Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-13",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062273",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกรุงไทย; brand:en=Krung Thai Bank; brand:wikidata=Q962865; operator=ธนาคารกรุงไทย; operator:wikidata=Q962865",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q962865",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Krungthai Bank",
+        "quote_lang": "en",
+        "snippet": "Q962865; label (en): Krungthai Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062274": {
+    "id": "BKK:atm:osm-n11540062274",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "KBank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692249,
+        "lon": 100.750915,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062274",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062275": {
+    "id": "BKK:atm:osm-n11540062275",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692444,
+        "lon": 100.751098,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062275",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n11540062276": {
+    "id": "BKK:atm:osm-n11540062276",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "KBank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692895,
+        "lon": 100.751372,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540062276",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n14076061102": {
+    "id": "BKK:atm:osm-n14076061102",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, KBank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D6",
+      "geo": {
+        "lat": 13.691847,
+        "lon": 100.749069,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "KBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14076061102",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=KBank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n14076064701": {
+    "id": "BKK:atm:osm-n14076064701",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, KBank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.693247,
+        "lon": 100.749653,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "KBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14076064701",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=KBank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:atm:osm-n5503956496": {
+    "id": "BKK:atm:osm-n5503956496",
+    "airport": "BKK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692447,
+        "lon": 100.749674,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-11-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5503956496",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

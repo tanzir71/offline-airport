@@ -1,0 +1,120 @@
+{
+  "PHL:currency_exchange:ovt-9dfebddc4bfa4e23": {
+    "id": "PHL:currency_exchange:ovt-9dfebddc4bfa4e23",
+    "airport": "PHL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange International",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.875793,
+        "lon": -75.244436,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875793/-75.244436",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Currency Exchange International",
+        "quote_lang": "en",
+        "snippet": "name: Currency Exchange International; category: currency_exchange; confidence: 0.85; sources: Microsoft; id: 9dfebddc-4bfa-4e23-82ae-48db0d9cafb4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:currency_exchange:ovt-c70007c2a7b64b07": {
+    "id": "PHL:currency_exchange:ovt-c70007c2a7b64b07",
+    "airport": "PHL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.874076,
+        "lon": -75.247196,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874076/-75.247196",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; brand: Travelex; category: currency_exchange; confidence: 0.882; sources: meta; id: c70007c2-a7b6-4b07-b02a-68b6f3f17153",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

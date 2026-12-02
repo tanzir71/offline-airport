@@ -1,0 +1,80 @@
+{
+  "iso2": "BR",
+  "name": "Brazil",
+  "demonym": "Brazilian",
+  "currency": "BRL",
+  "language": {
+    "code": "pt",
+    "name": "Portuguese",
+    "dir": "ltr"
+  },
+  "essentials": "192, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "192",
+          "for": "ambulance"
+        },
+        {
+          "number": "190",
+          "for": "police"
+        },
+        {
+          "number": "193",
+          "for": "fire"
+        },
+        {
+          "number": "188",
+          "for": "crisis hotline"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, Type N, 127 V or 220 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q155",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 192 (ambulance); 190 (police); 193 (fire); 188 (crisis hotline)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 192 (ambulance); 190 (police); 193 (fire); 188 (crisis hotline)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q155",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C, Type N",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C, Type N; mains voltage: 127 V, 220 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

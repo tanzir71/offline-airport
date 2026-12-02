@@ -1,0 +1,77 @@
+{
+  "LAX:metro:osm-n10088767532": {
+    "id": "LAX:metro:osm-n10088767532",
+    "airport": "LAX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aviation/Century",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.945938,
+        "lon": -118.378717,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Los Angeles Metro Rail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-03",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10088767532",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro Rail; network:wikidata=Q1339558; operator=Los Angeles County Metropolitan Transportation Authority; operator:wikidata=Q3259702; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1339558",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Los Angeles Metro Rail",
+        "quote_lang": "en",
+        "snippet": "Q1339558; label (en): Los Angeles Metro Rail",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

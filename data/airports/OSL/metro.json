@@ -1,0 +1,53 @@
+{
+  "OSL:metro:osm-n2410171846": {
+    "id": "OSL:metro:osm-n2410171846",
+    "airport": "OSL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Oslo Airport",
+      "lang": "en",
+      "local": "Oslo lufthavn"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.19315,
+        "lon": 11.096816,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-05",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2410171846",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; ref=02350350; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

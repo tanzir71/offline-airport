@@ -1,0 +1,121 @@
+{
+  "KMG:lounge:ovt-981d515344ff47a6": {
+    "id": "KMG:lounge:ovt-981d515344ff47a6",
+    "airport": "KMG",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "V2 VIP Lounge",
+      "lang": "en",
+      "local": "V2 VIP Lounge 候机厅"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.098971,
+        "lon": 102.928462,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.098971/102.928462",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "V2 VIP Lounge 候机厅",
+        "quote_lang": "zh",
+        "snippet": "name: V2 VIP Lounge 候机厅; category: airport_lounge; confidence: 0.731; sources: meta; id: 981d5153-44ff-47a6-a482-7f720290f17f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KMG:lounge:ovt-a0c17f0a767f418a": {
+    "id": "KMG:lounge:ovt-a0c17f0a767f418a",
+    "airport": "KMG",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "China Eastern Airlines VIP Lounge V8",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.103522,
+        "lon": 102.930619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.103522/102.930619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "China Eastern Airlines VIP Lounge V8",
+        "quote_lang": "en",
+        "snippet": "name: China Eastern Airlines VIP Lounge V8; category: airport_lounge; confidence: 0.835; sources: meta; id: a0c17f0a-767f-418a-961c-4e066bd1bc2f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

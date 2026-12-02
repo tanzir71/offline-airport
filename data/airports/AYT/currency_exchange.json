@@ -1,0 +1,61 @@
+{
+  "AYT:currency_exchange:ovt-85d95db5b8be4b5b": {
+    "id": "AYT:currency_exchange:ovt-85d95db5b8be4b5b",
+    "airport": "AYT",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.915448,
+        "lon": 30.80728,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.915448/30.80728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; category: currency_exchange; confidence: 0.85; sources: Microsoft; id: 85d95db5-b8be-4b5b-a564-f11d99129412",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

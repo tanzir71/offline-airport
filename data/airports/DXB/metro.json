@@ -1,0 +1,306 @@
+{
+  "DXB:metro:osm-n2017967833": {
+    "id": "DXB:metro:osm-n2017967833",
+    "airport": "DXB",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal 3",
+      "lang": "en",
+      "local": "المطار - مبنى رقم 3"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.245027,
+        "lon": 55.359497,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dubai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2017967833",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:45.059Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Dubai Metro; network:wikidata=Q83787; operator=Roads & Transport Authority; operator:wikidata=Q22101985; public_transport=station; ref=13; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83787",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Dubai Metro",
+        "quote_lang": "en",
+        "snippet": "Q83787; label (en): Dubai Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DXB:metro:osm-n6581397380": {
+    "id": "DXB:metro:osm-n6581397380",
+    "airport": "DXB",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Abu Hail",
+      "lang": "en",
+      "local": "أبو هيل"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.275416,
+        "lon": 55.34645,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dubai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6581397380",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:45.059Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Dubai Metro; network:wikidata=Q83787; operator=Roads & Transport Authority; operator:wikidata=Q22101985; public_transport=station; ref=17; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83787",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Dubai Metro",
+        "quote_lang": "en",
+        "snippet": "Q83787; label (en): Dubai Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DXB:metro:osm-n6588569791": {
+    "id": "DXB:metro:osm-n6588569791",
+    "airport": "DXB",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Emirates",
+      "lang": "en",
+      "local": "طيران الإمارات"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.241061,
+        "lon": 55.36568,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dubai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6588569791",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:45.059Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Dubai Metro; network:wikidata=Q83787; operator=Roads & Transport Authority; operator:wikidata=Q22101985; public_transport=station; ref=12; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83787",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Dubai Metro",
+        "quote_lang": "en",
+        "snippet": "Q83787; label (en): Dubai Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DXB:metro:osm-n6588569792": {
+    "id": "DXB:metro:osm-n6588569792",
+    "airport": "DXB",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal 1",
+      "lang": "en",
+      "local": "المطار - مبنى رقم 1"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.248477,
+        "lon": 55.352356,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dubai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6588569792",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:45.059Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Dubai Metro; network:wikidata=Q83787; operator=Roads & Transport Authority; operator:wikidata=Q22101985; public_transport=station; ref=14; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83787",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Dubai Metro",
+        "quote_lang": "en",
+        "snippet": "Q83787; label (en): Dubai Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

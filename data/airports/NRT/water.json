@@ -1,0 +1,152 @@
+{
+  "NRT:water:osm-n13001243718": {
+    "id": "NRT:water:osm-n13001243718",
+    "airport": "NRT",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.763428,
+        "lon": 140.385489,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13001243718",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=yes; level=0; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:water:osm-n14069941380": {
+    "id": "NRT:water:osm-n14069941380",
+    "airport": "NRT",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 38",
+      "geo": {
+        "lat": 35.759828,
+        "lon": 140.386372,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-03",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14069941380",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=permissive; bottle=yes; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:water:osm-n5750572423": {
+    "id": "NRT:water:osm-n5750572423",
+    "airport": "NRT",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.763741,
+        "lon": 140.385244,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-07-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5750572423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

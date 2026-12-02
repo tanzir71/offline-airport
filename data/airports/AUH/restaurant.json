@@ -1,0 +1,710 @@
+{
+  "AUH:restaurant:ovt-11790cf285464faa": {
+    "id": "AUH:restaurant:ovt-11790cf285464faa",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.449759,
+        "lon": 54.642874,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.449759/54.642874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.669; sources: meta; id: 11790cf2-8546-4faa-8c9f-51d2c1900dd2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-3e313be5ae6946ff": {
+    "id": "AUH:restaurant:ovt-3e313be5ae6946ff",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 28",
+      "geo": {
+        "lat": 24.429354,
+        "lon": 54.643602,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.429354/54.643602",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.969; sources: meta; id: 3e313be5-ae69-46ff-ad99-5381410ab103",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-3e7ac9aa83d7453c": {
+    "id": "AUH:restaurant:ovt-3e7ac9aa83d7453c",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D46",
+      "geo": {
+        "lat": 24.454951,
+        "lon": 54.642241,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.454951/54.642241",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; category: coffee_shop; confidence: 0.987; sources: Microsoft; id: 3e7ac9aa-83d7-453c-a86f-5feb9cf90270",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-4b111e27ea144700": {
+    "id": "AUH:restaurant:ovt-4b111e27ea144700",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cinnabon",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 32",
+      "geo": {
+        "lat": 24.429519,
+        "lon": 54.644145,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.429519/54.644145",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Cinnabon",
+        "quote_lang": "en",
+        "snippet": "name: Cinnabon; brand: Cinnabon; category: bakery; confidence: 0.859; sources: meta; id: 4b111e27-ea14-4700-a136-546778623a95",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-62b6272cb67d4784": {
+    "id": "AUH:restaurant:ovt-62b6272cb67d4784",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Espression By Lavazza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 24.42832,
+        "lon": 54.646203,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.42832/54.646203",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Espression By Lavazza",
+        "quote_lang": "en",
+        "snippet": "name: Espression By Lavazza; category: coffee_shop; confidence: 0.731; sources: meta; id: 62b6272c-b67d-4784-8d9f-491415f2191b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-74dbfe395407459d": {
+    "id": "AUH:restaurant:ovt-74dbfe395407459d",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 10",
+      "geo": {
+        "lat": 24.428278,
+        "lon": 54.646543,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.428278/54.646543",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.95; sources: meta; id: 74dbfe39-5407-459d-976e-d890d946b045",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-96a2910462a64a1b": {
+    "id": "AUH:restaurant:ovt-96a2910462a64a1b",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Costa Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.428555,
+        "lon": 54.643735,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.428555/54.643735",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Costa Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Costa Coffee; brand: Costa Coffee; category: coffee_shop; confidence: 0.997; sources: meta; id: 96a29104-62a6-4a1b-94be-e299ea826ba7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-9bab5915c1094261": {
+    "id": "AUH:restaurant:ovt-9bab5915c1094261",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caffè Nero",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.427489,
+        "lon": 54.645347,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.427489/54.645347",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Caffè Nero",
+        "quote_lang": "en",
+        "snippet": "name: Caffè Nero; brand: Caffè Nero; category: coffee_shop; confidence: 0.911; sources: meta; id: 9bab5915-c109-4261-b1d5-4c6749ebbda7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-c23dc36028494adf": {
+    "id": "AUH:restaurant:ovt-c23dc36028494adf",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Abu Dehbi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 44",
+      "geo": {
+        "lat": 24.430689,
+        "lon": 54.641533,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.430689/54.641533",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Abu Dehbi",
+        "quote_lang": "en",
+        "snippet": "name: Abu Dehbi; category: cafe; confidence: 0.784; sources: meta; id: c23dc360-2849-4adf-9044-76810e4b39d3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-d5d5e9a738334a4a": {
+    "id": "AUH:restaurant:ovt-d5d5e9a738334a4a",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Espression By Lavazza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 46",
+      "geo": {
+        "lat": 24.430508,
+        "lon": 54.641777,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.430508/54.641777",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Espression By Lavazza",
+        "quote_lang": "en",
+        "snippet": "name: Espression By Lavazza; category: coffee_shop; confidence: 0.75; sources: meta; id: d5d5e9a7-3833-4a4a-b654-6e66d8381e8d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-e8aca7e1e0d94133": {
+    "id": "AUH:restaurant:ovt-e8aca7e1e0d94133",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee Park Ter 1 Abu Dhabi Intl Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 59",
+      "geo": {
+        "lat": 24.431737,
+        "lon": 54.640948,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.431737/54.640948",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Coffee Park Ter 1 Abu Dhabi Intl Airport",
+        "quote_lang": "en",
+        "snippet": "name: Coffee Park Ter 1 Abu Dhabi Intl Airport; category: restaurant; confidence: 0.715; sources: meta; id: e8aca7e1-e0d9-4133-9f96-b256a624c42e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:restaurant:ovt-ef269be2cc384409": {
+    "id": "AUH:restaurant:ovt-ef269be2cc384409",
+    "airport": "AUH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "50th Café and Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.428204,
+        "lon": 54.647132,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.428204/54.647132",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "50th Café and Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: 50th Café and Restaurant; category: cafe; confidence: 0.638; sources: meta; id: ef269be2-cc38-4409-90c4-f34caed29a10",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,202 @@
+{
+  "BER:water:osm-n10144973397": {
+    "id": "BER:water:osm-n10144973397",
+    "airport": "BER",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.362584,
+        "lon": 13.508359,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10144973397",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=yes; bottle=yes; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:water:osm-n11197800653": {
+    "id": "BER:water:osm-n11197800653",
+    "airport": "BER",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364995,
+        "lon": 13.506851,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11197800653",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=yes; fee=no; level=5",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:water:osm-n12381809210": {
+    "id": "BER:water:osm-n12381809210",
+    "airport": "BER",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B19",
+      "geo": {
+        "lat": 52.365882,
+        "lon": 13.506245,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12381809210",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=yes; fee=no; level=5",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:water:osm-n12591160372": {
+    "id": "BER:water:osm-n12591160372",
+    "airport": "BER",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.361938,
+        "lon": 13.508354,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12591160372",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; access=yes; bottle=yes; fee=no; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

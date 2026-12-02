@@ -1,0 +1,120 @@
+{
+  "SCL:bus:osm-w1017063353": {
+    "id": "SCL:bus:osm-w1017063353",
+    "airport": "SCL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Intermodal Aeropuerto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.412413,
+        "lon": -70.798324,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-06-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Red Metropolitana de Movilidad",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-06-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1017063353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=Red Metropolitana de Movilidad; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:bus:osm-w978850472": {
+    "id": "SCL:bus:osm-w978850472",
+    "airport": "SCL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Estación de Buses Aeropuerto SCL",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.398571,
+        "lon": -70.795684,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeropuerto Nuevo Pudahuel",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/978850472",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; description=26 andenes para buses Turbus, Centropuerto y servicios interprovinciales.; level=1; operator=Aeropuerto Nuevo Pudahuel; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

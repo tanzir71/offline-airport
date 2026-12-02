@@ -1,0 +1,52 @@
+{
+  "SAW:water:osm-n14005032801": {
+    "id": "SAW:water:osm-n14005032801",
+    "airport": "SAW",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 202B",
+      "geo": {
+        "lat": 40.90627,
+        "lon": 29.313936,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14005032801",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

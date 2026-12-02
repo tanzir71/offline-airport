@@ -1,0 +1,155 @@
+{
+  "SZX:bus:osm-n6479838880": {
+    "id": "SZX:bus:osm-n6479838880",
+    "airport": "SZX",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shenzhen Airport Coach Station",
+      "lang": "en",
+      "local": "深圳机场汽车站"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.625687,
+        "lon": 113.80811,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6479838880",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:bus:osm-w456373567": {
+    "id": "SZX:bus:osm-w456373567",
+    "airport": "SZX",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shenzhen Airport Ground Transportation Center",
+      "lang": "en",
+      "local": "深圳机场地面交通中心"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.625935,
+        "lon": 113.809069,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/456373567",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:bus:osm-w964227324": {
+    "id": "SZX:bus:osm-w964227324",
+    "airport": "SZX",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ping'anju Bus Terminus",
+      "lang": "en",
+      "local": "平安居场站"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.653059,
+        "lon": 113.812759,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-05-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/964227324",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

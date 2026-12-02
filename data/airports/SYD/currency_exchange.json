@@ -1,0 +1,61 @@
+{
+  "SYD:currency_exchange:ovt-f43e21c7071a4180": {
+    "id": "SYD:currency_exchange:ovt-f43e21c7071a4180",
+    "airport": "SYD",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Global Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.936938,
+        "lon": 151.166391,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.936938/151.166391",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:42.795Z",
+        "quote": "Global Exchange",
+        "quote_lang": "en",
+        "snippet": "name: Global Exchange; category: currency_exchange; confidence: 0.944; sources: meta; id: f43e21c7-071a-4180-ab9a-e79899e1e20b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

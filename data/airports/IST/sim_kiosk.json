@@ -1,0 +1,392 @@
+{
+  "IST:sim_kiosk:ovt-2dfbaaba97c045a6": {
+    "id": "IST:sim_kiosk:ovt-2dfbaaba97c045a6",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ersa Telekomunikasyon Ltd Şti",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.273936,
+        "lon": 28.739805,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.273936/28.739805",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Ersa Telekomunikasyon Ltd Şti",
+        "quote_lang": "en",
+        "snippet": "name: Ersa Telekomunikasyon Ltd Şti; brand: Ersa Telekomunikasyon Ltd Şti; category: telecommunications_company; confidence: 0.699; sources: meta; id: 2dfbaaba-97c0-45a6-9c46-e32b7f7e5275",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:sim_kiosk:ovt-d2b04febee4d4e1c": {
+    "id": "IST:sim_kiosk:ovt-d2b04febee4d4e1c",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Türk Telekom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.259489,
+        "lon": 28.743309,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards, phone accessories. Arrivals floor, domestic landside",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.259489/28.743309",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Türk Telekom",
+        "quote_lang": "en",
+        "snippet": "name: Türk Telekom; brand: Türk Telekom; category: mobile_phone_store; confidence: 0.954; sources: AllThePlaces; id: d2b04feb-ee4d-4e1c-a2e3-3c87bcc9c1bf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/turk-telekom-arrivals-floor-landside",
+        "archived_url": "https://web.archive.org/web/20261202111851/https://www.istairport.com/en/services/shopping/stores/turk-telekom-arrivals-floor-landside?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "Türk Telekom sells mobile SIM cards, cell phone accessories, and technology products on the arrivals floor of the domestic landside. Arrival Arrivals Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "cted Airport Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Türk Telekom Arrivals Floor Landside Türk Telekom sells mobile SIM cards, cell phone accessories, and technology products on the arrivals floor of the domestic landside. Arrival Arrivals Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Ambassador Spa - Close to A-B Pier Beauty and Personal Care Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "IST:sim_kiosk:ovt-f7ebb4a677224de1": {
+    "id": "IST:sim_kiosk:ovt-f7ebb4a677224de1",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vodafone",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.260181,
+        "lon": 28.741086,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards, phone accessories",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.260181/28.741086",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Vodafone",
+        "quote_lang": "en",
+        "snippet": "name: Vodafone; brand: Vodafone; category: mobile_phone_store; confidence: 0.8; sources: AllThePlaces; id: f7ebb4a6-7722-4de1-a1be-06fd11fe1111",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/vodafone-arrivals-floor-landside",
+        "archived_url": "https://web.archive.org/web/20261202111947/https://www.istairport.com/en/services/shopping/stores/vodafone-arrivals-floor-landside?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "The Vodafone store sells SIM cards, cell phone accessories, and technology products on the arrivals floor of the domestic landside. Arrival Arrivals Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "onnected Airport Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Vodafone Arrivals Floor Landside The Vodafone store sells SIM cards, cell phone accessories, and technology products on the arrivals floor of the domestic landside. Arrival Arrivals Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Ambassador Spa - Close to A-B Pier Beauty and Personal Care Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "location",
+        "url": "https://www.istairport.com/en/services/shopping/stores/vodafone-arrivals-floor-landside",
+        "outcome": "ambiguous_location",
+        "ts": "2026-12-02T10:49:44Z"
+      }
+    ]
+  },
+  "IST:sim_kiosk:turkcell-arrivals-floor-landside": {
+    "id": "IST:sim_kiosk:turkcell-arrivals-floor-landside",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Turkcell",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, landside (two stores)",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone lines, phone accessories",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/turkcell-arrivals-floor-landside-1",
+        "archived_url": "https://web.archive.org/web/20261202112140/https://www.istairport.com/en/services/shopping/stores/turkcell-arrivals-floor-landside-1?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "Turkcell store sells mobile phone lines, telephone accessories, and technology products on the arrivals floor landside. Arrival Arrivals Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "nected Airport Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Turkcell Arrivals Floor Landside 1 Turkcell store sells mobile phone lines, telephone accessories, and technology products on the arrivals floor landside. Arrival Arrivals Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Ambassador Spa - Close to A-B Pier Beauty and Personal Care Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/turkcell-arrivial-floor-landside-2",
+        "archived_url": "https://web.archive.org/web/20261202112342/https://www.istairport.com/en/services/shopping/stores/turkcell-arrivial-floor-landside-2?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "Turkcell Arrivial Floor Landside 2 Turkcell store sells mobile phone lines, telephone accessories, and technology products on the arrivals floor landside.",
+        "quote_lang": "en",
+        "snippet": "nbul Airport — The World's Most Connected Airport Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Turkcell Arrivial Floor Landside 2 Turkcell store sells mobile phone lines, telephone accessories, and technology products on the arrivals floor landside. Departure Arrivial Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Bluemint - Close to A-B Pier Lingerie & Swimwear Gant - Domestic Airside Fashion and Accessories Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticke",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/turkcell-arrivial-floor-landside-2",
+        "archived_url": "https://web.archive.org/web/20261202112342/https://www.istairport.com/en/services/shopping/stores/turkcell-arrivial-floor-landside-2?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "Departure Arrivial Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Turkcell Arrivial Floor Landside 2 Turkcell store sells mobile phone lines, telephone accessories, and technology products on the arrivals floor landside. Departure Arrivial Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Bluemint - Close to A-B Pier Lingerie & Swimwear Gant - Domestic Airside Fashion and Accessories Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passeng",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "IST:sim_kiosk:wifist-vodafone-arrivals-international-landside": {
+    "id": "IST:sim_kiosk:wifist-vodafone-arrivals-international-landside",
+    "airport": "IST",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wifist Vodafone",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, international landside",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards, phone accessories",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/shopping/stores/wifist-vodafone-arrivals-floor-landside",
+        "archived_url": "https://web.archive.org/web/20261202112046/https://www.istairport.com/en/services/shopping/stores/wifist-vodafone-arrivals-floor-landside?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:49:44Z",
+        "quote": "The Vodafone store offers SIM cards for cell phones, cell phone accessories, and technology products on the arrivals floor of the international landside area. Arrival Arrivals Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "gy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Retail Wifist Vodafone Arrivals Floor Landside Website 0549 833 0050 The Vodafone store offers SIM cards for cell phones, cell phone accessories, and technology products on the arrivals floor of the international landside area. Arrival Arrivals Floor Landside Opening Hours 24/7 Open Categories Telecommunication Features #phone #technology #accessories #gsm #sım Payment Options Featured Brands Ambassador Spa - Close to A-B Pier Beauty and Personal Care Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

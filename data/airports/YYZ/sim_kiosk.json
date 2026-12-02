@@ -1,0 +1,179 @@
+{
+  "YYZ:sim_kiosk:ovt-abbe29f329c542b2": {
+    "id": "YYZ:sim_kiosk:ovt-abbe29f329c542b2",
+    "airport": "YYZ",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "chatr Mobile",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.68812,
+        "lon": -79.62204,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/43.68812/-79.62204",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "chatr Mobile",
+        "quote_lang": "en",
+        "snippet": "name: chatr Mobile; brand: chatr mobile; category: telecommunications_company; confidence: 0.905; sources: meta; id: abbe29f3-29c5-42b2-b90b-776d2c162a37",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YYZ:sim_kiosk:ovt-dd738d66b9a14e17": {
+    "id": "YYZ:sim_kiosk:ovt-dd738d66b9a14e17",
+    "airport": "YYZ",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rogers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.685633,
+        "lon": -79.620566,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/43.685633/-79.620566",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "Rogers",
+        "quote_lang": "en",
+        "snippet": "name: Rogers; brand: Rogers; category: mobile_phone_store; confidence: 0.873; sources: AllThePlaces; id: dd738d66-b9a1-4e17-a045-0078a4b4e102",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YYZ:sim_kiosk:ovt-eba244830feb4ef4": {
+    "id": "YYZ:sim_kiosk:ovt-eba244830feb4ef4",
+    "airport": "YYZ",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "chatr Mobile",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.681275,
+        "lon": -79.612205,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/43.681275/-79.612205",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "chatr Mobile",
+        "quote_lang": "en",
+        "snippet": "name: chatr Mobile; brand: chatr mobile; category: telecommunications_company; confidence: 0.999; sources: meta; id: eba24483-0feb-4ef4-b0e1-2c764d25f7e4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

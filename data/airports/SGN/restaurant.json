@@ -1,0 +1,946 @@
+{
+  "SGN:restaurant:ovt-1c312bebaa1c4181": {
+    "id": "SGN:restaurant:ovt-1c312bebaa1c4181",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Popeyes",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816046,
+        "lon": 106.664706,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.816046/106.664706",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Popeyes",
+        "quote_lang": "en",
+        "snippet": "name: Popeyes; brand: Popeyes Louisiana Kitchen; category: chicken_restaurant; confidence: 0.919; sources: meta; id: 1c312beb-aa1c-4181-a08d-48d78554c771",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-37cece8f934746f7": {
+    "id": "SGN:restaurant:ovt-37cece8f934746f7",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Puro Gusto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816242,
+        "lon": 106.664531,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.816242/106.664531",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Puro Gusto",
+        "quote_lang": "en",
+        "snippet": "name: Puro Gusto; category: coffee_shop; confidence: 0.848; sources: meta; id: 37cece8f-9347-46f7-a33d-bb71fa33a8d8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-46014369d54d493d": {
+    "id": "SGN:restaurant:ovt-46014369d54d493d",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Big Bowl",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.812687,
+        "lon": 106.655508,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.812687/106.655508",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Big Bowl",
+        "quote_lang": "en",
+        "snippet": "name: Big Bowl; category: asian_restaurant; confidence: 0.683; sources: meta; id: 46014369-d54d-493d-87a5-9defe478d2a8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-487a2def412b489d": {
+    "id": "SGN:restaurant:ovt-487a2def412b489d",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's Tan Son Nhat Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 5",
+      "geo": {
+        "lat": 10.81338,
+        "lon": 106.661123,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.81338/106.661123",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "McDonald's Tan Son Nhat Airport",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's Tan Son Nhat Airport; brand: McDonald's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 487a2def-412b-489d-98c5-29070de34009",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-5910c59060e34bb6": {
+    "id": "SGN:restaurant:ovt-5910c59060e34bb6",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Phoenix Restaurant & Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.813798,
+        "lon": 106.662509,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.813798/106.662509",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Phoenix Restaurant & Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Phoenix Restaurant & Cafe; category: restaurant; confidence: 0.901; sources: meta; id: 5910c590-60e3-4bb6-8641-ea87899bd3c1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-5a830ec4420e4c64": {
+    "id": "SGN:restaurant:ovt-5a830ec4420e4c64",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "84 Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816189,
+        "lon": 106.664138,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.816189/106.664138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "84 Café",
+        "quote_lang": "en",
+        "snippet": "name: 84 Café; category: cafe; confidence: 0.725; sources: meta; id: 5a830ec4-420e-4c64-9b74-debdc984809c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-6a3617f0b5834273": {
+    "id": "SGN:restaurant:ovt-6a3617f0b5834273",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cuisine de Saigon",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 5",
+      "geo": {
+        "lat": 10.813528,
+        "lon": 106.661789,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vietnamese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.813528/106.661789",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Cuisine de Saigon",
+        "quote_lang": "en",
+        "snippet": "name: Cuisine de Saigon; category: vietnamese_restaurant; confidence: 0.648; sources: meta; id: 6a3617f0-b583-4273-a19b-0f46840e3450",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-a64e8c3aedbf4079": {
+    "id": "SGN:restaurant:ovt-a64e8c3aedbf4079",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Autogrill Vfs F&B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816267,
+        "lon": 106.664172,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.816267/106.664172",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Autogrill Vfs F&B",
+        "quote_lang": "en",
+        "snippet": "name: Autogrill Vfs F&B; category: restaurant; confidence: 0.629; sources: meta; id: a64e8c3a-edbf-4079-84a6-7e77be1cadf5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-aa619926eec94387": {
+    "id": "SGN:restaurant:ovt-aa619926eec94387",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Big Bowl",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.816978,
+        "lon": 106.664632,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vietnamese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.816978/106.664632",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Big Bowl",
+        "quote_lang": "en",
+        "snippet": "name: Big Bowl; category: vietnamese_restaurant; confidence: 0.827; sources: meta; id: aa619926-eec9-4387-9466-72c4d613a42c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-b91815f9f0f4483f": {
+    "id": "SGN:restaurant:ovt-b91815f9f0f4483f",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Star Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 19",
+      "geo": {
+        "lat": 10.817432,
+        "lon": 106.664933,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.817432/106.664933",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Star Café",
+        "quote_lang": "en",
+        "snippet": "name: Star Café; category: coffee_shop; confidence: 0.743; sources: meta; id: b91815f9-f0f4-483f-9281-0fcc19b5e013",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-d22c2d65755c4504": {
+    "id": "SGN:restaurant:ovt-d22c2d65755c4504",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Apricot Restaurant Tan Son Nhat Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.814613,
+        "lon": 106.662571,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.814613/106.662571",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Apricot Restaurant Tan Son Nhat Airport",
+        "quote_lang": "en",
+        "snippet": "name: Apricot Restaurant Tan Son Nhat Airport; category: asian_restaurant; confidence: 0.727; sources: meta; id: d22c2d65-755c-4504-b818-0faa91f11131",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-d51e5c89d6b042ad": {
+    "id": "SGN:restaurant:ovt-d51e5c89d6b042ad",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cà Phê Thế Giới Trung Nguyên Legend (Nhà Ga T3)",
+      "lang": "vi"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.811623,
+        "lon": 106.653866,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.811623/106.653866",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Cà Phê Thế Giới Trung Nguyên Legend (Nhà Ga T3)",
+        "quote_lang": "vi",
+        "snippet": "name: Cà Phê Thế Giới Trung Nguyên Legend (Nhà Ga T3); brand: Trung Nguyên; category: cafe; confidence: 0.934; sources: AllThePlaces; id: d51e5c89-d6b0-42ad-aabf-26ed4b411306",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-da32c53f726f4b82": {
+    "id": "SGN:restaurant:ovt-da32c53f726f4b82",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Highland Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 10.815755,
+        "lon": 106.66359,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.815755/106.66359",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Highland Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Highland Coffee; category: coffee_shop; confidence: 0.965; sources: meta; id: da32c53f-726f-4b82-9209-c12875768823",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-db32b8f268f74ff2": {
+    "id": "SGN:restaurant:ovt-db32b8f268f74ff2",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cổng 10, Ga Quốc Tế",
+      "lang": "vi"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 15",
+      "geo": {
+        "lat": 10.8167,
+        "lon": 106.662385,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Diner",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.8167/106.662385",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Cổng 10, Ga Quốc Tế",
+        "quote_lang": "vi",
+        "snippet": "name: Cổng 10, Ga Quốc Tế; category: diner; confidence: 0.725; sources: meta; id: db32b8f2-68f7-4ff2-a871-ec031c2a875c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-fa0778b6b679440f": {
+    "id": "SGN:restaurant:ovt-fa0778b6b679440f",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 18",
+      "geo": {
+        "lat": 10.817209,
+        "lon": 106.664156,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.817209/106.664156",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.957; sources: meta; id: fa0778b6-b679-440f-981a-0cd074ab1859",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SGN:restaurant:ovt-fd746868f3944263": {
+    "id": "SGN:restaurant:ovt-fd746868f3944263",
+    "airport": "SGN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Saigon Cafe Bar Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 18",
+      "geo": {
+        "lat": 10.817179,
+        "lon": 106.664172,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/10.817179/106.664172",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:38.654Z",
+        "quote": "Saigon Cafe Bar Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Saigon Cafe Bar Kitchen; category: restaurant; confidence: 0.734; sources: meta; id: fd746868-f394-4263-9e91-7000a15ffb93",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

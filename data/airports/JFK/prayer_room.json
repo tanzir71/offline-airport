@@ -1,0 +1,179 @@
+{
+  "JFK:prayer_room:ovt-ab3e0c8e342341e5": {
+    "id": "JFK:prayer_room:ovt-ab3e0c8e342341e5",
+    "airport": "JFK",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Our Lady of the Skies Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.644222,
+        "lon": -73.781268,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.644222/-73.781268",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "Our Lady of the Skies Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Our Lady of the Skies Chapel; category: christian_place_of_worship; confidence: 0.984; sources: meta, Overture-signals; id: ab3e0c8e-3423-41e5-8eea-16753ad995d9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:prayer_room:ovt-b276a55b09754f89": {
+    "id": "JFK:prayer_room:ovt-b276a55b09754f89",
+    "airport": "JFK",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "International Synagogue",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.643827,
+        "lon": -73.780917,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Jewish place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.643827/-73.780917",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "International Synagogue",
+        "quote_lang": "en",
+        "snippet": "name: International Synagogue; category: jewish_place_of_worship; confidence: 0.956; sources: meta, Overture-signals; id: b276a55b-0975-4f89-add7-30a0bea59561",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:prayer_room:ovt-ca686995cf8a48eb": {
+    "id": "JFK:prayer_room:ovt-ca686995cf8a48eb",
+    "airport": "JFK",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Protestant Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.644142,
+        "lon": -73.78206,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.644142/-73.78206",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "Protestant Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Protestant Chapel; category: christian_place_of_worship; confidence: 0.79; sources: meta, Overture-signals; id: ca686995-cf8a-48eb-b1a1-93e855199d0d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

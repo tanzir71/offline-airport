@@ -1,0 +1,33 @@
+{
+  "iata": "LGA",
+  "name": "LaGuardia Airport",
+  "short_name": "LaGuardia",
+  "city": "New York",
+  "country": "US",
+  "tz": "America/New_York",
+  "terminals": [
+    "Terminal A",
+    "Terminal B",
+    "Terminal C"
+  ],
+  "levels": [],
+  "gates": [
+    "1-98"
+  ],
+  "bbox": [
+    -73.8893,
+    40.7649,
+    -73.8512,
+    40.7865
+  ],
+  "same_city": [
+    {
+      "iata": "JFK",
+      "name": "John F. Kennedy"
+    },
+    {
+      "iata": "EWR",
+      "name": "Newark Liberty"
+    }
+  ]
+}

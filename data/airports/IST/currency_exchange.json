@@ -1,0 +1,181 @@
+{
+  "IST:currency_exchange:global-exchange-arrivals-floor": {
+    "id": "IST:currency_exchange:global-exchange-arrivals-floor",
+    "airport": "IST",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Global Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, across exit gates 10 and 12, next to exit gate 13",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange, tax refunds, money transfer",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "archived_url": "https://web.archive.org/web/20261202111107/https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Arrivals Floor Across the Exit Gate 10 Map Arrivals Floor Across the Exit Gate 12 Map Arrivals Floor Next to the Exit Gate 13",
+        "quote_lang": "en",
+        "snippet": "International Across Gate F7 Map International Across Gate F1 Map International Next to Gate B6 Map International Across Gate B7 Map International Gate B, Next to the Fresh Air Terrace Map International Across Gate A3 Map International Area F Next to IN Street Map International Area A-B Next to Yo Sushi Map Domestic Near Baggage Claim Belt 48 Map Arrivals Floor Across the Exit Gate 10 Map Arrivals Floor Across the Exit Gate 12 Map Arrivals Floor Next to the Exit Gate 13 Map Departures Floor Next to Yotel Map Departures Floor Next to Uni Gift Map Departures Floor Across Check-in Area F Map Departures Floor Across Check-in Area H Map Domestic Across Gate G2 Map Departures Landside Across Check-in Area L Map International Area A-B Near Bvlgari Map International Area F Across Omega Map International Across Gate D2 Ma",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "archived_url": "https://web.archive.org/web/20261202111107/https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "The company offers foreign currency exchange, tax refunds, and money transfer services. There are 43 Global Exchange offices at Istanbul Airport.",
+        "quote_lang": "en",
+        "snippet": "found for the searched word. Please try searching again with different words. Transfer Passenger Guide Foreign Exchange Office Foreign Exchange Services Global Exchange is one of the leading companies in the foreign currency exchange services sector, with more than 300 branches in over 20 countries and serving more than 55 international airports. The company offers foreign currency exchange, tax refunds, and money transfer services. There are 43 Global Exchange offices at Istanbul Airport. Foreign Exchange Office International Area F Across Etro Map International Area A-B D&R Electronics Map International Across Gate A6 Map International Across Gate F8 Map International Across Gate F7 Map International Across Gate F1 Map International Next to Gate B6 Map International Across Gate B7 Map International Gate B, Next to the Fresh Air Te",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "rates",
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      }
+    ]
+  },
+  "IST:currency_exchange:global-exchange-international-baggage-claim": {
+    "id": "IST:currency_exchange:global-exchange-international-baggage-claim",
+    "airport": "IST",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Global Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "International baggage claim, near belts 10, 11, 15, 16, 18A, 18B and 22",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange, tax refunds, money transfer",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "archived_url": "https://web.archive.org/web/20261202111107/https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "International Near Baggage Claim Belt 11 Map International Near Baggage Claim Belt 10",
+        "quote_lang": "en",
+        "snippet": "heck-in Area F Map Departures Floor Across Check-in Area H Map Domestic Across Gate G2 Map Departures Landside Across Check-in Area L Map International Area A-B Near Bvlgari Map International Area F Across Omega Map International Across Gate D2 Map International Across Gate D1 Map International Across Gate D14 Map International Next to Gate D6 Map International Near Baggage Claim Belt 11 Map International Near Baggage Claim Belt 10 Map Transfer Next to Visa Control Office Map Transfer Next to Passport Control Map International Across Gate A2 Map International Near Baggage Claim Belt 15 Map International Near Baggage Claim Belt 22 Map International Near Baggage Claim Belt 18A Map International Near Baggage Claim Belt 18B Map International Near Baggage Claim Belt 16 Map Flight",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "archived_url": "https://web.archive.org/web/20261202111107/https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "International Near Baggage Claim Belt 15 Map International Near Baggage Claim Belt 22 Map International Near Baggage Claim Belt 18A Map International Near Baggage Claim Belt 18B Map International Near Baggage Claim Belt 16",
+        "quote_lang": "en",
+        "snippet": "oss Omega Map International Across Gate D2 Map International Across Gate D1 Map International Across Gate D14 Map International Next to Gate D6 Map International Near Baggage Claim Belt 11 Map International Near Baggage Claim Belt 10 Map Transfer Next to Visa Control Office Map Transfer Next to Passport Control Map International Across Gate A2 Map International Near Baggage Claim Belt 15 Map International Near Baggage Claim Belt 22 Map International Near Baggage Claim Belt 18A Map International Near Baggage Claim Belt 18B Map International Near Baggage Claim Belt 16 Map Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services Transfer Passenger Services iGA Cares (Accessibility) Services Restaurants & Cafes Stores Istanbul Airport Hotel Lost and Found Property Services Left Luggage Offices and S",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "archived_url": "https://web.archive.org/web/20261202111107/https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "The company offers foreign currency exchange, tax refunds, and money transfer services. There are 43 Global Exchange offices at Istanbul Airport.",
+        "quote_lang": "en",
+        "snippet": "found for the searched word. Please try searching again with different words. Transfer Passenger Guide Foreign Exchange Office Foreign Exchange Services Global Exchange is one of the leading companies in the foreign currency exchange services sector, with more than 300 branches in over 20 countries and serving more than 55 international airports. The company offers foreign currency exchange, tax refunds, and money transfer services. There are 43 Global Exchange offices at Istanbul Airport. Foreign Exchange Office International Area F Across Etro Map International Area A-B D&R Electronics Map International Across Gate A6 Map International Across Gate F8 Map International Across Gate F7 Map International Across Gate F1 Map International Next to Gate B6 Map International Across Gate B7 Map International Gate B, Next to the Fresh Air Te",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "rates",
+        "url": "https://www.istairport.com/en/flights/airport-guides/transfer-passenger-guide/services/complimentary-services/foreign-exchange-office",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      }
+    ]
+  }
+}

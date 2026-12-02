@@ -1,0 +1,72 @@
+{
+  "iso2": "QA",
+  "name": "Qatar",
+  "demonym": "Qatari",
+  "currency": "QAR",
+  "language": {
+    "code": "ar",
+    "name": "Arabic",
+    "dir": "rtl"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "ambulance, fire, police"
+        },
+        {
+          "number": "999",
+          "for": "emergency"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type D, Type G, 240 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q846",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (ambulance, fire, police); 999 (emergency)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (ambulance, fire, police); 999 (emergency)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q846",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type D, Type G",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type D, Type G; mains voltage: 240 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

@@ -1,0 +1,306 @@
+{
+  "SHA:metro:osm-n12325363360": {
+    "id": "SHA:metro:osm-n12325363360",
+    "airport": "SHA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hongqiao Airport Terminal 2",
+      "lang": "en",
+      "local": "虹桥2号航站楼"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.196133,
+        "lon": 121.319811,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shanghai Suburban Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12325363360",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:18.832Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=上海市域铁路; operator=上海申通地铁集团有限公司;中国铁路上海局集团有限公司; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q24837199",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shanghai Suburban Railway",
+        "quote_lang": "en",
+        "snippet": "Q24837199; label (en): Shanghai Suburban Railway; label: 上海市域铁路",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SHA:metro:osm-n1542037120": {
+    "id": "SHA:metro:osm-n1542037120",
+    "airport": "SHA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hongqiao Airport Terminal 1",
+      "lang": "en",
+      "local": "虹桥1号航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.193268,
+        "lon": 121.342715,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-08-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shanghai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-08-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1542037120",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:18.832Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=上海地铁; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q462201",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shanghai Metro",
+        "quote_lang": "en",
+        "snippet": "Q462201; label (en): Shanghai Metro; label: 上海地铁",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SHA:metro:osm-n5313309153": {
+    "id": "SHA:metro:osm-n5313309153",
+    "airport": "SHA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hongqiao Airport Terminal 2",
+      "lang": "en",
+      "local": "虹桥2号航站楼"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.196001,
+        "lon": 121.321629,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shanghai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5313309153",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:18.832Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=上海地铁; note=10号线 - Line 10; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q462201",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shanghai Metro",
+        "quote_lang": "en",
+        "snippet": "Q462201; label (en): Shanghai Metro; label: 上海地铁",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SHA:metro:osm-n605019372": {
+    "id": "SHA:metro:osm-n605019372",
+    "airport": "SHA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hongqiao Airport Terminal 2",
+      "lang": "en",
+      "local": "虹桥2号航站楼"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.196472,
+        "lon": 121.32161,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shanghai Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/605019372",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:18.832Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=上海地铁; note=2号线 - Line 2; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q462201",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shanghai Metro",
+        "quote_lang": "en",
+        "snippet": "Q462201; label (en): Shanghai Metro; label: 上海地铁",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

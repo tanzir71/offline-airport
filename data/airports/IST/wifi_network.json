@@ -1,0 +1,339 @@
+{
+  "IST:wifi_network:iga-wifi": {
+    "id": "IST:wifi_network:iga-wifi",
+    "airport": "IST",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "name": {
+      "value": "iGA WiFi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "iGA WiFi",
+        "rank": "preferred",
+        "status": "disputed",
+        "alternates": [
+          {
+            "value": "IGA WiFi",
+            "rank": "normal",
+            "evidence": [
+              "ev5"
+            ]
+          },
+          {
+            "value": "İGA WiFi",
+            "rank": "normal",
+            "evidence": [
+              "ev4"
+            ]
+          }
+        ],
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev5"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "sms_otp",
+            "requires_local_phone": "unknown"
+          },
+          {
+            "method": "passport_kiosk",
+            "requires_local_phone": false
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3",
+          "ev4",
+          "ev5"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Free and unlimited · code by SMS, or scan your passport at a Wi-Fi kiosk",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3",
+          "ev5"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "phone number",
+        "SMS code",
+        "access code from a passport-scan kiosk"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "The airport describes two ways in: a code sent by SMS to the phone number you enter, or an access code from a terminal kiosk after a passport scan. Its pages spell the network iGA WiFi, IGA WiFi and İGA WiFi."
+    },
+    "steps": [
+      {
+        "text": "No phone that gets SMS here? Scan your passport at an IGA WiFi kiosk in the terminal to get an access code."
+      },
+      {
+        "text": "Select the iGA WiFi network."
+      },
+      {
+        "text": "On the portal, choose Login with Access Code and enter the code from the kiosk."
+      },
+      {
+        "text": "Or choose Login with Mobile, enter your phone number and type the code that arrives by SMS."
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/discover/general-facilities/wi-fi",
+        "archived_url": "https://web.archive.org/web/20261202105812/https://www.istairport.com/en/services/discover/general-facilities/wi-fi?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Unlimited and free internet is available for passengers at Istanbul Airport. You can benefit from the service with the options of ‘login with mobile’ or ‘login with access code’.",
+        "quote_lang": "en",
+        "snippet": "ort Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. General Facilities Wi-Fi Unlimited and Free Internet Unlimited and free internet is available for passengers at Istanbul Airport. You can benefit from the service with the options of ‘login with mobile’ or ‘login with access code’. Login with mobile: After selecting the iGA WiFi network, you need to enter your phone numbers by choosing the ‘Login with Mobile’ option from the portal that opens. You can access the internet by entering the password information sent to your mobile phones via SMS in the relevant field on the portal interface. Login with Kiosk: You can get an acce",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/discover/general-facilities/wi-fi",
+        "archived_url": "https://web.archive.org/web/20261202105812/https://www.istairport.com/en/services/discover/general-facilities/wi-fi?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "After selecting the iGA WiFi network, you need to enter your phone numbers by choosing the ‘Login with Mobile’ option from the portal that opens.",
+        "quote_lang": "en",
+        "snippet": "& Offers No matches found for the searched word. Please try searching again with different words. General Facilities Wi-Fi Unlimited and Free Internet Unlimited and free internet is available for passengers at Istanbul Airport. You can benefit from the service with the options of ‘login with mobile’ or ‘login with access code’. Login with mobile: After selecting the iGA WiFi network, you need to enter your phone numbers by choosing the ‘Login with Mobile’ option from the portal that opens. You can access the internet by entering the password information sent to your mobile phones via SMS in the relevant field on the portal interface. Login with Kiosk: You can get an access password by scanning your passport and identity card information from the kiosk devices in the terminal, and with this password, after selecting the İGA WiFi netw",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/services/discover/general-facilities/wi-fi",
+        "archived_url": "https://web.archive.org/web/20261202105812/https://www.istairport.com/en/services/discover/general-facilities/wi-fi?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "You can access the internet by entering the password information sent to your mobile phones via SMS in the relevant field on the portal interface.",
+        "quote_lang": "en",
+        "snippet": "ernet Unlimited and free internet is available for passengers at Istanbul Airport. You can benefit from the service with the options of ‘login with mobile’ or ‘login with access code’. Login with mobile: After selecting the iGA WiFi network, you need to enter your phone numbers by choosing the ‘Login with Mobile’ option from the portal that opens. You can access the internet by entering the password information sent to your mobile phones via SMS in the relevant field on the portal interface. Login with Kiosk: You can get an access password by scanning your passport and identity card information from the kiosk devices in the terminal, and with this password, after selecting the İGA WiFi network, you can access the internet by selecting the ‘Login with Access Code’ option and entering the access code in the field opened on the screens.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/services/discover/general-facilities/wi-fi",
+        "archived_url": "https://web.archive.org/web/20261202105812/https://www.istairport.com/en/services/discover/general-facilities/wi-fi?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "You can get an access password by scanning your passport and identity card information from the kiosk devices in the terminal, and with this password, after selecting the İGA WiFi network, you can access the internet by selecting the ‘Login with Access Code’ option",
+        "quote_lang": "en",
+        "snippet": "with access code’. Login with mobile: After selecting the iGA WiFi network, you need to enter your phone numbers by choosing the ‘Login with Mobile’ option from the portal that opens. You can access the internet by entering the password information sent to your mobile phones via SMS in the relevant field on the portal interface. Login with Kiosk: You can get an access password by scanning your passport and identity card information from the kiosk devices in the terminal, and with this password, after selecting the İGA WiFi network, you can access the internet by selecting the ‘Login with Access Code’ option and entering the access code in the field opened on the screens. Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Passenger Guide Arrival Passenger Guide Departing Passenger Services Transfer Passenger Services iGA Cares (Accessibility) Services Restaurants & Cafes Stores Istanbul Airport Hote",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261202105906/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Login via WiFi Kiosk: Scan your passport at an IGA WiFi kiosk. Select the “IGA WiFi” network on your mobile phone. On the portal, enter the access code shown on the kiosk to connect.",
+        "quote_lang": "en",
+        "snippet": "Complete your check-in procedure. Select the “TK WiFi” network. On the portal, enter your ticket number, seat number, and surname to connect. Other Passengers Login via Mobile Phone: Select the “IGA WiFi” network. On the portal, choose “Login via mobile phone.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect. Login via WiFi Kiosk: Scan your passport at an IGA WiFi kiosk. Select the “IGA WiFi” network on your mobile phone. On the portal, enter the access code shown on the kiosk to connect. All Announcements Back to All Announcements iGA İstanbul Airport and Yapı Kredi Leasing Sign Financing Partnership for Water Management: Investment to Eliminate Dependence on Munıcipal Water Supply to be Completed in 2027 iGA İstanbul Airport and Yapı Kredi Leasing Sign Financing Partnership for Water Management: Investment to Eliminate Dependence",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "IST:wifi_network:tk-wifi": {
+    "id": "IST:wifi_network:tk-wifi",
+    "airport": "IST",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "name": {
+      "value": "TK WiFi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "TK WiFi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "sms_otp",
+            "requires_local_phone": "unknown"
+          },
+          {
+            "method": "ticket_login",
+            "requires_local_phone": false
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "For Turkish Airlines passengers · code by SMS, or ticket number, seat and surname after check-in",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "phone number",
+        "SMS code",
+        "ticket number, seat number and surname"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "The airport lists this network for Turkish Airlines passengers. Login by a code sent by SMS, or after check-in with ticket number, seat number and surname. Other passengers use iGA WiFi."
+    },
+    "steps": [
+      {
+        "text": "Select the TK WiFi network."
+      },
+      {
+        "text": "On the portal, choose Login via SMS, enter your phone number and type the code that arrives by SMS."
+      },
+      {
+        "text": "After check-in you can instead enter your ticket number, seat number and surname."
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261202105906/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "You can enjoy unlimited free internet service at Istanbul Airport in the following ways:",
+        "quote_lang": "en",
+        "snippet": "rport Brand Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Terminal Digital InfoKiosk Unlimited Free Internet You can enjoy unlimited free internet service at Istanbul Airport in the following ways: Turkish Airlines Passengers Login via SMS: Select the “TK WiFi” network. On the portal, click “Login via SMS.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect. Login via Ticket Number: Complete your check-in procedure. Select the “TK WiFi” network. On the portal, enter your ticket number, seat number, and sur",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261202105906/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Turkish Airlines Passengers Login via SMS: Select the “TK WiFi” network. On the portal, click “Login via SMS.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect.",
+        "quote_lang": "en",
+        "snippet": "an NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Terminal Digital InfoKiosk Unlimited Free Internet You can enjoy unlimited free internet service at Istanbul Airport in the following ways: Turkish Airlines Passengers Login via SMS: Select the “TK WiFi” network. On the portal, click “Login via SMS.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect. Login via Ticket Number: Complete your check-in procedure. Select the “TK WiFi” network. On the portal, enter your ticket number, seat number, and surname to connect. Other Passengers Login via Mobile Phone: Select the “IGA WiFi” network. On the portal, choose “Login via mobile phone.” Enter your mobile phone number. Use the password sent to your",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet",
+        "archived_url": "https://web.archive.org/web/20261202105906/https://www.istairport.com/en/terminal-digital-info-kiosk/unlimited-free-internet?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Login via Ticket Number: Complete your check-in procedure. Select the “TK WiFi” network. On the portal, enter your ticket number, seat number, and surname to connect.",
+        "quote_lang": "en",
+        "snippet": "ent words. Terminal Digital InfoKiosk Unlimited Free Internet You can enjoy unlimited free internet service at Istanbul Airport in the following ways: Turkish Airlines Passengers Login via SMS: Select the “TK WiFi” network. On the portal, click “Login via SMS.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect. Login via Ticket Number: Complete your check-in procedure. Select the “TK WiFi” network. On the portal, enter your ticket number, seat number, and surname to connect. Other Passengers Login via Mobile Phone: Select the “IGA WiFi” network. On the portal, choose “Login via mobile phone.” Enter your mobile phone number. Use the password sent to your phone via SMS to connect. Login via WiFi Kiosk: Scan your passport at an IGA WiFi kiosk. Select the “IGA WiFi” network on your mobile phone. On the portal, enter the a",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

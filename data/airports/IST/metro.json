@@ -1,0 +1,170 @@
+{
+  "IST:metro:osm-n7246055799": {
+    "id": "IST:metro:osm-n7246055799",
+    "airport": "IST",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "İstanbul Havalimanı",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.255933,
+        "lon": 28.742556,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "M11",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "M11 towards Gayrettepe. Change at Kağıthane for the Mahmutbey–Mecidiyeköy–Kabataş metro, or at Gayrettepe for the Yenikapı–Hacıosman metro and the Metrobüs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "description": {
+        "value": "M11 Gayrettepe – Istanbul Airport line, continued from Arnavutköy to Halkalı since 20 June 2026",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7246055799",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=M11; operator=TCDD Taşımacılık A.Ş.; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.uab.gov.tr/haberler/halkali-arnavutkoey-hatti-31-temmuz-a-kadar-uecretsiz/",
+        "archived_url": "https://web.archive.org/web/20261202112541/https://www.uab.gov.tr/haberler/halkali-arnavutkoey-hatti-31-temmuz-a-kadar-uecretsiz/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:52:48Z",
+        "quote": "Kağıthane istasyonunda Mahmutbey-Mecidiyeköy-Kabataş metro hattı, Gayrettepe istasyonunda Yenikapı-Hacıosman metrosu ve metrobüs ile entegrasyon sağladık.",
+        "quote_lang": "tr",
+        "quote_translation": "At Kağıthane station we provided integration with the Mahmutbey-Mecidiyeköy-Kabataş metro line, and at Gayrettepe station with the Yenikapı-Hacıosman metro and the metrobus.",
+        "snippet": "iğimiz yıllarda devreye aldık. Kağıthane-İstanbul Havalimanı kesimini 22 Ocak 2023'te, Kağıthane-Gayrettepe arasını 29 Ocak 2024'te, Arnavutköy-İstanbul Havalimanı kesimini ise 2024 yılının Mart ayında İstanbul halkının istifadesine sunduk. Daha önce hizmete açtığımız bu 47 kilometrelik kesimde İstanbul Havalimanı'nda yapacağımız hızlı tren hattı, Kağıthane istasyonunda Mahmutbey-Mecidiyeköy-Kabataş metro hattı, Gayrettepe istasyonunda Yenikapı-Hacıosman metrosu ve metrobüs ile entegrasyon sağladık. Arnavutköy-İstanbul Havalimanı kesimindeki Arnavutköy, Hastane ve Taşoluk istasyonlarını da bu sisteme dahil ettik.” “Türkiye'yi En Uzun ve En Hızlı Metro Hattıyla Buluşturuyoruz” Cumhurbaşkanı Erdoğan, başta bu hatlar üzerinde yaşayanlar olmak üzere milyonlarca İstanbullunun ulaşımını ciddi ölçüde kolaylaştırdıklarını dile getirerek “Şimdi bütün",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "The Halkalı – Arnavutköy section, which constitutes the continuation of the (M11) Gayrettepe – Istanbul Airport Metro Line, was opened on 20 June 2026.",
+        "quote_lang": "en",
+        "snippet": "pick-up and drop-off points for the Metro? Drop-off and Pick-up Point Map Infant Care Rooms and Toilets The (M11) Gayrettepe - Istanbul Airport metro started operation between Kağıthane and Istanbul Airport on January 22, 2023. On January 29, 2024, the Gayrettepe connection was added, and on March 19, 2024, Taşoluk and Arnavutköy stops were added. The Halkalı – Arnavutköy section, which constitutes the continuation of the (M11) Gayrettepe – Istanbul Airport Metro Line, was opened on 20 June 2026. Integrating Halkalı, one of Istanbul’s major transportation hubs, into the Istanbul Airport metro network, the extension has strengthened urban transportation connections, facilitated access to the airport, and contributed to the expansion of Istanbul’s rail transit system. Istanbul Airport Metro Stops Gayrettepe Kağıthane Üniversite-Hasdal",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://www.tcddtasimacilik.gov.tr/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:51:43Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.metro.istanbul/",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T10:46:36Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.tcddtasimacilik.gov.tr/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:51:43Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://www.metro.istanbul/",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T10:46:36Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://www.tcddtasimacilik.gov.tr/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:51:43Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.metro.istanbul/",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T10:46:36Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.tcddtasimacilik.gov.tr/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:51:43Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,345 @@
+{
+  "IAD:atm:osm-n11597576607": {
+    "id": "IAD:atm:osm-n11597576607",
+    "airport": "IAD",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Capital One",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.952619,
+        "lon": -77.44807,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Capital One",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597576607",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Capital One; brand:wikidata=Q1034654; operator=Capital One; operator:wikidata=Q1034654",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1034654",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Capital One",
+        "quote_lang": "en",
+        "snippet": "Q1034654; label (en): Capital One",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IAD:atm:osm-n3413156600": {
+    "id": "IAD:atm:osm-n3413156600",
+    "airport": "IAD",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C17",
+      "geo": {
+        "lat": 38.945461,
+        "lon": -77.445003,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3413156600",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IAD:atm:osm-n3413156618": {
+    "id": "IAD:atm:osm-n3413156618",
+    "airport": "IAD",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 38.945355,
+        "lon": -77.451553,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3413156618",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; network=Euronet; operator=Euronet",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IAD:atm:osm-n6170230286": {
+    "id": "IAD:atm:osm-n6170230286",
+    "airport": "IAD",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B75",
+      "geo": {
+        "lat": 38.948894,
+        "lon": -77.454062,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6170230286",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IAD:atm:ovt-dc252cf11a974e5d": {
+    "id": "IAD:atm:ovt-dc252cf11a974e5d",
+    "airport": "IAD",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "First National Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.952497,
+        "lon": -77.448324,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/38.952497/-77.448324",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "First National Bank ATM",
+        "quote_lang": "en",
+        "snippet": "name: First National Bank ATM; brand: First National Bank; category: atm; confidence: 0.8; sources: AllThePlaces; id: dc252cf1-1a97-4e5d-905b-4dd93a2ea8fa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "GRU:prayer_room:ovt-1e8edd753dcb4b33": {
+    "id": "GRU:prayer_room:ovt-1e8edd753dcb4b33",
+    "airport": "GRU",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rio De Janeiro, El Cristo Del Corcovado",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 207",
+      "geo": {
+        "lat": -23.427205,
+        "lon": -46.483186,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.427205/-46.483186",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Rio De Janeiro, El Cristo Del Corcovado",
+        "quote_lang": "en",
+        "snippet": "name: Rio De Janeiro, El Cristo Del Corcovado; category: christian_place_of_worship; confidence: 0.788; sources: meta; id: 1e8edd75-3dcb-4b33-a1b9-42897abd9f6c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:prayer_room:ovt-d8b37f4107d34220": {
+    "id": "GRU:prayer_room:ovt-d8b37f4107d34220",
+    "airport": "GRU",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rio De Janeiro, El Cristo Del Corcovado",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.426561,
+        "lon": -46.483136,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.426561/-46.483136",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Rio De Janeiro, El Cristo Del Corcovado",
+        "quote_lang": "en",
+        "snippet": "name: Rio De Janeiro, El Cristo Del Corcovado; category: christian_place_of_worship; confidence: 0.787; sources: meta; id: d8b37f41-07d3-4220-afe9-b21f0b67376f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

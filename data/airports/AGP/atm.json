@@ -1,0 +1,195 @@
+{
+  "AGP:atm:osm-n1088181635": {
+    "id": "AGP:atm:osm-n1088181635",
+    "airport": "AGP",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Fundación Unicaja",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.676747,
+        "lon": -4.492108,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fundación Unicaja",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1088181635",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:50.344Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Unicaja Banco; brand:wikidata=Q20908850; level=1; network=Euro 6000; operator=Unicaja; operator:wikidata=Q2543704",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2543704",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Fundación Unicaja",
+        "quote_lang": "en",
+        "snippet": "Q2543704; label (en): Fundación Unicaja",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AGP:atm:osm-n3283523189": {
+    "id": "AGP:atm:osm-n3283523189",
+    "airport": "AGP",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Banca March",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.676779,
+        "lon": -4.492075,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Banca March",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3283523189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:50.344Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; network=Telebanco 4B; operator=Banca March",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AGP:atm:osm-n3283523190": {
+    "id": "AGP:atm:osm-n3283523190",
+    "airport": "AGP",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.67681,
+        "lon": -4.492044,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3283523190",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:50.344Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; operator=Euronet",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

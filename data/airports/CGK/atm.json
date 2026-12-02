@@ -1,0 +1,2405 @@
+{
+  "CGK:atm:osm-n10089803773": {
+    "id": "CGK:atm:osm-n10089803773",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank BNI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118374,
+        "lon": 106.66771,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10089803773",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n10089814921": {
+    "id": "CGK:atm:osm-n10089814921",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank BRI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.11847,
+        "lon": 106.66747,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10089814921",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n10089816331": {
+    "id": "CGK:atm:osm-n10089816331",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm Mandiri",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118453,
+        "lon": 106.667543,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10089816331",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687086": {
+    "id": "CGK:atm:osm-n11546687086",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA, BNI, BRI, Mandiri, CIMB, Maybank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122266,
+        "lon": 106.654998,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687086",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687087": {
+    "id": "CGK:atm:osm-n11546687087",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.12232,
+        "lon": 106.65408,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687087",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687088": {
+    "id": "CGK:atm:osm-n11546687088",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mandiri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122198,
+        "lon": 106.653933,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Mandiri",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687088",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Mandiri; brand:wikidata=Q806639; operator=Bank Mandiri; operator:wikidata=Q806639",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Mandiri",
+        "quote_lang": "en",
+        "snippet": "Q806639; label (en): Bank Mandiri",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687089": {
+    "id": "CGK:atm:osm-n11546687089",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB Niaga ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122006,
+        "lon": 106.653732,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank CIMB Niaga",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687089",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Niaga; brand:wikidata=Q5011747; operator=CIMB Niaga; operator:wikidata=Q5011747",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5011747",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank CIMB Niaga",
+        "quote_lang": "en",
+        "snippet": "Q5011747; label (en): Bank CIMB Niaga",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687090": {
+    "id": "CGK:atm:osm-n11546687090",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122217,
+        "lon": 106.652912,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687090",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687091": {
+    "id": "CGK:atm:osm-n11546687091",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Negara Indonesia ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122565,
+        "lon": 106.652655,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687091",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687093": {
+    "id": "CGK:atm:osm-n11546687093",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BNI ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122263,
+        "lon": 106.65253,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Negara Indonesia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687093",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BNI; brand:wikidata=Q2882611; operator=BNI; operator:wikidata=Q2882611",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2882611",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Negara Indonesia",
+        "quote_lang": "en",
+        "snippet": "Q2882611; label (en): Bank Negara Indonesia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687094": {
+    "id": "CGK:atm:osm-n11546687094",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BRI ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122434,
+        "lon": 106.652917,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Rakyat Indonesia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687094",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BRI; brand:wikidata=Q623042; operator=BRI; operator:wikidata=Q623042",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q623042",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Rakyat Indonesia",
+        "quote_lang": "en",
+        "snippet": "Q623042; label (en): Bank Rakyat Indonesia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687095": {
+    "id": "CGK:atm:osm-n11546687095",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mandiri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122376,
+        "lon": 106.652374,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Mandiri",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687095",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Mandiri; brand:wikidata=Q806639; operator=Bank Mandiri; operator:wikidata=Q806639",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Mandiri",
+        "quote_lang": "en",
+        "snippet": "Q806639; label (en): Bank Mandiri",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687096": {
+    "id": "CGK:atm:osm-n11546687096",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122511,
+        "lon": 106.652334,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687096",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687097": {
+    "id": "CGK:atm:osm-n11546687097",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Danamon ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122707,
+        "lon": 106.652321,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Danamon of Indonesia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687097",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Danamon; brand:wikidata=Q4855913; operator=Bank Danamon; operator:wikidata=Q4855913",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4855913",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Danamon of Indonesia",
+        "quote_lang": "en",
+        "snippet": "Q4855913; label (en): Danamon of Indonesia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687098": {
+    "id": "CGK:atm:osm-n11546687098",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "UOB Indonesia ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122842,
+        "lon": 106.652175,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687098",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687099": {
+    "id": "CGK:atm:osm-n11546687099",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122968,
+        "lon": 106.65203,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687099",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687100": {
+    "id": "CGK:atm:osm-n11546687100",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Mandiri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122412,
+        "lon": 106.651982,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Mandiri",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687100",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Mandiri; brand:wikidata=Q806639; operator=Bank Mandiri; operator:wikidata=Q806639",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Mandiri",
+        "quote_lang": "en",
+        "snippet": "Q806639; label (en): Bank Mandiri",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687101": {
+    "id": "CGK:atm:osm-n11546687101",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123383,
+        "lon": 106.651457,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687101",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687102": {
+    "id": "CGK:atm:osm-n11546687102",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mandiri ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123361,
+        "lon": 106.651429,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Mandiri",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687102",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Mandiri; brand:wikidata=Q806639; operator=Bank Mandiri; operator:wikidata=Q806639",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Mandiri",
+        "quote_lang": "en",
+        "snippet": "Q806639; label (en): Bank Mandiri",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687103": {
+    "id": "CGK:atm:osm-n11546687103",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Danamon ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123353,
+        "lon": 106.651322,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687104": {
+    "id": "CGK:atm:osm-n11546687104",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123715,
+        "lon": 106.651463,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687104",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n11546687105": {
+    "id": "CGK:atm:osm-n11546687105",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BCA ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123968,
+        "lon": 106.651554,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Central Asia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11546687105",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Central Asia; brand:wikidata=Q806626; operator=Bank Central Asia; operator:wikidata=Q806626",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Central Asia",
+        "quote_lang": "en",
+        "snippet": "Q806626; label (en): Bank Central Asia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n4758905452": {
+    "id": "CGK:atm:osm-n4758905452",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Bri",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.121694,
+        "lon": 106.653404,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Rakyat Indonesia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4758905452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BRI; brand:wikidata=Q623042; level=1; operator=BRI; operator:wikidata=Q623042",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q623042",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Rakyat Indonesia",
+        "quote_lang": "en",
+        "snippet": "Q623042; label (en): Bank Rakyat Indonesia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n4758905453": {
+    "id": "CGK:atm:osm-n4758905453",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.121729,
+        "lon": 106.652925,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4758905453",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; level=1; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123549638": {
+    "id": "CGK:atm:osm-n5123549638",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Mandiri",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118175,
+        "lon": 106.66647,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Mandiri",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123549638",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=Mandiri",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123549639": {
+    "id": "CGK:atm:osm-n5123549639",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Link",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118318,
+        "lon": 106.666469,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-09-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-09-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Link",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-09-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123549639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=Link",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123559030": {
+    "id": "CGK:atm:osm-n5123559030",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118645,
+        "lon": 106.665284,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123559030",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123559034": {
+    "id": "CGK:atm:osm-n5123559034",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Danamon",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.11804,
+        "lon": 106.666465,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Danamon",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123559034",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=Danamon",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123559035": {
+    "id": "CGK:atm:osm-n5123559035",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Panin",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.118084,
+        "lon": 106.666561,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Panin",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123559035",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=Panin",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123559036": {
+    "id": "CGK:atm:osm-n5123559036",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BCA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.11813,
+        "lon": 106.666578,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BCA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123559036",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=BCA",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123564625": {
+    "id": "CGK:atm:osm-n5123564625",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Cimb Niaga",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12",
+      "geo": {
+        "lat": -6.11802,
+        "lon": 106.666505,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Cimb Niaga",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123564625",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=Cimb Niaga",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123564626": {
+    "id": "CGK:atm:osm-n5123564626",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12",
+      "geo": {
+        "lat": -6.118041,
+        "lon": 106.666541,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123564626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=HSBC",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5123566922": {
+    "id": "CGK:atm:osm-n5123566922",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BRI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.11813,
+        "lon": 106.666453,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BRI",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-08-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5123566922",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7; operator=BRI",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n5300311923": {
+    "id": "CGK:atm:osm-n5300311923",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.122959,
+        "lon": 106.651374,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5300311923",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:atm:osm-n6894272586": {
+    "id": "CGK:atm:osm-n6894272586",
+    "airport": "CGK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.129913,
+        "lon": 106.657765,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-10-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6894272586",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

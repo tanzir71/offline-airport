@@ -1,0 +1,152 @@
+{
+  "CUN:bus:osm-n11330068470": {
+    "id": "CUN:bus:osm-n11330068470",
+    "airport": "CUN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "ADO taquilla",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 21.039779,
+        "lon": -86.873377,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11330068470",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:49.883Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; website=https://www.ado.com.mx/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CUN:bus:osm-n9687813217": {
+    "id": "CUN:bus:osm-n9687813217",
+    "airport": "CUN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bus station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 21.037769,
+        "lon": -86.86774,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-04-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9687813217",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:49.883Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CUN:bus:osm-n9913088017": {
+    "id": "CUN:bus:osm-n9913088017",
+    "airport": "CUN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Europcar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 21.041612,
+        "lon": -86.87283,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-07-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9913088017",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:49.883Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

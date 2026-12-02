@@ -1,0 +1,486 @@
+{
+  "ATL:atm:osm-n11094544261": {
+    "id": "ATL:atm:osm-n11094544261",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Truist Financial",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A19",
+      "geo": {
+        "lat": 33.641021,
+        "lon": -84.439125,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist Financial",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11094544261",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist; brand:wikidata=Q795486; operator=Truist; operator:wikidata=Q795486",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q795486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Truist Financial",
+        "quote_lang": "en",
+        "snippet": "Q795486; label (en): Truist Financial",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n11593845790": {
+    "id": "ATL:atm:osm-n11593845790",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Truist",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C33",
+      "geo": {
+        "lat": 33.64088,
+        "lon": -84.432398,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist Financial",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593845790",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist; brand:wikidata=Q795486; operator=Truist; operator:wikidata=Q795486",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q795486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Truist Financial",
+        "quote_lang": "en",
+        "snippet": "Q795486; label (en): Truist Financial",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n11593845791": {
+    "id": "ATL:atm:osm-n11593845791",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Truist",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E12",
+      "geo": {
+        "lat": 33.64059,
+        "lon": -84.425729,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist Financial",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593845791",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist; brand:wikidata=Q795486; cash_in=no; operator=Truist; operator:wikidata=Q795486",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q795486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Truist Financial",
+        "quote_lang": "en",
+        "snippet": "Q795486; label (en): Truist Financial",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n3441620971": {
+    "id": "ATL:atm:osm-n3441620971",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Truist Financial",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B19",
+      "geo": {
+        "lat": 33.640901,
+        "lon": -84.435841,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist Financial",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3441620971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist; brand:wikidata=Q795486; cash_in=no; operator=Truist; operator:wikidata=Q795486",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q795486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Truist Financial",
+        "quote_lang": "en",
+        "snippet": "Q795486; label (en): Truist Financial",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n4921666023": {
+    "id": "ATL:atm:osm-n4921666023",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Truist Financial",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A18",
+      "geo": {
+        "lat": 33.640737,
+        "lon": -84.439279,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist Financial",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4921666023",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist; brand:wikidata=Q795486; operator=Truist; operator:wikidata=Q795486",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q795486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Truist Financial",
+        "quote_lang": "en",
+        "snippet": "Q795486; label (en): Truist Financial",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n4946431622": {
+    "id": "ATL:atm:osm-n4946431622",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F8",
+      "geo": {
+        "lat": 33.639747,
+        "lon": -84.419718,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4946431622",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATL:atm:osm-n8946496086": {
+    "id": "ATL:atm:osm-n8946496086",
+    "airport": "ATL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Truist",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C22",
+      "geo": {
+        "lat": 33.640718,
+        "lon": -84.432493,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Truist",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8946496086",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Truist",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

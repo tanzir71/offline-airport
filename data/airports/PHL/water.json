@@ -1,0 +1,202 @@
+{
+  "PHL:water:osm-n11379798129": {
+    "id": "PHL:water:osm-n11379798129",
+    "airport": "PHL",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E3",
+      "geo": {
+        "lat": 39.878205,
+        "lon": -75.237873,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-11-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11379798129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:water:osm-n4294667977": {
+    "id": "PHL:water:osm-n4294667977",
+    "airport": "PHL",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F8",
+      "geo": {
+        "lat": 39.880589,
+        "lon": -75.238239,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-17",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4294667977",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:water:osm-n4294668104": {
+    "id": "PHL:water:osm-n4294668104",
+    "airport": "PHL",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F25",
+      "geo": {
+        "lat": 39.880975,
+        "lon": -75.237449,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4294668104",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; bottle=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:water:osm-n4294668109": {
+    "id": "PHL:water:osm-n4294668109",
+    "airport": "PHL",
+    "category": "water",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drinking water",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F29",
+      "geo": {
+        "lat": 39.881728,
+        "lon": -75.237228,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4294668109",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "amenity=drinking_water",
+        "quote_lang": "en",
+        "snippet": "amenity=drinking_water; bottle=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

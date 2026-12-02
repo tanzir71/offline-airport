@@ -1,0 +1,120 @@
+{
+  "MEL:currency_exchange:ovt-3ace32ead5084f8d": {
+    "id": "MEL:currency_exchange:ovt-3ace32ead5084f8d",
+    "airport": "MEL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange Melbourne Airport | Prosegur Change",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -37.669612,
+        "lon": 144.848018,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-37.669612/144.848018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:31.641Z",
+        "quote": "Currency Exchange Melbourne Airport | Prosegur Change",
+        "quote_lang": "en",
+        "snippet": "name: Currency Exchange Melbourne Airport | Prosegur Change; category: currency_exchange; confidence: 0.95; sources: Uberall; id: 3ace32ea-d508-4f8d-b0f9-0f293f55a72a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MEL:currency_exchange:ovt-ac0e81a9c21f47c4": {
+    "id": "MEL:currency_exchange:ovt-ac0e81a9c21f47c4",
+    "airport": "MEL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -37.669461,
+        "lon": 144.847909,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-37.669461/144.847909",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:31.641Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; category: currency_exchange; confidence: 0.85; sources: Microsoft; id: ac0e81a9-c21f-47c4-9808-13ebcb6c3bbb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

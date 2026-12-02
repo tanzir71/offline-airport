@@ -1,0 +1,1729 @@
+{
+  "SAW:atm:osm-n10670574705": {
+    "id": "SAW:atm:osm-n10670574705",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.904133,
+        "lon": 29.309178,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10670574705",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; opening_hours=24/7",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563311": {
+    "id": "SAW:atm:osm-n11607563311",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garanti",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 203B",
+      "geo": {
+        "lat": 40.90664,
+        "lon": 29.315106,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Garanti BBVA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563311",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Garanti Bankası; brand:wikidata=Q322962; operator=Garanti Bankası; operator:wikidata=Q322962",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q322962",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Garanti BBVA",
+        "quote_lang": "en",
+        "snippet": "Q322962; label (en): Garanti BBVA",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563312": {
+    "id": "SAW:atm:osm-n11607563312",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapikredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 204A",
+      "geo": {
+        "lat": 40.906967,
+        "lon": 29.315384,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563312",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563313": {
+    "id": "SAW:atm:osm-n11607563313",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Halkbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.907712,
+        "lon": 29.314848,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Halkbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563313",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Halkbank; brand:wikidata=Q5642504; operator=Halkbank; operator:wikidata=Q5642504",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5642504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Halkbank",
+        "quote_lang": "en",
+        "snippet": "Q5642504; label (en): Halkbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563314": {
+    "id": "SAW:atm:osm-n11607563314",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ziraat",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.907704,
+        "lon": 29.314837,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563314",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563315": {
+    "id": "SAW:atm:osm-n11607563315",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sekerbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.9077,
+        "lon": 29.314832,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Şekerbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563315",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Şekerbank; brand:wikidata=Q6088369; operator=Şekerbank; operator:wikidata=Q6088369",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q6088369",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Şekerbank",
+        "quote_lang": "en",
+        "snippet": "Q6088369; label (en): Şekerbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563316": {
+    "id": "SAW:atm:osm-n11607563316",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.907977,
+        "lon": 29.314966,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563316",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563317": {
+    "id": "SAW:atm:osm-n11607563317",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bankasi Bankamatik",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.908166,
+        "lon": 29.314847,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563317",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563318": {
+    "id": "SAW:atm:osm-n11607563318",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vakifbank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.908337,
+        "lon": 29.31488,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "VakıfBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563318",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Vakıfbank; brand:wikidata=Q1148521; operator=Vakıfbank; operator:wikidata=Q1148521",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1148521",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "VakıfBank",
+        "quote_lang": "en",
+        "snippet": "Q1148521; label (en): VakıfBank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563319": {
+    "id": "SAW:atm:osm-n11607563319",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Finans Paratik Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908093,
+        "lon": 29.315487,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563320": {
+    "id": "SAW:atm:osm-n11607563320",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Denizbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.9081,
+        "lon": 29.315698,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Denizbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563320",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Denizbank; brand:wikidata=Q1115064; operator=Denizbank; operator:wikidata=Q1115064",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1115064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Denizbank",
+        "quote_lang": "en",
+        "snippet": "Q1115064; label (en): Denizbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563321": {
+    "id": "SAW:atm:osm-n11607563321",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garanti",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.90804,
+        "lon": 29.315757,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Garanti BBVA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563321",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Garanti Bankası; brand:wikidata=Q322962; operator=Garanti Bankası; operator:wikidata=Q322962",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q322962",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Garanti BBVA",
+        "quote_lang": "en",
+        "snippet": "Q322962; label (en): Garanti BBVA",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563322": {
+    "id": "SAW:atm:osm-n11607563322",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "QNB Finansbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908032,
+        "lon": 29.315738,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "QNB Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563322",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=QNB; brand:wikidata=Q1136759; operator=QNB; operator:wikidata=Q1136759",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1136759",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "QNB Group",
+        "quote_lang": "en",
+        "snippet": "Q1136759; label (en): QNB Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563323": {
+    "id": "SAW:atm:osm-n11607563323",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Akbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.907815,
+        "lon": 29.315691,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Akbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Akbank; brand:wikidata=Q416624; operator=Akbank; operator:wikidata=Q416624",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q416624",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Akbank",
+        "quote_lang": "en",
+        "snippet": "Q416624; label (en): Akbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563324": {
+    "id": "SAW:atm:osm-n11607563324",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ING ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.90829,
+        "lon": 29.316528,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ING Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563324",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ING; brand:wikidata=Q645708; operator=ING; operator:wikidata=Q645708",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q645708",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "ING Group",
+        "quote_lang": "en",
+        "snippet": "Q645708; label (en): ING Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563325": {
+    "id": "SAW:atm:osm-n11607563325",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapikredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.90824,
+        "lon": 29.316105,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563325",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563326": {
+    "id": "SAW:atm:osm-n11607563326",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapi Kredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908117,
+        "lon": 29.316085,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563326",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563327": {
+    "id": "SAW:atm:osm-n11607563327",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bankasi Bankamatik",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908152,
+        "lon": 29.316128,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563327",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563328": {
+    "id": "SAW:atm:osm-n11607563328",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "IS Bankasi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908146,
+        "lon": 29.316146,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "İşbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563328",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Türkiye İş Bankası; brand:wikidata=Q909613; operator=Türkiye İş Bankası; operator:wikidata=Q909613",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q909613",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "İşbank",
+        "quote_lang": "en",
+        "snippet": "Q909613; label (en): İşbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563329": {
+    "id": "SAW:atm:osm-n11607563329",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Halkbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908453,
+        "lon": 29.316422,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Halkbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563329",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Halkbank; brand:wikidata=Q5642504; operator=Halkbank; operator:wikidata=Q5642504",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5642504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Halkbank",
+        "quote_lang": "en",
+        "snippet": "Q5642504; label (en): Halkbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11607563330": {
+    "id": "SAW:atm:osm-n11607563330",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "TEB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.908348,
+        "lon": 29.316257,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Türk Ekonomi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607563330",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=TEB; brand:wikidata=Q7862447; description=BNP; network=Global Alliance; operator=TEB; operator:wikidata=Q7862447",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7862447",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Türk Ekonomi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q7862447; label (en): Türk Ekonomi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n11930001127": {
+    "id": "SAW:atm:osm-n11930001127",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapı Kredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.906731,
+        "lon": 29.311752,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-05-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-05-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11930001127",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; note=sabiha gökçen metro i̇stasyonu; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:osm-n12729141798": {
+    "id": "SAW:atm:osm-n12729141798",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "TEB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Sabiha Gökçen Havalimanı Terminali",
+      "geo": {
+        "lat": 40.907994,
+        "lon": 29.315555,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Türk Ekonomi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12729141798",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=TEB; brand:wikidata=Q7862447; description=BNP; operator=TEB; operator:wikidata=Q7862447",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7862447",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Türk Ekonomi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q7862447; label (en): Türk Ekonomi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:ovt-66e9a3d79ff94745": {
+    "id": "SAW:atm:ovt-66e9a3d79ff94745",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "SABİHA GÖKÇEN HAVALİMANI GELEN",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.908682,
+        "lon": 29.315684,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.908682/29.315684",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "SABİHA GÖKÇEN HAVALİMANI GELEN",
+        "quote_lang": "en",
+        "snippet": "name: SABİHA GÖKÇEN HAVALİMANI GELEN; brand: Denizbank; category: atm; confidence: 0.8; sources: AllThePlaces; id: 66e9a3d7-9ff9-4745-9861-7ea395d58bb4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:atm:ovt-eeefffb7f7b148a2": {
+    "id": "SAW:atm:ovt-eeefffb7f7b148a2",
+    "airport": "SAW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sabiha Gökçen Havalimanı Şubesi Alt Kat Gelen 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.904724,
+        "lon": 29.307922,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.904724/29.307922",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "Sabiha Gökçen Havalimanı Şubesi Alt Kat Gelen 3",
+        "quote_lang": "en",
+        "snippet": "name: Sabiha Gökçen Havalimanı Şubesi Alt Kat Gelen 3; brand: Yapı Kredi; category: atm; confidence: 0.8; sources: AllThePlaces; id: eeefffb7-f7b1-48a2-8c6a-8578e09675f8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

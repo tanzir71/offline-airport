@@ -1,0 +1,53 @@
+{
+  "NRT:bus:osm-n11367919770": {
+    "id": "NRT:bus:osm-n11367919770",
+    "airport": "NRT",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bus station",
+      "lang": "en",
+      "local": "成田T2 7号巴士站"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.774074,
+        "lon": 140.386889,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-05",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11367919770",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "AMS:metro:osm-n46122858": {
+    "id": "AMS:metro:osm-n46122858",
+    "airport": "AMS",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Schiphol Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.309597,
+        "lon": 4.762072,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/46122858",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:47.484Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; website=https://www.ns.nl/stationsinformatie/shl/schiphol-airport; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

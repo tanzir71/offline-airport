@@ -1,0 +1,61 @@
+{
+  "SEA:prayer_room:ovt-d875de481ec94d1f": {
+    "id": "SEA:prayer_room:ovt-d875de481ec94d1f",
+    "airport": "SEA",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Abubakr Masjid Seattle,Wa",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A4",
+      "geo": {
+        "lat": 47.441746,
+        "lon": -122.30022,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/47.441746/-122.30022",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "Abubakr Masjid Seattle,Wa",
+        "quote_lang": "en",
+        "snippet": "name: Abubakr Masjid Seattle,Wa; category: muslim_place_of_worship; confidence: 0.634; sources: meta; id: d875de48-1ec9-4d1f-9614-67efe5478d0e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

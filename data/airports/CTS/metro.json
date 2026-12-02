@@ -1,0 +1,113 @@
+{
+  "CTS:metro:osm-n7109472826": {
+    "id": "CTS:metro:osm-n7109472826",
+    "airport": "CTS",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Minami-Chitose",
+      "lang": "en",
+      "local": "南千歳"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.808531,
+        "lon": 141.674951,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Hokkaido Railway Company",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7109472826",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; operator=北海道旅客鉄道; operator:en=Hokkaido Railway Company; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:metro:osm-n8084423482": {
+    "id": "CTS:metro:osm-n8084423482",
+    "airport": "CTS",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "New Chitose Airport",
+      "lang": "en",
+      "local": "新千歳空港"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787808,
+        "lon": 141.680869,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8084423482",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; public_transport=station; ref=AP15; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

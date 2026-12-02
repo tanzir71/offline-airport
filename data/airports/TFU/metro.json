@@ -1,0 +1,104 @@
+{
+  "TFU:metro:osm-n10931476414": {
+    "id": "TFU:metro:osm-n10931476414",
+    "airport": "TFU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tianfu International Airport",
+      "lang": "en",
+      "local": "天府机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.316401,
+        "lon": 104.442908,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10931476414",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:49.169Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "TFU:metro:osm-n8849562184": {
+    "id": "TFU:metro:osm-n8849562184",
+    "airport": "TFU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 1 & 2 of Tianfu International Airport",
+      "lang": "en",
+      "local": "天府机场1号2号航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.31541,
+        "lon": 104.44242,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8849562184",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:49.169Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

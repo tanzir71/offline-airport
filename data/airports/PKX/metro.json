@@ -1,0 +1,104 @@
+{
+  "PKX:metro:osm-n6817368517": {
+    "id": "PKX:metro:osm-n6817368517",
+    "airport": "PKX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Daxing Airport",
+      "lang": "en",
+      "local": "大兴机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.513361,
+        "lon": 116.410556,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6817368517",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:35.909Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PKX:metro:osm-n6818020471": {
+    "id": "PKX:metro:osm-n6818020471",
+    "airport": "PKX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Daxing Airport",
+      "lang": "en",
+      "local": "大兴机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.512486,
+        "lon": 116.410676,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-05-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6818020471",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:35.909Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "MNL:metro:osm-w798212098": {
+    "id": "MNL:metro:osm-w798212098",
+    "airport": "MNL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ninoy Aquino Avenue",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.498884,
+        "lon": 120.994373,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Manila LRT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/798212098",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Manila LRT; operator=Light Rail Manila Corporation; public_transport=station; ref=GL25; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

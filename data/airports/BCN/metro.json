@@ -1,0 +1,377 @@
+{
+  "BCN:metro:osm-n13670338788": {
+    "id": "BCN:metro:osm-n13670338788",
+    "airport": "BCN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport T1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.288029,
+        "lon": 2.071118,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rodalies de Catalunya",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13670338788",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Rodalies de Catalunya; network:wikidata=Q3322422; operator=Adif; operator:wikidata=Q358752; public_transport=station; station=train; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3322422",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rodalies de Catalunya",
+        "quote_lang": "en",
+        "snippet": "Q3322422; label (en): Rodalies de Catalunya",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:metro:osm-n13686592278": {
+    "id": "BCN:metro:osm-n13686592278",
+    "airport": "BCN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport T2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.303445,
+        "lon": 2.074324,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rodalies de Catalunya",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13686592278",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Rodalies de Catalunya; network:wikidata=Q3322422; operator=Adif; operator:wikidata=Q358752; public_transport=station; station=train; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3322422",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rodalies de Catalunya",
+        "quote_lang": "en",
+        "snippet": "Q3322422; label (en): Rodalies de Catalunya",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:metro:osm-n5264057230": {
+    "id": "BCN:metro:osm-n5264057230",
+    "airport": "BCN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport T1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.288258,
+        "lon": 2.07104,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Barcelona Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5264057230",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro de Barcelona; network:wikidata=Q237189; operator=Transports Metropolitans de Barcelona; operator:wikidata=Q1778212; public_transport=station; ref=901; station=subway; website=https://www.tmb.cat/ca/barcelona/metro/-/lineametro/L9S/estacion/901; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q237189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Barcelona Metro",
+        "quote_lang": "en",
+        "snippet": "Q237189; label (en): Barcelona Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:metro:osm-n5264057231": {
+    "id": "BCN:metro:osm-n5264057231",
+    "airport": "BCN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport T2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.303826,
+        "lon": 2.073121,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Barcelona Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5264057231",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro de Barcelona; network:wikidata=Q237189; operator=Transports Metropolitans de Barcelona; operator:wikidata=Q1778212; public_transport=station; ref=903; station=subway; website=https://www.tmb.cat/ca/barcelona/metro/-/lineametro/estacion/903; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q237189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Barcelona Metro",
+        "quote_lang": "en",
+        "snippet": "Q237189; label (en): Barcelona Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:metro:osm-n7201979110": {
+    "id": "BCN:metro:osm-n7201979110",
+    "airport": "BCN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.304273,
+        "lon": 2.073468,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rodalies de Catalunya",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7201979110",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Rodalies de Catalunya; network:wikidata=Q3322422; operator=Renfe; operator:wikidata=Q2476154; public_transport=station; ref=72400; station=train; website=https://www.adif.es/w/72400-aeroport; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3322422",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rodalies de Catalunya",
+        "quote_lang": "en",
+        "snippet": "Q3322422; label (en): Rodalies de Catalunya",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

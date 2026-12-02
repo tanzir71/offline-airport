@@ -1,0 +1,352 @@
+{
+  "MIA:atm:osm-n11593922572": {
+    "id": "MIA:atm:osm-n11593922572",
+    "airport": "MIA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wells Fargo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Central",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse E",
+      "geo": {
+        "lat": 25.795286,
+        "lon": -80.279022,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-30",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593922572",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Wells Fargo; brand:wikidata=Q744149; operator=Wells Fargo; operator:wikidata=Q744149",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q744149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Wells Fargo",
+        "quote_lang": "en",
+        "snippet": "Q744149; label (en): Wells Fargo",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MIA:atm:osm-n11774392521": {
+    "id": "MIA:atm:osm-n11774392521",
+    "airport": "MIA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Central",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse E",
+      "geo": {
+        "lat": 25.795298,
+        "lon": -80.279023,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-30",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11774392521",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MIA:atm:osm-n12897026671": {
+    "id": "MIA:atm:osm-n12897026671",
+    "airport": "MIA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "South",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse H",
+      "geo": {
+        "lat": 25.793501,
+        "lon": -80.27667,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12897026671",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=2",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MIA:atm:osm-n12945408916": {
+    "id": "MIA:atm:osm-n12945408916",
+    "airport": "MIA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, City National Bank of Florida",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "North",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse D",
+      "geo": {
+        "lat": 25.797232,
+        "lon": -80.274588,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "City National Bank of Florida",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12945408916",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=City National Bank; brand:wikidata=Q16958644; level=1; operator=City National Bank; operator:wikidata=Q16958644",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q16958644",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "City National Bank of Florida",
+        "quote_lang": "en",
+        "snippet": "Q16958644; label (en): City National Bank of Florida",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MIA:atm:osm-n5903091077": {
+    "id": "MIA:atm:osm-n5903091077",
+    "airport": "MIA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "North",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D29",
+      "geo": {
+        "lat": 25.797115,
+        "lon": -80.28011,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5903091077",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

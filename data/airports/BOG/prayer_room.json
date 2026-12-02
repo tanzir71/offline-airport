@@ -1,0 +1,120 @@
+{
+  "BOG:prayer_room:ovt-013bb74b5a13446b": {
+    "id": "BOG:prayer_room:ovt-013bb74b5a13446b",
+    "airport": "BOG",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Oratorio Aeropuerto Internacional",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.697788,
+        "lon": -74.140595,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/4.697788/-74.140595",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "Oratorio Aeropuerto Internacional",
+        "quote_lang": "en",
+        "snippet": "name: Oratorio Aeropuerto Internacional; category: christian_place_of_worship; confidence: 0.784; sources: meta; id: 013bb74b-5a13-446b-a4cb-483e8e9d9a3d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:prayer_room:ovt-3c8f2626d06e4a7f": {
+    "id": "BOG:prayer_room:ovt-3c8f2626d06e4a7f",
+    "airport": "BOG",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Catedral De Cristo Rey Bogota",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 51",
+      "geo": {
+        "lat": 4.696437,
+        "lon": -74.137667,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/4.696437/-74.137667",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "Catedral De Cristo Rey Bogota",
+        "quote_lang": "en",
+        "snippet": "name: Catedral De Cristo Rey Bogota; category: christian_place_of_worship; confidence: 0.712; sources: meta; id: 3c8f2626-d06e-4a7f-99cc-6f5befe4b68e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

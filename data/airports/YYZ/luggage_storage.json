@@ -1,0 +1,61 @@
+{
+  "YYZ:luggage_storage:ovt-9940ab29396b43b8": {
+    "id": "YYZ:luggage_storage:ovt-9940ab29396b43b8",
+    "airport": "YYZ",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bounce Luggage Storage - Inside Toronto Airport - T3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.686,
+        "lon": -79.618,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Luggage storage",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/43.686/-79.618",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "Bounce Luggage Storage - Inside Toronto Airport - T3",
+        "quote_lang": "en",
+        "snippet": "name: Bounce Luggage Storage - Inside Toronto Airport - T3; category: luggage_storage; confidence: 0.85; sources: Microsoft; id: 9940ab29-396b-43b8-a1e8-a8fc0b1644d1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

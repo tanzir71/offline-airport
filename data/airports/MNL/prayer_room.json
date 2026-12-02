@@ -1,0 +1,120 @@
+{
+  "MNL:prayer_room:ovt-02eb224a51d14399": {
+    "id": "MNL:prayer_room:ovt-02eb224a51d14399",
+    "airport": "MNL",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.521018,
+        "lon": 121.013307,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/14.521018/121.013307",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Chapel; category: christian_place_of_worship; confidence: 0.781; sources: meta; id: 02eb224a-51d1-4399-a23a-2bb269c4342d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:prayer_room:ovt-9c3adf1a924b41c2": {
+    "id": "MNL:prayer_room:ovt-9c3adf1a924b41c2",
+    "airport": "MNL",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cathedral Church Zamboanga City",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.520414,
+        "lon": 121.012874,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Roman catholic place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/14.520414/121.012874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "Cathedral Church Zamboanga City",
+        "quote_lang": "en",
+        "snippet": "name: Cathedral Church Zamboanga City; category: roman_catholic_place_of_worship; confidence: 0.717; sources: meta; id: 9c3adf1a-924b-41c2-b0b1-9b0f46a395e2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

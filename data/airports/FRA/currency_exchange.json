@@ -1,0 +1,61 @@
+{
+  "FRA:currency_exchange:ovt-be2a69ebb4634d65": {
+    "id": "FRA:currency_exchange:ovt-be2a69ebb4634d65",
+    "airport": "FRA",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prosegur Change | Flughafen Frankfurt | Geld wechseln",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.030546,
+        "lon": 8.580742,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.030546/8.580742",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "Prosegur Change | Flughafen Frankfurt | Geld wechseln",
+        "quote_lang": "en",
+        "snippet": "name: Prosegur Change | Flughafen Frankfurt | Geld wechseln; category: currency_exchange; confidence: 0.964; sources: Uberall; id: be2a69eb-b463-4d65-ac46-559b4ccfe05a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

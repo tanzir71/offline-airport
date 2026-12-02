@@ -1,0 +1,61 @@
+{
+  "KIX:currency_exchange:ovt-84c7c22e7edc40ae": {
+    "id": "KIX:currency_exchange:ovt-84c7c22e7edc40ae",
+    "airport": "KIX",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.4354,
+        "lon": 135.2442,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.4354/135.2442",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; brand: Travelex; category: currency_exchange; confidence: 0.982; sources: AllThePlaces; id: 84c7c22e-7edc-40ae-9672-c229ba3728ea",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

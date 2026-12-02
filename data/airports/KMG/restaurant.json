@@ -1,0 +1,241 @@
+{
+  "KMG:restaurant:ovt-698a5f682c8343e3": {
+    "id": "KMG:restaurant:ovt-698a5f682c8343e3",
+    "airport": "KMG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en",
+      "local": "McDonald's 麦当劳"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.099169,
+        "lon": 102.926029,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.099169/102.926029",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "McDonald's 麦当劳",
+        "quote_lang": "zh",
+        "snippet": "name: McDonald's 麦当劳; category: fast_food_restaurant; confidence: 0.924; sources: meta; id: 698a5f68-2c83-43e3-ad1f-ed450192a8bd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KMG:restaurant:ovt-79453fc5005b4c30": {
+    "id": "KMG:restaurant:ovt-79453fc5005b4c30",
+    "airport": "KMG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tea room",
+      "lang": "en",
+      "local": "茶文化餐厅"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 38",
+      "geo": {
+        "lat": 25.103033,
+        "lon": 102.93377,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Tea room",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.103033/102.93377",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "茶文化餐厅",
+        "quote_lang": "zh",
+        "snippet": "name: 茶文化餐厅; category: tea_room; confidence: 0.76; sources: meta; id: 79453fc5-005b-4c30-a34f-7c0307ea910c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KMG:restaurant:ovt-7ce1b2ac26264a32": {
+    "id": "KMG:restaurant:ovt-7ce1b2ac26264a32",
+    "airport": "KMG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Southeast Asia Cuisine Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.098735,
+        "lon": 102.926957,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.098735/102.926957",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "Southeast Asia Cuisine Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Southeast Asia Cuisine Restaurant; category: asian_restaurant; confidence: 0.661; sources: meta; id: 7ce1b2ac-2626-4a32-b811-3c32efcf376d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KMG:restaurant:ovt-844803efa67a4b21": {
+    "id": "KMG:restaurant:ovt-844803efa67a4b21",
+    "airport": "KMG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 26",
+      "geo": {
+        "lat": 25.102481,
+        "lon": 102.929556,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.102481/102.929556",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:57.118Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; category: coffee_shop; confidence: 0.955; sources: meta; id: 844803ef-a67a-4b21-bc63-4173ceb174b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

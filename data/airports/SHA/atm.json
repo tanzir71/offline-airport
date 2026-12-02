@@ -1,0 +1,61 @@
+{
+  "SHA:atm:osm-n7030931621": {
+    "id": "SHA:atm:osm-n7030931621",
+    "airport": "SHA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, SPD Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 24",
+      "geo": {
+        "lat": 31.19994,
+        "lon": 121.32366,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-12-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "SPD Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-12-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7030931621",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:18.832Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=SPD Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

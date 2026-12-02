@@ -1,0 +1,77 @@
+{
+  "FCO:metro:osm-w33322812": {
+    "id": "FCO:metro:osm-w33322812",
+    "airport": "FCO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fiumicino Aeroporto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.792964,
+        "lon": 12.252351,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rete Ferroviaria Italiana",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/33322812",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; iata=FCO; network=FSI; operator=Rete Ferroviaria Italiana; operator:wikidata=Q1060049; public_transport=station; station=train; website=https://www.rfi.it/it/stazioni/fiumicino-aeroporto.html; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1060049",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rete Ferroviaria Italiana",
+        "quote_lang": "en",
+        "snippet": "Q1060049; label (en): Rete Ferroviaria Italiana",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

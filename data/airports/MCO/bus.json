@@ -1,0 +1,61 @@
+{
+  "MCO:bus:osm-n4071763128": {
+    "id": "MCO:bus:osm-n4071763128",
+    "airport": "MCO",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Disney Magical Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.430477,
+        "lon": -81.309507,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-11-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Walt Disney World",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-11-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4071763128",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:13.388Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=0; network=Walt Disney World; operator=Walt Disney World; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

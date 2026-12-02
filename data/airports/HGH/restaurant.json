@@ -1,0 +1,122 @@
+{
+  "HGH:restaurant:ovt-513db9e9276946b6": {
+    "id": "HGH:restaurant:ovt-513db9e9276946b6",
+    "airport": "HGH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "星巴克(萧山机场T3出发广场店)"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.237427,
+        "lon": 120.43586,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.237427/120.43586",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:24.903Z",
+        "quote": "星巴克(萧山机场T3出发广场店)",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克(萧山机场T3出发广场店); category: coffee_shop; confidence: 0.85; sources: Microsoft; id: 513db9e9-2769-46b6-8ded-05f4013d8569",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HGH:restaurant:ovt-bdaede6630e84b03": {
+    "id": "HGH:restaurant:ovt-bdaede6630e84b03",
+    "airport": "HGH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 257",
+      "geo": {
+        "lat": 30.233969,
+        "lon": 120.432719,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.233969/120.432719",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:24.903Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; brand: 星巴克; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: bdaede66-30e8-4b03-9659-ebf5820a00ae",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

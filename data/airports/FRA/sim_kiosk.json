@@ -1,0 +1,120 @@
+{
+  "FRA:sim_kiosk:ovt-034f15623a594158": {
+    "id": "FRA:sim_kiosk:ovt-034f15623a594158",
+    "airport": "FRA",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "FLC Airport Communication Service",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050849,
+        "lon": 8.571509,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.050849/8.571509",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "FLC Airport Communication Service",
+        "quote_lang": "en",
+        "snippet": "name: FLC Airport Communication Service; category: telecommunications_company; confidence: 0.813; sources: meta; id: 034f1562-3a59-4158-b4d5-107c71a39b14",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:sim_kiosk:ovt-c080582aaeff4a8b": {
+    "id": "FRA:sim_kiosk:ovt-c080582aaeff4a8b",
+    "airport": "FRA",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "O2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050784,
+        "lon": 8.571582,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.050784/8.571582",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "O2",
+        "quote_lang": "en",
+        "snippet": "name: O2; brand: O2; category: mobile_phone_store; confidence: 0.99; sources: meta; id: c080582a-aeff-4a8b-bf07-465628803c44",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

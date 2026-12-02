@@ -1,0 +1,590 @@
+{
+  "JFK:metro:osm-n277751536": {
+    "id": "JFK:metro:osm-n277751536",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 8",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.646749,
+        "lon": -73.788864,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277751536",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752134": {
+    "id": "JFK:metro:osm-n277752134",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 7",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.648228,
+        "lon": -73.783189,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752134",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752210": {
+    "id": "JFK:metro:osm-n277752210",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.646813,
+        "lon": -73.77986,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752210",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752285": {
+    "id": "JFK:metro:osm-n277752285",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.643922,
+        "lon": -73.78241,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752285",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752293": {
+    "id": "JFK:metro:osm-n277752293",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.643562,
+        "lon": -73.789367,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752293",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752415": {
+    "id": "JFK:metro:osm-n277752415",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Federal Circle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.659756,
+        "lon": -73.803538,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "JFK:metro:osm-n277752592": {
+    "id": "JFK:metro:osm-n277752592",
+    "airport": "JFK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lefferts Boulevard",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.66179,
+        "lon": -73.82463,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain JFK",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/277752592",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:43.192Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain JFK; network:wikidata=Q406683; opening_hours=24/7; operator=Alstom; operator:wikidata=Q908666; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain JFK",
+        "quote_lang": "en",
+        "snippet": "Q406683; label (en): AirTrain JFK",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

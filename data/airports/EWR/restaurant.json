@@ -1,0 +1,4486 @@
+{
+  "EWR:restaurant:ovt-03a7038bd7c24f0a": {
+    "id": "EWR:restaurant:ovt-03a7038bd7c24f0a",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Tapenade",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690425,
+        "lon": -74.177366,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690425/-74.177366",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "La Tapenade",
+        "quote_lang": "en",
+        "snippet": "name: La Tapenade; category: mediterranean_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 03a7038b-d7c2-4f0a-8bd6-aa704290bda8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-098a6322a42f4926": {
+    "id": "EWR:restaurant:ovt-098a6322a42f4926",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mediterranean Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B66",
+      "geo": {
+        "lat": 40.692026,
+        "lon": -74.174295,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Greek restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.692026/-74.174295",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Mediterranean Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Mediterranean Bistro; category: greek_restaurant; confidence: 0.813; sources: meta, Overture-signals; id: 098a6322-a42f-4926-b5c9-14fb5dd89263",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-13345a11c5224106": {
+    "id": "EWR:restaurant:ovt-13345a11c5224106",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Office Tavern Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.683572,
+        "lon": -74.187148,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.683572/-74.187148",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "The Office Tavern Grill",
+        "quote_lang": "en",
+        "snippet": "name: The Office Tavern Grill; category: restaurant; confidence: 0.85; sources: Microsoft; id: 13345a11-c522-4106-a0a3-a6216783cd5c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-15e19e074457470b": {
+    "id": "EWR:restaurant:ovt-15e19e074457470b",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tsukiji Fishroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C80",
+      "geo": {
+        "lat": 40.694753,
+        "lon": -74.173542,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694753/-74.173542",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Tsukiji Fishroom",
+        "quote_lang": "en",
+        "snippet": "name: Tsukiji Fishroom; category: sushi_restaurant; confidence: 0.86; sources: meta; id: 15e19e07-4457-470b-96f2-c5bd7f540f78",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-1a4e400fdec346c9": {
+    "id": "EWR:restaurant:ovt-1a4e400fdec346c9",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Dining Room at Polaris Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C75",
+      "geo": {
+        "lat": 40.69483,
+        "lon": -74.173695,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69483/-74.173695",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "The Dining Room at Polaris Club",
+        "quote_lang": "en",
+        "snippet": "name: The Dining Room at Polaris Club; category: restaurant; confidence: 0.972; sources: meta, Overture-signals; id: 1a4e400f-dec3-46c9-a917-88f6a054c215",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-1fa701ba8c6d45ee": {
+    "id": "EWR:restaurant:ovt-1fa701ba8c6d45ee",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Little Tony's Pizzeria",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B47",
+      "geo": {
+        "lat": 40.688273,
+        "lon": -74.176966,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.688273/-74.176966",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Little Tony's Pizzeria",
+        "quote_lang": "en",
+        "snippet": "name: Little Tony's Pizzeria; category: pizza_restaurant; confidence: 0.972; sources: meta, Overture-signals; id: 1fa701ba-8c6d-45ee-9b50-7227f96380bb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-2fdebf192bad411b": {
+    "id": "EWR:restaurant:ovt-2fdebf192bad411b",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Novella",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C90",
+      "geo": {
+        "lat": 40.694989,
+        "lon": -74.173883,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694989/-74.173883",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Novella",
+        "quote_lang": "en",
+        "snippet": "name: Novella; category: restaurant; confidence: 0.946; sources: meta, Overture-signals; id: 2fdebf19-2bad-411b-a522-6e8796f89f57",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-30c25522c9c24354": {
+    "id": "EWR:restaurant:ovt-30c25522c9c24354",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Town Bar + Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.683206,
+        "lon": -74.18761,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.683206/-74.18761",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Town Bar + Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Town Bar + Kitchen; category: restaurant; confidence: 0.85; sources: Microsoft; id: 30c25522-c9c2-4354-abf5-d32d33ff9f3b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-341502eeca7441b2": {
+    "id": "EWR:restaurant:ovt-341502eeca7441b2",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shake Shack",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.68765,
+        "lon": -74.182353,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.68765/-74.182353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Shake Shack",
+        "quote_lang": "en",
+        "snippet": "name: Shake Shack; category: fast_food_restaurant; confidence: 0.964; sources: Microsoft, Overture-signals; id: 341502ee-ca74-41b2-bc00-8c786bcc2b46",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-3faa284a9bb64db2": {
+    "id": "EWR:restaurant:ovt-3faa284a9bb64db2",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Malone’s Fish Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B47",
+      "geo": {
+        "lat": 40.688585,
+        "lon": -74.177085,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.688585/-74.177085",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Malone’s Fish Market",
+        "quote_lang": "en",
+        "snippet": "name: Malone’s Fish Market; category: seafood_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 3faa284a-9bb6-4db2-a199-804e17925c9d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-43ef10b300b1421c": {
+    "id": "EWR:restaurant:ovt-43ef10b300b1421c",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.684173,
+        "lon": -74.187114,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.684173/-74.187114",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 0.99; sources: Uberall, Overture-signals; id: 43ef10b3-00b1-421c-9e5f-09f1b96dd877",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-463272abbf78463b": {
+    "id": "EWR:restaurant:ovt-463272abbf78463b",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "StrEAT",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B62",
+      "geo": {
+        "lat": 40.691862,
+        "lon": -74.17415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.691862/-74.17415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "StrEAT",
+        "quote_lang": "en",
+        "snippet": "name: StrEAT; category: cafe; confidence: 0.855; sources: meta, Overture-signals; id: 463272ab-bf78-463b-8d2e-cc5b8d9b6a5c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-498767bba8874ae0": {
+    "id": "EWR:restaurant:ovt-498767bba8874ae0",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Daily",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C72",
+      "geo": {
+        "lat": 40.694905,
+        "lon": -74.17487,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694905/-74.17487",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Daily",
+        "quote_lang": "en",
+        "snippet": "name: Daily; brand: Baltic Restaurants Estonia; category: restaurant; confidence: 0.979; sources: meta, Overture-signals; id: 498767bb-a887-4ae0-ae70-bd1946762860",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-4e608960fcab42d4": {
+    "id": "EWR:restaurant:ovt-4e608960fcab42d4",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.68994,
+        "lon": -74.17768,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.68994/-74.17768",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: fast_food_restaurant; confidence: 0.963; sources: AllThePlaces; id: 4e608960-fcab-42d4-b80f-1cf0c14a811d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-543f5501bf024fc4": {
+    "id": "EWR:restaurant:ovt-543f5501bf024fc4",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lick Candy Store",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C82",
+      "geo": {
+        "lat": 40.69418,
+        "lon": -74.172961,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69418/-74.172961",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Lick Candy Store",
+        "quote_lang": "en",
+        "snippet": "name: Lick Candy Store; category: candy_store; confidence: 0.666; sources: meta; id: 543f5501-bf02-4fc4-bb85-c8e503b66894",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-563723dac5064887": {
+    "id": "EWR:restaurant:ovt-563723dac5064887",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jersey Mike's Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.6841,
+        "lon": -74.18841,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.6841/-74.18841",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Jersey Mike's Subs",
+        "quote_lang": "en",
+        "snippet": "name: Jersey Mike's Subs; category: fast_food_restaurant; confidence: 0.993; sources: Microsoft, Overture-signals; id: 563723da-c506-4887-80f5-a14fd7f8b0e0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-569b225320f64d3c": {
+    "id": "EWR:restaurant:ovt-569b225320f64d3c",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687614,
+        "lon": -74.182722,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Donut shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.687614/-74.182722",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: donut_shop; confidence: 0.712; sources: meta; id: 569b2253-20f6-4d3c-a679-abcdde8536b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-56c7cad19c2d436b": {
+    "id": "EWR:restaurant:ovt-56c7cad19c2d436b",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Proof",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C102",
+      "geo": {
+        "lat": 40.696408,
+        "lon": -74.176327,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696408/-74.176327",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Proof",
+        "quote_lang": "en",
+        "snippet": "name: Proof; category: gastropub; confidence: 0.951; sources: meta, Overture-signals; id: 56c7cad1-9c2d-436b-9647-ea056a7d33bc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-5734a2eafbfa48a2": {
+    "id": "EWR:restaurant:ovt-5734a2eafbfa48a2",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hamachi Sushi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C120",
+      "geo": {
+        "lat": 40.696967,
+        "lon": -74.178542,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696967/-74.178542",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Hamachi Sushi",
+        "quote_lang": "en",
+        "snippet": "name: Hamachi Sushi; category: sushi_restaurant; confidence: 0.797; sources: meta; id: 5734a2ea-fbfa-48a2-bcba-61fdf7528d99",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-5a2d4fe1d5744649": {
+    "id": "EWR:restaurant:ovt-5a2d4fe1d5744649",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "World Bean",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C80",
+      "geo": {
+        "lat": 40.695068,
+        "lon": -74.1734,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695068/-74.1734",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "World Bean",
+        "quote_lang": "en",
+        "snippet": "name: World Bean; category: coffee_shop; confidence: 0.723; sources: meta; id: 5a2d4fe1-d574-4649-922b-84bcc733f47a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-5c0bbb73f7944d70": {
+    "id": "EWR:restaurant:ovt-5c0bbb73f7944d70",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wabi-sabi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C132",
+      "geo": {
+        "lat": 40.698109,
+        "lon": -74.179488,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.698109/-74.179488",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Wabi-sabi",
+        "quote_lang": "en",
+        "snippet": "name: Wabi-sabi; category: asian_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: 5c0bbb73-f794-4d70-99c9-0fd387d0895a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-65cc1f4db7224da6": {
+    "id": "EWR:restaurant:ovt-65cc1f4db7224da6",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIBO Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C80",
+      "geo": {
+        "lat": 40.694694,
+        "lon": -74.173387,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694694/-74.173387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "CIBO Express",
+        "quote_lang": "en",
+        "snippet": "name: CIBO Express; category: fast_food_restaurant; confidence: 0.707; sources: meta; id: 65cc1f4d-b722-4da6-9c88-7ca74cf5bc84",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-674bfd0ecbe24f00": {
+    "id": "EWR:restaurant:ovt-674bfd0ecbe24f00",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Abruzzo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C70",
+      "geo": {
+        "lat": 40.695025,
+        "lon": -74.175439,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Steakhouse",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695025/-74.175439",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Abruzzo",
+        "quote_lang": "en",
+        "snippet": "name: Abruzzo; category: steakhouse; confidence: 0.97; sources: meta, Overture-signals; id: 674bfd0e-cbe2-4f00-a500-b64f18f1b0b1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-6877e36dd1234e11": {
+    "id": "EWR:restaurant:ovt-6877e36dd1234e11",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Flora Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C133",
+      "geo": {
+        "lat": 40.698411,
+        "lon": -74.179425,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Middle eastern restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.698411/-74.179425",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Flora Café",
+        "quote_lang": "en",
+        "snippet": "name: Flora Café; category: middle_eastern_restaurant; confidence: 0.966; sources: Microsoft; id: 6877e36d-d123-4e11-b19e-2d74c8a67382",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-698448411ada4b88": {
+    "id": "EWR:restaurant:ovt-698448411ada4b88",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Forno Magico",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C121",
+      "geo": {
+        "lat": 40.697185,
+        "lon": -74.178577,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.697185/-74.178577",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Forno Magico",
+        "quote_lang": "en",
+        "snippet": "name: Forno Magico; category: pizza_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: 69844841-1ada-4b88-9871-4abd9259d271",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-6a823be4476b45d4": {
+    "id": "EWR:restaurant:ovt-6a823be4476b45d4",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "QDOBA Mexican Eats",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687513,
+        "lon": -74.182469,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.687513/-74.182469",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "QDOBA Mexican Eats",
+        "quote_lang": "en",
+        "snippet": "name: QDOBA Mexican Eats; category: fast_food_restaurant; confidence: 0.85; sources: Microsoft; id: 6a823be4-476b-45d4-b9bc-35fcb71365ab",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-75d3ae41c2ad4cdd": {
+    "id": "EWR:restaurant:ovt-75d3ae41c2ad4cdd",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Firehouse Subs Newark Liberty Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B40",
+      "geo": {
+        "lat": 40.6882,
+        "lon": -74.177027,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.6882/-74.177027",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Firehouse Subs Newark Liberty Airport",
+        "quote_lang": "en",
+        "snippet": "name: Firehouse Subs Newark Liberty Airport; brand: Firehouse Subs; category: sandwich_shop; confidence: 0.99; sources: meta, Overture-signals; id: 75d3ae41-c2ad-4cdd-b781-ca359d47edb8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-7b5e9584fcbc4838": {
+    "id": "EWR:restaurant:ovt-7b5e9584fcbc4838",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C92",
+      "geo": {
+        "lat": 40.695727,
+        "lon": -74.173267,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695727/-74.173267",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.957; sources: meta, Overture-signals; id: 7b5e9584-fcbc-4838-8381-ed1454afbc3f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-80c8e235143a439f": {
+    "id": "EWR:restaurant:ovt-80c8e235143a439f",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Belgian Beer Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690177,
+        "lon": -74.176544,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Belgian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690177/-74.176544",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Belgian Beer Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Belgian Beer Cafe; brand: Belgian Beer Café's - U.S. & Canada; category: belgian_restaurant; confidence: 0.966; sources: meta, Overture-signals; id: 80c8e235-143a-439f-8dd2-e275322a0bd1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-80d740cdd870496a": {
+    "id": "EWR:restaurant:ovt-80d740cdd870496a",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Purse Dumpling Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.691398,
+        "lon": -74.176116,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Dim sum restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.691398/-74.176116",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Purse Dumpling Bar",
+        "quote_lang": "en",
+        "snippet": "name: Purse Dumpling Bar; category: dim_sum_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 80d740cd-d870-496a-8703-1218e2a6d216",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-87e27601d65947df": {
+    "id": "EWR:restaurant:ovt-87e27601d65947df",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jersey Mike's Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C94",
+      "geo": {
+        "lat": 40.695774,
+        "lon": -74.173055,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695774/-74.173055",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Jersey Mike's Subs",
+        "quote_lang": "en",
+        "snippet": "name: Jersey Mike's Subs; brand: Jersey Mike's Subs; category: sandwich_shop; confidence: 0.922; sources: meta, Overture-signals; id: 87e27601-d659-47df-8545-a427f9275ab1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-8b0e8e17122643ce": {
+    "id": "EWR:restaurant:ovt-8b0e8e17122643ce",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "World Bean",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C132",
+      "geo": {
+        "lat": 40.698234,
+        "lon": -74.179086,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.698234/-74.179086",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "World Bean",
+        "quote_lang": "en",
+        "snippet": "name: World Bean; category: coffee_shop; confidence: 0.784; sources: meta; id: 8b0e8e17-1226-43ce-8e81-98d2f43cbbe0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-8b903378bcf143e7": {
+    "id": "EWR:restaurant:ovt-8b903378bcf143e7",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C130",
+      "geo": {
+        "lat": 40.69764,
+        "lon": -74.17881,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69764/-74.17881",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; category: coffee_shop; confidence: 0.994; sources: Microsoft; id: 8b903378-bcf1-43e7-b26b-6e5f7b4bb2f5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-8e08e30368db49ba": {
+    "id": "EWR:restaurant:ovt-8e08e30368db49ba",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C103",
+      "geo": {
+        "lat": 40.696412,
+        "lon": -74.176023,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696412/-74.176023",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 8e08e303-68db-49ba-a39c-869d87f33315",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-8f629310647a4ce7": {
+    "id": "EWR:restaurant:ovt-8f629310647a4ce7",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Playa Bowls",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.683762,
+        "lon": -74.187274,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.683762/-74.187274",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Playa Bowls",
+        "quote_lang": "en",
+        "snippet": "name: Playa Bowls; category: fast_food_restaurant; confidence: 0.85; sources: Microsoft, Overture-signals; id: 8f629310-647a-4ce7-99be-55264320daa6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-920eaddaa2254cbc": {
+    "id": "EWR:restaurant:ovt-920eaddaa2254cbc",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "UPTOP PIZZERIA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.695807,
+        "lon": -74.177123,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695807/-74.177123",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "UPTOP PIZZERIA",
+        "quote_lang": "en",
+        "snippet": "name: UPTOP PIZZERIA; category: pizza_restaurant; confidence: 0.956; sources: meta; id: 920eadda-a225-4cbc-bf59-588979f5b51a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-93d336dd11fd4816": {
+    "id": "EWR:restaurant:ovt-93d336dd11fd4816",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smash Burger@ Newark Liberty International Airport/Terminal C-3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C132",
+      "geo": {
+        "lat": 40.698243,
+        "lon": -74.179118,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.698243/-74.179118",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Smash Burger@ Newark Liberty International Airport/Terminal C-3",
+        "quote_lang": "en",
+        "snippet": "name: Smash Burger@ Newark Liberty International Airport/Terminal C-3; category: burger_restaurant; confidence: 0.752; sources: meta; id: 93d336dd-11fd-4816-b113-2ae8b82a6062",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-94efb754bfb64657": {
+    "id": "EWR:restaurant:ovt-94efb754bfb64657",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Melange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.69602,
+        "lon": -74.17748,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69602/-74.17748",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Melange",
+        "quote_lang": "en",
+        "snippet": "name: Melange; category: restaurant; confidence: 0.85; sources: Microsoft; id: 94efb754-bfb6-4657-9354-28a2b3504cd1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-a0f2ad0b035a4e22": {
+    "id": "EWR:restaurant:ovt-a0f2ad0b035a4e22",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lick Candy Store",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C71",
+      "geo": {
+        "lat": 40.694768,
+        "lon": -74.175549,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694768/-74.175549",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Lick Candy Store",
+        "quote_lang": "en",
+        "snippet": "name: Lick Candy Store; category: candy_store; confidence: 0.666; sources: meta; id: a0f2ad0b-035a-4e22-9a19-de3aed2f74b2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-a193ea8cecdf4c0f": {
+    "id": "EWR:restaurant:ovt-a193ea8cecdf4c0f",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sora Japanese Cuisine & Sushi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.689069,
+        "lon": -74.17757,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.689069/-74.17757",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Sora Japanese Cuisine & Sushi",
+        "quote_lang": "en",
+        "snippet": "name: Sora Japanese Cuisine & Sushi; category: sushi_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: a193ea8c-ecdf-4c0f-a8e1-ae732413addc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-a42ecc23666d4d88": {
+    "id": "EWR:restaurant:ovt-a42ecc23666d4d88",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690312,
+        "lon": -74.176996,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690312/-74.176996",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.993; sources: meta, Overture-signals; id: a42ecc23-666d-4d88-ba34-a6d2ba91302b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-a6881ae738f648d1": {
+    "id": "EWR:restaurant:ovt-a6881ae738f648d1",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Zaro's Family Bakery",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690294,
+        "lon": -74.177247,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690294/-74.177247",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Zaro's Family Bakery",
+        "quote_lang": "en",
+        "snippet": "name: Zaro's Family Bakery; category: restaurant; confidence: 0.85; sources: Microsoft; id: a6881ae7-38f6-48d1-997e-93bf628bd240",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-a77643477c554925": {
+    "id": "EWR:restaurant:ovt-a77643477c554925",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smashburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690039,
+        "lon": -74.177016,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690039/-74.177016",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Smashburger",
+        "quote_lang": "en",
+        "snippet": "name: Smashburger; brand: Smashburger; category: burger_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: a7764347-7c55-4925-be4f-30d548cb4265",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-aa211d2165074752": {
+    "id": "EWR:restaurant:ovt-aa211d2165074752",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bento Sushi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.695673,
+        "lon": -74.177699,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695673/-74.177699",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Bento Sushi",
+        "quote_lang": "en",
+        "snippet": "name: Bento Sushi; category: sushi_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: aa211d21-6507-4752-8d4e-8cfffbc5e280",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-aab6e713d8894491": {
+    "id": "EWR:restaurant:ovt-aab6e713d8894491",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.696094,
+        "lon": -74.177234,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696094/-74.177234",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.993; sources: meta, Overture-signals; id: aab6e713-d889-4491-9efd-7dd3e67f000b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-acb318b39aa843e5": {
+    "id": "EWR:restaurant:ovt-acb318b39aa843e5",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Newark Liberty International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.6877,
+        "lon": -74.182363,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.6877/-74.182363",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Newark Liberty International Airport",
+        "quote_lang": "en",
+        "snippet": "name: Newark Liberty International Airport; brand: Shake Shack; category: fast_food_restaurant; confidence: 0.983; sources: AllThePlaces, Overture-signals; id: acb318b3-9aa8-43e5-8a1e-355cac0cc4cb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-ad8bdf7aa06e4617": {
+    "id": "EWR:restaurant:ovt-ad8bdf7aa06e4617",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Salsarita's Fresh Mexican Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690799,
+        "lon": -74.177283,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690799/-74.177283",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Salsarita's Fresh Mexican Grill",
+        "quote_lang": "en",
+        "snippet": "name: Salsarita's Fresh Mexican Grill; category: mexican_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: ad8bdf7a-a06e-4617-9e64-2d981feeb473",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b0362420a7444479": {
+    "id": "EWR:restaurant:ovt-b0362420a7444479",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin' Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A19",
+      "geo": {
+        "lat": 40.683861,
+        "lon": -74.182076,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.683861/-74.182076",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Dunkin' Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin' Donuts; category: coffee_shop; confidence: 0.85; sources: Microsoft; id: b0362420-a744-4479-8a08-efc14a4de426",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b1952d63dec34363": {
+    "id": "EWR:restaurant:ovt-b1952d63dec34363",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Beecher's Handmade Cheese - Newark Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.6916,
+        "lon": -74.17673,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.6916/-74.17673",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Beecher's Handmade Cheese - Newark Airport",
+        "quote_lang": "en",
+        "snippet": "name: Beecher's Handmade Cheese - Newark Airport; brand: Beecher's Handmade Cheese - Newark Airport; category: sandwich_shop; confidence: 0.811; sources: meta; id: b1952d63-dec3-4363-8f5c-c86164627320",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b2ac25421f7640a6": {
+    "id": "EWR:restaurant:ovt-b2ac25421f7640a6",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.684059,
+        "lon": -74.187761,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.684059/-74.187761",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: coffee_shop; confidence: 0.999; sources: meta, BrightQuery; id: b2ac2542-1f76-40a6-b197-143a303cc52d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b2f734f3f9c24a23": {
+    "id": "EWR:restaurant:ovt-b2f734f3f9c24a23",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Little Purse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C75",
+      "geo": {
+        "lat": 40.694517,
+        "lon": -74.173298,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Dim sum restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694517/-74.173298",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Little Purse",
+        "quote_lang": "en",
+        "snippet": "name: Little Purse; category: dim_sum_restaurant; confidence: 0.982; sources: meta, Overture-signals; id: b2f734f3-f9c2-4a23-acf5-8a34af309d84",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b359ca6380f4492f": {
+    "id": "EWR:restaurant:ovt-b359ca6380f4492f",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tony Roma's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687387,
+        "lon": -74.182441,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Steakhouse",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.687387/-74.182441",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Tony Roma's",
+        "quote_lang": "en",
+        "snippet": "name: Tony Roma's; category: steakhouse; confidence: 0.981; sources: Microsoft; id: b359ca63-80f4-492f-8f14-91f24be8afcc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b7bef1afa5664e7d": {
+    "id": "EWR:restaurant:ovt-b7bef1afa5664e7d",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.688869,
+        "lon": -74.177387,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.688869/-74.177387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: b7bef1af-a566-4e7d-bfdc-a2ef8551d196",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-b844fbe7e4154351": {
+    "id": "EWR:restaurant:ovt-b844fbe7e4154351",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wendy's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C112",
+      "geo": {
+        "lat": 40.697667,
+        "lon": -74.175021,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.697667/-74.175021",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Wendy's",
+        "quote_lang": "en",
+        "snippet": "name: Wendy's; category: burger_restaurant; confidence: 0.97; sources: Microsoft; id: b844fbe7-e415-4351-8798-f1e4b64b1435",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-bb49a1c1f5df4c55": {
+    "id": "EWR:restaurant:ovt-bb49a1c1f5df4c55",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Piattino: A Neighborhood Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B68",
+      "geo": {
+        "lat": 40.692073,
+        "lon": -74.174426,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.692073/-74.174426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Piattino: A Neighborhood Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Piattino: A Neighborhood Bistro; category: pizza_restaurant; confidence: 0.98; sources: Microsoft, Overture-signals; id: bb49a1c1-f5df-4c55-a156-135f83d1fb67",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-bdb5d201c0cc4549": {
+    "id": "EWR:restaurant:ovt-bdb5d201c0cc4549",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jersey Mike's Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.68953,
+        "lon": -74.17446,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.68953/-74.17446",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Jersey Mike's Subs",
+        "quote_lang": "en",
+        "snippet": "name: Jersey Mike's Subs; brand: Jersey Mike's Subs; category: sandwich_shop; confidence: 0.986; sources: meta, Overture-signals; id: bdb5d201-c0cc-4549-8674-3290e1ad9976",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-bdf81da5b7804fae": {
+    "id": "EWR:restaurant:ovt-bdf81da5b7804fae",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tony + Benny's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690158,
+        "lon": -74.177211,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690158/-74.177211",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Tony + Benny's",
+        "quote_lang": "en",
+        "snippet": "name: Tony + Benny's; category: pizza_restaurant; confidence: 0.958; sources: Microsoft, Overture-signals; id: bdf81da5-b780-4fae-b27f-5f6e22d76740",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-c299601a065e41ec": {
+    "id": "EWR:restaurant:ovt-c299601a065e41ec",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wabi Sabi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C90",
+      "geo": {
+        "lat": 40.695058,
+        "lon": -74.173654,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian fusion restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695058/-74.173654",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Wabi Sabi",
+        "quote_lang": "en",
+        "snippet": "name: Wabi Sabi; category: asian_fusion_restaurant; confidence: 0.967; sources: meta, Overture-signals; id: c299601a-065e-41ec-8db6-8417bf76e29f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-c63167f9ffa14e0c": {
+    "id": "EWR:restaurant:ovt-c63167f9ffa14e0c",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Earl of Sandwich",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687689,
+        "lon": -74.181775,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.687689/-74.181775",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Earl of Sandwich",
+        "quote_lang": "en",
+        "snippet": "name: Earl of Sandwich; category: sandwich_shop; confidence: 0.952; sources: Microsoft, Overture-signals; id: c63167f9-ffa1-4e0c-ab60-57ce18c12471",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-c684ff424a654fde": {
+    "id": "EWR:restaurant:ovt-c684ff424a654fde",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panda Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690094,
+        "lon": -74.177435,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.690094/-74.177435",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Panda Express",
+        "quote_lang": "en",
+        "snippet": "name: Panda Express; brand: Panda Express México; category: chinese_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: c684ff42-4a65-4fde-95c4-5ef379c38f57",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-c94a3ef478ef4081": {
+    "id": "EWR:restaurant:ovt-c94a3ef478ef4081",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C84",
+      "geo": {
+        "lat": 40.69397,
+        "lon": -74.17261,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69397/-74.17261",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 1; sources: Uberall, Overture-signals; id: c94a3ef4-78ef-4081-b3b2-76dedb11a46a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-caafce039a8a42b1": {
+    "id": "EWR:restaurant:ovt-caafce039a8a42b1",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Philly Cheesesteaks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C90",
+      "geo": {
+        "lat": 40.695057,
+        "lon": -74.173759,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695057/-74.173759",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Philly Cheesesteaks",
+        "quote_lang": "en",
+        "snippet": "name: Philly Cheesesteaks; category: sandwich_shop; confidence: 0.747; sources: meta; id: caafce03-9a8a-42b1-bfa4-e26d02431c5a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-cbe4f2c52beb44aa": {
+    "id": "EWR:restaurant:ovt-cbe4f2c52beb44aa",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Surf Bar Oases",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C80",
+      "geo": {
+        "lat": 40.694525,
+        "lon": -74.173239,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694525/-74.173239",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Surf Bar Oases",
+        "quote_lang": "en",
+        "snippet": "name: Surf Bar Oases; category: seafood_restaurant; confidence: 0.944; sources: meta; id: cbe4f2c5-2beb-44aa-8559-a5f6781b7880",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-d4b04ff8a9324b71": {
+    "id": "EWR:restaurant:ovt-d4b04ff8a9324b71",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Melange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C90",
+      "geo": {
+        "lat": 40.695081,
+        "lon": -74.173688,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695081/-74.173688",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Melange",
+        "quote_lang": "en",
+        "snippet": "name: Melange; category: bakery; confidence: 0.925; sources: meta, Overture-signals; id: d4b04ff8-a932-4b71-b754-c2b92785ddca",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-d7d0d89b72474fcd": {
+    "id": "EWR:restaurant:ovt-d7d0d89b72474fcd",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Red Mango",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.696011,
+        "lon": -74.178131,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696011/-74.178131",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Red Mango",
+        "quote_lang": "en",
+        "snippet": "name: Red Mango; category: restaurant; confidence: 0.849; sources: meta; id: d7d0d89b-7247-4fcd-87b3-32f7fb063945",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-d91b2255700b436f": {
+    "id": "EWR:restaurant:ovt-d91b2255700b436f",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wanderlust Burger Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C92",
+      "geo": {
+        "lat": 40.695597,
+        "lon": -74.173282,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695597/-74.173282",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Wanderlust Burger Bar",
+        "quote_lang": "en",
+        "snippet": "name: Wanderlust Burger Bar; category: burger_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: d91b2255-700b-436f-9504-478bacaa5ffc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e038146d8b664280": {
+    "id": "EWR:restaurant:ovt-e038146d8b664280",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wendy's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687531,
+        "lon": -74.182186,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.687531/-74.182186",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Wendy's",
+        "quote_lang": "en",
+        "snippet": "name: Wendy's; brand: Wendy's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces, Overture-signals; id: e038146d-8b66-4280-8bff-16ee6ea85860",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e1ea0689d79a4c39": {
+    "id": "EWR:restaurant:ovt-e1ea0689d79a4c39",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Riviera",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C74",
+      "geo": {
+        "lat": 40.694655,
+        "lon": -74.17396,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "European restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694655/-74.17396",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Riviera",
+        "quote_lang": "en",
+        "snippet": "name: Riviera; category: european_restaurant; confidence: 0.985; sources: meta, Overture-signals; id: e1ea0689-d79a-4c39-80f7-4ef6eeec7090",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e2ffd88a59d34b1d": {
+    "id": "EWR:restaurant:ovt-e2ffd88a59d34b1d",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Breakfast Boli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.69602,
+        "lon": -74.17748,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.69602/-74.17748",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Breakfast Boli",
+        "quote_lang": "en",
+        "snippet": "name: Breakfast Boli; category: breakfast_and_brunch_restaurant; confidence: 0.85; sources: Microsoft; id: e2ffd88a-59d3-4b1d-8f32-6e214cb57596",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e619b6edb3be4697": {
+    "id": "EWR:restaurant:ovt-e619b6edb3be4697",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Eggy Weggy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C101",
+      "geo": {
+        "lat": 40.696129,
+        "lon": -74.176993,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696129/-74.176993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Eggy Weggy",
+        "quote_lang": "en",
+        "snippet": "name: Eggy Weggy; category: breakfast_and_brunch_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: e619b6ed-b3be-4697-89d2-76c570e4bf0f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e63c0554a3d845fc": {
+    "id": "EWR:restaurant:ovt-e63c0554a3d845fc",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Zaro's Family Bakery",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A9",
+      "geo": {
+        "lat": 40.683808,
+        "lon": -74.186439,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.683808/-74.186439",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Zaro's Family Bakery",
+        "quote_lang": "en",
+        "snippet": "name: Zaro's Family Bakery; category: restaurant; confidence: 0.85; sources: Microsoft; id: e63c0554-a3d8-45fc-9f00-f9a98d08883b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-e948503b59db4acc": {
+    "id": "EWR:restaurant:ovt-e948503b59db4acc",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vesper Tavern",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C75",
+      "geo": {
+        "lat": 40.694431,
+        "lon": -74.173281,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694431/-74.173281",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Vesper Tavern",
+        "quote_lang": "en",
+        "snippet": "name: Vesper Tavern; category: american_restaurant; confidence: 0.986; sources: meta, Overture-signals; id: e948503b-59db-4acc-b3ed-e3d8ae213e12",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-ef801e9b64814e4d": {
+    "id": "EWR:restaurant:ovt-ef801e9b64814e4d",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Happy Clam",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C107",
+      "geo": {
+        "lat": 40.697022,
+        "lon": -74.175572,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.697022/-74.175572",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "The Happy Clam",
+        "quote_lang": "en",
+        "snippet": "name: The Happy Clam; category: italian_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: ef801e9b-6481-4e4d-8595-c9950129560a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-f17b9bb1ef334a71": {
+    "id": "EWR:restaurant:ovt-f17b9bb1ef334a71",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jamba",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C101",
+      "geo": {
+        "lat": 40.696038,
+        "lon": -74.177078,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.696038/-74.177078",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Jamba",
+        "quote_lang": "en",
+        "snippet": "name: Jamba; brand: Jamba; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: f17b9bb1-ef33-4a71-a768-b46eebff1b1f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-f2de72970da54004": {
+    "id": "EWR:restaurant:ovt-f2de72970da54004",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garden State Diner",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C107",
+      "geo": {
+        "lat": 40.697141,
+        "lon": -74.175416,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Diner",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.697141/-74.175416",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Garden State Diner",
+        "quote_lang": "en",
+        "snippet": "name: Garden State Diner; category: diner; confidence: 0.99; sources: meta, Overture-signals; id: f2de7297-0da5-4004-bd30-4a3081e27800",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:restaurant:ovt-fe5fa09e85334276": {
+    "id": "EWR:restaurant:ovt-fe5fa09e85334276",
+    "airport": "EWR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Poppy's Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C80",
+      "geo": {
+        "lat": 40.694946,
+        "lon": -74.173529,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.694946/-74.173529",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Poppy's Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Poppy's Bagels; category: bagel_shop; confidence: 0.969; sources: meta; id: fe5fa09e-8533-4276-94cf-14c1eee6327a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

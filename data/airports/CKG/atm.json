@@ -1,0 +1,61 @@
+{
+  "CKG:atm:osm-n4927572721": {
+    "id": "CKG:atm:osm-n4927572721",
+    "airport": "CKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, ABC Bank /works with international cards/departures",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.720437,
+        "lon": 106.634886,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ABC Bank /works with international cards/departures",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4927572721",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=ABC Bank /works with international cards/departures",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

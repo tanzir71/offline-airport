@@ -1,0 +1,53 @@
+{
+  "DMK:bus:osm-n9455207989": {
+    "id": "DMK:bus:osm-n9455207989",
+    "airport": "DMK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Don Mueang Airport Terminal (Warehouse)",
+      "lang": "en",
+      "local": "ท่ารถท่าอากาศยานดอนเมือง (คลังสินค้า)"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.902667,
+        "lon": 100.593392,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-12-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9455207989",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

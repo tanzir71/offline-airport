@@ -1,0 +1,3188 @@
+{
+  "SFO:restaurant:ovt-0210c546a6504a17": {
+    "id": "SFO:restaurant:ovt-0210c546a6504a17",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boudin Bakery Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 37.613186,
+        "lon": -122.388993,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.613186/-122.388993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Boudin Bakery Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Boudin Bakery Cafe; category: bakery; confidence: 0.945; sources: meta, Overture-signals; id: 0210c546-a650-4a17-b4d1-28b9378184cd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-02e770e0c10b4dde": {
+    "id": "SFO:restaurant:ovt-02e770e0c10b4dde",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Indulge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A14",
+      "geo": {
+        "lat": 37.611767,
+        "lon": -122.390084,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.611767/-122.390084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Indulge",
+        "quote_lang": "en",
+        "snippet": "name: Indulge; category: candy_store; confidence: 0.61; sources: meta; id: 02e770e0-c10b-4dde-b91e-df01e5d4794b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-090d3416650643db": {
+    "id": "SFO:restaurant:ovt-090d3416650643db",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lark Creek Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 37.617384,
+        "lon": -122.381816,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617384/-122.381816",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Lark Creek Grill",
+        "quote_lang": "en",
+        "snippet": "name: Lark Creek Grill; category: american_restaurant; confidence: 0.96; sources: meta, Overture-signals; id: 090d3416-6506-43db-920b-36f88fa90c8d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-12c32207acf44015": {
+    "id": "SFO:restaurant:ovt-12c32207acf44015",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Indulge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616294,
+        "lon": -122.389996,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.616294/-122.389996",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Indulge",
+        "quote_lang": "en",
+        "snippet": "name: Indulge; category: candy_store; confidence: 0.935; sources: meta, Overture-signals; id: 12c32207-acf4-4015-bcca-07032e893190",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-146a9daa27f2441d": {
+    "id": "SFO:restaurant:ovt-146a9daa27f2441d",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 37.618354,
+        "lon": -122.386064,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618354/-122.386064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.993; sources: meta, Overture-signals; id: 146a9daa-27f2-441d-accc-f57dca8a5997",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-1654157ecfb349fd": {
+    "id": "SFO:restaurant:ovt-1654157ecfb349fd",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Javabot",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615034,
+        "lon": -122.389167,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615034/-122.389167",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Javabot",
+        "quote_lang": "en",
+        "snippet": "name: Javabot; category: coffee_shop; confidence: 0.693; sources: meta; id: 1654157e-cfb3-49fd-9276-fa3a1ccbb724",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-26b8ff2289a84ce1": {
+    "id": "SFO:restaurant:ovt-26b8ff2289a84ce1",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbird Chicken",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B13",
+      "geo": {
+        "lat": 37.612215,
+        "lon": -122.384984,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.612215/-122.384984",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Starbird Chicken",
+        "quote_lang": "en",
+        "snippet": "name: Starbird Chicken; category: chicken_restaurant; confidence: 0.955; sources: meta, Overture-signals; id: 26b8ff22-89a8-4ce1-8a16-506621e2b448",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-2d607350a26749cd": {
+    "id": "SFO:restaurant:ovt-2d607350a26749cd",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Chocolate Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G7",
+      "geo": {
+        "lat": 37.618029,
+        "lon": -122.392112,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618029/-122.392112",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "The Chocolate Market",
+        "quote_lang": "en",
+        "snippet": "name: The Chocolate Market ; category: chocolatier; confidence: 0.635; sources: meta, Overture-signals; id: 2d607350-a267-49cd-ad0a-3a039add9489",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-30003d025b2c4a6c": {
+    "id": "SFO:restaurant:ovt-30003d025b2c4a6c",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "See's Candies",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F16",
+      "geo": {
+        "lat": 37.620673,
+        "lon": -122.389305,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620673/-122.389305",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "See's Candies",
+        "quote_lang": "en",
+        "snippet": "name: See's Candies; category: candy_store; confidence: 0.947; sources: Foursquare, Overture-signals; id: 30003d02-5b2c-4a6c-a874-f40c493a20dc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-3c7a3d34980648fb": {
+    "id": "SFO:restaurant:ovt-3c7a3d34980648fb",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Roasting Plant Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614892,
+        "lon": -122.389239,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.614892/-122.389239",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Roasting Plant Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Roasting Plant Coffee; brand: Roasting Plant Coffee; category: coffee_shop; confidence: 0.969; sources: meta, Overture-signals; id: 3c7a3d34-9806-48fb-81b9-9e8a1923e469",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-452f6cf227ef4ab1": {
+    "id": "SFO:restaurant:ovt-452f6cf227ef4ab1",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pinkberry",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D9",
+      "geo": {
+        "lat": 37.617501,
+        "lon": -122.381429,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Frozen yogurt shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617501/-122.381429",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Pinkberry",
+        "quote_lang": "en",
+        "snippet": "name: Pinkberry; brand: Pinkberry Türkiye; category: frozen_yogurt_shop; confidence: 0.976; sources: meta, Overture-signals; id: 452f6cf2-27ef-4ab1-a411-65876724230b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-4da6b43af4b44ea2": {
+    "id": "SFO:restaurant:ovt-4da6b43af4b44ea2",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Valencia Street Station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A12",
+      "geo": {
+        "lat": 37.611889,
+        "lon": -122.390129,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.611889/-122.390129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Valencia Street Station",
+        "quote_lang": "en",
+        "snippet": "name: Valencia Street Station; category: cafe; confidence: 0.974; sources: meta, Overture-signals; id: 4da6b43a-f4b4-4ea2-96b2-95773d50e678",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-50b4a7b94d084a34": {
+    "id": "SFO:restaurant:ovt-50b4a7b94d084a34",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Urban Tortilla",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E9",
+      "geo": {
+        "lat": 37.61909,
+        "lon": -122.384164,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61909/-122.384164",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Urban Tortilla",
+        "quote_lang": "en",
+        "snippet": "name: Urban Tortilla; category: mexican_restaurant; confidence: 0.973; sources: meta, Overture-signals; id: 50b4a7b9-4d08-4a34-a314-52f2e677c276",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-548ed775358d49ff": {
+    "id": "SFO:restaurant:ovt-548ed775358d49ff",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Andalé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 37.617615,
+        "lon": -122.381664,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617615/-122.381664",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Andalé",
+        "quote_lang": "en",
+        "snippet": "name: Andalé; category: mexican_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 548ed775-358d-49ff-81fc-0bc1a4396599",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-5b5b7fbfed2a4c07": {
+    "id": "SFO:restaurant:ovt-5b5b7fbfed2a4c07",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dogpatch Bakehouse & Caffe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E13",
+      "geo": {
+        "lat": 37.619399,
+        "lon": -122.384166,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.619399/-122.384166",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Dogpatch Bakehouse & Caffe",
+        "quote_lang": "en",
+        "snippet": "name: Dogpatch Bakehouse & Caffe; category: cafe; confidence: 0.971; sources: meta, Overture-signals; id: 5b5b7fbf-ed2a-4c07-a9db-57dc6d57b744",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-5be5abe2f5694f02": {
+    "id": "SFO:restaurant:ovt-5be5abe2f5694f02",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fraiche",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F12",
+      "geo": {
+        "lat": 37.620093,
+        "lon": -122.388255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Frozen yogurt shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620093/-122.388255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Fraiche",
+        "quote_lang": "en",
+        "snippet": "name: Fraiche; category: frozen_yogurt_shop; confidence: 0.911; sources: meta, Overture-signals; id: 5be5abe2-f569-4f02-a08f-b3b818a32fb3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-5f693e49d48a47c7": {
+    "id": "SFO:restaurant:ovt-5f693e49d48a47c7",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pie Five Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F12",
+      "geo": {
+        "lat": 37.620079,
+        "lon": -122.388038,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620079/-122.388038",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Pie Five Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Pie Five Pizza; category: pizza_restaurant; confidence: 0.905; sources: Foursquare, Overture-signals; id: 5f693e49-d48a-47c7-9762-36212fe6ded6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-6273bca54d6c4f6b": {
+    "id": "SFO:restaurant:ovt-6273bca54d6c4f6b",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "District Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.619115,
+        "lon": -122.381627,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.619115/-122.381627",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "District Market",
+        "quote_lang": "en",
+        "snippet": "name: District Market; brand: See's Candies; category: candy_store; confidence: 0.8; sources: AllThePlaces; id: 6273bca5-4d6c-4f6b-a0b8-e1da476e9fe7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-655f657488224a56": {
+    "id": "SFO:restaurant:ovt-655f657488224a56",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A3",
+      "geo": {
+        "lat": 37.614113,
+        "lon": -122.388719,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.614113/-122.388719",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Peet's Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee; brand: Peet's Coffee; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 655f6574-8822-4a56-9fac-f2a481fa9ea1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-673ac3b0a70f4c51": {
+    "id": "SFO:restaurant:ovt-673ac3b0a70f4c51",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Amy's Drive Thru",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B6",
+      "geo": {
+        "lat": 37.613221,
+        "lon": -122.384838,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.613221/-122.384838",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Amy's Drive Thru",
+        "quote_lang": "en",
+        "snippet": "name: Amy's Drive Thru; category: burger_restaurant; confidence: 0.715; sources: Foursquare, Overture-signals; id: 673ac3b0-a70f-4c51-a547-1720b304fb23",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-72df7651e8aa4503": {
+    "id": "SFO:restaurant:ovt-72df7651e8aa4503",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "San Francisco Fisherman's Wharf",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C6",
+      "geo": {
+        "lat": 37.614791,
+        "lon": -122.382703,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.614791/-122.382703",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "San Francisco Fisherman's Wharf",
+        "quote_lang": "en",
+        "snippet": "name: San Francisco Fisherman's Wharf; category: seafood_restaurant; confidence: 0.706; sources: meta; id: 72df7651-e8aa-4503-9032-8ea3bbd669e7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-788bac84114b4e24": {
+    "id": "SFO:restaurant:ovt-788bac84114b4e24",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee & Tea",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D4",
+      "geo": {
+        "lat": 37.617154,
+        "lon": -122.381417,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617154/-122.381417",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Peet's Coffee & Tea",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee & Tea; category: coffee_shop; confidence: 0.981; sources: Microsoft, Overture-signals; id: 788bac84-114b-4e24-ba96-bfcebb962c11",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-7a24001b8b434315": {
+    "id": "SFO:restaurant:ovt-7a24001b8b434315",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gott's Roadside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A11",
+      "geo": {
+        "lat": 37.611556,
+        "lon": -122.389887,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.611556/-122.389887",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Gott's Roadside",
+        "quote_lang": "en",
+        "snippet": "name: Gott's Roadside; brand: Gott's Roadside; category: burger_restaurant; confidence: 0.96; sources: meta, Overture-signals; id: 7a24001b-8b43-4315-842c-b83b9c8e12f6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-7e9b7ff5162c434c": {
+    "id": "SFO:restaurant:ovt-7e9b7ff5162c434c",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "1300 On Fillmore",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G8",
+      "geo": {
+        "lat": 37.618523,
+        "lon": -122.39329,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Southern american restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618523/-122.39329",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "1300 On Fillmore",
+        "quote_lang": "en",
+        "snippet": "name: 1300 On Fillmore; category: southern_american_restaurant; confidence: 0.899; sources: meta, Overture-signals; id: 7e9b7ff5-162c-434c-840c-ea3858dceca8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-93e72cfb453b4d36": {
+    "id": "SFO:restaurant:ovt-93e72cfb453b4d36",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Green Beans Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F11",
+      "geo": {
+        "lat": 37.620074,
+        "lon": -122.387772,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620074/-122.387772",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Green Beans Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Green Beans Coffee Company; brand: Green Beans Coffee Company; category: coffee_shop; confidence: 0.973; sources: meta, Overture-signals; id: 93e72cfb-453b-4d36-b3fd-8233606cc29c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-940a6655241249a7": {
+    "id": "SFO:restaurant:ovt-940a6655241249a7",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ladle and Leaf",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F12",
+      "geo": {
+        "lat": 37.619724,
+        "lon": -122.387779,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Soup restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.619724/-122.387779",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Ladle and Leaf",
+        "quote_lang": "en",
+        "snippet": "name: Ladle and Leaf; brand: Ladle & Leaf; category: soup_restaurant; confidence: 0.957; sources: meta, Overture-signals; id: 940a6655-2412-49a7-8206-eead40526209",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-96d8534554f74014": {
+    "id": "SFO:restaurant:ovt-96d8534554f74014",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mama Go's Filipino Cuisine",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B18",
+      "geo": {
+        "lat": 37.610935,
+        "lon": -122.385652,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Filipino restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.610935/-122.385652",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Mama Go's Filipino Cuisine",
+        "quote_lang": "en",
+        "snippet": "name: Mama Go's Filipino Cuisine; category: filipino_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 96d85345-54f7-4014-859d-548d53bf1a70",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-979078d947f24aa1": {
+    "id": "SFO:restaurant:ovt-979078d947f24aa1",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tomokazu",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G7",
+      "geo": {
+        "lat": 37.618043,
+        "lon": -122.392255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618043/-122.392255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Tomokazu",
+        "quote_lang": "en",
+        "snippet": "name: Tomokazu; category: japanese_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: 979078d9-47f2-4aa1-aea8-18283111024f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-9a9a04a7134f49f4": {
+    "id": "SFO:restaurant:ovt-9a9a04a7134f49f4",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bun Mee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F11",
+      "geo": {
+        "lat": 37.619959,
+        "lon": -122.387727,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.619959/-122.387727",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Bun Mee",
+        "quote_lang": "en",
+        "snippet": "name: Bun Mee; brand: Bun Mee; category: sandwich_shop; confidence: 0.995; sources: meta; id: 9a9a04a7-134f-49f4-bfca-9562fa6a963d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-9b276dfe5f5a4d09": {
+    "id": "SFO:restaurant:ovt-9b276dfe5f5a4d09",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wendy's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61704,
+        "lon": -122.383591,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61704/-122.383591",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Wendy's",
+        "quote_lang": "en",
+        "snippet": "name: Wendy's; category: breakfast_and_brunch_restaurant; confidence: 0.979; sources: Microsoft, Overture-signals; id: 9b276dfe-5f5a-4d09-9de0-3d2062df4c95",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-9c861c5ecd3f456a": {
+    "id": "SFO:restaurant:ovt-9c861c5ecd3f456a",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61548,
+        "lon": -122.38964,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61548/-122.38964",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 9c861c5e-cd3f-456a-a30e-8aa6ae1c1159",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-b1dd3e0ee2994aa3": {
+    "id": "SFO:restaurant:ovt-b1dd3e0ee2994aa3",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drake's Flyaway",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B27",
+      "geo": {
+        "lat": 37.610956,
+        "lon": -122.386196,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.610956/-122.386196",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Drake's Flyaway",
+        "quote_lang": "en",
+        "snippet": "name: Drake's Flyaway; category: gastropub; confidence: 0.923; sources: meta, Overture-signals; id: b1dd3e0e-e299-4aa3-b7bd-43dc8bec4bc2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-b7b7d223261c438d": {
+    "id": "SFO:restaurant:ovt-b7b7d223261c438d",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee & Tea",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B21",
+      "geo": {
+        "lat": 37.610679,
+        "lon": -122.385846,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.610679/-122.385846",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Peet's Coffee & Tea",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee & Tea; category: coffee_shop; confidence: 0.85; sources: Microsoft; id: b7b7d223-261c-438d-86f9-c4eadcb82319",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-be176dedf6a04869": {
+    "id": "SFO:restaurant:ovt-be176dedf6a04869",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drake's Flyaway",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C4",
+      "geo": {
+        "lat": 37.615012,
+        "lon": -122.382958,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615012/-122.382958",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Drake's Flyaway",
+        "quote_lang": "en",
+        "snippet": "name: Drake's Flyaway; category: restaurant; confidence: 0.875; sources: meta, Overture-signals; id: be176ded-f6a0-4869-ba1d-4501f84b54b4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-beaf506123384e11": {
+    "id": "SFO:restaurant:ovt-beaf506123384e11",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger Joint",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 37.617733,
+        "lon": -122.381639,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617733/-122.381639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Burger Joint",
+        "quote_lang": "en",
+        "snippet": "name: Burger Joint; category: burger_restaurant; confidence: 0.967; sources: meta, Overture-signals; id: beaf5061-2338-4e11-a4e1-7940b7b44e7d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-c0536def6bc94c99": {
+    "id": "SFO:restaurant:ovt-c0536def6bc94c99",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boudin Bakery Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F11",
+      "geo": {
+        "lat": 37.619872,
+        "lon": -122.387619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.619872/-122.387619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Boudin Bakery Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Boudin Bakery Cafe; category: bakery; confidence: 0.961; sources: Uberall, Overture-signals; id: c0536def-6bc9-4c99-88ef-da56994eafb3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-c08abf9ac38d439f": {
+    "id": "SFO:restaurant:ovt-c08abf9ac38d439f",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615477,
+        "lon": -122.38964,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615477/-122.38964",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 0.993; sources: Uberall, Overture-signals; id: c08abf9a-c38d-439f-8bff-7d5ddc38163b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-c29ba0934c274fc3": {
+    "id": "SFO:restaurant:ovt-c29ba0934c274fc3",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bun Mee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614538,
+        "lon": -122.385374,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vietnamese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.614538/-122.385374",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Bun Mee",
+        "quote_lang": "en",
+        "snippet": "name: Bun Mee; brand: Bun Mee; category: vietnamese_restaurant; confidence: 0.972; sources: meta, Overture-signals; id: c29ba093-4c27-4fc3-a7a9-46d8b9ac88bd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-c6c761f348834025": {
+    "id": "SFO:restaurant:ovt-c6c761f348834025",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Koi Palace Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.6165,
+        "lon": -122.388881,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.6165/-122.388881",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Koi Palace Express",
+        "quote_lang": "en",
+        "snippet": "name: Koi Palace Express; brand: Koi Palace; category: chinese_restaurant; confidence: 0.973; sources: meta, Overture-signals; id: c6c761f3-4883-4025-a330-41bc84e3db80",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-c6f9b1da857d46c9": {
+    "id": "SFO:restaurant:ovt-c6f9b1da857d46c9",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "SFO Hawaiian Airlines",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A8",
+      "geo": {
+        "lat": 37.612295,
+        "lon": -122.38946,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Hawaiian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.612295/-122.38946",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "SFO Hawaiian Airlines",
+        "quote_lang": "en",
+        "snippet": "name: SFO Hawaiian Airlines; category: hawaiian_restaurant; confidence: 0.614; sources: meta; id: c6f9b1da-857d-46c9-bf35-f1b38f480a94",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-cf6b5744d12b473b": {
+    "id": "SFO:restaurant:ovt-cf6b5744d12b473b",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wakaba",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D10",
+      "geo": {
+        "lat": 37.617735,
+        "lon": -122.381344,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.617735/-122.381344",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Wakaba",
+        "quote_lang": "en",
+        "snippet": "name: Wakaba; category: japanese_restaurant; confidence: 0.949; sources: meta, Overture-signals; id: cf6b5744-d12b-473b-81dd-1b6b8f41dd2d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-cfee0764d758453f": {
+    "id": "SFO:restaurant:ovt-cfee0764d758453f",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Klein's Deli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B10",
+      "geo": {
+        "lat": 37.612583,
+        "lon": -122.38557,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Delicatessen",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.612583/-122.38557",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Klein's Deli",
+        "quote_lang": "en",
+        "snippet": "name: Klein's Deli; category: delicatessen; confidence: 0.792; sources: meta; id: cfee0764-d758-453f-a87e-b7ec068062f6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-d60e28acda3741b1": {
+    "id": "SFO:restaurant:ovt-d60e28acda3741b1",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sankaku",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 37.618215,
+        "lon": -122.386149,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618215/-122.386149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Sankaku",
+        "quote_lang": "en",
+        "snippet": "name: Sankaku; category: japanese_restaurant; confidence: 0.955; sources: meta, Overture-signals; id: d60e28ac-da37-41b1-af0b-9dc1a6d8f6eb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-d7ec56f1842a4b5f": {
+    "id": "SFO:restaurant:ovt-d7ec56f1842a4b5f",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Union Street Gastropub",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E3",
+      "geo": {
+        "lat": 37.618451,
+        "lon": -122.385394,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.618451/-122.385394",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Union Street Gastropub",
+        "quote_lang": "en",
+        "snippet": "name: Union Street Gastropub; category: gastropub; confidence: 0.957; sources: meta, Overture-signals; id: d7ec56f1-842a-4b5f-9753-9243a6f872b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-d94a1466ad2341be": {
+    "id": "SFO:restaurant:ovt-d94a1466ad2341be",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Napa Farms Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 37.61709,
+        "lon": -122.382512,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61709/-122.382512",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Napa Farms Market",
+        "quote_lang": "en",
+        "snippet": "name: Napa Farms Market; category: pizza_restaurant; confidence: 0.976; sources: meta, Overture-signals; id: d94a1466-ad23-41be-9e89-4af78d462a69",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-dcf1ecd276b54e10": {
+    "id": "SFO:restaurant:ovt-dcf1ecd276b54e10",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Klein's Deli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F14",
+      "geo": {
+        "lat": 37.620353,
+        "lon": -122.388844,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Delicatessen",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620353/-122.388844",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Klein's Deli",
+        "quote_lang": "en",
+        "snippet": "name: Klein's Deli; category: delicatessen; confidence: 0.973; sources: meta, Overture-signals; id: dcf1ecd2-76b5-4e10-a536-086a1fcbc031",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-e2532d818d514e28": {
+    "id": "SFO:restaurant:ovt-e2532d818d514e28",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Farmerbrown",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C6",
+      "geo": {
+        "lat": 37.614906,
+        "lon": -122.382866,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Comfort food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.614906/-122.382866",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Farmerbrown",
+        "quote_lang": "en",
+        "snippet": "name: Farmerbrown; category: comfort_food_restaurant; confidence: 0.973; sources: meta, Overture-signals; id: e2532d81-8d51-4e28-863e-0d25e3630409",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-ec1752de1bc04f2b": {
+    "id": "SFO:restaurant:ovt-ec1752de1bc04f2b",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Samovar Tea Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615227,
+        "lon": -122.388719,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Tea room",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615227/-122.388719",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Samovar Tea Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Samovar Tea Lounge; brand: Samovar Tea; category: tea_room; confidence: 0.699; sources: meta; id: ec1752de-1bc0-4f2b-a2b1-8e69205e877b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-ee10b3db753148a7": {
+    "id": "SFO:restaurant:ovt-ee10b3db753148a7",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Manufactory Food Hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A6",
+      "geo": {
+        "lat": 37.61282,
+        "lon": -122.389261,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61282/-122.389261",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "The Manufactory Food Hall",
+        "quote_lang": "en",
+        "snippet": "name: The Manufactory Food Hall; category: restaurant; confidence: 0.949; sources: meta, Overture-signals; id: ee10b3db-7531-48a7-b962-303ad41aa814",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-ee219d845e8242de": {
+    "id": "SFO:restaurant:ovt-ee219d845e8242de",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Potrero Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616148,
+        "lon": -122.38938,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.616148/-122.38938",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Potrero Grill",
+        "quote_lang": "en",
+        "snippet": "name: Potrero Grill; category: american_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: ee219d84-5e82-42de-8f00-2a02be09d1e5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-ee67bfba64984224": {
+    "id": "SFO:restaurant:ovt-ee67bfba64984224",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Green Beans Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615863,
+        "lon": -122.384176,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615863/-122.384176",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Green Beans Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Green Beans Coffee Company; brand: Green Beans Coffee Company; category: coffee_shop; confidence: 0.973; sources: meta; id: ee67bfba-6498-4224-842b-c9445f72eb58",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-f20f31e247124122": {
+    "id": "SFO:restaurant:ovt-f20f31e247124122",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F17",
+      "geo": {
+        "lat": 37.620927,
+        "lon": -122.389832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.620927/-122.389832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Peet's Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee; category: coffee_shop; confidence: 0.999; sources: meta; id: f20f31e2-4712-4122-abf5-09d7319f9efb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-f83a7036787042f2": {
+    "id": "SFO:restaurant:ovt-f83a7036787042f2",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Illy Caffe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B11",
+      "geo": {
+        "lat": 37.613008,
+        "lon": -122.384943,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.613008/-122.384943",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Illy Caffe",
+        "quote_lang": "en",
+        "snippet": "name: Illy Caffe; category: coffee_shop; confidence: 0.984; sources: meta, Overture-signals; id: f83a7036-7870-42f2-9dc7-bb4270bd41be",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:restaurant:ovt-f93a57476fc24b87": {
+    "id": "SFO:restaurant:ovt-f93a57476fc24b87",
+    "airport": "SFO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "CAFE X",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E4",
+      "geo": {
+        "lat": 37.61803,
+        "lon": -122.384981,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.61803/-122.384981",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "CAFE X",
+        "quote_lang": "en",
+        "snippet": "name: CAFE X; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: f93a5747-6fc2-4b87-8792-a36a52fdba6a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

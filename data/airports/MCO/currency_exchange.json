@@ -1,0 +1,120 @@
+{
+  "MCO:currency_exchange:ovt-8e7d1a165c4348ac": {
+    "id": "MCO:currency_exchange:ovt-8e7d1a165c4348ac",
+    "airport": "MCO",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Interchange Us Llc",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.430685,
+        "lon": -81.305927,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.430685/-81.305927",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:13.388Z",
+        "quote": "Interchange Us Llc",
+        "quote_lang": "en",
+        "snippet": "name: Interchange Us Llc; category: currency_exchange; confidence: 0.75; sources: BrightQuery, Overture-signals; id: 8e7d1a16-5c43-48ac-9cad-9b70a33d111e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MCO:currency_exchange:ovt-c90bd92264bf4515": {
+    "id": "MCO:currency_exchange:ovt-c90bd92264bf4515",
+    "airport": "MCO",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange International",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.431457,
+        "lon": -81.308441,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.431457/-81.308441",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:13.388Z",
+        "quote": "Currency Exchange International",
+        "quote_lang": "en",
+        "snippet": "name: Currency Exchange International; brand: Currency Exchange International; category: currency_exchange; confidence: 0.92; sources: meta, Overture-signals; id: c90bd922-64bf-4515-9e27-5be5d9c74a13",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1240 @@
+{
+  "FRA:atm:osm-n11587549691": {
+    "id": "FRA:atm:osm-n11587549691",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Reisebank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A19",
+      "geo": {
+        "lat": 50.046894,
+        "lon": 8.567723,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Reisebank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11587549691",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Reisebank; brand:wikidata=Q1421107; cash_in=no; operator=Reisebank; operator:wikidata=Q1421107",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1421107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Reisebank",
+        "quote_lang": "en",
+        "snippet": "Q1421107; label (en): Reisebank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n11587549692": {
+    "id": "FRA:atm:osm-n11587549692",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Deutsche Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B10",
+      "geo": {
+        "lat": 50.049204,
+        "lon": 8.572685,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-05",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-05",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11587549692",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; operator=Deutsche Bank; operator:wikidata=Q66048",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n13805573053": {
+    "id": "FRA:atm:osm-n13805573053",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Prosegur",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J1",
+      "geo": {
+        "lat": 50.030073,
+        "lon": 8.577308,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Prosegur",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13805573053",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=2; operator=Prosegur",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n13805573068": {
+    "id": "FRA:atm:osm-n13805573068",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Prosegur",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J7",
+      "geo": {
+        "lat": 50.030813,
+        "lon": 8.574808,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Prosegur",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13805573068",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=2; operator=Prosegur",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n13805573074": {
+    "id": "FRA:atm:osm-n13805573074",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J11",
+      "geo": {
+        "lat": 50.031553,
+        "lon": 8.572092,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13805573074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=2; operator=Euronet",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n13987329513": {
+    "id": "FRA:atm:osm-n13987329513",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H3",
+      "geo": {
+        "lat": 50.032368,
+        "lon": 8.579805,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13987329513",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n1859967244": {
+    "id": "FRA:atm:osm-n1859967244",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Santander",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050131,
+        "lon": 8.572607,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Santander",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1859967244",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Santander; brand:wikidata=Q875292; level=2; note=Location Skyline Empore; operator=Santander; operator:wikidata=Q875292; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q875292",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Santander",
+        "quote_lang": "en",
+        "snippet": "Q875292; label (en): Santander",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n1859967245": {
+    "id": "FRA:atm:osm-n1859967245",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Sparkasse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050661,
+        "lon": 8.570666,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sparkasse",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1859967245",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Sparkasse; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n3381418625": {
+    "id": "FRA:atm:osm-n3381418625",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050451,
+        "lon": 8.57157,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3381418625",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; cash_in=no; level=1; note=ungünstiger Umrechnungskurs bei Fremdwährungen (ca. 6 EUR \"Gebühr\" pro 100 USD); operator=Deutsche Bank; operator:wikidata=Q66048; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n3381418626": {
+    "id": "FRA:atm:osm-n3381418626",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050579,
+        "lon": 8.572104,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3381418626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; level=1; operator=Deutsche Bank; operator:wikidata=Q66048; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n4414409595": {
+    "id": "FRA:atm:osm-n4414409595",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A16",
+      "geo": {
+        "lat": 50.047608,
+        "lon": 8.567992,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4414409595",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; cash_in=no; level=1; operator=Deutsche Bank; operator:wikidata=Q66048",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n4817520926": {
+    "id": "FRA:atm:osm-n4817520926",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.044899,
+        "lon": 8.566372,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4817520926",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; cash_in=no; level=1; operator=Deutsche Bank; operator:wikidata=Q66048; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n4817520939": {
+    "id": "FRA:atm:osm-n4817520939",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Reisebank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A15",
+      "geo": {
+        "lat": 50.048024,
+        "lon": 8.568657,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Reisebank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-13",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4817520939",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Reisebank; brand:wikidata=Q1421107; cash_in=no; level=1; operator=Reisebank; operator:wikidata=Q1421107; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1421107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Reisebank",
+        "quote_lang": "en",
+        "snippet": "Q1421107; label (en): Reisebank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n6527978831": {
+    "id": "FRA:atm:osm-n6527978831",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.048543,
+        "lon": 8.567644,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6527978831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand:wikidata=Q66048; cash_in=no; level=1; operator=Euronet; operator:wikidata=Q66048",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n9981856746": {
+    "id": "FRA:atm:osm-n9981856746",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Reisebank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A14",
+      "geo": {
+        "lat": 50.04818,
+        "lon": 8.56825,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Reisebank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9981856746",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Reisebank; brand:wikidata=Q1421107; cash_in=no; level=1; operator=Reisebank; operator:wikidata=Q1421107",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1421107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Reisebank",
+        "quote_lang": "en",
+        "snippet": "Q1421107; label (en): Reisebank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:osm-n9982035129": {
+    "id": "FRA:atm:osm-n9982035129",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Deutsche Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.047631,
+        "lon": 8.561483,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Deutsche Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9982035129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Deutsche Bank; brand:wikidata=Q66048; cash_in=no; level=1; opening_hours=24/7; operator=Euronet; operator:wikidata=Q66048",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q66048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Deutsche Bank",
+        "quote_lang": "en",
+        "snippet": "Q66048; label (en): Deutsche Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:ovt-54e6e4b7c3e44106": {
+    "id": "FRA:atm:ovt-54e6e4b7c3e44106",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frankfurter Sparkasse Geldautomat Flughafen (Terminal 1)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B32",
+      "geo": {
+        "lat": 50.047823,
+        "lon": 8.573542,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.047823/8.573542",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "Frankfurter Sparkasse Geldautomat Flughafen (Terminal 1)",
+        "quote_lang": "en",
+        "snippet": "name: Frankfurter Sparkasse Geldautomat Flughafen (Terminal 1); brand: Sparkasse; category: atm; confidence: 0.8; sources: AllThePlaces; id: 54e6e4b7-c3e4-4106-b787-6c1e5b4d90d1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:atm:ovt-fe7f2c0aa7244f26": {
+    "id": "FRA:atm:ovt-fe7f2c0aa7244f26",
+    "airport": "FRA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frankfurter Sparkasse - SB-Stelle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.050691,
+        "lon": 8.572658,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.050691/8.572658",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "Frankfurter Sparkasse - SB-Stelle",
+        "quote_lang": "en",
+        "snippet": "name: Frankfurter Sparkasse - SB-Stelle; category: atm; confidence: 0.932; sources: Microsoft; id: fe7f2c0a-a724-4f26-9269-3ed28c55f0ef",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

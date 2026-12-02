@@ -1,0 +1,120 @@
+{
+  "LGW:currency_exchange:ovt-70e26107309541dd": {
+    "id": "LGW:currency_exchange:ovt-70e26107309541dd",
+    "airport": "LGW",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange | ChangeGroup",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.161803,
+        "lon": -0.178742,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.161803/-0.178742",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:18.815Z",
+        "quote": "Currency Exchange | ChangeGroup",
+        "quote_lang": "en",
+        "snippet": "name: Currency Exchange | ChangeGroup; category: currency_exchange; confidence: 0.95; sources: Uberall; id: 70e26107-3095-41dd-af83-04aaa39f2e5d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LGW:currency_exchange:ovt-ca01154e18a44064": {
+    "id": "LGW:currency_exchange:ovt-ca01154e18a44064",
+    "airport": "LGW",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Change Group",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "South",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.155933,
+        "lon": -0.163341,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.155933/-0.163341",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:18.815Z",
+        "quote": "Change Group",
+        "quote_lang": "en",
+        "snippet": "name: Change Group; brand: Change Group; category: currency_exchange; confidence: 0.954; sources: AllThePlaces; id: ca01154e-18a4-4064-ab2a-c332844443bf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

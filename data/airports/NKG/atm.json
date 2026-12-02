@@ -1,0 +1,227 @@
+{
+  "NKG:atm:osm-n13478996834": {
+    "id": "NKG:atm:osm-n13478996834",
+    "airport": "NKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.733414,
+        "lon": 118.871976,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13478996834",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=中国银行; brand:en=Bank of China; brand:wikidata=Q790068; operator=中国银行; operator:wikidata=Q790068",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q790068",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q790068; label (en): Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NKG:atm:osm-n13479507008": {
+    "id": "NKG:atm:osm-n13479507008",
+    "airport": "NKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Agricultural Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.733033,
+        "lon": 118.870925,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Agricultural Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13479507008",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=中国农业银行; brand:en=Agricultural Bank of China; brand:wikidata=Q26298; operator=中国农业银行; operator:wikidata=Q26298",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26298",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Agricultural Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q26298; label (en): Agricultural Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NKG:atm:osm-n13479507009": {
+    "id": "NKG:atm:osm-n13479507009",
+    "airport": "NKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, China Merchants Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.733042,
+        "lon": 118.870948,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "China Merchants Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13479507009",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=招商银行; brand:en=China Merchants Bank; brand:wikidata=Q1073327; operator=招商银行; operator:wikidata=Q1073327",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1073327",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "China Merchants Bank",
+        "quote_lang": "en",
+        "snippet": "Q1073327; label (en): China Merchants Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

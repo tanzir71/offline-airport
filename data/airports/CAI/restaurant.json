@@ -1,0 +1,238 @@
+{
+  "CAI:restaurant:ovt-2ec6fd12ba544fd2": {
+    "id": "CAI:restaurant:ovt-2ec6fd12ba544fd2",
+    "airport": "CAI",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.112823,
+        "lon": 31.39979,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.112823/31.39979",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:03.551Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.977; sources: meta; id: 2ec6fd12-ba54-4fd2-8595-a3162b747b57",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAI:restaurant:ovt-31b28ab682e94a0b": {
+    "id": "CAI:restaurant:ovt-31b28ab682e94a0b",
+    "airport": "CAI",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Costa Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.11243,
+        "lon": 31.399544,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.11243/31.399544",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:03.551Z",
+        "quote": "Costa Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Costa Coffee; brand: Costa Coffee; category: coffee_shop; confidence: 0.949; sources: meta; id: 31b28ab6-82e9-4a0b-9d20-5d378c4068dd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAI:restaurant:ovt-659f894a60674c6d": {
+    "id": "CAI:restaurant:ovt-659f894a60674c6d",
+    "airport": "CAI",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King Air Side",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.110418,
+        "lon": 31.397061,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.110418/31.397061",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:03.551Z",
+        "quote": "Burger King Air Side",
+        "quote_lang": "en",
+        "snippet": "name: Burger King Air Side; brand: Burger King; category: fast_food_restaurant; confidence: 0.94; sources: meta; id: 659f894a-6067-4c6d-81d1-187751f86bd4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAI:restaurant:ovt-a86a41e0a13c4e2e": {
+    "id": "CAI:restaurant:ovt-a86a41e0a13c4e2e",
+    "airport": "CAI",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Ritazza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.110228,
+        "lon": 31.396031,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.110228/31.396031",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:03.551Z",
+        "quote": "Cafe Ritazza",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Ritazza; category: cafe; confidence: 0.93; sources: meta; id: a86a41e0-a13c-4e2e-83c9-ac170c2dbc40",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

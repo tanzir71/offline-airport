@@ -1,0 +1,550 @@
+{
+  "SIN:sim_kiosk:changi-recommends-t1-arrival-hall": {
+    "id": "SIN:sim_kiosk:changi-recommends-t1-arrival-hall",
+    "airport": "SIN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Changi Recommends",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport or another form of identification",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash in Singapore dollars only. Credit and debit cards, including foreign ones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3",
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 1 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall)",
+        "quote_lang": "en",
+        "snippet": "angi Pay Changi App Help Centre Download Changi App Cappyworld: Party Pop Parade Changi WeChat Contact Information Login/Sign Up Dashboard My Rewards Logout en zh &times; All Changi Sites: Language Select: Logout Sim Card Purchase Stay connected during your stay in Singapore by purchasing a SIM card or eSIM. Facilities Location About Location FAQs Terminal 1 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall near D gates, Level 2 Departure Transit Hall North/South, Level 3 Departure Transit Hall Central) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1) Terminal 2 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall)",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card.",
+        "quote_lang": "en",
+        "snippet": "r S$30.00, you’re offered 150GB of 4G data and 3GB of roaming data, valid for 30 days. M1 also provides an eSIM card option for S$12.00, with 100GB of 4G data valid for 15 days. Price (SGD) Local Data Roaming Data Validity 12 100GB - 15 Days 14 100GB 100GB 120 Days 25 84GB 84GB 28 Days 30 1500GB 3GB 30 Days 12*eSIM 100GB - 15 Days Documents Needed Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card. Activation Process The activation process for your new SIM card is really straightforward. After completing your purchase and registering your SIM, simply insert the SIM card into your phone to activate it. You'll promptly receive a confirmation SMS indicating that your SIM is active and ready for use. eSIM users will benefit from an easy setup pr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only.",
+        "quote_lang": "en",
+        "snippet": "ting that your SIM is active and ready for use. eSIM users will benefit from an easy setup process, involving downloading their eSIM profile directly to their device. This quick activation ensures you're connected and all set to enjoy your time in Singapore without any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have loca",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "That said, credit and debit card payments, including international ones, are accepted.",
+        "quote_lang": "en",
+        "snippet": "out any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have local currency in cash. Just be aware of any potential exchange rates or card transaction fees that might apply, so you can stay connected without any surprises. Are there any special requirements or documents needed to purchase a SIM card? Yes, there",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100833/https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:02:34Z",
+        "quote": "Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal.",
+        "quote_lang": "en",
+        "snippet": "he hotels in town. More LOCAL ATTRACTIONS See the Sights Experience Singapore's best attractions with Changi Recommends, your all-in-one travel concierge. Simply visit Changi Recommends booths at any Arrival Hall. Find out more here GET CONNECTED Keep connected with your loved ones on the go, through a local SIM card or WiFi router. Local SIM Card Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal. Find out more WiFi Router Rent a ChangiWiFi router to enjoy Internet access. Simply make a reservation here and pick up your router when you arrive. Find out more OTHER LINKS Immigration & Customs Security Lounge & Baggage Services Related links Departing Transit Special Assistance Facilities and Services Transport Changi Airport Fly with Changi A",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.changiairport.com/en/dine-and-shop/shop-directory/shop-detail.changi-recommends.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:02:02Z"
+      }
+    ]
+  },
+  "SIN:sim_kiosk:changi-recommends-t2-arrival-hall": {
+    "id": "SIN:sim_kiosk:changi-recommends-t2-arrival-hall",
+    "airport": "SIN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Changi Recommends",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport or another form of identification",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash in Singapore dollars only. Credit and debit cards, including foreign ones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3",
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 2 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall)",
+        "quote_lang": "en",
+        "snippet": "Terminal 1 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall near D gates, Level 2 Departure Transit Hall North/South, Level 3 Departure Transit Hall Central) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1) Terminal 2 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall near D gates, Level 3 Departure Transit Hall Central) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1 Arrival Hall, Level 2 Departure Hall) Terminal 3 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card.",
+        "quote_lang": "en",
+        "snippet": "r S$30.00, you’re offered 150GB of 4G data and 3GB of roaming data, valid for 30 days. M1 also provides an eSIM card option for S$12.00, with 100GB of 4G data valid for 15 days. Price (SGD) Local Data Roaming Data Validity 12 100GB - 15 Days 14 100GB 100GB 120 Days 25 84GB 84GB 28 Days 30 1500GB 3GB 30 Days 12*eSIM 100GB - 15 Days Documents Needed Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card. Activation Process The activation process for your new SIM card is really straightforward. After completing your purchase and registering your SIM, simply insert the SIM card into your phone to activate it. You'll promptly receive a confirmation SMS indicating that your SIM is active and ready for use. eSIM users will benefit from an easy setup pr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only.",
+        "quote_lang": "en",
+        "snippet": "ting that your SIM is active and ready for use. eSIM users will benefit from an easy setup process, involving downloading their eSIM profile directly to their device. This quick activation ensures you're connected and all set to enjoy your time in Singapore without any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have loca",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "That said, credit and debit card payments, including international ones, are accepted.",
+        "quote_lang": "en",
+        "snippet": "out any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have local currency in cash. Just be aware of any potential exchange rates or card transaction fees that might apply, so you can stay connected without any surprises. Are there any special requirements or documents needed to purchase a SIM card? Yes, there",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100833/https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:02:34Z",
+        "quote": "Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal.",
+        "quote_lang": "en",
+        "snippet": "he hotels in town. More LOCAL ATTRACTIONS See the Sights Experience Singapore's best attractions with Changi Recommends, your all-in-one travel concierge. Simply visit Changi Recommends booths at any Arrival Hall. Find out more here GET CONNECTED Keep connected with your loved ones on the go, through a local SIM card or WiFi router. Local SIM Card Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal. Find out more WiFi Router Rent a ChangiWiFi router to enjoy Internet access. Simply make a reservation here and pick up your router when you arrive. Find out more OTHER LINKS Immigration & Customs Security Lounge & Baggage Services Related links Departing Transit Special Assistance Facilities and Services Transport Changi Airport Fly with Changi A",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.changiairport.com/en/dine-and-shop/shop-directory/shop-detail.changi-recommends.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:02:02Z"
+      }
+    ]
+  },
+  "SIN:sim_kiosk:changi-recommends-t3-arrival-hall": {
+    "id": "SIN:sim_kiosk:changi-recommends-t3-arrival-hall",
+    "airport": "SIN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Changi Recommends",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport or another form of identification",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash in Singapore dollars only. Credit and debit cards, including foreign ones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3",
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 3 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall)",
+        "quote_lang": "en",
+        "snippet": "evel 1) Terminal 2 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall near D gates, Level 3 Departure Transit Hall Central) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1 Arrival Hall, Level 2 Departure Hall) Terminal 3 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall North/South) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1 Arrival Hall, Level 2 Departure Hall) Terminal 4 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall) 7-Eleven (Level 2",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card.",
+        "quote_lang": "en",
+        "snippet": "r S$30.00, you’re offered 150GB of 4G data and 3GB of roaming data, valid for 30 days. M1 also provides an eSIM card option for S$12.00, with 100GB of 4G data valid for 15 days. Price (SGD) Local Data Roaming Data Validity 12 100GB - 15 Days 14 100GB 100GB 120 Days 25 84GB 84GB 28 Days 30 1500GB 3GB 30 Days 12*eSIM 100GB - 15 Days Documents Needed Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card. Activation Process The activation process for your new SIM card is really straightforward. After completing your purchase and registering your SIM, simply insert the SIM card into your phone to activate it. You'll promptly receive a confirmation SMS indicating that your SIM is active and ready for use. eSIM users will benefit from an easy setup pr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only.",
+        "quote_lang": "en",
+        "snippet": "ting that your SIM is active and ready for use. eSIM users will benefit from an easy setup process, involving downloading their eSIM profile directly to their device. This quick activation ensures you're connected and all set to enjoy your time in Singapore without any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have loca",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "That said, credit and debit card payments, including international ones, are accepted.",
+        "quote_lang": "en",
+        "snippet": "out any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have local currency in cash. Just be aware of any potential exchange rates or card transaction fees that might apply, so you can stay connected without any surprises. Are there any special requirements or documents needed to purchase a SIM card? Yes, there",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100833/https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:02:34Z",
+        "quote": "Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal.",
+        "quote_lang": "en",
+        "snippet": "he hotels in town. More LOCAL ATTRACTIONS See the Sights Experience Singapore's best attractions with Changi Recommends, your all-in-one travel concierge. Simply visit Changi Recommends booths at any Arrival Hall. Find out more here GET CONNECTED Keep connected with your loved ones on the go, through a local SIM card or WiFi router. Local SIM Card Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal. Find out more WiFi Router Rent a ChangiWiFi router to enjoy Internet access. Simply make a reservation here and pick up your router when you arrive. Find out more OTHER LINKS Immigration & Customs Security Lounge & Baggage Services Related links Departing Transit Special Assistance Facilities and Services Transport Changi Airport Fly with Changi A",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.changiairport.com/en/dine-and-shop/shop-directory/shop-detail.changi-recommends.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:02:02Z"
+      }
+    ]
+  },
+  "SIN:sim_kiosk:changi-recommends-t4-arrival-hall": {
+    "id": "SIN:sim_kiosk:changi-recommends-t4-arrival-hall",
+    "airport": "SIN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Changi Recommends",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport or another form of identification",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Cash in Singapore dollars only. Credit and debit cards, including foreign ones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3",
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 4 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall)",
+        "quote_lang": "en",
+        "snippet": "b (Level 1 Arrival Hall, Level 2 Departure Hall) Terminal 3 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall, Level 2 Departure Hall) 7-Eleven (Level 2 Departure Transit Hall North/South) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) StarHub (Level 1 Arrival Hall, Level 2 Departure Hall) Terminal 4 Changi Recommends (Level 1 Arrival Hall, Level 2 Departure Hall) Cheers (Level 1 Arrival Hall) 7-Eleven (Level 2 Departure Transit Hall) Money Changers (Level 1 Arrival Hall, Level 2 Departure Hall) SIM Card Providers In Singapore, travellers have the choice among three leading SIM card providers: Singtel, StarHub, and M1. Each offers a range of tourist SIM card designed to meet the needs of visitors with varyi",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card.",
+        "quote_lang": "en",
+        "snippet": "r S$30.00, you’re offered 150GB of 4G data and 3GB of roaming data, valid for 30 days. M1 also provides an eSIM card option for S$12.00, with 100GB of 4G data valid for 15 days. Price (SGD) Local Data Roaming Data Validity 12 100GB - 15 Days 14 100GB 100GB 120 Days 25 84GB 84GB 28 Days 30 1500GB 3GB 30 Days 12*eSIM 100GB - 15 Days Documents Needed Please note that SIM card registration is mandatory in Singapore. You are required to show their passport or another form of identification to purchase a SIM card. Activation Process The activation process for your new SIM card is really straightforward. After completing your purchase and registering your SIM, simply insert the SIM card into your phone to activate it. You'll promptly receive a confirmation SMS indicating that your SIM is active and ready for use. eSIM users will benefit from an easy setup pr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only.",
+        "quote_lang": "en",
+        "snippet": "ting that your SIM is active and ready for use. eSIM users will benefit from an easy setup process, involving downloading their eSIM profile directly to their device. This quick activation ensures you're connected and all set to enjoy your time in Singapore without any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have loca",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100651/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/changi-airport-sim-card-purchase-buy-sim-card-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "That said, credit and debit card payments, including international ones, are accepted.",
+        "quote_lang": "en",
+        "snippet": "out any delays. PUBLIC TRANSIT Can I use foreign currency to purchase a local SIM card? For SIM card purchases at Changi Airport, transactions in cash are limited to Singapore dollars only. If you need to exchange currency, Changi Airport offers money changer services such as Travelex, known for its extensive currency options and global expertise. That said, credit and debit card payments, including international ones, are accepted. This flexibility ensures you can easily buy a local SIM card upon arrival, even if you don't have local currency in cash. Just be aware of any potential exchange rates or card transaction fees that might apply, so you can stay connected without any surprises. Are there any special requirements or documents needed to purchase a SIM card? Yes, there",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archived_url": "https://web.archive.org/web/20261202100833/https://www.changiairport.com/en/fly/getting-started-in-singapore.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:02:34Z",
+        "quote": "Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal.",
+        "quote_lang": "en",
+        "snippet": "he hotels in town. More LOCAL ATTRACTIONS See the Sights Experience Singapore's best attractions with Changi Recommends, your all-in-one travel concierge. Simply visit Changi Recommends booths at any Arrival Hall. Find out more here GET CONNECTED Keep connected with your loved ones on the go, through a local SIM card or WiFi router. Local SIM Card Stay connected with pre-paid SIM cards. Pick one up at the Changi Recommends booth or money changers in any terminal. Find out more WiFi Router Rent a ChangiWiFi router to enjoy Internet access. Simply make a reservation here and pick up your router when you arrive. Find out more OTHER LINKS Immigration & Customs Security Lounge & Baggage Services Related links Departing Transit Special Assistance Facilities and Services Transport Changi Airport Fly with Changi A",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.changiairport.com/en/dine-and-shop/shop-directory/shop-detail.changi-recommends.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:02:02Z"
+      }
+    ]
+  }
+}

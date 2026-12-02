@@ -1,0 +1,62 @@
+{
+  "HKG:sim_kiosk:ovt-fbb4a31799c74931": {
+    "id": "HKG:sim_kiosk:ovt-fbb4a31799c74931",
+    "airport": "HKG",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Uroaming WiFi - Hong Kong",
+      "lang": "en",
+      "local": "Uroaming WiFi - Hong Kong - 環球漫遊 陪您旅遊"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.316406,
+        "lon": 113.938129,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.316406/113.938129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Uroaming WiFi - Hong Kong - 環球漫遊 陪您旅遊",
+        "quote_lang": "zh",
+        "snippet": "name: Uroaming WiFi - Hong Kong - 環球漫遊 陪您旅遊; category: telecommunications_company; confidence: 0.625; sources: meta; id: fbb4a317-99c7-4931-9338-f1b8e0d136ed",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

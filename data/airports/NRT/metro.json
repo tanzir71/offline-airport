@@ -1,0 +1,366 @@
+{
+  "NRT:metro:osm-n1950613882": {
+    "id": "NRT:metro:osm-n1950613882",
+    "airport": "NRT",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Narita Airport Terminal 1",
+      "lang": "en",
+      "local": "成田空港"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.765397,
+        "lon": 140.38599,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keisei Electric Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1950613882",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=京成; operator=京成電鉄; public_transport=station; ref=KS42",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83538",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Keisei Electric Railway",
+        "quote_lang": "en",
+        "snippet": "Q83538; label (en): Keisei Electric Railway; label: 京成電鉄",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:metro:osm-n2559434136": {
+    "id": "NRT:metro:osm-n2559434136",
+    "airport": "NRT",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Narita Airport Terminal 2·3",
+      "lang": "en",
+      "local": "空港第2ビル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.773197,
+        "lon": 140.387212,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keisei Electric Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2559434136",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; network=京成; operator=京成電鉄; public_transport=station; ref=KS41; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83538",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Keisei Electric Railway",
+        "quote_lang": "en",
+        "snippet": "Q83538; label (en): Keisei Electric Railway; label: 京成電鉄",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:metro:osm-n2777911838": {
+    "id": "NRT:metro:osm-n2777911838",
+    "airport": "NRT",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Higashi-Narita",
+      "lang": "en",
+      "local": "東成田"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.770088,
+        "lon": 140.387219,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keisei Electric Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-30",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2777911838",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=京成電鉄; network:en=Keisei Electric Railway; network:wikidata=Q83538; operator=京成電鉄; public_transport=station; ref=KS44",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:metro:osm-n2777911854": {
+    "id": "NRT:metro:osm-n2777911854",
+    "airport": "NRT",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shibayama-Chiyoda",
+      "lang": "en",
+      "local": "芝山千代田"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.754058,
+        "lon": 140.399507,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shibayama Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2777911854",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=芝山鉄道; public_transport=station; ref=SR01",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1104545",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shibayama Railway",
+        "quote_lang": "en",
+        "snippet": "Q1104545; label (en): Shibayama Railway; label: 芝山鉄道",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:metro:osm-n7858255370": {
+    "id": "NRT:metro:osm-n7858255370",
+    "airport": "NRT",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Narita Airport Terminal 1",
+      "lang": "en",
+      "local": "成田空港"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.765099,
+        "lon": 140.385943,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "East Japan Railway Company",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-08-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7858255370",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東日本旅客鉄道; public_transport=station; ref=JO37",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q499071",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "East Japan Railway Company",
+        "quote_lang": "en",
+        "snippet": "Q499071; label (en): East Japan Railway Company; label: 東日本旅客鉄道",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2008 @@
+{
+  "MXP:restaurant:ovt-00950d55cf2f4e14": {
+    "id": "MXP:restaurant:ovt-00950d55cf2f4e14",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Roadhouse - Malpensa Aeroporto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A50",
+      "geo": {
+        "lat": 45.626215,
+        "lon": 8.713473,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.626215/8.713473",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Roadhouse - Malpensa Aeroporto",
+        "quote_lang": "en",
+        "snippet": "name: Roadhouse - Malpensa Aeroporto; category: restaurant; confidence: 0.992; sources: Uberall; id: 00950d55-cf2f-4e14-8715-d773af407b7c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-02e5c143e45b4512": {
+    "id": "MXP:restaurant:ovt-02e5c143e45b4512",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Venchi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.646712,
+        "lon": 8.723311,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.646712/8.723311",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Venchi",
+        "quote_lang": "en",
+        "snippet": "name: Venchi; category: chocolatier; confidence: 0.95; sources: Uberall; id: 02e5c143-e45b-4512-a8ed-6bd6aa239038",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-0eacb15aa7aa434e": {
+    "id": "MXP:restaurant:ovt-0eacb15aa7aa434e",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wine & Food",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A9",
+      "geo": {
+        "lat": 45.624754,
+        "lon": 8.716421,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.624754/8.716421",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Wine & Food",
+        "quote_lang": "en",
+        "snippet": "name: Wine & Food; category: restaurant; confidence: 0.946; sources: meta; id: 0eacb15a-a7aa-434e-9afd-822e66a4e940",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-11a586c831ec4227": {
+    "id": "MXP:restaurant:ovt-11a586c831ec4227",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Piadineria",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A61",
+      "geo": {
+        "lat": 45.627415,
+        "lon": 8.713938,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627415/8.713938",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "La Piadineria",
+        "quote_lang": "en",
+        "snippet": "name: La Piadineria; brand: La Piadineria; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 11a586c8-31ec-4227-93a6-61e4c8ca6399",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-25f7968f08284e37": {
+    "id": "MXP:restaurant:ovt-25f7968f08284e37",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Storie di Caffè",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.62752,
+        "lon": 8.71303,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.62752/8.71303",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Storie di Caffè",
+        "quote_lang": "en",
+        "snippet": "name: Storie di Caffè; category: restaurant; confidence: 0.985; sources: PinMeTo; id: 25f7968f-0828-4e37-9c17-b618c1b20526",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-2b307a45b2d94cd0": {
+    "id": "MXP:restaurant:ovt-2b307a45b2d94cd0",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Davide Oldani Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.628412,
+        "lon": 8.712791,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.628412/8.712791",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Davide Oldani Café",
+        "quote_lang": "en",
+        "snippet": "name: Davide Oldani Café; category: coffee_shop; confidence: 0.974; sources: meta; id: 2b307a45-b2d9-4cd0-9eb8-e95230bcda82",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-33273012720e479a": {
+    "id": "MXP:restaurant:ovt-33273012720e479a",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Alice",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.627369,
+        "lon": 8.712441,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627369/8.712441",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Alice",
+        "quote_lang": "en",
+        "snippet": "name: Alice; brand: Alice; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 33273012-720e-479a-9a1c-beb3b58e0dcd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-3f197f59a2ee455c": {
+    "id": "MXP:restaurant:ovt-3f197f59a2ee455c",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rossopomodoro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.6268,
+        "lon": 8.712786,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.6268/8.712786",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Rossopomodoro",
+        "quote_lang": "en",
+        "snippet": "name: Rossopomodoro; brand: Rossopomodoro; category: italian_restaurant; confidence: 0.987; sources: meta; id: 3f197f59-a2ee-455c-a11e-5ef2d3fedeab",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-4e16cb40ed7542ed": {
+    "id": "MXP:restaurant:ovt-4e16cb40ed7542ed",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MU Italian Finest Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D10",
+      "geo": {
+        "lat": 45.645936,
+        "lon": 8.72346,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.645936/8.72346",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "MU Italian Finest Burger",
+        "quote_lang": "en",
+        "snippet": "name: MU Italian Finest Burger; category: burger_restaurant; confidence: 0.906; sources: meta; id: 4e16cb40-ed75-42ed-9cfc-cf9f4612e34a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-553e9b2f47c1492d": {
+    "id": "MXP:restaurant:ovt-553e9b2f47c1492d",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "wagamama",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A24",
+      "geo": {
+        "lat": 45.625484,
+        "lon": 8.713571,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian fusion restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.625484/8.713571",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "wagamama",
+        "quote_lang": "en",
+        "snippet": "name: wagamama; brand: wagamama; category: asian_fusion_restaurant; confidence: 0.982; sources: meta; id: 553e9b2f-47c1-492d-975d-f3c4f28eb056",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-56e0f1b79fe54a33": {
+    "id": "MXP:restaurant:ovt-56e0f1b79fe54a33",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Juice Bar - Malpensa Aeroporto Gate A50-61",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.648284,
+        "lon": 8.721877,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafeteria",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.648284/8.721877",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Juice Bar - Malpensa Aeroporto Gate A50-61",
+        "quote_lang": "en",
+        "snippet": "name: Juice Bar - Malpensa Aeroporto Gate A50-61; category: cafeteria; confidence: 0.992; sources: Uberall; id: 56e0f1b7-9fe5-4a33-a590-3bbe758bc394",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-578d5318d8954160": {
+    "id": "MXP:restaurant:ovt-578d5318d8954160",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bindi Dolci e Caffè",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.627345,
+        "lon": 8.712792,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627345/8.712792",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Bindi Dolci e Caffè",
+        "quote_lang": "en",
+        "snippet": "name: Bindi Dolci e Caffè; category: restaurant; confidence: 0.997; sources: PinMeTo; id: 578d5318-d895-4160-b4e3-248a5ccbd9d4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-60dd31da0cef40e4": {
+    "id": "MXP:restaurant:ovt-60dd31da0cef40e4",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burgery By Roadhouse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.625819,
+        "lon": 8.713442,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.625819/8.713442",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Burgery By Roadhouse",
+        "quote_lang": "en",
+        "snippet": "name: Burgery By Roadhouse; category: burger_restaurant; confidence: 0.999; sources: meta; id: 60dd31da-0cef-40e4-a10c-623dbb51c560",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-6408b0fecb5643eb": {
+    "id": "MXP:restaurant:ovt-6408b0fecb5643eb",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger Malpensa Airport T2 Landside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.646698,
+        "lon": 8.723406,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.646698/8.723406",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Pret A Manger Malpensa Airport T2 Landside",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger Malpensa Airport T2 Landside; category: sandwich_shop; confidence: 0.992; sources: Uberall; id: 6408b0fe-cb56-43eb-85a6-51bd5a9720d4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-69484523d04f4323": {
+    "id": "MXP:restaurant:ovt-69484523d04f4323",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.626825,
+        "lon": 8.712305,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.626825/8.712305",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; category: burger_restaurant; confidence: 0.966; sources: Microsoft; id: 69484523-d04f-4323-bd34-036c0437bf80",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-6b320a45804c4a8c": {
+    "id": "MXP:restaurant:ovt-6b320a45804c4a8c",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Motta",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B52",
+      "geo": {
+        "lat": 45.630845,
+        "lon": 8.714761,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.630845/8.714761",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Motta",
+        "quote_lang": "en",
+        "snippet": "name: Motta; category: restaurant; confidence: 0.995; sources: meta; id: 6b320a45-804c-4a8c-a2cc-481f6ea86096",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-6cef9ef23b1c4dd4": {
+    "id": "MXP:restaurant:ovt-6cef9ef23b1c4dd4",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Pasta di Michelis",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A53",
+      "geo": {
+        "lat": 45.626605,
+        "lon": 8.713162,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.626605/8.713162",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "La Pasta di Michelis",
+        "quote_lang": "en",
+        "snippet": "name: La Pasta di Michelis; category: italian_restaurant; confidence: 0.992; sources: Uberall; id: 6cef9ef2-3b1c-4dd4-b28f-3366d7f7f4dd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-7a86d9f6e8784527": {
+    "id": "MXP:restaurant:ovt-7a86d9f6e8784527",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Obicà",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.625634,
+        "lon": 8.71334,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.625634/8.71334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Obicà",
+        "quote_lang": "en",
+        "snippet": "name: Obicà; brand: Obicà Mozzarella Bar; category: restaurant; confidence: 1; sources: meta; id: 7a86d9f6-e878-4527-90b4-c9e3248dc555",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-7adce3b9c8884956": {
+    "id": "MXP:restaurant:ovt-7adce3b9c8884956",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Autogrill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.62663,
+        "lon": 8.712763,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.62663/8.712763",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Autogrill",
+        "quote_lang": "en",
+        "snippet": "name: Autogrill; brand: Autogrill; category: restaurant; confidence: 0.8; sources: AllThePlaces; id: 7adce3b9-c888-4956-8be3-68575e7e911d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-7e3fe5f407074c96": {
+    "id": "MXP:restaurant:ovt-7e3fe5f407074c96",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King Italia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D02",
+      "geo": {
+        "lat": 45.647599,
+        "lon": 8.724027,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.647599/8.724027",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Burger King Italia",
+        "quote_lang": "en",
+        "snippet": "name: Burger King Italia; brand: Burger King; category: burger_restaurant; confidence: 0.987; sources: meta; id: 7e3fe5f4-0707-4c96-bcb8-d2736efc0d5d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-8fe2cecf9b5e4ac1": {
+    "id": "MXP:restaurant:ovt-8fe2cecf9b5e4ac1",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gran Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A57",
+      "geo": {
+        "lat": 45.627267,
+        "lon": 8.713115,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627267/8.713115",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Gran Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Gran Cafe; category: coffee_shop; confidence: 0.95; sources: meta; id: 8fe2cecf-9b5e-4ac1-acaa-bc1f2faac7e7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-900d1a8e057b4f61": {
+    "id": "MXP:restaurant:ovt-900d1a8e057b4f61",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rossopomodoro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.646824,
+        "lon": 8.723362,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.646824/8.723362",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Rossopomodoro",
+        "quote_lang": "en",
+        "snippet": "name: Rossopomodoro; brand: Rossopomodoro; category: restaurant; confidence: 0.8; sources: AllThePlaces; id: 900d1a8e-057b-4f61-bf9d-64300497c964",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-924424bb872d4d8f": {
+    "id": "MXP:restaurant:ovt-924424bb872d4d8f",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caffè Kimbo T2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D02",
+      "geo": {
+        "lat": 45.647457,
+        "lon": 8.723902,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.647457/8.723902",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Caffè Kimbo T2",
+        "quote_lang": "en",
+        "snippet": "name: Caffè Kimbo T2; category: restaurant; confidence: 0.985; sources: PinMeTo; id: 924424bb-872d-4d8f-a5e1-a11e5095de0c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-9844471ad5d04125": {
+    "id": "MXP:restaurant:ovt-9844471ad5d04125",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Venchi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.625533,
+        "lon": 8.7132,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.625533/8.7132",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Venchi",
+        "quote_lang": "en",
+        "snippet": "name: Venchi; brand: Venchi; category: chocolatier; confidence: 1; sources: meta, Uberall; id: 9844471a-d5d0-4125-8348-af42b42c904a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-b0d8ccc2da9648e7": {
+    "id": "MXP:restaurant:ovt-b0d8ccc2da9648e7",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger Malpensa Airport T1 Landside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.627298,
+        "lon": 8.710999,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627298/8.710999",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Pret A Manger Malpensa Airport T1 Landside",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger Malpensa Airport T1 Landside; category: restaurant; confidence: 0.998; sources: Uberall; id: b0d8ccc2-da96-48e7-9f10-f9b05cd1c58b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-b61f9c342db34afa": {
+    "id": "MXP:restaurant:ovt-b61f9c342db34afa",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caffè Kimbo T1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.62663,
+        "lon": 8.712763,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.62663/8.712763",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Caffè Kimbo T1",
+        "quote_lang": "en",
+        "snippet": "name: Caffè Kimbo T1; category: restaurant; confidence: 0.985; sources: PinMeTo; id: b61f9c34-2db3-4afa-a213-bac288abd127",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-b8780a90e44047ce": {
+    "id": "MXP:restaurant:ovt-b8780a90e44047ce",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McCafé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.648145,
+        "lon": 8.721445,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.648145/8.721445",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "McCafé",
+        "quote_lang": "en",
+        "snippet": "name: McCafé; brand: McCafé; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: b8780a90-e440-47ce-a5a2-7d8cbc779830",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-be88ab8571e94d4b": {
+    "id": "MXP:restaurant:ovt-be88ab8571e94d4b",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.628704,
+        "lon": 8.712268,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.628704/8.712268",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "A café",
+        "quote_lang": "en",
+        "snippet": "name: A café; category: coffee_shop; confidence: 0.608; sources: meta; id: be88ab85-71e9-4d4b-b57e-c4f82472f99a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-c9ae6e8e7bf44c1a": {
+    "id": "MXP:restaurant:ovt-c9ae6e8e7bf44c1a",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.648145,
+        "lon": 8.721445,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.648145/8.721445",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.954; sources: AllThePlaces; id: c9ae6e8e-7bf4-4c1a-89a8-51ec1592c100",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-d3827786886b42e7": {
+    "id": "MXP:restaurant:ovt-d3827786886b42e7",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A57",
+      "geo": {
+        "lat": 45.627131,
+        "lon": 8.713058,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.627131/8.713058",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.997; sources: meta; id: d3827786-886b-42e7-b4d1-a8b340c7e2f7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-df99e37b8fc84cdc": {
+    "id": "MXP:restaurant:ovt-df99e37b8fc84cdc",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MyChef",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A50",
+      "geo": {
+        "lat": 45.626148,
+        "lon": 8.713188,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.626148/8.713188",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "MyChef",
+        "quote_lang": "en",
+        "snippet": "name: MyChef; category: restaurant; confidence: 0.936; sources: meta; id: df99e37b-8fc8-4cdc-b3b3-9b2e9066a01d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-f8958ee676474174": {
+    "id": "MXP:restaurant:ovt-f8958ee676474174",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ferrari Spazio Bollicine",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.629162,
+        "lon": 8.712669,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.629162/8.712669",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Ferrari Spazio Bollicine",
+        "quote_lang": "en",
+        "snippet": "name: Ferrari Spazio Bollicine; category: italian_restaurant; confidence: 0.985; sources: meta; id: f8958ee6-7647-4174-93f2-a27d3d8d2fd2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-fd05a612a5f942cc": {
+    "id": "MXP:restaurant:ovt-fd05a612a5f942cc",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A24",
+      "geo": {
+        "lat": 45.625332,
+        "lon": 8.713317,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.625332/8.713317",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta; id: fd05a612-a5f9-42cc-98a2-49ed6124a6f3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MXP:restaurant:ovt-fea2b58f5e0b4c3c": {
+    "id": "MXP:restaurant:ovt-fea2b58f5e0b4c3c",
+    "airport": "MXP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Autogrill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D02",
+      "geo": {
+        "lat": 45.647457,
+        "lon": 8.723902,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.647457/8.723902",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Autogrill",
+        "quote_lang": "en",
+        "snippet": "name: Autogrill; brand: Autogrill; category: restaurant; confidence: 0.8; sources: AllThePlaces; id: fea2b58f-5e0b-4c3c-985a-ec6543747a2a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "SEA:currency_exchange:ovt-d87e5987bf424e6a": {
+    "id": "SEA:currency_exchange:ovt-d87e5987bf424e6a",
+    "airport": "SEA",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "ICE International Currency Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 47.443234,
+        "lon": -122.301766,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/47.443234/-122.301766",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "ICE International Currency Exchange",
+        "quote_lang": "en",
+        "snippet": "name: ICE International Currency Exchange; category: currency_exchange; confidence: 0.92; sources: Microsoft, Overture-signals; id: d87e5987-bf42-4e6a-82f2-d8b32d70fc35",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

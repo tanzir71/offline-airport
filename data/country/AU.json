@@ -1,0 +1,76 @@
+{
+  "iso2": "AU",
+  "name": "Australia",
+  "demonym": "Australian",
+  "currency": "AUD",
+  "language": {
+    "code": "en",
+    "name": "English",
+    "dir": "ltr"
+  },
+  "essentials": "000, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "000",
+          "for": "emergency"
+        },
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "106",
+          "for": "emergency"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type I, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q408",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 000 (emergency); 112 (emergency); 106 (emergency)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 000 (emergency); 112 (emergency); 106 (emergency)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q408",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type I",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type I; mains voltage: 230 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

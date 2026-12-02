@@ -1,0 +1,152 @@
+{
+  "BWI:metro:osm-n848318012": {
+    "id": "BWI:metro:osm-n848318012",
+    "airport": "BWI",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "BWI Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.182834,
+        "lon": -76.669827,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Baltimore Light RailLink",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/848318012",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:39.625Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Baltimore Light RailLink; network:wikidata=Q3333820; operator=Maryland Transit Administration; operator:wikidata=Q1863801; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3333820",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Baltimore Light RailLink",
+        "quote_lang": "en",
+        "snippet": "Q3333820; label (en): Baltimore Light RailLink",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BWI:metro:osm-n848318076": {
+    "id": "BWI:metro:osm-n848318076",
+    "airport": "BWI",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "BWI Business District",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.191418,
+        "lon": -76.673201,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Baltimore Light RailLink",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/848318076",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:39.625Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Baltimore Light RailLink; network:wikidata=Q3333820; operator=Maryland Transit Administration; operator:wikidata=Q1863801; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3333820",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Baltimore Light RailLink",
+        "quote_lang": "en",
+        "snippet": "Q3333820; label (en): Baltimore Light RailLink",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

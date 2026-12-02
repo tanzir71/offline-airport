@@ -1,0 +1,35 @@
+{
+  "iata": "EWR",
+  "name": "Newark Liberty International Airport",
+  "short_name": "Newark Liberty",
+  "city": "Newark",
+  "country": "US",
+  "tz": "America/New_York",
+  "terminals": [
+    "Terminal A",
+    "Terminal B",
+    "Terminal C"
+  ],
+  "levels": [],
+  "gates": [
+    "A9-A26",
+    "B40-B68",
+    "C70-C138"
+  ],
+  "bbox": [
+    -74.1922,
+    40.6701,
+    -74.1532,
+    40.7082
+  ],
+  "same_city": [
+    {
+      "iata": "JFK",
+      "name": "John F. Kennedy"
+    },
+    {
+      "iata": "LGA",
+      "name": "LaGuardia"
+    }
+  ]
+}

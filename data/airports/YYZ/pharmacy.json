@@ -1,0 +1,61 @@
+{
+  "YYZ:pharmacy:ovt-c1443ef6b6e7465b": {
+    "id": "YYZ:pharmacy:ovt-c1443ef6b6e7465b",
+    "airport": "YYZ",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "DrugSmart Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.681581,
+        "lon": -79.61335,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/43.681581/-79.61335",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "DrugSmart Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: DrugSmart Pharmacy; brand: DrugSmart Pharmacy; category: pharmacy; confidence: 0.979; sources: meta; id: c1443ef6-b6e7-465b-a434-2ba58bbad07b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

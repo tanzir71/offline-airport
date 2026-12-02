@@ -1,0 +1,954 @@
+{
+  "DMK:atm:osm-n11540176016": {
+    "id": "DMK:atm:osm-n11540176016",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kasikornbank",
+      "lang": "en",
+      "local": "Kasikorn Bank ATM"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 13.920864,
+        "lon": 100.603441,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kasikornbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176016",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกสิกรไทย; brand:en=Kasikornbank; brand:wikidata=Q276557; operator=ธนาคารกสิกรไทย; operator:wikidata=Q276557",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q276557",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Kasikornbank",
+        "quote_lang": "en",
+        "snippet": "Q276557; label (en): Kasikornbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176018": {
+    "id": "DMK:atm:osm-n11540176018",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bangkok Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.920361,
+        "lon": 100.602289,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bangkok Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกรุงเทพ; brand:en=Bangkok Bank; brand:wikidata=Q806483; operator=ธนาคารกรุงเทพ; operator:wikidata=Q806483",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806483",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bangkok Bank",
+        "quote_lang": "en",
+        "snippet": "Q806483; label (en): Bangkok Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176020": {
+    "id": "DMK:atm:osm-n11540176020",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krungsri ATM Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.919724,
+        "lon": 100.602471,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176020",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176021": {
+    "id": "DMK:atm:osm-n11540176021",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krungsri Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.919339,
+        "lon": 100.602223,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176021",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176022": {
+    "id": "DMK:atm:osm-n11540176022",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kasikorn Bank",
+      "lang": "en",
+      "local": "ธนาคารกสิกรไทย"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.919497,
+        "lon": 100.602063,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kasikornbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176022",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกสิกรไทย; brand:en=Kasikornbank; brand:wikidata=Q276557; operator=ธนาคารกสิกรไทย; operator:wikidata=Q276557",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q276557",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Kasikornbank",
+        "quote_lang": "en",
+        "snippet": "Q276557; label (en): Kasikornbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176023": {
+    "id": "DMK:atm:osm-n11540176023",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "SCB Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 32",
+      "geo": {
+        "lat": 13.918824,
+        "lon": 100.602508,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Siam Commercial Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176023",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารไทยพาณิชย์; brand:en=Siam Commercial Bank; brand:wikidata=Q2038986; operator=ธนาคารไทยพาณิชย์; operator:wikidata=Q2038986",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2038986",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Siam Commercial Bank",
+        "quote_lang": "en",
+        "snippet": "Q2038986; label (en): Siam Commercial Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176024": {
+    "id": "DMK:atm:osm-n11540176024",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Krungthai ATM Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 32",
+      "geo": {
+        "lat": 13.918886,
+        "lon": 100.602508,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Krungthai Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176024",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกรุงไทย; brand:en=Krung Thai Bank; brand:wikidata=Q962865; operator=ธนาคารกรุงไทย; operator:wikidata=Q962865",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q962865",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Krungthai Bank",
+        "quote_lang": "en",
+        "snippet": "Q962865; label (en): Krungthai Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n11540176025": {
+    "id": "DMK:atm:osm-n11540176025",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "KB Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.918575,
+        "lon": 100.601449,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kasikornbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11540176025",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกสิกรไทย; brand:en=Kasikornbank; brand:wikidata=Q276557; operator=ธนาคารกสิกรไทย; operator:wikidata=Q276557",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q276557",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Kasikornbank",
+        "quote_lang": "en",
+        "snippet": "Q276557; label (en): Kasikornbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6609441185": {
+    "id": "DMK:atm:osm-n6609441185",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.918461,
+        "lon": 100.601271,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6609441185",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6609760886": {
+    "id": "DMK:atm:osm-n6609760886",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bangkok Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.9168,
+        "lon": 100.601178,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bangkok Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6609760886",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารกรุงเทพ; brand:en=Bangkok Bank; brand:wikidata=Q806483; operator=ธนาคารกรุงเทพ; operator:wikidata=Q806483",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806483",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bangkok Bank",
+        "quote_lang": "en",
+        "snippet": "Q806483; label (en): Bangkok Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6609779790": {
+    "id": "DMK:atm:osm-n6609779790",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.918714,
+        "lon": 100.602193,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6609779790",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6609779989": {
+    "id": "DMK:atm:osm-n6609779989",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.921521,
+        "lon": 100.603297,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6609779989",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6636472485": {
+    "id": "DMK:atm:osm-n6636472485",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.916767,
+        "lon": 100.601163,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6636472485",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6636481089": {
+    "id": "DMK:atm:osm-n6636481089",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Siam Commercial Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 52",
+      "geo": {
+        "lat": 13.91424,
+        "lon": 100.600113,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Siam Commercial Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6636481089",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ธนาคารไทยพาณิชย์; brand:en=Siam Commercial Bank; brand:wikidata=Q2038986; operator=ธนาคารไทยพาณิชย์; operator:wikidata=Q2038986",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2038986",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Siam Commercial Bank",
+        "quote_lang": "en",
+        "snippet": "Q2038986; label (en): Siam Commercial Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:atm:osm-n6636481090": {
+    "id": "DMK:atm:osm-n6636481090",
+    "airport": "DMK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 52",
+      "geo": {
+        "lat": 13.914207,
+        "lon": 100.600097,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6636481090",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

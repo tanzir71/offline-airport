@@ -1,0 +1,80 @@
+{
+  "iso2": "GR",
+  "name": "Greece",
+  "demonym": "Greek",
+  "currency": "EUR",
+  "language": {
+    "code": "el",
+    "name": "Greek",
+    "dir": "ltr"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "166",
+          "for": "ambulance"
+        },
+        {
+          "number": "100",
+          "for": "police"
+        },
+        {
+          "number": "199",
+          "for": "fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, Type F, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q41",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (emergency); 166 (ambulance); 100 (police); 199 (fire)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (emergency); 166 (ambulance); 100 (police); 199 (fire)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q41",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C, Type F",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C, Type F; mains voltage: 230 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

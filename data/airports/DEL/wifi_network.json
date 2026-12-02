@@ -1,0 +1,191 @@
+{
+  "DEL:wifi_network:gmr-free-wifi": {
+    "id": "DEL:wifi_network:gmr-free-wifi",
+    "airport": "DEL",
+    "category": "wifi_network",
+    "lifecycle": "active",
+    "name": {
+      "value": "GMR FREE WIFI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "both",
+      "near": null,
+      "zone_text": "Across the airport",
+      "geo": null
+    },
+    "claims": {
+      "ssid": {
+        "value": "GMR FREE WIFI",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "auth_type": {
+        "value": "captive_portal",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "access_methods": {
+        "value": [
+          {
+            "method": "sms_otp",
+            "requires_local_phone": true
+          },
+          {
+            "method": "passport_kiosk",
+            "requires_local_phone": false
+          }
+        ],
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2",
+          "ev3"
+        ]
+      },
+      "cost": {
+        "value": "free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "summary": {
+        "value": "Free · Indian mobile number gets an SMS code; without one, scan your passport at a Wi-Fi kiosk or Information Desk",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2",
+          "ev4"
+        ]
+      }
+    },
+    "safety": {
+      "verification": "official",
+      "expected_portal_domain": null,
+      "portal_asks_for": [
+        "Indian mobile number",
+        "SMS code (OTP)",
+        "KYC ID and coupon code from a Wi-Fi kiosk or Information Desk"
+      ],
+      "lookalike_ssids_reported": [],
+      "note": "Delhi Airport says the login page asks for an Indian mobile number and the code sent to it, or for the KYC ID and coupon code you get by scanning your passport. Codes are personal. They are never stored here."
+    },
+    "steps": [
+      {
+        "text": "Select GMR FREE WIFI."
+      },
+      {
+        "text": "With an Indian mobile number: enter it on the login page that opens, then enter the code sent by SMS."
+      },
+      {
+        "text": "Without one: go to a self-service Wi-Fi kiosk or the nearest Information Desk and scan or show your passport."
+      },
+      {
+        "text": "Collect your coupon code, then enter your KYC ID and the coupon code on the login page."
+      }
+    ],
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "archived_url": "https://web.archive.org/web/20261202110424/https://www.newdelhiairport.in/wifi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:04:24Z",
+        "quote": "Select the Wi-Fi network GMR FREE WIFI A browser would pop-up, enter your Indian mobile number to receive an OTP. Enter the OTP and connect instantly.",
+        "quote_lang": "en",
+        "snippet": "th loved ones or simply browsing, our seamless and secure Wi-Fi ensures you have uninterrupted access. We offer free high-speed Wi-Fi to all travelers. Follow the simple steps below to connect and enjoy hassle-free internet access during your time at the airport. Connect to Free Wi-Fi in These Easy Steps If You Have an Active Indian mobile number. Select the Wi-Fi network GMR FREE WIFI A browser would pop-up, enter your Indian mobile number to receive an OTP. Enter the OTP and connect instantly. Enjoy high-speed Wi-Fi access across the airport. If You Don’t Have an Active Indian mobile number. Visit the nearest Information Desk or self-service Wi-Fi Kiosk Machine Scan your passport at the kiosk or present the same at the Information Desk. Collect your unique coupon code from the system/Information Desk. Enter your KYC ID and coupon code,",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "archived_url": "https://web.archive.org/web/20261202110424/https://www.newdelhiairport.in/wifi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:04:24Z",
+        "quote": "Visit the nearest Information Desk or self-service Wi-Fi Kiosk Machine Scan your passport at the kiosk or present the same at the Information Desk. Collect your unique coupon code from the system/Information Desk.",
+        "quote_lang": "en",
+        "snippet": "the airport. Connect to Free Wi-Fi in These Easy Steps If You Have an Active Indian mobile number. Select the Wi-Fi network GMR FREE WIFI A browser would pop-up, enter your Indian mobile number to receive an OTP. Enter the OTP and connect instantly. Enjoy high-speed Wi-Fi access across the airport. If You Don’t Have an Active Indian mobile number. Visit the nearest Information Desk or self-service Wi-Fi Kiosk Machine Scan your passport at the kiosk or present the same at the Information Desk. Collect your unique coupon code from the system/Information Desk. Enter your KYC ID and coupon code, then follow the on-screen instructions. Congratulations! You’re now connected to free unlimited Wi-Fi. Stay connected and enjoy a seamless digital experience at Delhi Airport. Contact Us For any assistance, visit the 24/7 Help Desk Helpline Number +91 8448995655 Passenger Educational Videos Access informative vid",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "archived_url": "https://web.archive.org/web/20261202110424/https://www.newdelhiairport.in/wifi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:04:24Z",
+        "quote": "Enter your KYC ID and coupon code, then follow the on-screen instructions.",
+        "quote_lang": "en",
+        "snippet": "nter the OTP and connect instantly. Enjoy high-speed Wi-Fi access across the airport. If You Don’t Have an Active Indian mobile number. Visit the nearest Information Desk or self-service Wi-Fi Kiosk Machine Scan your passport at the kiosk or present the same at the Information Desk. Collect your unique coupon code from the system/Information Desk. Enter your KYC ID and coupon code, then follow the on-screen instructions. Congratulations! You’re now connected to free unlimited Wi-Fi. Stay connected and enjoy a seamless digital experience at Delhi Airport. Contact Us For any assistance, visit the 24/7 Help Desk Helpline Number +91 8448995655 Passenger Educational Videos Access informative videos designed to guide passengers through airport processes, services, and t",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "archived_url": "https://web.archive.org/web/20261202110424/https://www.newdelhiairport.in/wifi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:04:24Z",
+        "quote": "We offer free high-speed Wi-Fi to all travelers.",
+        "quote_lang": "en",
+        "snippet": "T (DEL) OFFICIAL WEBSITE Home / WiFi Wifi at Delhi Airport Wifi at Delhi Airport Stay Connected at Delhi Airport Delhi Airport understands the importance of staying connected while traveling. Whether you're catching up on work, staying in touch with loved ones or simply browsing, our seamless and secure Wi-Fi ensures you have uninterrupted access. We offer free high-speed Wi-Fi to all travelers. Follow the simple steps below to connect and enjoy hassle-free internet access during your time at the airport. Connect to Free Wi-Fi in These Easy Steps If You Have an Active Indian mobile number. Select the Wi-Fi network GMR FREE WIFI A browser would pop-up, enter your Indian mobile number to receive an OTP. Enter the OTP and connect instantly.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "archived_url": "https://web.archive.org/web/20261202110424/https://www.newdelhiairport.in/wifi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:04:24Z",
+        "quote": "Enjoy high-speed Wi-Fi access across the airport.",
+        "quote_lang": "en",
+        "snippet": "Follow the simple steps below to connect and enjoy hassle-free internet access during your time at the airport. Connect to Free Wi-Fi in These Easy Steps If You Have an Active Indian mobile number. Select the Wi-Fi network GMR FREE WIFI A browser would pop-up, enter your Indian mobile number to receive an OTP. Enter the OTP and connect instantly. Enjoy high-speed Wi-Fi access across the airport. If You Don’t Have an Active Indian mobile number. Visit the nearest Information Desk or self-service Wi-Fi Kiosk Machine Scan your passport at the kiosk or present the same at the Information Desk. Collect your unique coupon code from the system/Information Desk. Enter your KYC ID and coupon code, then follow the on-screen instructions. Congratula",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "time_limit_minutes",
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:04:24Z"
+      },
+      {
+        "field": "expected_portal_domain",
+        "url": "https://www.newdelhiairport.in/wifi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:04:24Z"
+      }
+    ]
+  }
+}

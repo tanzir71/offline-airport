@@ -1,0 +1,333 @@
+{
+  "GRU:metro:osm-r18483436": {
+    "id": "GRU:metro:osm-r18483436",
+    "airport": "GRU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroporto Guarulhos",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.43291,
+        "lon": -46.493761,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Expresso Aeroporto;Linha 13 - Jade",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/relation/18483436",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Expresso Aeroporto;Linha 13 - Jade; note=Expresso Aeroporto: Seg-Sáb: partidas diariamente a cada 1h (6h, 7h, 8h, etc.). Domingos: a cada 30 minutos.\nAirport Express: Mon-Sat: departures every 1 hour (6h, 7h, 8h, etc.). Sundays: every 30 min.; operator=Trivia Trens; public_transport=station; ref=APO; website=https://www.triviatrens.com.br/linhas?linha=0; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:metro:osm-w1327186590": {
+    "id": "GRU:metro:osm-w1327186590",
+    "airport": "GRU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Estação TPS1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.429516,
+        "lon": -46.490212,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 16:00-00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeromóvel GRU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1327186590",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Aeromóvel GRU; note=Operando ainda em fase de testes. Frequência atual de aproximadamente 20 minutos.\n------------\nStill in the testing phase. Current frequency of approximately 20 minutes.; opening_hours=Mo-Su 16:00-00:00; operator=GRU Airport; public_transport=station; station=light_rail; website=https://www.aerogru.com.br/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:metro:osm-w1327187939": {
+    "id": "GRU:metro:osm-w1327187939",
+    "airport": "GRU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Estação TPS3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.422846,
+        "lon": -46.477082,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 16:00-00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeromóvel GRU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1327187939",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Aeromóvel GRU; note=Operando ainda em fase de testes. Frequência atual de aproximadamente 20 minutos.\n------------\nStill in the testing phase. Current frequency of approximately 20 minutes.; opening_hours=Mo-Su 16:00-00:00; operator=GRU Airport; public_transport=station; station=light_rail; website=https://www.aerogru.com.br/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:metro:osm-w1372115437": {
+    "id": "GRU:metro:osm-w1372115437",
+    "airport": "GRU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Estação TPS2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.425892,
+        "lon": -46.481752,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 16:00-00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-03",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeromóvel GRU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-03",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1372115437",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Aeromóvel GRU; note=Operando ainda em fase de testes. Frequência atual de aproximadamente 20 minutos.\n------------\nStill in the testing phase. Current frequency of approximately 20 minutes.; opening_hours=Mo-Su 16:00-00:00; operator=GRU Airport; public_transport=station; station=light_rail; website=https://www.aerogru.com.br/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:metro:osm-w1372115444": {
+    "id": "GRU:metro:osm-w1372115444",
+    "airport": "GRU",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Estação GRU CPTM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.432639,
+        "lon": -46.492421,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 16:00-00:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeromóvel GRU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1372115444",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Aeromóvel GRU; note=Operando ainda em fase de testes. Frequência atual de aproximadamente 20 minutos.\n------------\nStill in the testing phase. Current frequency of approximately 20 minutes.; opening_hours=Mo-Su 16:00-00:00; operator=GRU Airport; public_transport=station; station=light_rail; website=https://www.aerogru.com.br/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "KUL:sim_kiosk:ovt-1442defb1193468e": {
+    "id": "KUL:sim_kiosk:ovt-1442defb1193468e",
+    "airport": "KUL",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maxis",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754593,
+        "lon": 101.704549,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/2.754593/101.704549",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "Maxis",
+        "quote_lang": "en",
+        "snippet": "name: Maxis; category: mobile_phone_store; confidence: 0.633; sources: meta; id: 1442defb-1193-468e-bdfa-677c204fbf7f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,540 @@
+{
+  "CAN:restaurant:ovt-0a6653acc83f4028": {
+    "id": "CAN:restaurant:ovt-0a6653acc83f4028",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pacific Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A154",
+      "geo": {
+        "lat": 23.400021,
+        "lon": 113.303278,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.400021/113.303278",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "Pacific Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Pacific Coffee; brand: Pacific Coffee; category: coffee_shop; confidence: 0.947; sources: meta; id: 0a6653ac-c83f-4028-8b5d-88732f9dd213",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-1553cee06f4643e6": {
+    "id": "CAN:restaurant:ovt-1553cee06f4643e6",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en",
+      "local": "Burger King 汉堡王"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A155",
+      "geo": {
+        "lat": 23.400714,
+        "lon": 113.304247,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.400714/113.304247",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "Burger King 汉堡王",
+        "quote_lang": "zh",
+        "snippet": "name: Burger King 汉堡王; category: fast_food_restaurant; confidence: 0.919; sources: meta; id: 1553cee0-6f46-43e6-b151-2d1ed1378374",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-48962efc5c9a48d0": {
+    "id": "CAN:restaurant:ovt-48962efc5c9a48d0",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.38751,
+        "lon": 113.295396,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.38751/113.295396",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "KFC",
+        "quote_lang": "en",
+        "snippet": "name: KFC; category: chicken_restaurant; confidence: 0.949; sources: meta; id: 48962efc-5c9a-48d0-8a57-272729f701c3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-78499efc55d24bb8": {
+    "id": "CAN:restaurant:ovt-78499efc55d24bb8",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en",
+      "local": "汉堡王"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.38727,
+        "lon": 113.303129,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.38727/113.303129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "汉堡王",
+        "quote_lang": "zh",
+        "snippet": "name: 汉堡王; brand: 汉堡王; category: fast_food_restaurant; confidence: 0.954; sources: AllThePlaces; id: 78499efc-55d2-4bb8-9609-53ba1e7aede2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-7c1949648a0f47d1": {
+    "id": "CAN:restaurant:ovt-7c1949648a0f47d1",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lanzhou Beef Noodle",
+      "lang": "en",
+      "local": "Lanzhou Beef Noodle (兰州拉面)"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A152",
+      "geo": {
+        "lat": 23.399114,
+        "lon": 113.303201,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.399114/113.303201",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "Lanzhou Beef Noodle (兰州拉面)",
+        "quote_lang": "zh",
+        "snippet": "name: Lanzhou Beef Noodle (兰州拉面); category: chinese_restaurant; confidence: 0.734; sources: meta; id: 7c194964-8a0f-47d1-ac3b-5e0489beeb76",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-8bf51c8498bc48bf": {
+    "id": "CAN:restaurant:ovt-8bf51c8498bc48bf",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chinese restaurant",
+      "lang": "en",
+      "local": "陶陶居酒家"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B260",
+      "geo": {
+        "lat": 23.399196,
+        "lon": 113.296629,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.399196/113.296629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "陶陶居酒家",
+        "quote_lang": "zh",
+        "snippet": "name: 陶陶居酒家; category: chinese_restaurant; confidence: 0.903; sources: meta; id: 8bf51c84-98bc-48bf-bbb1-5fe38d0e4ec9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-978364f1917140ba": {
+    "id": "CAN:restaurant:ovt-978364f1917140ba",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B921",
+      "geo": {
+        "lat": 23.370936,
+        "lon": 113.318403,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.370936/113.318403",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; brand: 星巴克; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 978364f1-9171-40ba-af48-ac5804a20f19",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-cea0c1069d694dad": {
+    "id": "CAN:restaurant:ovt-cea0c1069d694dad",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jardin De Jade",
+      "lang": "en",
+      "local": "蘇浙汇 Jardin De Jade"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A154",
+      "geo": {
+        "lat": 23.400038,
+        "lon": 113.303407,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Southern american restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.400038/113.303407",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "蘇浙汇   Jardin De Jade",
+        "quote_lang": "zh",
+        "snippet": "name: 蘇浙汇   Jardin De Jade; category: southern_american_restaurant; confidence: 0.717; sources: meta; id: cea0c106-9d69-4dad-ba0b-a730d2cadcfb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:restaurant:ovt-eb7959e5019e478b": {
+    "id": "CAN:restaurant:ovt-eb7959e5019e478b",
+    "airport": "CAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A153",
+      "geo": {
+        "lat": 23.399413,
+        "lon": 113.303238,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/23.399413/113.303238",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; brand: 星巴克; category: coffee_shop; confidence: 0.983; sources: AllThePlaces; id: eb7959e5-019e-478b-9cde-800e3e507e2c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "STN:pharmacy:ovt-a661f08321704b80": {
+    "id": "STN:pharmacy:ovt-a661f08321704b80",
+    "airport": "STN",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boots",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.889733,
+        "lon": 0.25931,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.889733/0.25931",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:52.869Z",
+        "quote": "Boots",
+        "quote_lang": "en",
+        "snippet": "name: Boots; category: pharmacy; confidence: 1; sources: DAC; id: a661f083-2170-4b80-b5b1-fcb9951bd666",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

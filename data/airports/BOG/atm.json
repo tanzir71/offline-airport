@@ -1,0 +1,511 @@
+{
+  "BOG:atm:osm-n11563720239": {
+    "id": "BOG:atm:osm-n11563720239",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bancolombia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698442,
+        "lon": -74.142421,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bancolombia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11563720239",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bancolombia; brand:wikidata=Q806206; operator=Bancolombia; operator:wikidata=Q806206",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806206",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bancolombia",
+        "quote_lang": "en",
+        "snippet": "Q806206; label (en): Bancolombia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n11563720240": {
+    "id": "BOG:atm:osm-n11563720240",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Servibanca",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698253,
+        "lon": -74.142034,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Servibanca",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11563720240",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Servibanca",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n2710238549": {
+    "id": "BOG:atm:osm-n2710238549",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Davivienda, BBVA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698072,
+        "lon": -74.142631,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Davivienda",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2710238549",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Davivienda; brand:wikidata=Q5242054; operator=Davivienda; operator:wikidata=Q5242054",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5242054",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Davivienda",
+        "quote_lang": "en",
+        "snippet": "Q5242054; label (en): Davivienda",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n2710238558": {
+    "id": "BOG:atm:osm-n2710238558",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bancolombia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698677,
+        "lon": -74.141165,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bancolombia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2710238558",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bancolombia; brand:wikidata=Q806206; operator=Bancolombia; operator:wikidata=Q806206",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806206",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bancolombia",
+        "quote_lang": "en",
+        "snippet": "Q806206; label (en): Bancolombia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n3519071277": {
+    "id": "BOG:atm:osm-n3519071277",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698471,
+        "lon": -74.141184,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3519071277",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n3519071283": {
+    "id": "BOG:atm:osm-n3519071283",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BBVA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.698709,
+        "lon": -74.141227,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Banco Bilbao Vizcaya Argentaria",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-19",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3519071283",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BBVA; brand:wikidata=Q806189; operator=BBVA; operator:wikidata=Q806189",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Banco Bilbao Vizcaya Argentaria",
+        "quote_lang": "en",
+        "snippet": "Q806189; label (en): Banco Bilbao Vizcaya Argentaria",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOG:atm:osm-n6389431133": {
+    "id": "BOG:atm:osm-n6389431133",
+    "airport": "BOG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Davivienda",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 4.697556,
+        "lon": -74.139987,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Davivienda",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-19",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6389431133",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:19.051Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Davivienda; brand:wikidata=Q5242054; description=piso 2; operator=Davivienda; operator:wikidata=Q5242054",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5242054",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Davivienda",
+        "quote_lang": "en",
+        "snippet": "Q5242054; label (en): Davivienda",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1561 @@
+{
+  "KUL:atm:osm-n11545694127": {
+    "id": "KUL:atm:osm-n11545694127",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "AmBank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C35",
+      "geo": {
+        "lat": 2.745818,
+        "lon": 101.715085,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AmBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694127",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=AmBank; brand:wikidata=Q4132947; operator=AmBank; operator:wikidata=Q4132947",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4132947",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AmBank",
+        "quote_lang": "en",
+        "snippet": "Q4132947; label (en): AmBank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545694128": {
+    "id": "KUL:atm:osm-n11545694128",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maybank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.747611,
+        "lon": 101.713478,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Maybank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694128",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Maybank; brand:wikidata=Q1364018; operator=Maybank; operator:wikidata=Q1364018",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1364018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Maybank",
+        "quote_lang": "en",
+        "snippet": "Q1364018; label (en): Maybank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545694129": {
+    "id": "KUL:atm:osm-n11545694129",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.752444,
+        "lon": 101.705174,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CIMB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Bank; brand:wikidata=Q3045976; operator=CIMB Bank; operator:wikidata=Q3045976",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3045976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CIMB",
+        "quote_lang": "en",
+        "snippet": "Q3045976; label (en): CIMB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545694130": {
+    "id": "KUL:atm:osm-n11545694130",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maybank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 2.753327,
+        "lon": 101.706246,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Maybank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694130",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Maybank; brand:wikidata=Q1364018; operator=Maybank; operator:wikidata=Q1364018",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1364018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Maybank",
+        "quote_lang": "en",
+        "snippet": "Q1364018; label (en): Maybank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545694131": {
+    "id": "KUL:atm:osm-n11545694131",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maybank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B4",
+      "geo": {
+        "lat": 2.753586,
+        "lon": 101.706633,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Maybank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694131",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Maybank; brand:wikidata=Q1364018; operator=Maybank; operator:wikidata=Q1364018",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1364018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Maybank",
+        "quote_lang": "en",
+        "snippet": "Q1364018; label (en): Maybank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545694133": {
+    "id": "KUL:atm:osm-n11545694133",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Al Rajhi ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754594,
+        "lon": 101.705662,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545694133",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725622": {
+    "id": "KUL:atm:osm-n11545725622",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754217,
+        "lon": 101.705122,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CIMB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725622",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Bank; brand:wikidata=Q3045976; operator=CIMB Bank; operator:wikidata=Q3045976",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3045976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CIMB",
+        "quote_lang": "en",
+        "snippet": "Q3045976; label (en): CIMB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725623": {
+    "id": "KUL:atm:osm-n11545725623",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Islam ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754096,
+        "lon": 101.705129,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Islam Malaysia",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725623",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Islam; brand:wikidata=Q4115279; operator=Bank Islam; operator:wikidata=Q4115279",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4115279",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Islam Malaysia",
+        "quote_lang": "en",
+        "snippet": "Q4115279; label (en): Bank Islam Malaysia",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725624": {
+    "id": "KUL:atm:osm-n11545725624",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ambank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753803,
+        "lon": 101.704874,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AmBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725624",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=AmBank; brand:wikidata=Q4132947; operator=AmBank; operator:wikidata=Q4132947",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4132947",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AmBank",
+        "quote_lang": "en",
+        "snippet": "Q4132947; label (en): AmBank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725625": {
+    "id": "KUL:atm:osm-n11545725625",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Mulamat ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753883,
+        "lon": 101.704825,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank Muamalat",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725625",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank Muamalat; brand:wikidata=Q4855949; operator=Bank Muamalat; operator:wikidata=Q4855949",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4855949",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank Muamalat",
+        "quote_lang": "en",
+        "snippet": "Q4855949; label (en): Bank Muamalat",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725626": {
+    "id": "KUL:atm:osm-n11545725626",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753177,
+        "lon": 101.704708,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CIMB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725626",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Bank; brand:wikidata=Q3045976; operator=CIMB Bank; operator:wikidata=Q3045976",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3045976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CIMB",
+        "quote_lang": "en",
+        "snippet": "Q3045976; label (en): CIMB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725627": {
+    "id": "KUL:atm:osm-n11545725627",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "RHB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754192,
+        "lon": 101.704712,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RHB Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725627",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=RHB Bank; brand:wikidata=Q4207443; operator=RHB Bank; operator:wikidata=Q4207443",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4207443",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "RHB Bank",
+        "quote_lang": "en",
+        "snippet": "Q4207443; label (en): RHB Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725628": {
+    "id": "KUL:atm:osm-n11545725628",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "HSBC ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753572,
+        "lon": 101.704527,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725628",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725629": {
+    "id": "KUL:atm:osm-n11545725629",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Affin ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753279,
+        "lon": 101.704319,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Affin Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Affin Bank; brand:wikidata=Q4688929; operator=Affin Bank; operator:wikidata=Q4688929",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4688929",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Affin Bank",
+        "quote_lang": "en",
+        "snippet": "Q4688929; label (en): Affin Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725630": {
+    "id": "KUL:atm:osm-n11545725630",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "RHB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753451,
+        "lon": 101.704182,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RHB Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725630",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=RHB Bank; brand:wikidata=Q4207443; operator=RHB Bank; operator:wikidata=Q4207443",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4207443",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "RHB Bank",
+        "quote_lang": "en",
+        "snippet": "Q4207443; label (en): RHB Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725631": {
+    "id": "KUL:atm:osm-n11545725631",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maybank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.753486,
+        "lon": 101.704147,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Maybank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725631",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Maybank; brand:wikidata=Q1364018; operator=Maybank; operator:wikidata=Q1364018",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1364018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Maybank",
+        "quote_lang": "en",
+        "snippet": "Q1364018; label (en): Maybank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n11545725632": {
+    "id": "KUL:atm:osm-n11545725632",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754591,
+        "lon": 101.704659,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CIMB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545725632",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Bank; brand:wikidata=Q3045976; operator=CIMB Bank; operator:wikidata=Q3045976",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3045976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CIMB",
+        "quote_lang": "en",
+        "snippet": "Q3045976; label (en): CIMB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n12395369319": {
+    "id": "KUL:atm:osm-n12395369319",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.747318,
+        "lon": 101.713012,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12395369319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n13713899101": {
+    "id": "KUL:atm:osm-n13713899101",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J3",
+      "geo": {
+        "lat": 2.743779,
+        "lon": 101.688753,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13713899101",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n4307210103": {
+    "id": "KUL:atm:osm-n4307210103",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.748073,
+        "lon": 101.713269,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4307210103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n4425419965": {
+    "id": "KUL:atm:osm-n4425419965",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maybank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate P8",
+      "geo": {
+        "lat": 2.741501,
+        "lon": 101.691652,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-11-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-11-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Maybank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-11-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4425419965",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Maybank; brand:wikidata=Q1364018; opening_hours=24/7; operator=Maybank; operator:wikidata=Q1364018",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1364018",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Maybank",
+        "quote_lang": "en",
+        "snippet": "Q1364018; label (en): Maybank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:atm:osm-n4455632864": {
+    "id": "KUL:atm:osm-n4455632864",
+    "airport": "KUL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "CIMB Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.743073,
+        "lon": 101.685273,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CIMB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4455632864",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=CIMB Bank; brand:wikidata=Q3045976; level=3; operator=CIMB Bank; operator:wikidata=Q3045976",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3045976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CIMB",
+        "quote_lang": "en",
+        "snippet": "Q3045976; label (en): CIMB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

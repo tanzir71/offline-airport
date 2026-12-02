@@ -1,0 +1,2775 @@
+{
+  "AUS:restaurant:ovt-045048f61c6c4820": {
+    "id": "AUS:restaurant:ovt-045048f61c6c4820",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caribou",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Caribou",
+        "quote_lang": "en",
+        "snippet": "name: Caribou; category: coffee_shop; confidence: 0.65; sources: BrightQuery, Overture-signals; id: 045048f6-1c6c-4820-bb4c-697cb6b5cf1b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-0668835904294dd2": {
+    "id": "AUS:restaurant:ovt-0668835904294dd2",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Annie's Cafe & Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 27",
+      "geo": {
+        "lat": 30.202208,
+        "lon": -97.670037,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202208/-97.670037",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Annie's Cafe & Bar",
+        "quote_lang": "en",
+        "snippet": "name: Annie's Cafe & Bar; category: cafe; confidence: 0.981; sources: Foursquare, Overture-signals; id: 06688359-0429-4dd2-88ea-028e9649914a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-0884617781624671": {
+    "id": "AUS:restaurant:ovt-0884617781624671",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ruta Maya",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 30",
+      "geo": {
+        "lat": 30.202067,
+        "lon": -97.670136,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202067/-97.670136",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Ruta Maya",
+        "quote_lang": "en",
+        "snippet": "name: Ruta Maya; category: coffee_shop; confidence: 0.977; sources: meta; id: 08846177-8162-4671-b853-8fc3446c2643",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-091835e154fa4d5b": {
+    "id": "AUS:restaurant:ovt-091835e154fa4d5b",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Z Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Barbara Jordan Terminal",
+      "geo": {
+        "lat": 30.202368,
+        "lon": -97.667434,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202368/-97.667434",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Z Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Z Cafe; category: cafe; confidence: 0.949; sources: meta, Overture-signals; id: 091835e1-54fa-4d5b-9faa-dfe5b30fed0d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-0b09ba1b162645ee": {
+    "id": "AUS:restaurant:ovt-0b09ba1b162645ee",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tacodeli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Tacodeli",
+        "quote_lang": "en",
+        "snippet": "name: Tacodeli; category: mexican_restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 0b09ba1b-1626-45ee-b24f-d4b915cf0486",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-14374a98ff4249c3": {
+    "id": "AUS:restaurant:ovt-14374a98ff4249c3",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Half Moon Empanadas",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.205518,
+        "lon": -97.669058,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Empanada restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.205518/-97.669058",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Half Moon Empanadas",
+        "quote_lang": "en",
+        "snippet": "name: Half Moon Empanadas; category: empanada_restaurant; confidence: 0.963; sources: Foursquare, Overture-signals; id: 14374a98-ff42-49c3-8347-bd44e700c6f5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-1d861b1c4b8d45e9": {
+    "id": "AUS:restaurant:ovt-1d861b1c4b8d45e9",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Einstein Bros. Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 23",
+      "geo": {
+        "lat": 30.202381,
+        "lon": -97.668485,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202381/-97.668485",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Einstein Bros. Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Einstein Bros. Bagels; brand: Einstein Bros. Bagels; category: bagel_shop; confidence: 0.989; sources: meta, Overture-signals; id: 1d861b1c-4b8d-45e9-b38a-ed2d85c7367d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-1e1d6a0c804c453c": {
+    "id": "AUS:restaurant:ovt-1e1d6a0c804c453c",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Salt Lick Cellars",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Barbecue restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Salt Lick Cellars",
+        "quote_lang": "en",
+        "snippet": "name: Salt Lick Cellars; category: barbecue_restaurant; confidence: 0.65; sources: BrightQuery; id: 1e1d6a0c-804c-453c-b008-e43faf6ed2b3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-27bd9c5c6d05456f": {
+    "id": "AUS:restaurant:ovt-27bd9c5c6d05456f",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hut's Hamburgers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 13",
+      "geo": {
+        "lat": 30.202402,
+        "lon": -97.664979,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202402/-97.664979",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Hut's Hamburgers",
+        "quote_lang": "en",
+        "snippet": "name: Hut's Hamburgers; category: burger_restaurant; confidence: 0.981; sources: meta, Overture-signals; id: 27bd9c5c-6d05-456f-a739-7e6d348d4866",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-2aba6078673049bb": {
+    "id": "AUS:restaurant:ovt-2aba6078673049bb",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Parkside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 1",
+      "geo": {
+        "lat": 30.202321,
+        "lon": -97.66277,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202321/-97.66277",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Parkside",
+        "quote_lang": "en",
+        "snippet": "name: Parkside; category: burger_restaurant; confidence: 0.807; sources: meta; id: 2aba6078-6730-49bb-a00f-b52add951884",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-38f1a954df454293": {
+    "id": "AUS:restaurant:ovt-38f1a954df454293",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Einstein Bros. Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Einstein Bros. Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Einstein Bros. Bagels; category: bagel_shop; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 38f1a954-df45-4293-b35d-6b183bed43df",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-3bb18dbf21474028": {
+    "id": "AUS:restaurant:ovt-3bb18dbf21474028",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Whataburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.21097,
+        "lon": -97.667279,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.21097/-97.667279",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Whataburger",
+        "quote_lang": "en",
+        "snippet": "name: Whataburger; brand: Whataburger; category: burger_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: 3bb18dbf-2147-4028-8ce3-c664702cc274",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-3c041d1303d949a0": {
+    "id": "AUS:restaurant:ovt-3c041d1303d949a0",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ray Benson’s Roadhouse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Ray Benson’s Roadhouse",
+        "quote_lang": "en",
+        "snippet": "name: Ray Benson’s Roadhouse; category: restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 3c041d13-03d9-49a0-b080-ab935d80e86d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-3c4cb560218740e9": {
+    "id": "AUS:restaurant:ovt-3c4cb560218740e9",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Salvation Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 30.202632,
+        "lon": -97.664371,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202632/-97.664371",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Salvation Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Salvation Pizza; category: pizza_restaurant; confidence: 0.974; sources: meta, Overture-signals; id: 3c4cb560-2187-40e9-b940-b5a114988256",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-4265bea0feb24a3d": {
+    "id": "AUS:restaurant:ovt-4265bea0feb24a3d",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Subway",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.210802,
+        "lon": -97.667405,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.210802/-97.667405",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Subway",
+        "quote_lang": "en",
+        "snippet": "name: Subway; category: sandwich_shop; confidence: 0.97; sources: Microsoft; id: 4265bea0-feb2-4a3d-a3d5-2bc3350d2837",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-44c14bfed60742f8": {
+    "id": "AUS:restaurant:ovt-44c14bfed60742f8",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haymaker",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 24",
+      "geo": {
+        "lat": 30.202153,
+        "lon": -97.668921,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202153/-97.668921",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Haymaker",
+        "quote_lang": "en",
+        "snippet": "name: Haymaker; category: american_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 44c14bfe-d607-42f8-a061-99ef62865651",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-482b621936de4ca1": {
+    "id": "AUS:restaurant:ovt-482b621936de4ca1",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Salt Lick BBQ - Austin Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 32",
+      "geo": {
+        "lat": 30.202159,
+        "lon": -97.670772,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Barbecue restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202159/-97.670772",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "The Salt Lick BBQ - Austin Airport",
+        "quote_lang": "en",
+        "snippet": "name: The Salt Lick BBQ - Austin Airport; category: barbecue_restaurant; confidence: 0.98; sources: meta, Overture-signals; id: 482b6219-36de-4ca1-bd76-660c90106726",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-49367fcb35ef4969": {
+    "id": "AUS:restaurant:ovt-49367fcb35ef4969",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Flyrite Chicken",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Barbara Jordan Terminal",
+      "geo": {
+        "lat": 30.202323,
+        "lon": -97.667818,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202323/-97.667818",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Flyrite Chicken",
+        "quote_lang": "en",
+        "snippet": "name: Flyrite Chicken; category: fast_food_restaurant; confidence: 0.989; sources: meta, Overture-signals; id: 49367fcb-35ef-4969-bf0a-67bb4eb536c1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-4d0f497301ff4fa0": {
+    "id": "AUS:restaurant:ovt-4d0f497301ff4fa0",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Salt Lick BBQ - Austin Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 30.202281,
+        "lon": -97.66287,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Barbecue restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202281/-97.66287",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "The Salt Lick BBQ - Austin Airport",
+        "quote_lang": "en",
+        "snippet": "name: The Salt Lick BBQ - Austin Airport; category: barbecue_restaurant; confidence: 0.984; sources: meta; id: 4d0f4973-01ff-4fa0-b060-99f9ff4b6ca0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-5faa4d1340cb4266": {
+    "id": "AUS:restaurant:ovt-5faa4d1340cb4266",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fara Café Coffee Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Fara Café Coffee Shop",
+        "quote_lang": "en",
+        "snippet": "name: Fara Café Coffee Shop; category: restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 5faa4d13-40cb-4266-affb-e14c79212c71",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-62e125c5a4954d8e": {
+    "id": "AUS:restaurant:ovt-62e125c5a4954d8e",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "2nd Bar + Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 25",
+      "geo": {
+        "lat": 30.202208,
+        "lon": -97.669552,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202208/-97.669552",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "2nd Bar + Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: 2nd Bar + Kitchen; category: american_restaurant; confidence: 0.929; sources: meta, Overture-signals; id: 62e125c5-a495-4d8e-9405-58a373661c09",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-63ba9dc4655c4499": {
+    "id": "AUS:restaurant:ovt-63ba9dc4655c4499",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "I Vini",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "I Vini",
+        "quote_lang": "en",
+        "snippet": "name: I Vini; category: restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 63ba9dc4-655c-4499-b77d-076ff0df9dba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-6f98b810cc6d447e": {
+    "id": "AUS:restaurant:ovt-6f98b810cc6d447e",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maudie's Tex-Mex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 29",
+      "geo": {
+        "lat": 30.202196,
+        "lon": -97.67047,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Texmex restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202196/-97.67047",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Maudie's Tex-Mex",
+        "quote_lang": "en",
+        "snippet": "name: Maudie's Tex-Mex; brand: Maudie's Hacienda; category: texmex_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 6f98b810-cc6d-447e-8a7c-56d31834201a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-711608cd39b748db": {
+    "id": "AUS:restaurant:ovt-711608cd39b748db",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caffe Medici",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 7",
+      "geo": {
+        "lat": 30.202323,
+        "lon": -97.663291,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202323/-97.663291",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Caffe Medici",
+        "quote_lang": "en",
+        "snippet": "name: Caffe Medici; category: cafe; confidence: 0.92; sources: meta, Overture-signals; id: 711608cd-39b7-48db-97bf-d4163a282102",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-72a8787e35084d55": {
+    "id": "AUS:restaurant:ovt-72a8787e35084d55",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cinnabon",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 30.201797,
+        "lon": -97.667733,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.201797/-97.667733",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Cinnabon",
+        "quote_lang": "en",
+        "snippet": "name: Cinnabon; category: restaurant; confidence: 0.85; sources: Microsoft; id: 72a8787e-3508-4d55-b3e1-d37a2fecf4a6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-76039787e7d84842": {
+    "id": "AUS:restaurant:ovt-76039787e7d84842",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Berry Austin",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 18",
+      "geo": {
+        "lat": 30.202022,
+        "lon": -97.666523,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Frozen yogurt shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202022/-97.666523",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Berry Austin",
+        "quote_lang": "en",
+        "snippet": "name: Berry Austin; category: frozen_yogurt_shop; confidence: 0.92; sources: meta, Overture-signals; id: 76039787-e7d8-4842-957f-d62836fc0081",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-7fdf25c1ceab4c76": {
+    "id": "AUS:restaurant:ovt-7fdf25c1ceab4c76",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "ThunderCloud Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 16",
+      "geo": {
+        "lat": 30.202186,
+        "lon": -97.666042,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202186/-97.666042",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "ThunderCloud Subs",
+        "quote_lang": "en",
+        "snippet": "name: ThunderCloud Subs; brand: ThunderCloud Subs; category: sandwich_shop; confidence: 0.898; sources: meta; id: 7fdf25c1-ceab-4c76-b236-cd325ef05674",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-8f081eca6dc841f5": {
+    "id": "AUS:restaurant:ovt-8f081eca6dc841f5",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "East Side Pies Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 30.2021,
+        "lon": -97.667835,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.2021/-97.667835",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "East Side Pies Pizza",
+        "quote_lang": "en",
+        "snippet": "name: East Side Pies Pizza; brand: East Side Pies; category: pizza_restaurant; confidence: 0.977; sources: meta, Overture-signals; id: 8f081eca-6dc8-41f5-9b71-52c3a516944f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-9a0e9c6ba30b4eb8": {
+    "id": "AUS:restaurant:ovt-9a0e9c6ba30b4eb8",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Thurman's Old-fashioned Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Thurman's Old-fashioned Burger",
+        "quote_lang": "en",
+        "snippet": "name: Thurman's Old-fashioned Burger; category: burger_restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 9a0e9c6b-a30b-4eb8-bcc8-35c633aa964a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-ac41504ad5744c75": {
+    "id": "AUS:restaurant:ovt-ac41504ad5744c75",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Peached Tortilla",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 16",
+      "geo": {
+        "lat": 30.202376,
+        "lon": -97.665899,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202376/-97.665899",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "The Peached Tortilla",
+        "quote_lang": "en",
+        "snippet": "name: The Peached Tortilla; category: asian_restaurant; confidence: 0.997; sources: meta, Overture-signals; id: ac41504a-d574-4c75-a573-926360e7ef9e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-ac6417ecf34c4e3f": {
+    "id": "AUS:restaurant:ovt-ac6417ecf34c4e3f",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Thurman's Old-Fashioned Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 30.202285,
+        "lon": -97.667706,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202285/-97.667706",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Thurman's Old-Fashioned Burger",
+        "quote_lang": "en",
+        "snippet": "name: Thurman's Old-Fashioned Burger; category: burger_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: ac6417ec-f34c-4e3f-a2ae-54d147a48ca7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-ae0463f414694e69": {
+    "id": "AUS:restaurant:ovt-ae0463f414694e69",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hat Creek Burger Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.209579,
+        "lon": -97.663832,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.209579/-97.663832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Hat Creek Burger Company",
+        "quote_lang": "en",
+        "snippet": "name: Hat Creek Burger Company; category: burger_restaurant; confidence: 0.75; sources: BrightQuery, Overture-signals; id: ae0463f4-1469-4e69-96d6-74f4ab74a1cd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-b67f256a76d845bc": {
+    "id": "AUS:restaurant:ovt-b67f256a76d845bc",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 15",
+      "geo": {
+        "lat": 30.202294,
+        "lon": -97.665142,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202294/-97.665142",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.99; sources: meta, Overture-signals; id: b67f256a-76d8-45bc-9c2d-1b460ceff0b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-b7bac97af8f24114": {
+    "id": "AUS:restaurant:ovt-b7bac97af8f24114",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hippies & Hops",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 17",
+      "geo": {
+        "lat": 30.202142,
+        "lon": -97.66607,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202142/-97.66607",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Hippies & Hops",
+        "quote_lang": "en",
+        "snippet": "name: Hippies & Hops; category: restaurant; confidence: 0.981; sources: meta, Overture-signals; id: b7bac97a-f8f2-4114-96ee-d962bb12560c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-b8a96193dbdb4589": {
+    "id": "AUS:restaurant:ovt-b8a96193dbdb4589",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Amy's Ice Creams",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 30.201954,
+        "lon": -97.667652,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ice cream shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.201954/-97.667652",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Amy's Ice Creams",
+        "quote_lang": "en",
+        "snippet": "name: Amy's Ice Creams; brand: Amy's Ice Creams; category: ice_cream_shop; confidence: 0.956; sources: meta, Overture-signals; id: b8a96193-dbdb-4589-aedb-f0805d06af04",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-c2eb962c28ab4566": {
+    "id": "AUS:restaurant:ovt-c2eb962c28ab4566",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sushi-A-Go-Go",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12",
+      "geo": {
+        "lat": 30.202201,
+        "lon": -97.664483,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202201/-97.664483",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Sushi-A-Go-Go",
+        "quote_lang": "en",
+        "snippet": "name: Sushi-A-Go-Go; category: sushi_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: c2eb962c-28ab-4566-9233-e403a1946890",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-c671f862cb434ad1": {
+    "id": "AUS:restaurant:ovt-c671f862cb434ad1",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jo's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 19",
+      "geo": {
+        "lat": 30.202243,
+        "lon": -97.666996,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202243/-97.666996",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Jo's",
+        "quote_lang": "en",
+        "snippet": "name: Jo's; brand: Jo’s Coffee Red River; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: c671f862-cb43-4ad1-9116-dc26aff7347d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-d3884591ba16412b": {
+    "id": "AUS:restaurant:ovt-d3884591ba16412b",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fara Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Barbara Jordan Terminal",
+      "geo": {
+        "lat": 30.202439,
+        "lon": -97.666599,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202439/-97.666599",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Fara Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Fara Cafe; category: coffee_shop; confidence: 0.87; sources: meta; id: d3884591-ba16-412b-90c4-2427e52bf011",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-e228165c74584d07": {
+    "id": "AUS:restaurant:ovt-e228165c74584d07",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ivini's Italian",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 29",
+      "geo": {
+        "lat": 30.202198,
+        "lon": -97.670577,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202198/-97.670577",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Ivini's Italian",
+        "quote_lang": "en",
+        "snippet": "name: Ivini's Italian; category: italian_restaurant; confidence: 0.714; sources: meta, Overture-signals; id: e228165c-7458-4d07-970d-8e0f164aaa99",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-e2a60367c654459f": {
+    "id": "AUS:restaurant:ovt-e2a60367c654459f",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Salt Lick Cellars",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 30.202019,
+        "lon": -97.667803,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Barbecue restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202019/-97.667803",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Salt Lick Cellars",
+        "quote_lang": "en",
+        "snippet": "name: Salt Lick Cellars; category: barbecue_restaurant; confidence: 0.955; sources: meta, Overture-signals; id: e2a60367-c654-459f-964a-60ce111cee21",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-e2ccc779daaf4c4f": {
+    "id": "AUS:restaurant:ovt-e2ccc779daaf4c4f",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Planes Grains & Arugula",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 27",
+      "geo": {
+        "lat": 30.202217,
+        "lon": -97.670111,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202217/-97.670111",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Planes Grains & Arugula",
+        "quote_lang": "en",
+        "snippet": "name: Planes Grains & Arugula; category: restaurant; confidence: 0.666; sources: meta; id: e2ccc779-daaf-4c4f-84d5-ce55e54e126d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-e47a070149d64841": {
+    "id": "AUS:restaurant:ovt-e47a070149d64841",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "24 Diner",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 30.202618,
+        "lon": -97.664144,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Diner",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202618/-97.664144",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "24 Diner",
+        "quote_lang": "en",
+        "snippet": "name: 24 Diner; category: diner; confidence: 0.92; sources: meta, Overture-signals; id: e47a0701-49d6-4841-8037-9d357e8bfd95",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-e4f88505df37427e": {
+    "id": "AUS:restaurant:ovt-e4f88505df37427e",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Matt's El Rancho",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 20",
+      "geo": {
+        "lat": 30.202205,
+        "lon": -97.66728,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202205/-97.66728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Matt's El Rancho",
+        "quote_lang": "en",
+        "snippet": "name: Matt's El Rancho; category: mexican_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: e4f88505-df37-427e-a12c-048571c07444",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-f39b89a8a22d4b1a": {
+    "id": "AUS:restaurant:ovt-f39b89a8a22d4b1a",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hawaiian Airlines, Austin Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 17",
+      "geo": {
+        "lat": 30.202048,
+        "lon": -97.666351,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Hawaiian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202048/-97.666351",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Hawaiian Airlines, Austin Airport",
+        "quote_lang": "en",
+        "snippet": "name: Hawaiian Airlines, Austin Airport; category: hawaiian_restaurant; confidence: 0.717; sources: meta; id: f39b89a8-a22d-4b1a-9ff3-e9070ac85baf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-f427643763544485": {
+    "id": "AUS:restaurant:ovt-f427643763544485",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tacodeli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 24",
+      "geo": {
+        "lat": 30.202216,
+        "lon": -97.668827,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202216/-97.668827",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Tacodeli",
+        "quote_lang": "en",
+        "snippet": "name: Tacodeli; brand: Tacodeli; category: mexican_restaurant; confidence: 0.996; sources: meta, Overture-signals; id: f4276437-6354-4485-a4ee-5d420262b2eb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-f82e7dea91a249d4": {
+    "id": "AUS:restaurant:ovt-f82e7dea91a249d4",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Schlotzsky's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 19",
+      "geo": {
+        "lat": 30.202149,
+        "lon": -97.666829,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.202149/-97.666829",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Schlotzsky's",
+        "quote_lang": "en",
+        "snippet": "name: Schlotzsky's; category: sandwich_shop; confidence: 0.92; sources: Microsoft, Overture-signals; id: f82e7dea-91a2-49d4-a5fc-f6ac816b7451",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUS:restaurant:ovt-ff8af6a7459a43ee": {
+    "id": "AUS:restaurant:ovt-ff8af6a7459a43ee",
+    "airport": "AUS",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Austin Bergstrom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.204909,
+        "lon": -97.667131,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.204909/-97.667131",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:06.588Z",
+        "quote": "Austin Bergstrom",
+        "quote_lang": "en",
+        "snippet": "name: Austin Bergstrom; brand: JuiceLand; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: ff8af6a7-459a-43ee-bb61-9c2fef360747",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

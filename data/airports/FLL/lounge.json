@@ -1,0 +1,179 @@
+{
+  "FLL:lounge:ovt-0c4419537a5f49cf": {
+    "id": "FLL:lounge:ovt-0c4419537a5f49cf",
+    "airport": "FLL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Escape Lounges US - Fort Lauderdale-Hollywood International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 26.072053,
+        "lon": -80.145394,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/26.072053/-80.145394",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:43.364Z",
+        "quote": "Escape Lounges US - Fort Lauderdale-Hollywood International Airport",
+        "quote_lang": "en",
+        "snippet": "name: Escape Lounges US - Fort Lauderdale-Hollywood International Airport; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: 0c441953-7a5f-49cf-a652-f0be5e97964d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FLL:lounge:ovt-9040169b06a64a69": {
+    "id": "FLL:lounge:ovt-9040169b06a64a69",
+    "airport": "FLL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "United Club Fort Lauderdale/Hollywood International Airport F L L",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C1",
+      "geo": {
+        "lat": 26.07314,
+        "lon": -80.13987,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/26.07314/-80.13987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:43.364Z",
+        "quote": "United Club Fort Lauderdale/Hollywood International Airport F L L",
+        "quote_lang": "en",
+        "snippet": "name: United Club Fort Lauderdale/Hollywood International Airport F L L; category: airport_lounge; confidence: 0.816; sources: meta, Overture-signals; id: 9040169b-06a6-4a69-97fe-e1584156891a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FLL:lounge:ovt-b66f556de46f4c51": {
+    "id": "FLL:lounge:ovt-b66f556de46f4c51",
+    "airport": "FLL",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "United Club Fort Lauderdale/Hollywood International Airport F L L",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F5",
+      "geo": {
+        "lat": 26.071074,
+        "lon": -80.146789,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/26.071074/-80.146789",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:43.364Z",
+        "quote": "United Club Fort Lauderdale/Hollywood International Airport F L L",
+        "quote_lang": "en",
+        "snippet": "name: United Club Fort Lauderdale/Hollywood International Airport F L L; category: airport_lounge; confidence: 0.837; sources: meta, Overture-signals; id: b66f556d-e46f-4c51-9eee-34e4fe608542",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

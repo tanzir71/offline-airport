@@ -1,0 +1,77 @@
+{
+  "SEA:metro:osm-w54139654": {
+    "id": "SEA:metro:osm-w54139654",
+    "airport": "SEA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "SeaTac/Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 47.44522,
+        "lon": -122.296913,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sound Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/54139654",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Sound Transit; operator=Sound Transit; operator:wikidata=Q3965367; public_transport=station; ref=64; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q3965367",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sound Transit",
+        "quote_lang": "en",
+        "snippet": "Q3965367; label (en): Sound Transit",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

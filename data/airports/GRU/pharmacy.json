@@ -1,0 +1,238 @@
+{
+  "GRU:pharmacy:ovt-29655585954d4671": {
+    "id": "GRU:pharmacy:ovt-29655585954d4671",
+    "airport": "GRU",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drogaria Saporito",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.426175,
+        "lon": -46.480596,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.426175/-46.480596",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Drogaria Saporito",
+        "quote_lang": "en",
+        "snippet": "name: Drogaria Saporito; category: pharmacy; confidence: 0.671; sources: meta; id: 29655585-954d-4671-9725-eb866227ed4f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:pharmacy:ovt-303c98488fe74ceb": {
+    "id": "GRU:pharmacy:ovt-303c98488fe74ceb",
+    "airport": "GRU",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Droga Raia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.426499,
+        "lon": -46.483354,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.426499/-46.483354",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Droga Raia",
+        "quote_lang": "en",
+        "snippet": "name: Droga Raia; brand: Raia; category: pharmacy; confidence: 0.962; sources: meta; id: 303c9848-8fe7-4ceb-afb5-68be6087abbb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:pharmacy:ovt-3282148d2e19400a": {
+    "id": "GRU:pharmacy:ovt-3282148d2e19400a",
+    "airport": "GRU",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Droga Raia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.424059,
+        "lon": -46.475736,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.424059/-46.475736",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Droga Raia",
+        "quote_lang": "en",
+        "snippet": "name: Droga Raia; brand: Raia; category: pharmacy; confidence: 0.917; sources: meta; id: 3282148d-2e19-400a-b0fb-da29d40e4f5e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:pharmacy:ovt-fc96e300dcfb40be": {
+    "id": "GRU:pharmacy:ovt-fc96e300dcfb40be",
+    "airport": "GRU",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drogaria Saporito",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 103",
+      "geo": {
+        "lat": -23.430135,
+        "lon": -46.489182,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-23.430135/-46.489182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "Drogaria Saporito",
+        "quote_lang": "en",
+        "snippet": "name: Drogaria Saporito; category: pharmacy; confidence: 0.617; sources: meta; id: fc96e300-dcfb-40be-a21b-cd6dd201ad49",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

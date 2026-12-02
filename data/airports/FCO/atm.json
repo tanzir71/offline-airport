@@ -1,0 +1,470 @@
+{
+  "FCO:atm:osm-n11594643083": {
+    "id": "FCO:atm:osm-n11594643083",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "UniCredit ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E34",
+      "geo": {
+        "lat": 41.795816,
+        "lon": 12.242651,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "UniCredit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11594643083",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UniCredit Bank; brand:wikidata=Q45568; operator=UniCredit Bank; operator:wikidata=Q45568",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q45568",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "UniCredit",
+        "quote_lang": "en",
+        "snippet": "Q45568; label (en): UniCredit",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FCO:atm:osm-n4599903107": {
+    "id": "FCO:atm:osm-n4599903107",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E14",
+      "geo": {
+        "lat": 41.796252,
+        "lon": 12.247879,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4599903107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; opening_hours=24/7; operator=Euronet; operator:wikidata=Q5412010; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FCO:atm:osm-n4599903397": {
+    "id": "FCO:atm:osm-n4599903397",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.795588,
+        "lon": 12.248896,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4599903397",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=yes; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FCO:atm:osm-n5112611022": {
+    "id": "FCO:atm:osm-n5112611022",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Euronet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.795728,
+        "lon": 12.252278,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 09:00-18:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5112611022",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; opening_hours=Mo-Su 09:00-18:00; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FCO:atm:osm-n635396700": {
+    "id": "FCO:atm:osm-n635396700",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.795641,
+        "lon": 12.251826,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/635396700",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FCO:atm:osm-n8677086519": {
+    "id": "FCO:atm:osm-n8677086519",
+    "airport": "FCO",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E13",
+      "geo": {
+        "lat": 41.796248,
+        "lon": 12.247599,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8677086519",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:44.094Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

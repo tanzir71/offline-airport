@@ -1,0 +1,1910 @@
+{
+  "AYT:atm:osm-n11607637182": {
+    "id": "AYT:atm:osm-n11607637182",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Turk Economy Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.915011,
+        "lon": 30.802669,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637183": {
+    "id": "AYT:atm:osm-n11607637183",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ziraat",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.915685,
+        "lon": 30.803018,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637183",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637184": {
+    "id": "AYT:atm:osm-n11607637184",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Halkbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.91448,
+        "lon": 30.802808,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Halkbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637184",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Halkbank; brand:wikidata=Q5642504; cash_in=no; operator=Halkbank; operator:wikidata=Q5642504",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5642504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Halkbank",
+        "quote_lang": "en",
+        "snippet": "Q5642504; label (en): Halkbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637185": {
+    "id": "AYT:atm:osm-n11607637185",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.911622,
+        "lon": 30.80329,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-18",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637185",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637186": {
+    "id": "AYT:atm:osm-n11607637186",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BBVA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.91433,
+        "lon": 30.803599,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Banco Bilbao Vizcaya Argentaria",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637186",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BBVA; brand:wikidata=Q806189; operator=BBVA; operator:wikidata=Q806189",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Banco Bilbao Vizcaya Argentaria",
+        "quote_lang": "en",
+        "snippet": "Q806189; label (en): Banco Bilbao Vizcaya Argentaria",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637187": {
+    "id": "AYT:atm:osm-n11607637187",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BBVA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.913935,
+        "lon": 30.802461,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Banco Bilbao Vizcaya Argentaria",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637187",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BBVA; brand:wikidata=Q806189; operator=BBVA; operator:wikidata=Q806189",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q806189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Banco Bilbao Vizcaya Argentaria",
+        "quote_lang": "en",
+        "snippet": "Q806189; label (en): Banco Bilbao Vizcaya Argentaria",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n11607637189": {
+    "id": "AYT:atm:osm-n11607637189",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapikredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912124,
+        "lon": 30.802234,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11607637189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3166336562": {
+    "id": "AYT:atm:osm-n3166336562",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Denizbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.899441,
+        "lon": 30.800312,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Denizbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3166336562",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Denizbank; brand:wikidata=Q1115064; opening_hours=24/7; operator=Denizbank; operator:wikidata=Q1115064",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1115064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Denizbank",
+        "quote_lang": "en",
+        "snippet": "Q1115064; label (en): Denizbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329522996": {
+    "id": "AYT:atm:osm-n3329522996",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "TEB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912004,
+        "lon": 30.802242,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Türk Ekonomi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329522996",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=TEB; brand:wikidata=Q7862447; operator=TEB; operator:wikidata=Q7862447",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7862447",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Türk Ekonomi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q7862447; label (en): Türk Ekonomi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329522997": {
+    "id": "AYT:atm:osm-n3329522997",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Denizbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912081,
+        "lon": 30.802255,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Denizbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329522997",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Denizbank; brand:wikidata=Q1115064; operator=Denizbank; operator:wikidata=Q1115064",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1115064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Denizbank",
+        "quote_lang": "en",
+        "snippet": "Q1115064; label (en): Denizbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329522998": {
+    "id": "AYT:atm:osm-n3329522998",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Halkbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912156,
+        "lon": 30.802255,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Halkbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329522998",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Halkbank; brand:wikidata=Q5642504; operator=Halkbank; operator:wikidata=Q5642504",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5642504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Halkbank",
+        "quote_lang": "en",
+        "snippet": "Q5642504; label (en): Halkbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329522999": {
+    "id": "AYT:atm:osm-n3329522999",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Finansbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912234,
+        "lon": 30.802261,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "QNB Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329522999",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=QNB; brand:wikidata=Q1136759; operator=QNB; operator:wikidata=Q1136759",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1136759",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "QNB Group",
+        "quote_lang": "en",
+        "snippet": "Q1136759; label (en): QNB Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329523000": {
+    "id": "AYT:atm:osm-n3329523000",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ING",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912281,
+        "lon": 30.802148,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ING Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329523000",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ING; brand:wikidata=Q645708; operator=ING; operator:wikidata=Q645708",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q645708",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "ING Group",
+        "quote_lang": "en",
+        "snippet": "Q645708; label (en): ING Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329523001": {
+    "id": "AYT:atm:osm-n3329523001",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank Asya",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912253,
+        "lon": 30.802135,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2015-02-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329523001",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329523002": {
+    "id": "AYT:atm:osm-n3329523002",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yapı Kredi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912191,
+        "lon": 30.802137,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Yapı ve Kredi Bankası",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329523002",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Yapı Kredi; brand:wikidata=Q8049138; operator=Yapı Kredi; operator:wikidata=Q8049138",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q8049138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Yapı ve Kredi Bankası",
+        "quote_lang": "en",
+        "snippet": "Q8049138; label (en): Yapı ve Kredi Bankası",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329523003": {
+    "id": "AYT:atm:osm-n3329523003",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garanti Bankası",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912131,
+        "lon": 30.802121,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Garanti BBVA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329523003",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Garanti Bankası; brand:wikidata=Q322962; operator=Garanti Bankası; operator:wikidata=Q322962",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q322962",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Garanti BBVA",
+        "quote_lang": "en",
+        "snippet": "Q322962; label (en): Garanti BBVA",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n3329523004": {
+    "id": "AYT:atm:osm-n3329523004",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Akbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912103,
+        "lon": 30.802119,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Akbank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3329523004",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Akbank; brand:wikidata=Q416624; operator=Akbank; operator:wikidata=Q416624",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q416624",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Akbank",
+        "quote_lang": "en",
+        "snippet": "Q416624; label (en): Akbank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:osm-n8959640118": {
+    "id": "AYT:atm:osm-n8959640118",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.899541,
+        "lon": 30.80028,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2021-07-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8959640118",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-1b3be38e0c5346b1": {
+    "id": "AYT:atm:ovt-1b3be38e0c5346b1",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ziraat Bankası ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.91188,
+        "lon": 30.80265,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.91188/30.80265",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Ziraat Bankası ATM",
+        "quote_lang": "en",
+        "snippet": "name: Ziraat Bankası ATM; category: atm; confidence: 0.85; sources: Microsoft; id: 1b3be38e-0c53-46b1-aa6b-c31d0ca48cbc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-3c013beda9154e73": {
+    "id": "AYT:atm:ovt-3c013beda9154e73",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Akbank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.911196,
+        "lon": 30.801888,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.911196/30.801888",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Akbank ATM",
+        "quote_lang": "en",
+        "snippet": "name: Akbank ATM; category: atm; confidence: 0.85; sources: Microsoft; id: 3c013bed-a915-4e73-ad02-f3bb7afeefda",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-872195490d9e47dc": {
+    "id": "AYT:atm:ovt-872195490d9e47dc",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Antalya Havalimanı 2. Dış Hatlar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.912292,
+        "lon": 30.798898,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912292/30.798898",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Antalya Havalimanı 2. Dış Hatlar",
+        "quote_lang": "en",
+        "snippet": "name: Antalya Havalimanı 2. Dış Hatlar; brand: Yapı Kredi; category: atm; confidence: 0.8; sources: AllThePlaces; id: 87219549-0d9e-47dc-9684-49c0d705f5fc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-899dea7b5e814ec7": {
+    "id": "AYT:atm:ovt-899dea7b5e814ec7",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ANTALYA HAVALİMANI DIŞ HA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.915323,
+        "lon": 30.802585,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.915323/30.802585",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "ANTALYA HAVALİMANI DIŞ HA",
+        "quote_lang": "en",
+        "snippet": "name: ANTALYA HAVALİMANI DIŞ HA; brand: Türkiye İş Bankası; category: atm; confidence: 0.8; sources: AllThePlaces; id: 899dea7b-5e81-4ec7-b960-88d32c5f22a1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-90e60df89192417d": {
+    "id": "AYT:atm:ovt-90e60df89192417d",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Akbank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.899648,
+        "lon": 30.80163,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.899648/30.80163",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Akbank ATM",
+        "quote_lang": "en",
+        "snippet": "name: Akbank ATM; category: atm; confidence: 0.85; sources: Microsoft; id: 90e60df8-9192-417d-badb-37c8530b1bdb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-9c6f0e4b591a4ca3": {
+    "id": "AYT:atm:ovt-9c6f0e4b591a4ca3",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "VakıfBank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.912903,
+        "lon": 30.805725,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912903/30.805725",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "VakıfBank ATM",
+        "quote_lang": "en",
+        "snippet": "name: VakıfBank ATM; category: atm; confidence: 0.85; sources: Microsoft; id: 9c6f0e4b-591a-4ca3-92e0-658b7ecfee88",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-afa42ff8ce9d4fae": {
+    "id": "AYT:atm:ovt-afa42ff8ce9d4fae",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ANTALYA HAVALİMANI DIŞ HATLAR",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.90007,
+        "lon": 30.80172,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.90007/30.80172",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "ANTALYA HAVALİMANI DIŞ HATLAR",
+        "quote_lang": "en",
+        "snippet": "name: ANTALYA HAVALİMANI DIŞ HATLAR; brand: Denizbank; category: atm; confidence: 0.8; sources: AllThePlaces; id: afa42ff8-ce9d-4fae-87fb-e43667afc2c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-b3579f8b1eab4cc7": {
+    "id": "AYT:atm:ovt-b3579f8b1eab4cc7",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vakıfbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.909191,
+        "lon": 30.800772,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.909191/30.800772",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Vakıfbank",
+        "quote_lang": "en",
+        "snippet": "name: Vakıfbank; brand: Vakıfbank; category: atm; confidence: 0.8; sources: AllThePlaces; id: b3579f8b-1eab-4cc7-babc-db0fea9893d2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-d7c95568cf1e47ab": {
+    "id": "AYT:atm:ovt-d7c95568cf1e47ab",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vakıfbank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.912903,
+        "lon": 30.805725,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912903/30.805725",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Vakıfbank",
+        "quote_lang": "en",
+        "snippet": "name: Vakıfbank; brand: Vakıfbank; category: atm; confidence: 0.8; sources: AllThePlaces; id: d7c95568-cf1e-47ab-a64e-69b3595f3ff4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-ed2431af510047cc": {
+    "id": "AYT:atm:ovt-ed2431af510047cc",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garanti Antalya Hav.Lim.İçhatlar ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.914559,
+        "lon": 30.8024,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914559/30.8024",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Garanti Antalya Hav.Lim.İçhatlar ATM",
+        "quote_lang": "en",
+        "snippet": "name: Garanti Antalya Hav.Lim.İçhatlar ATM; brand: Garanti BBVA; category: atm; confidence: 0.833; sources: meta; id: ed2431af-5100-47cc-bde6-a482588049bd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:atm:ovt-fe07f12ed3a74f6e": {
+    "id": "AYT:atm:ovt-fe07f12ed3a74f6e",
+    "airport": "AYT",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "TEB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.914181,
+        "lon": 30.802488,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914181/30.802488",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "TEB",
+        "quote_lang": "en",
+        "snippet": "name: TEB; brand: TEB; category: atm; confidence: 0.854; sources: meta; id: fe07f12e-d3a7-4f6e-9ed4-94c9b7f51770",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

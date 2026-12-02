@@ -1,0 +1,652 @@
+{
+  "LAX:atm:osm-n11593886621": {
+    "id": "LAX:atm:osm-n11593886621",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.942053,
+        "lon": -118.404497,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593886621",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n11593886622": {
+    "id": "LAX:atm:osm-n11593886622",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.940921,
+        "lon": -118.404464,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593886622",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n11593886623": {
+    "id": "LAX:atm:osm-n11593886623",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 65B",
+      "geo": {
+        "lat": 33.940746,
+        "lon": -118.40202,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593886623",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n13307072273": {
+    "id": "LAX:atm:osm-n13307072273",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 130",
+      "geo": {
+        "lat": 33.944345,
+        "lon": -118.410733,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-30",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13307072273",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; level=4; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n5338488947": {
+    "id": "LAX:atm:osm-n5338488947",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.942261,
+        "lon": -118.40654,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-01-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5338488947",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=0",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n5517321846": {
+    "id": "LAX:atm:osm-n5517321846",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T8",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 81",
+      "geo": {
+        "lat": 33.942659,
+        "lon": -118.397531,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5517321846",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n5519052604": {
+    "id": "LAX:atm:osm-n5519052604",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 75A",
+      "geo": {
+        "lat": 33.941238,
+        "lon": -118.399783,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5519052604",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n5519052615": {
+    "id": "LAX:atm:osm-n5519052615",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 70A",
+      "geo": {
+        "lat": 33.942783,
+        "lon": -118.399708,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5519052615",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:atm:osm-n5521118057": {
+    "id": "LAX:atm:osm-n5521118057",
+    "airport": "LAX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 60",
+      "geo": {
+        "lat": 33.942248,
+        "lon": -118.402242,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5521118057",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

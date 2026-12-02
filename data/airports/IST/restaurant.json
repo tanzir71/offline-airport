@@ -1,0 +1,2082 @@
+{
+  "IST:restaurant:burger-king-arrivals-floor-landside": {
+    "id": "IST:restaurant:burger-king-arrivals-floor-landside",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, landside",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/food-beverage/restaurants-cafes/burger-king-arrivals-floor-landside",
+        "archived_url": "https://web.archive.org/web/20261202110003/https://www.istairport.com/en/services/food-beverage/restaurants-cafes/burger-king-arrivals-floor-landside?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:57:31Z",
+        "quote": "Burger King® offers a warm welcome to its customers. Arrival Arrivals Floor Landside Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "ablished in Türkiye in 1995, the Burger King® network has grown rapidly, becoming a top meal choice in the country. With its commitment to maintaining international quality and hygiene standards, Burger King® continues to enhance its menu by introducing new flavors. With more than 650 restaurants across the nation, and now at iGA Istanbul Airport, Burger King® offers a warm welcome to its customers. Arrival Arrivals Floor Landside Opening Hours 24/7 Open Products Vegetarian Near the Terrace Features #hamburger #fastfood #potato #cola #childmenu Payment Options Restaurants Offering Children's Menus Arby's - Close to F Pier Fast Food - Kids Menu Popeyes - Close to F Pier Fast Food - Kids Menu Mvnch - Close to F Pier Grab & Go - Coffee - Kids Menu Bite - Departures Floor Lanside Grab & Go - Kids",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-0084dcae94d84c22": {
+    "id": "IST:restaurant:ovt-0084dcae94d84c22",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pizzeria Enzo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261407,
+        "lon": 28.738284,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261407/28.738284",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Pizzeria Enzo",
+        "quote_lang": "en",
+        "snippet": "name: Pizzeria Enzo; category: pizza_restaurant; confidence: 0.866; sources: meta; id: 0084dcae-94d8-4c22-b783-d6156b4b5151",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-1970eae97cf0415e": {
+    "id": "IST:restaurant:ovt-1970eae97cf0415e",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Saltbae Burger Istanbul Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.262123,
+        "lon": 28.745013,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262123/28.745013",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Saltbae Burger Istanbul Airport",
+        "quote_lang": "en",
+        "snippet": "name: Saltbae Burger Istanbul Airport; brand: Saltbae Burger Kanyon; category: restaurant; confidence: 0.988; sources: meta; id: 1970eae9-7cf0-415e-89fc-d7caaffe395a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-1e048d4c30f948e3": {
+    "id": "IST:restaurant:ovt-1e048d4c30f948e3",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gloria Jean's Coffees Istanbul Airport Duty Free 15",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.260543,
+        "lon": 28.741502,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.260543/28.741502",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Gloria Jean's Coffees Istanbul Airport Duty Free 15",
+        "quote_lang": "en",
+        "snippet": "name: Gloria Jean's Coffees Istanbul Airport Duty Free 15; category: cafe; confidence: 0.85; sources: Microsoft; id: 1e048d4c-30f9-48e3-8ea3-29a5a110bdfc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-235b9de6e0ac4be6": {
+    "id": "IST:restaurant:ovt-235b9de6e0ac4be6",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "HD Döner",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.263098,
+        "lon": 28.734398,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.263098/28.734398",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "HD Döner",
+        "quote_lang": "en",
+        "snippet": "name: HD Döner; brand: HD Döner; category: turkish_restaurant; confidence: 0.612; sources: meta; id: 235b9de6-e0ac-4be6-a3d1-777dca21121e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-28cb14d0669c4034": {
+    "id": "IST:restaurant:ovt-28cb14d0669c4034",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Max Brenner Turkiye",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.265012,
+        "lon": 28.747004,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.265012/28.747004",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Max Brenner Turkiye",
+        "quote_lang": "en",
+        "snippet": "name: Max Brenner Turkiye; category: restaurant; confidence: 0.828; sources: meta; id: 28cb14d0-669c-4034-98bb-1cc842090ad4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-293bc5fc46864591": {
+    "id": "IST:restaurant:ovt-293bc5fc46864591",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Turcusine 2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.26106,
+        "lon": 28.744145,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.26106/28.744145",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Turcusine 2",
+        "quote_lang": "en",
+        "snippet": "name: Turcusine 2; category: turkish_restaurant; confidence: 0.873; sources: meta; id: 293bc5fc-4686-4591-b0a0-1ad49254f8e4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-3b4aa35c1a21412e": {
+    "id": "IST:restaurant:ovt-3b4aa35c1a21412e",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mood Up",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261628,
+        "lon": 28.744047,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261628/28.744047",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Mood Up",
+        "quote_lang": "en",
+        "snippet": "name: Mood Up; category: coffee_shop; confidence: 0.993; sources: meta; id: 3b4aa35c-1a21-412e-9d30-553328ccddbd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-55211a5ac15c4abe": {
+    "id": "IST:restaurant:ovt-55211a5ac15c4abe",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261989,
+        "lon": 28.738043,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261989/28.738043",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.997; sources: meta; id: 55211a5a-c15c-4abe-9461-cda22f81eddd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-5a01332644f24507": {
+    "id": "IST:restaurant:ovt-5a01332644f24507",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.259796,
+        "lon": 28.743187,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.259796/28.743187",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.954; sources: AllThePlaces; id: 5a013326-44f2-4507-90c6-2abdc6d95d56",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-5b6414a593e94e76": {
+    "id": "IST:restaurant:ovt-5b6414a593e94e76",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D4",
+      "geo": {
+        "lat": 41.263989,
+        "lon": 28.742643,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.263989/28.742643",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.991; sources: meta; id: 5b6414a5-93e9-4e76-959d-57fa8092fdf0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-670c5eb995d74d2d": {
+    "id": "IST:restaurant:ovt-670c5eb995d74d2d",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Çay Saati",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261096,
+        "lon": 28.746065,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Tea room",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261096/28.746065",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Çay Saati",
+        "quote_lang": "en",
+        "snippet": "name: Çay Saati; category: tea_room; confidence: 0.918; sources: meta; id: 670c5eb9-95d7-4d2d-894a-c0d7f6235f18",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-69bf5497a9d94deb": {
+    "id": "IST:restaurant:ovt-69bf5497a9d94deb",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger Jack",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261866,
+        "lon": 28.73833,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261866/28.73833",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Burger Jack",
+        "quote_lang": "en",
+        "snippet": "name: Burger Jack; category: burger_restaurant; confidence: 0.926; sources: meta; id: 69bf5497-a9d9-4deb-a9f4-e0e1694733d9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-6c4a10b189ee40ef": {
+    "id": "IST:restaurant:ovt-6c4a10b189ee40ef",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gram",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.26141,
+        "lon": 28.7384,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.26141/28.7384",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Gram",
+        "quote_lang": "en",
+        "snippet": "name: Gram; category: bakery; confidence: 0.68; sources: meta; id: 6c4a10b1-89ee-40ef-ade0-e9c32aaf2aef",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-9438ab73c9f44115": {
+    "id": "IST:restaurant:ovt-9438ab73c9f44115",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pidem",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.263872,
+        "lon": 28.729248,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.263872/28.729248",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Pidem",
+        "quote_lang": "en",
+        "snippet": "name: Pidem; brand: Pidem; category: turkish_restaurant; confidence: 0.896; sources: meta; id: 9438ab73-c9f4-4115-8d5e-f6b80adb6c3b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-9467d2140739400c": {
+    "id": "IST:restaurant:ovt-9467d2140739400c",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "İstanbul Havalimanı H-42 HPS AVM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.2608,
+        "lon": 28.7398,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.2608/28.7398",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "İstanbul Havalimanı H-42 HPS AVM",
+        "quote_lang": "en",
+        "snippet": "name: İstanbul Havalimanı H-42 HPS AVM; brand: Popeyes; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 9467d214-0739-400c-b3ce-8c46927d09b8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-96e3ed9b3afa49d7": {
+    "id": "IST:restaurant:ovt-96e3ed9b3afa49d7",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Gang Foods",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.260454,
+        "lon": 28.74066,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.260454/28.74066",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "The Gang Foods",
+        "quote_lang": "en",
+        "snippet": "name: The Gang Foods; category: restaurant; confidence: 0.724; sources: meta; id: 96e3ed9b-3afa-49d7-9934-599c016eb625",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-9ba7d8a742834199": {
+    "id": "IST:restaurant:ovt-9ba7d8a742834199",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yo Sushi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.262011,
+        "lon": 28.738896,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262011/28.738896",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Yo Sushi",
+        "quote_lang": "en",
+        "snippet": "name: Yo Sushi; brand: Yo Sushi; category: sushi_restaurant; confidence: 0.98; sources: meta; id: 9ba7d8a7-4283-4199-9d3d-555af981455d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-a4f8643010f34bab": {
+    "id": "IST:restaurant:ovt-a4f8643010f34bab",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pidem",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.267485,
+        "lon": 28.733368,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.267485/28.733368",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Pidem",
+        "quote_lang": "en",
+        "snippet": "name: Pidem; brand: Pidem; category: turkish_restaurant; confidence: 0.906; sources: meta; id: a4f86430-10f3-4bab-bfe5-307203f12372",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-a59754776601491d": {
+    "id": "IST:restaurant:ovt-a59754776601491d",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mvnch_istanbul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.260399,
+        "lon": 28.744515,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.260399/28.744515",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Mvnch_istanbul",
+        "quote_lang": "en",
+        "snippet": "name: Mvnch_istanbul; category: coffee_shop; confidence: 0.961; sources: meta; id: a5975477-6601-491d-806c-78d42cd8f73c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-a9c97cca18ad4d96": {
+    "id": "IST:restaurant:ovt-a9c97cca18ad4d96",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cups & Clouds",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.260259,
+        "lon": 28.740234,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.260259/28.740234",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Cups & Clouds",
+        "quote_lang": "en",
+        "snippet": "name: Cups & Clouds; brand: Cups & Clouds; category: coffee_shop; confidence: 0.881; sources: meta; id: a9c97cca-18ad-4d96-87c0-e67f15cf7026",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-aa3ecabc9c7a473e": {
+    "id": "IST:restaurant:ovt-aa3ecabc9c7a473e",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sincerely Yogurt",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 41.262301,
+        "lon": 28.739415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Frozen yogurt shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262301/28.739415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Sincerely Yogurt",
+        "quote_lang": "en",
+        "snippet": "name: Sincerely Yogurt; category: frozen_yogurt_shop; confidence: 0.788; sources: meta; id: aa3ecabc-9c7a-473e-a762-02c63ed1f0c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-b231a9520a774724": {
+    "id": "IST:restaurant:ovt-b231a9520a774724",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Istanbul, IST International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.262178,
+        "lon": 28.742701,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262178/28.742701",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Istanbul, IST International Airport",
+        "quote_lang": "en",
+        "snippet": "name: Istanbul, IST International Airport; brand: Shake Shack; category: fast_food_restaurant; confidence: 0.954; sources: AllThePlaces; id: b231a952-0a77-4724-b2c6-99832b4e019a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-ba884c6efbec4f56": {
+    "id": "IST:restaurant:ovt-ba884c6efbec4f56",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "İSTANBUL HAVALİMANI F-01 İÇ HATLAR CS AVM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.2605,
+        "lon": 28.7404,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.2605/28.7404",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "İSTANBUL HAVALİMANI F-01 İÇ HATLAR CS AVM",
+        "quote_lang": "en",
+        "snippet": "name: İSTANBUL HAVALİMANI F-01 İÇ HATLAR CS AVM; brand: Popeyes; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: ba884c6e-fbec-4f56-8943-69461d51353c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-bcf281d55156449e": {
+    "id": "IST:restaurant:ovt-bcf281d55156449e",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tadında Anadolu",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C2",
+      "geo": {
+        "lat": 41.262439,
+        "lon": 28.739822,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262439/28.739822",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Tadında Anadolu",
+        "quote_lang": "en",
+        "snippet": "name: Tadında Anadolu; brand: Tadında Anadolu; category: turkish_restaurant; confidence: 0.865; sources: meta; id: bcf281d5-5156-449e-bcc5-ef2e097a8a05",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-bd6e562c4bc44955": {
+    "id": "IST:restaurant:ovt-bd6e562c4bc44955",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Obica Mozzarella Bar İstanbul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261475,
+        "lon": 28.741915,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261475/28.741915",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Obica Mozzarella Bar İstanbul",
+        "quote_lang": "en",
+        "snippet": "name: Obica Mozzarella Bar İstanbul; category: italian_restaurant; confidence: 0.902; sources: meta; id: bd6e562c-4bc4-4955-87d0-58411895b1a9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-bf23358a6caa4a9d": {
+    "id": "IST:restaurant:ovt-bf23358a6caa4a9d",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee & Drinks Terrace Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.262888,
+        "lon": 28.741442,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262888/28.741442",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Coffee & Drinks Terrace Shop",
+        "quote_lang": "en",
+        "snippet": "name: Coffee & Drinks Terrace Shop; category: coffee_shop; confidence: 0.939; sources: meta; id: bf23358a-6caa-4a9d-aca9-27dd00edcd05",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-d68f1d94c6484662": {
+    "id": "IST:restaurant:ovt-d68f1d94c6484662",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261422,
+        "lon": 28.745764,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261422/28.745764",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; category: coffee_shop; confidence: 0.85; sources: Microsoft; id: d68f1d94-c648-4662-b887-6d069b898ed2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-db2f632dd6084980": {
+    "id": "IST:restaurant:ovt-db2f632dd6084980",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Turkish Coffee Houses",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C2",
+      "geo": {
+        "lat": 41.26219,
+        "lon": 28.739874,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.26219/28.739874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Turkish Coffee Houses",
+        "quote_lang": "en",
+        "snippet": "name: Turkish Coffee Houses; category: coffee_shop; confidence: 0.956; sources: meta; id: db2f632d-d608-4980-9004-7889e751f213",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-de94287fdae84988": {
+    "id": "IST:restaurant:ovt-de94287fdae84988",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Carl's Jr.",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C2",
+      "geo": {
+        "lat": 41.262392,
+        "lon": 28.740171,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262392/28.740171",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Carl's Jr.",
+        "quote_lang": "en",
+        "snippet": "name: Carl's Jr.; brand: Carl's Jr.; category: burger_restaurant; confidence: 0.894; sources: meta; id: de94287f-dae8-4988-a024-507dd5baf61d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-f20cbba3f76a4c0b": {
+    "id": "IST:restaurant:ovt-f20cbba3f76a4c0b",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tickerdaze",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261428,
+        "lon": 28.738954,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261428/28.738954",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Tickerdaze",
+        "quote_lang": "en",
+        "snippet": "name: Tickerdaze; category: gastropub; confidence: 0.974; sources: meta; id: f20cbba3-f76a-4c0b-b6d6-ee66c0669607",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-f37c7dabe4cf4289": {
+    "id": "IST:restaurant:ovt-f37c7dabe4cf4289",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.262202,
+        "lon": 28.746788,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.262202/28.746788",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.991; sources: meta; id: f37c7dab-e4cf-4289-9147-41c679e65efb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-f61ba5b4afa14f6b": {
+    "id": "IST:restaurant:ovt-f61ba5b4afa14f6b",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cups and Clouds Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F8",
+      "geo": {
+        "lat": 41.265405,
+        "lon": 28.74847,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.265405/28.74847",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Cups and Clouds Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Cups and Clouds Coffee; brand: Cups & Clouds; category: coffee_shop; confidence: 0.799; sources: meta; id: f61ba5b4-afa1-4f6b-bfe5-d42900911f4e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:ovt-faa8a25bdd33488d": {
+    "id": "IST:restaurant:ovt-faa8a25bdd33488d",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vivanda Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261738,
+        "lon": 28.738278,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261738/28.738278",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "Vivanda Burger",
+        "quote_lang": "en",
+        "snippet": "name: Vivanda Burger; category: burger_restaurant; confidence: 0.911; sources: meta; id: faa8a25b-dd33-488d-990c-1715c8e9e2f6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "IST:restaurant:simit-sarayi-arrivals-floor-landside": {
+    "id": "IST:restaurant:simit-sarayi-arrivals-floor-landside",
+    "airport": "IST",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Simit Sarayı",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, landside (two outlets)",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Simit, sandwiches, pizza, desserts",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/food-beverage/restaurants-cafes/simit-sarayi-arrival-lanside-floor-1",
+        "archived_url": "https://web.archive.org/web/20261202110330/https://www.istairport.com/en/services/food-beverage/restaurants-cafes/simit-sarayi-arrival-lanside-floor-1?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:57:31Z",
+        "quote": "Simit Sarayı is open all day at iGA Istanbul Airport with its wide range of products, from freshly baked bagels to desserts, and from fresh sandwiches to pizzas. Arrival Arrival Lanside Floor Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "rary Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Food & Beverage Simit Sarayı Arrival Lanside Floor- 1 Website An essential staple of Turkish street food, Simit is brought to iGA Istanbul Airport guests by Simit Sarayı, for a convenient option during their journey. Simit Sarayı is open all day at iGA Istanbul Airport with its wide range of products, from freshly baked bagels to desserts, and from fresh sandwiches to pizzas. Arrival Arrival Lanside Floor Opening Hours 24/7 Open Products Vegan Gluten Free Near the Terrace Features #tea #coffee #bagel #sandwich Payment Options Featured Cafes Brewmark - Close to F Pier Bar Carluccio's - Close to A-B Pier Casual Dining Carluccio's - Close to A-B Pier Casual Dining Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Pas",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/food-beverage/restaurants-cafes/simit-sarayi-arrival-lanside-floor-2",
+        "archived_url": "https://web.archive.org/web/20261202110556/https://www.istairport.com/en/services/food-beverage/restaurants-cafes/simit-sarayi-arrival-lanside-floor-2?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:57:31Z",
+        "quote": "Simit Sarayı is open all day at iGA Istanbul Airport with its wide range of products, from freshly baked bagels to desserts, and from fresh sandwiches to pizzas. Arrival Arrival Lanside Floor Opening Hours 24/7",
+        "quote_lang": "en",
+        "snippet": "rary Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Food & Beverage Simit Sarayı Arrival Lanside Floor- 2 Website An essential staple of Turkish street food, Simit is brought to iGA Istanbul Airport guests by Simit Sarayı, for a convenient option during their journey. Simit Sarayı is open all day at iGA Istanbul Airport with its wide range of products, from freshly baked bagels to desserts, and from fresh sandwiches to pizzas. Arrival Arrival Lanside Floor Opening Hours 24/7 Open Products Vegan Gluten Free Near the Terrace Features #tea #coffee #bagel #sandwich Payment Options Featured Cafes Brewmark - Close to F Pier Bar Carluccio's - Close to A-B Pier Casual Dining Carluccio's - Close to A-B Pier Casual Dining Flights Arrival Flights Departure Flights Airline Companies Tourism Agencies Ticket Sales Airport Guide Pas",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

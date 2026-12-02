@@ -1,0 +1,242 @@
+{
+  "SZX:restaurant:ovt-183ce8d5d4634528": {
+    "id": "SZX:restaurant:ovt-183ce8d5d4634528",
+    "airport": "SZX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en",
+      "local": "KFC 肯德基"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.62766,
+        "lon": 113.806931,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.62766/113.806931",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "KFC 肯德基",
+        "quote_lang": "zh",
+        "snippet": "name: KFC 肯德基; category: chicken_restaurant; confidence: 0.912; sources: meta; id: 183ce8d5-d463-4528-89d7-0c00020918de",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:restaurant:ovt-6e4ca09d87c749c0": {
+    "id": "SZX:restaurant:ovt-6e4ca09d87c749c0",
+    "airport": "SZX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bubble tea shop",
+      "lang": "en",
+      "local": "喜茶"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 322",
+      "geo": {
+        "lat": 22.630824,
+        "lon": 113.806107,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bubble tea shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.630824/113.806107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "喜茶",
+        "quote_lang": "zh",
+        "snippet": "name: 喜茶; category: bubble_tea_shop; confidence: 0.635; sources: meta; id: 6e4ca09d-87c7-49c0-b343-d8912a6a015e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:restaurant:ovt-760e255c836a45fe": {
+    "id": "SZX:restaurant:ovt-760e255c836a45fe",
+    "airport": "SZX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "Starbucks - 深圳机场第三航站楼二店"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.62835,
+        "lon": 113.814331,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.62835/113.814331",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "Starbucks - 深圳机场第三航站楼二店",
+        "quote_lang": "zh",
+        "snippet": "name: Starbucks - 深圳机场第三航站楼二店; brand: Starbucks; category: coffee_shop; confidence: 0.618; sources: meta; id: 760e255c-836a-45fe-a7b9-eca1b4d26bba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:restaurant:ovt-a4c19876b3964845": {
+    "id": "SZX:restaurant:ovt-a4c19876b3964845",
+    "airport": "SZX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Asian restaurant",
+      "lang": "en",
+      "local": "深圳宝安新航站楼兰州拉面馆"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.627202,
+        "lon": 113.808002,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.627202/113.808002",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "深圳宝安新航站楼兰州拉面馆",
+        "quote_lang": "zh",
+        "snippet": "name: 深圳宝安新航站楼兰州拉面馆; category: asian_restaurant; confidence: 0.751; sources: meta; id: a4c19876-b396-4845-9c7f-d934d30f1d0b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "TFU:restaurant:ovt-e4e56f17af634743": {
+    "id": "TFU:restaurant:ovt-e4e56f17af634743",
+    "airport": "TFU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.311796,
+        "lon": 104.443998,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.311796/104.443998",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:49.169Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; brand: 星巴克; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: e4e56f17-af63-4743-b6d2-646916837e9d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

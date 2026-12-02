@@ -1,0 +1,61 @@
+{
+  "MAN:pharmacy:ovt-897edc592f6140e8": {
+    "id": "MAN:pharmacy:ovt-897edc592f6140e8",
+    "airport": "MAN",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boots Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 16",
+      "geo": {
+        "lat": 53.361444,
+        "lon": -2.274069,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361444/-2.274069",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Boots Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Boots Pharmacy; category: pharmacy; confidence: 0.975; sources: Microsoft; id: 897edc59-2f61-40e8-999c-067e48c594f8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

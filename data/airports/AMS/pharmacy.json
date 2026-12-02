@@ -1,0 +1,61 @@
+{
+  "AMS:pharmacy:ovt-861b1f2f51c84d92": {
+    "id": "AMS:pharmacy:ovt-861b1f2f51c84d92",
+    "airport": "AMS",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Apotheek - Airport Medical Services",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E17",
+      "geo": {
+        "lat": 52.312999,
+        "lon": 4.767862,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.312999/4.767862",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:47.484Z",
+        "quote": "Apotheek - Airport Medical Services",
+        "quote_lang": "en",
+        "snippet": "name: Apotheek - Airport Medical Services; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 861b1f2f-51c8-4d92-9176-a53932a3b20f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

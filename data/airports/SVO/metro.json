@@ -1,0 +1,206 @@
+{
+  "SVO:metro:osm-n283596980": {
+    "id": "SVO:metro:osm-n283596980",
+    "airport": "SVO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeroport Sheremetyevo",
+      "lang": "en",
+      "local": "Аэропорт Шереметьево. Терминалы D, E, F"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.9641,
+        "lon": 37.417499,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/283596980",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:metro:osm-n5594600030": {
+    "id": "SVO:metro:osm-n5594600030",
+    "airport": "SVO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sheremetyevo 1",
+      "lang": "en",
+      "local": "Шереметьево 1"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981163,
+        "lon": 37.413313,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5594600030",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-2; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:metro:osm-n5594634993": {
+    "id": "SVO:metro:osm-n5594634993",
+    "airport": "SVO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sheremetyevo 2",
+      "lang": "en",
+      "local": "Шереметьево 2"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.963228,
+        "lon": 37.410715,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5594634993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-2; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:metro:osm-n9815064397": {
+    "id": "SVO:metro:osm-n9815064397",
+    "airport": "SVO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Station",
+      "lang": "en",
+      "local": "Аэропорт Шереметьево. Терминалы B, C"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.982285,
+        "lon": 37.414128,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9815064397",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

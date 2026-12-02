@@ -1,0 +1,120 @@
+{
+  "SAW:sim_kiosk:ovt-c1cdf91138e041a2": {
+    "id": "SAW:sim_kiosk:ovt-c1cdf91138e041a2",
+    "airport": "SAW",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vodafone",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.90824,
+        "lon": 29.315527,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.90824/29.315527",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "Vodafone",
+        "quote_lang": "en",
+        "snippet": "name: Vodafone; brand: Vodafone; category: mobile_phone_store; confidence: 0.954; sources: AllThePlaces; id: c1cdf911-38e0-41a2-a27e-2f78600b5d20",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAW:sim_kiosk:ovt-fadb2d20896d4d5e": {
+    "id": "SAW:sim_kiosk:ovt-fadb2d20896d4d5e",
+    "airport": "SAW",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Türk Telekom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.908223,
+        "lon": 29.315461,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.908223/29.315461",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "Türk Telekom",
+        "quote_lang": "en",
+        "snippet": "name: Türk Telekom; brand: Türk Telekom; category: mobile_phone_store; confidence: 0.8; sources: AllThePlaces; id: fadb2d20-896d-4d5e-bf00-8a895f42fefb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1204 @@
+{
+  "MNL:atm:osm-n10959245079": {
+    "id": "MNL:atm:osm-n10959245079",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Philippine National Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 14.5104,
+        "lon": 121.012548,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Philippine National Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10959245079",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=PNB; brand:wikidata=Q1657971; operator=PNB; operator:wikidata=Q1657971",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1657971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Philippine National Bank",
+        "quote_lang": "en",
+        "snippet": "Q1657971; label (en): Philippine National Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927191": {
+    "id": "MNL:atm:osm-n11542927191",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "PNB ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506255,
+        "lon": 121.003832,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Philippine National Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927191",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=PNB; brand:wikidata=Q1657971; operator=PNB; operator:wikidata=Q1657971",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1657971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Philippine National Bank",
+        "quote_lang": "en",
+        "snippet": "Q1657971; label (en): Philippine National Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927192": {
+    "id": "MNL:atm:osm-n11542927192",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BDO",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506353,
+        "lon": 121.004384,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BDO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927192",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BDO; brand:wikidata=Q4854129; operator=BDO; operator:wikidata=Q4854129",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4854129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "BDO",
+        "quote_lang": "en",
+        "snippet": "Q4854129; label (en): BDO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927193": {
+    "id": "MNL:atm:osm-n11542927193",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of the Philippine Islands",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506556,
+        "lon": 121.004548,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of the Philippine Islands",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927193",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BPI; brand:wikidata=Q2501256; operator=BPI; operator:wikidata=Q2501256",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2501256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of the Philippine Islands",
+        "quote_lang": "en",
+        "snippet": "Q2501256; label (en): Bank of the Philippine Islands",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927196": {
+    "id": "MNL:atm:osm-n11542927196",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Philippine National Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 14.509455,
+        "lon": 121.013283,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Philippine National Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927196",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=PNB; brand:wikidata=Q1657971; operator=PNB; operator:wikidata=Q1657971",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1657971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Philippine National Bank",
+        "quote_lang": "en",
+        "snippet": "Q1657971; label (en): Philippine National Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927197": {
+    "id": "MNL:atm:osm-n11542927197",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BPI ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 14.509486,
+        "lon": 121.013228,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of the Philippine Islands",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927197",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BPI; brand:wikidata=Q2501256; operator=BPI; operator:wikidata=Q2501256",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2501256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of the Philippine Islands",
+        "quote_lang": "en",
+        "snippet": "Q2501256; label (en): Bank of the Philippine Islands",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927198": {
+    "id": "MNL:atm:osm-n11542927198",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Allied Bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 4",
+      "geo": {
+        "lat": 14.510087,
+        "lon": 121.012995,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Allied Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927198",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Allied Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11542927199": {
+    "id": "MNL:atm:osm-n11542927199",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of the Philippine Islands",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 4",
+      "geo": {
+        "lat": 14.510168,
+        "lon": 121.013003,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of the Philippine Islands",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11542927199",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BPI; brand:wikidata=Q2501256; operator=BPI; operator:wikidata=Q2501256",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2501256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of the Philippine Islands",
+        "quote_lang": "en",
+        "snippet": "Q2501256; label (en): Bank of the Philippine Islands",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n11811248325": {
+    "id": "MNL:atm:osm-n11811248325",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G115",
+      "geo": {
+        "lat": 14.520098,
+        "lon": 121.01245,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11811248325",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; level=0; operator=Euronet; operator:wikidata=Q5412010",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n12200796929": {
+    "id": "MNL:atm:osm-n12200796929",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of the Philippine Islands",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.520792,
+        "lon": 121.013413,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of the Philippine Islands",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12200796929",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BPI; brand:wikidata=Q2501256; cash_in=no; level=0; operator=BPI; operator:wikidata=Q2501256",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2501256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of the Philippine Islands",
+        "quote_lang": "en",
+        "snippet": "Q2501256; label (en): Bank of the Philippine Islands",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n13308057952": {
+    "id": "MNL:atm:osm-n13308057952",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Land Bank of the Philippines",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506272,
+        "lon": 121.003989,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Land Bank of the Philippines",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13308057952",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Landbank; brand:wikidata=Q6483872; operator=Landbank; operator:wikidata=Q6483872",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q6483872",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Land Bank of the Philippines",
+        "quote_lang": "en",
+        "snippet": "Q6483872; label (en): Land Bank of the Philippines",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n13308057953": {
+    "id": "MNL:atm:osm-n13308057953",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, BDO",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506307,
+        "lon": 121.003984,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BDO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13308057953",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BDO; brand:wikidata=Q4854129; cash_in=no; operator=BDO; operator:wikidata=Q4854129",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4854129",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "BDO",
+        "quote_lang": "en",
+        "snippet": "Q4854129; label (en): BDO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n13308057954": {
+    "id": "MNL:atm:osm-n13308057954",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Rizal Commercial Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.506287,
+        "lon": 121.003986,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rizal Commercial Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13308057954",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=RCBC; brand:wikidata=Q7339070; cash_in=no; operator=RCBC; operator:wikidata=Q7339070",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7339070",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rizal Commercial Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q7339070; label (en): Rizal Commercial Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n13373374824": {
+    "id": "MNL:atm:osm-n13373374824",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G16",
+      "geo": {
+        "lat": 14.505356,
+        "lon": 121.004662,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-21",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13373374824",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Euronet; brand:wikidata=Q5412010; cash_in=no; opening_hours=24/7; operator=Euronet; operator:wikidata=Q5412010; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5412010",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Euronet Worldwide",
+        "quote_lang": "en",
+        "snippet": "Q5412010; label (en): Euronet Worldwide",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n3238982932": {
+    "id": "MNL:atm:osm-n3238982932",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BPI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 14.510522,
+        "lon": 121.012446,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of the Philippine Islands",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3238982932",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BPI; brand:wikidata=Q2501256; operator=BPI; operator:wikidata=Q2501256",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2501256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of the Philippine Islands",
+        "quote_lang": "en",
+        "snippet": "Q2501256; label (en): Bank of the Philippine Islands",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MNL:atm:osm-n6125723486": {
+    "id": "MNL:atm:osm-n6125723486",
+    "airport": "MNL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of Commerce",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.520492,
+        "lon": 121.013467,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of Commerce",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6125723486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of Commerce; brand:wikidata=Q4856092; opening_hours=24/7; operator=Bank of Commerce; operator:wikidata=Q4856092",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4856092",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of Commerce",
+        "quote_lang": "en",
+        "snippet": "Q4856092; label (en): Bank of Commerce",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "DEN:sim_kiosk:ovt-f7508318ee8b4e1f": {
+    "id": "DEN:sim_kiosk:ovt-f7508318ee8b4e1f",
+    "airport": "DEN",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fix 'N Fly",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse B",
+      "geo": {
+        "lat": 39.85887,
+        "lon": -104.673726,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.85887/-104.673726",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:14.681Z",
+        "quote": "Fix 'N Fly",
+        "quote_lang": "en",
+        "snippet": "name: Fix 'N Fly; category: mobile_phone_store; confidence: 0.7; sources: meta; id: f7508318-ee8b-4e1f-b1e2-256db556137e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

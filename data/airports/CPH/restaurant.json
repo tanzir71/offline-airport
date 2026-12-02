@@ -1,0 +1,1536 @@
+{
+  "CPH:restaurant:ovt-02d3bb2eae794386": {
+    "id": "CPH:restaurant:ovt-02d3bb2eae794386",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lagkagehuset",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C2",
+      "geo": {
+        "lat": 55.628145,
+        "lon": 12.649954,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628145/12.649954",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Lagkagehuset",
+        "quote_lang": "en",
+        "snippet": "name: Lagkagehuset; brand: Lagkagehuset; category: bakery; confidence: 1; sources: meta, PinMeTo; id: 02d3bb2e-ae79-4386-8805-ceb2455b6e89",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-0ef75ee40e1841af": {
+    "id": "CPH:restaurant:ovt-0ef75ee40e1841af",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A.c. Perch's Tea Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 55.629513,
+        "lon": 12.639366,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Tea room",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.629513/12.639366",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "A.c. Perch's Tea Shop",
+        "quote_lang": "en",
+        "snippet": "name: A.c. Perch's Tea Shop; category: tea_room; confidence: 0.947; sources: BrightQuery; id: 0ef75ee4-0e18-41af-943f-fd722feed034",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-14d97b05576f4c16": {
+    "id": "CPH:restaurant:ovt-14d97b05576f4c16",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Espresso House",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 55.627343,
+        "lon": 12.654864,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.627343/12.654864",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Espresso House",
+        "quote_lang": "en",
+        "snippet": "name: Espresso House; brand: Espresso House; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 14d97b05-576f-4c16-a57d-51ba1f0c975c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-190bd38e43774d8d": {
+    "id": "CPH:restaurant:ovt-190bd38e43774d8d",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Riccos Kaffebar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628989,
+        "lon": 12.647573,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628989/12.647573",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Riccos Kaffebar",
+        "quote_lang": "en",
+        "snippet": "name: Riccos Kaffebar; category: cafe; confidence: 0.749; sources: meta; id: 190bd38e-4377-4d8d-88cb-bce9ebb812f4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-273e693f6b534dc8": {
+    "id": "CPH:restaurant:ovt-273e693f6b534dc8",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "OLIOLI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A3",
+      "geo": {
+        "lat": 55.628572,
+        "lon": 12.644313,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628572/12.644313",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "OLIOLI",
+        "quote_lang": "en",
+        "snippet": "name: OLIOLI; brand: OLIOLI; category: fast_food_restaurant; confidence: 0.921; sources: meta; id: 273e693f-6b53-4dc8-a6e4-2be23138c346",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-3f5918aed6b4494f": {
+    "id": "CPH:restaurant:ovt-3f5918aed6b4494f",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A. C. Perch's Tea Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.62913,
+        "lon": 12.647046,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Tea room",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.62913/12.647046",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "A. C. Perch's Tea Shop",
+        "quote_lang": "en",
+        "snippet": "name: A. C. Perch's Tea Shop; category: tea_room; confidence: 0.841; sources: meta; id: 3f5918ae-d6b4-494f-ba46-03c772eae9f5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-40345fa643dc47ed": {
+    "id": "CPH:restaurant:ovt-40345fa643dc47ed",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "OLIOLI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C39",
+      "geo": {
+        "lat": 55.623632,
+        "lon": 12.650731,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.623632/12.650731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "OLIOLI",
+        "quote_lang": "en",
+        "snippet": "name: OLIOLI; brand: OLIOLI; category: fast_food_restaurant; confidence: 0.911; sources: meta; id: 40345fa6-43dc-47ed-b9ca-6a388f20fc47",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-4e9ed4f44f9446e6": {
+    "id": "CPH:restaurant:ovt-4e9ed4f44f9446e6",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Place",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628828,
+        "lon": 12.645646,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628828/12.645646",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "La Place",
+        "quote_lang": "en",
+        "snippet": "name: La Place; category: restaurant; confidence: 0.992; sources: Uberall; id: 4e9ed4f4-4f94-46e6-be2a-699d0a8d372b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-620647bc841c49ca": {
+    "id": "CPH:restaurant:ovt-620647bc841c49ca",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "ARKET CAFÉ",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628764,
+        "lon": 12.644446,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vegetarian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628764/12.644446",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "ARKET CAFÉ",
+        "quote_lang": "en",
+        "snippet": "name: ARKET CAFÉ; category: vegetarian_restaurant; confidence: 0.985; sources: PinMeTo; id: 620647bc-841c-49ca-aad7-67cc34ceea8f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-63736a1f8cb64703": {
+    "id": "CPH:restaurant:ovt-63736a1f8cb64703",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aamanns Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628418,
+        "lon": 12.647594,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Scandinavian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628418/12.647594",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Aamanns Airport",
+        "quote_lang": "en",
+        "snippet": "name: Aamanns Airport; category: scandinavian_restaurant; confidence: 0.99; sources: meta; id: 63736a1f-8cb6-4703-83d9-2b536695ae5d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-64960d8e33fc423e": {
+    "id": "CPH:restaurant:ovt-64960d8e33fc423e",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hotel Chocolat",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A22",
+      "geo": {
+        "lat": 55.629533,
+        "lon": 12.638746,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.629533/12.638746",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Hotel Chocolat",
+        "quote_lang": "en",
+        "snippet": "name: Hotel Chocolat; category: chocolatier; confidence: 0.85; sources: Microsoft; id: 64960d8e-33fc-423e-a20c-5a6613c2f20c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-7047e69c17564e51": {
+    "id": "CPH:restaurant:ovt-7047e69c17564e51",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LêLê - Aéroport de Copenhague",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 55.62951,
+        "lon": 12.63937,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.62951/12.63937",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "LêLê - Aéroport de Copenhague",
+        "quote_lang": "en",
+        "snippet": "name: LêLê - Aéroport de Copenhague; category: restaurant; confidence: 0.79; sources: meta; id: 7047e69c-1756-4e51-9422-e182125b8287",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-723266351d4c4213": {
+    "id": "CPH:restaurant:ovt-723266351d4c4213",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MASH Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.62884,
+        "lon": 12.644619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.62884/12.644619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "MASH Airport",
+        "quote_lang": "en",
+        "snippet": "name: MASH Airport; brand: MASH London; category: restaurant; confidence: 0.892; sources: meta; id: 72326635-1d4c-4213-8214-4824f0e142ac",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-7ebc752ce1fe482a": {
+    "id": "CPH:restaurant:ovt-7ebc752ce1fe482a",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628778,
+        "lon": 12.64638,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628778/12.64638",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.727; sources: meta; id: 7ebc752c-e1fe-482a-8b88-1065a0809197",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-80d032a05a24476f": {
+    "id": "CPH:restaurant:ovt-80d032a05a24476f",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C39",
+      "geo": {
+        "lat": 55.623839,
+        "lon": 12.649679,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.623839/12.649679",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 0.8; sources: AllThePlaces; id: 80d032a0-5a24-476f-b9ce-6dc11238af0f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-85ff537c0f7c430b": {
+    "id": "CPH:restaurant:ovt-85ff537c0f7c430b",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Steff's Place",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 55.628757,
+        "lon": 12.643659,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628757/12.643659",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Steff's Place",
+        "quote_lang": "en",
+        "snippet": "name: Steff's Place; category: restaurant; confidence: 0.814; sources: meta; id: 85ff537c-0f7c-430b-b7f5-1ff603d894f2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-932eaa8338664048": {
+    "id": "CPH:restaurant:ovt-932eaa8338664048",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Sportsbar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628694,
+        "lon": 12.645091,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628694/12.645091",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "The Sportsbar",
+        "quote_lang": "en",
+        "snippet": "name: The Sportsbar; category: american_restaurant; confidence: 0.813; sources: meta, BrightQuery; id: 932eaa83-3866-4048-b307-25385624f71c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-aa952466a62449f5": {
+    "id": "CPH:restaurant:ovt-aa952466a62449f5",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LAKRIDS BY BÜLOW CPH AIRPORT",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 55.629508,
+        "lon": 12.639359,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.629508/12.639359",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "LAKRIDS BY BÜLOW CPH AIRPORT",
+        "quote_lang": "en",
+        "snippet": "name: LAKRIDS BY BÜLOW CPH AIRPORT; category: candy_store; confidence: 1; sources: Uberall; id: aa952466-a624-49f5-99cf-13304859e14a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-bb6ac3fea8b04f63": {
+    "id": "CPH:restaurant:ovt-bb6ac3fea8b04f63",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Copenhagen Central",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 55.628076,
+        "lon": 12.649584,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628076/12.649584",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Copenhagen Central",
+        "quote_lang": "en",
+        "snippet": "name: Copenhagen Central; category: cafe; confidence: 0.812; sources: meta; id: bb6ac3fe-a8b0-4f63-9561-948718202f4e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-bf6ba35cf64d4e68": {
+    "id": "CPH:restaurant:ovt-bf6ba35cf64d4e68",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lagkagehuset",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 55.628766,
+        "lon": 12.64353,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628766/12.64353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Lagkagehuset",
+        "quote_lang": "en",
+        "snippet": "name: Lagkagehuset; brand: Lagkagehuset; category: bakery; confidence: 0.962; sources: meta; id: bf6ba35c-f64d-4e68-af35-87fbb9440dbf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-cf2b4fc42c884a99": {
+    "id": "CPH:restaurant:ovt-cf2b4fc42c884a99",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Copenhagen Coffee Lab T2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B4",
+      "geo": {
+        "lat": 55.628195,
+        "lon": 12.645551,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628195/12.645551",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Copenhagen Coffee Lab T2",
+        "quote_lang": "en",
+        "snippet": "name: Copenhagen Coffee Lab T2; category: coffee_shop; confidence: 0.959; sources: meta; id: cf2b4fc4-2c88-4a99-9db4-824fb167b92a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-d661ee46691f4b1d": {
+    "id": "CPH:restaurant:ovt-d661ee46691f4b1d",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Segafredo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C28",
+      "geo": {
+        "lat": 55.626512,
+        "lon": 12.649844,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.626512/12.649844",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Segafredo",
+        "quote_lang": "en",
+        "snippet": "name: Segafredo; category: coffee_shop; confidence: 0.677; sources: meta; id: d661ee46-691f-4b1d-be23-3fab99e848cb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-da1564fd51794643": {
+    "id": "CPH:restaurant:ovt-da1564fd51794643",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ramen to Bíiru CPH Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.628713,
+        "lon": 12.644463,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ramen restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628713/12.644463",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Ramen to Bíiru CPH Airport",
+        "quote_lang": "en",
+        "snippet": "name: Ramen to Bíiru CPH Airport; category: ramen_restaurant; confidence: 0.997; sources: PinMeTo; id: da1564fd-5179-4643-8a27-1742225c3b43",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-da79e55e89ff47de": {
+    "id": "CPH:restaurant:ovt-da79e55e89ff47de",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Copenhagen Coffee Lab",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.629249,
+        "lon": 12.643608,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.629249/12.643608",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Copenhagen Coffee Lab",
+        "quote_lang": "en",
+        "snippet": "name: Copenhagen Coffee Lab; category: coffee_shop; confidence: 0.998; sources: BrightQuery; id: da79e55e-89ff-47de-8deb-e4a519163f89",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-e1a3ee0f0bb6497a": {
+    "id": "CPH:restaurant:ovt-e1a3ee0f0bb6497a",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LêLê Street Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A3",
+      "geo": {
+        "lat": 55.628671,
+        "lon": 12.644234,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vietnamese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628671/12.644234",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "LêLê Street Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: LêLê Street Kitchen; brand: LêLê Street Kitchen; category: vietnamese_restaurant; confidence: 0.979; sources: meta, BrightQuery; id: e1a3ee0f-0bb6-497a-83fd-fc95b69675aa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:restaurant:ovt-fe22c636487e40db": {
+    "id": "CPH:restaurant:ovt-fe22c636487e40db",
+    "airport": "CPH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Espresso House",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 55.628324,
+        "lon": 12.649619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.628324/12.649619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Espresso House",
+        "quote_lang": "en",
+        "snippet": "name: Espresso House; brand: Espresso House; category: coffee_shop; confidence: 1; sources: meta; id: fe22c636-487e-40db-bf1f-93ab3a8fcd22",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

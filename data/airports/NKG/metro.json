@@ -1,0 +1,129 @@
+{
+  "NKG:metro:osm-n6469532245": {
+    "id": "NKG:metro:osm-n6469532245",
+    "airport": "NKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Konggangxinchengjiangning",
+      "lang": "en",
+      "local": "空港新城江宁"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.739832,
+        "lon": 118.882577,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Line S1",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-03-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6469532245",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=南京地铁S1号线,南京地铁S7号线; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q10946118",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Line S1",
+        "quote_lang": "en",
+        "snippet": "Q10946118; label (en): Line S1; label: 南京地铁S1号线",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NKG:metro:osm-n6469606313": {
+    "id": "NKG:metro:osm-n6469606313",
+    "airport": "NKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lukou International Airport",
+      "lang": "en",
+      "local": "禄口机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.732512,
+        "lon": 118.868666,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6469606313",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,978 @@
+{
+  "CTS:atm:osm-n11597733044": {
+    "id": "CTS:atm:osm-n11597733044",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Japan Post Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.786766,
+        "lon": 141.681261,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Japan Post Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733044",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ゆうちょ銀行; brand:en=Japan Post Bank; brand:wikidata=Q907103; operator=ゆうちょ銀行; operator:wikidata=Q907103",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q907103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Japan Post Bank",
+        "quote_lang": "en",
+        "snippet": "Q907103; label (en): Japan Post Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733045": {
+    "id": "CTS:atm:osm-n11597733045",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lawson Bank",
+      "lang": "en",
+      "local": "ローソン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.786735,
+        "lon": 141.681311,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Lawson Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733045",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ローソン銀行; brand:en=Lawson Bank; brand:wikidata=Q11350963",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733046": {
+    "id": "CTS:atm:osm-n11597733046",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787001,
+        "lon": 141.68134,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733046",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733047": {
+    "id": "CTS:atm:osm-n11597733047",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Japan Post Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.789015,
+        "lon": 141.68056,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Japan Post Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733047",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ゆうちょ銀行; brand:en=Japan Post Bank; brand:wikidata=Q907103; operator=ゆうちょ銀行; operator:wikidata=Q907103",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q907103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Japan Post Bank",
+        "quote_lang": "en",
+        "snippet": "Q907103; label (en): Japan Post Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733048": {
+    "id": "CTS:atm:osm-n11597733048",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lawson Bank",
+      "lang": "en",
+      "local": "ローソン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.789006,
+        "lon": 141.680502,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Lawson Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733048",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ローソン銀行; brand:en=Lawson Bank; brand:wikidata=Q11350963",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733049": {
+    "id": "CTS:atm:osm-n11597733049",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeon Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.788983,
+        "lon": 141.680524,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Aeon Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733049",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=イオン銀行; brand:en=Aeon Bank; brand:wikidata=Q11286327; operator=イオン銀行; operator:wikidata=Q11286327",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q11286327",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Aeon Bank",
+        "quote_lang": "en",
+        "snippet": "Q11286327; label (en): Aeon Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733050": {
+    "id": "CTS:atm:osm-n11597733050",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.788969,
+        "lon": 141.680591,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733050",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733051": {
+    "id": "CTS:atm:osm-n11597733051",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787046,
+        "lon": 141.676497,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733051",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; operator=セブン銀行; operator:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7457182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Seven Bank",
+        "quote_lang": "en",
+        "snippet": "Q7457182; label (en): Seven Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733052": {
+    "id": "CTS:atm:osm-n11597733052",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "North Pacific Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787062,
+        "lon": 141.67647,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "North Pacific Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733052",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=北洋銀行; brand:en=North Pacific Bank; brand:wikidata=Q11402354; operator=北洋銀行; operator:wikidata=Q11402354",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q11402354",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "North Pacific Bank",
+        "quote_lang": "en",
+        "snippet": "Q11402354; label (en): North Pacific Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:osm-n11597733053": {
+    "id": "CTS:atm:osm-n11597733053",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787474,
+        "lon": 141.676928,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597733053",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:ovt-2741d65c2aa24986": {
+    "id": "CTS:atm:ovt-2741d65c2aa24986",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 42.788592,
+        "lon": 141.681533,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.788592/141.681533",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "セブン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: セブン銀行; brand: セブン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 2741d65c-2aa2-4986-b4bc-fabd521d6e7b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:ovt-86210238973b4ed1": {
+    "id": "CTS:atm:ovt-86210238973b4ed1",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm",
+      "lang": "en",
+      "local": "ゆうちょ銀行 新千歳空港旅客ターミナルビル内出張所"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787968,
+        "lon": 141.680374,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.787968/141.680374",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "ゆうちょ銀行 新千歳空港旅客ターミナルビル内出張所",
+        "quote_lang": "ja",
+        "snippet": "name: ゆうちょ銀行 新千歳空港旅客ターミナルビル内出張所; category: atm; confidence: 0.916; sources: meta; id: 86210238-973b-4ed1-9e8c-9ac7e83f746d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:ovt-86b81ae44e5146f3": {
+    "id": "CTS:atm:ovt-86b81ae44e5146f3",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeon Bank",
+      "lang": "en",
+      "local": "イオン銀行"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787112,
+        "lon": 141.676147,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.787112/141.676147",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "イオン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: イオン銀行; brand: イオン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 86b81ae4-4e51-46f3-9752-1fd18844e790",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:ovt-a693a04ff9604af1": {
+    "id": "CTS:atm:ovt-a693a04ff9604af1",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm",
+      "lang": "en",
+      "local": "北海道銀行千歳空港ターミナルビル出張所"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.784479,
+        "lon": 141.678546,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.784479/141.678546",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "北海道銀行千歳空港ターミナルビル出張所",
+        "quote_lang": "ja",
+        "snippet": "name: 北海道銀行千歳空港ターミナルビル出張所; category: atm; confidence: 0.8; sources: AllThePlaces; id: a693a04f-f960-4af1-b134-df9ce4a677e1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:atm:ovt-da819d052e7148db": {
+    "id": "CTS:atm:ovt-da819d052e7148db",
+    "airport": "CTS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 66",
+      "geo": {
+        "lat": 42.787164,
+        "lon": 141.675987,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.787164/141.675987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "セブン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: セブン銀行; brand: セブン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: da819d05-2e71-48db-9cb3-67797d1daf57",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

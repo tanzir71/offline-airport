@@ -1,0 +1,61 @@
+{
+  "CGK:prayer_room:ovt-f277e423847f408b": {
+    "id": "CGK:prayer_room:ovt-f277e423847f408b",
+    "airport": "CGK",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Masjid Quba, Madinah.",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.12273,
+        "lon": 106.654502,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-6.12273/106.654502",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "Masjid Quba, Madinah.",
+        "quote_lang": "en",
+        "snippet": "name: Masjid Quba, Madinah.; category: muslim_place_of_worship; confidence: 0.7; sources: meta; id: f277e423-847f-408b-aacc-a0d7c9dc9b6c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

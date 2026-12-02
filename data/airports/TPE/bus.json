@@ -1,0 +1,122 @@
+{
+  "TPE:bus:osm-n12192165383": {
+    "id": "TPE:bus:osm-n12192165383",
+    "airport": "TPE",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Taoyuan Airport Terminal 1",
+      "lang": "en",
+      "local": "桃園機場第一航廈"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.082018,
+        "lon": 121.237933,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tauyuan City Bus",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12192165383",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:39.955Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=桃園市市區公車; network:en=Tauyuan City Bus; network:wikidata=Q11112021; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "TPE:bus:osm-n3495049296": {
+    "id": "TPE:bus:osm-n3495049296",
+    "airport": "TPE",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Taoyuan Airport Terminal 1",
+      "lang": "en",
+      "local": "桃園機場第一航廈"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.080812,
+        "lon": 121.236786,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tauyuan City Bus",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3495049296",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:39.955Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=桃園市市區公車; network:en=Tauyuan City Bus; network:wikidata=Q11112021; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

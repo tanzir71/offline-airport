@@ -1,0 +1,514 @@
+{
+  "DEL:metro:osm-n2832938307": {
+    "id": "DEL:metro:osm-n2832938307",
+    "airport": "DEL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sadar Bazar Cantonment",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.577115,
+        "lon": 77.111128,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Delhi Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2832938307",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Delhi Metro; note=Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22); operator=Delhi Metro Rail Corporation Limited; public_transport=station; ref=SABR; station=subway; wheelchair=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DEL:metro:osm-n2833058753": {
+    "id": "DEL:metro:osm-n2833058753",
+    "airport": "DEL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 1 IGI Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.564835,
+        "lon": 77.122657,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Delhi Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "Magenta Line, Janakpuri West to Botanical Garden. Interchange stations include Hauz Khas, Kalkaji Mandir and Botanical Garden",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "About 05:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "last_departure": {
+        "value": "About 23:30",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "description": {
+        "value": "Underground station for Terminal 1, a 5–7 minute walk (300–400 m) from the terminal through a covered subway with travelators",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "payment": {
+        "value": "Ticket machines at the station",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2833058753",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Delhi Metro; note=Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22); operator=Delhi Metro Rail Corporation Limited; public_transport=station; ref=IGDA; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "Line Length Spanning from Janakpuri West to Botanical Garden Stations Served 26, including Terminal 1 IGI Airport, Hauz Khas, Kalkaji Mandir, Botanical Garden (interchange hubs)",
+        "quote_lang": "en",
+        "snippet": "5:30 AM Last Train 11:30 PM Ticket Machines Available Terminal 1 Station Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Route OverviewRoute Details Line Length Spanning from Janakpuri West to Botanical Garden Line Length Spanning from Janakpuri West to Botanical Garden Stations Served 26, including Terminal 1 IGI Airport, Hauz Khas, Kalkaji Mandir, Botanical Garden (interchange hubs) Stations Served 26, including Terminal 1 IGI Airport, Hauz Khas, Kalkaji Mandir, Botanical Garden (interchange hubs) First/Last Train Operates roughly from 5:30 AM to 11:30 PM daily First/Last Train Operates roughly from 5:30 AM to 11:30 PM daily Frequency Every 5 min Frequency Every 5 min Know more Security and Baggage Be prepared for security sc",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "First/Last Train Operates roughly from 5:30 AM to 11:30 PM daily",
+        "quote_lang": "en",
+        "snippet": "ength Spanning from Janakpuri West to Botanical Garden Line Length Spanning from Janakpuri West to Botanical Garden Stations Served 26, including Terminal 1 IGI Airport, Hauz Khas, Kalkaji Mandir, Botanical Garden (interchange hubs) Stations Served 26, including Terminal 1 IGI Airport, Hauz Khas, Kalkaji Mandir, Botanical Garden (interchange hubs) First/Last Train Operates roughly from 5:30 AM to 11:30 PM daily First/Last Train Operates roughly from 5:30 AM to 11:30 PM daily Frequency Every 5 min Frequency Every 5 min Know more Security and Baggage Be prepared for security screening for both hand baggage and personal items. Know more Shop Explore More Dine Explore More Services Explore More Passenger Educational Videos Access informative videos designed",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "The underground Terminal 1‑IGI Airport station is just a 5–7 minute walk (300–400 m via a covered subway with travelators) from the terminal building.",
+        "quote_lang": "en",
+        "snippet": "(24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Delhi Metro (Magenta Line) – Connects You to Terminal 1 The Magenta Line of Delhi Metro offers convenient, efficient metro rail connectivity to Terminal 1 of Delhi Airport. The underground Terminal 1‑IGI Airport station is just a 5–7 minute walk (300–400 m via a covered subway with travelators) from the terminal building. Metro - To/From Terminal 1 Details First Train 5:30 AM Last Train 11:30 PM Ticket Machines Available Terminal 1 Station Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Route OverviewRoute Details Line Length S",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "Metro - To/From Terminal 1 Details First Train 5:30 AM Last Train 11:30 PM Ticket Machines Available Terminal 1 Station",
+        "quote_lang": "en",
+        "snippet": "test updates and timings. Delhi Metro (Magenta Line) – Connects You to Terminal 1 The Magenta Line of Delhi Metro offers convenient, efficient metro rail connectivity to Terminal 1 of Delhi Airport. The underground Terminal 1‑IGI Airport station is just a 5–7 minute walk (300–400 m via a covered subway with travelators) from the terminal building. Metro - To/From Terminal 1 Details First Train 5:30 AM Last Train 11:30 PM Ticket Machines Available Terminal 1 Station Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Route OverviewRoute Details Line Length Spanning from Janakpuri West to Botanical Garden Line Length Spanning from Janakpuri West to Botanical Garden Stations Se",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:05:09Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://delhimetrorail.com/station/IGDA",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:36:55Z"
+      }
+    ]
+  },
+  "DEL:metro:osm-n554257763": {
+    "id": "DEL:metro:osm-n554257763",
+    "airport": "DEL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Delhi Aerocity",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.548779,
+        "lon": 77.120795,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Delhi Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/554257763",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Delhi Metro; network:wikidata=Q271195; note=Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22); operator=Delhi Metro Rail Corporation Limited; operator:wikidata=Q1029339; public_transport=station; ref=DACY; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q271195",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Delhi Metro",
+        "quote_lang": "en",
+        "snippet": "Q271195; label (en): Delhi Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "routes",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:05:09Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://delhimetrorail.com/station/DACY",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:36:58Z"
+      }
+    ]
+  },
+  "DEL:metro:osm-n927873494": {
+    "id": "DEL:metro:osm-n927873494",
+    "airport": "DEL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "IGI Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.556463,
+        "lon": 77.086699,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Delhi Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-19",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "routes": {
+        "value": "Airport Express Line (Orange Line) between New Delhi Railway Station and Yashobhoomi Dwarka Sector 25",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "first_departure": {
+        "value": "04:45 from Dwarka Sector 21 towards New Delhi; 04:45 from New Delhi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "last_departure": {
+        "value": "23:15 from Dwarka Sector 21 towards New Delhi; 23:30 from New Delhi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "description": {
+        "value": "Serves Terminal 3. Terminal 2 is a short walk or shuttle ride away",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "payment": {
+        "value": "Ticket machines in the Terminal 3 and Terminal 2 arrivals",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/927873494",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Delhi Metro; network:wikidata=Q271195; note=Contributors are requested to not edit the \"network\" and the \"operator\" tags. (2023/06/22); operator=Delhi Metro Rail Corporation Limited; operator:wikidata=Q1029339; public_transport=station; ref=APOT; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q271195",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Delhi Metro",
+        "quote_lang": "en",
+        "snippet": "Q271195; label (en): Delhi Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "The line runs between New Delhi Railway Station and YASHOBHOOMI DWARKA SECTOR - 25, offering direct access to Terminal 3 of Indira Gandhi International Airport.",
+        "quote_lang": "en",
+        "snippet": "Delhi Airport Fast, Affordable and Traffic-Free Find your Terminal Explore the best transport options for a seamless airport journey Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Find your Terminal T1 T2 T3 Terminal 1 Terminal 2 Terminal 3 Airport Express Line (Orange Line) The line runs between New Delhi Railway Station and YASHOBHOOMI DWARKA SECTOR - 25, offering direct access to Terminal 3 of Indira Gandhi International Airport. Travel time is just around 25 minutes from New Delhi Railway Station, making it one of the quickest ways to reach the airport. Terminal 2 is a short walk or shuttle ride from Terminal 3, allowing easy access to the Airport Express Line as well. Metro - To/From Terminal 2, 3 Details First Train Dwarka Sector 21 (4:45 AM), New Delhi (4:45 AM) Last T",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "Metro - To/From Terminal 2, 3 Details First Train Dwarka Sector 21 (4:45 AM), New Delhi (4:45 AM) Last Train Dwarka Sector 21 (11:15 PM), New Delhi (11:30 PM)",
+        "quote_lang": "en",
+        "snippet": "OBHOOMI DWARKA SECTOR - 25, offering direct access to Terminal 3 of Indira Gandhi International Airport. Travel time is just around 25 minutes from New Delhi Railway Station, making it one of the quickest ways to reach the airport. Terminal 2 is a short walk or shuttle ride from Terminal 3, allowing easy access to the Airport Express Line as well. Metro - To/From Terminal 2, 3 Details First Train Dwarka Sector 21 (4:45 AM), New Delhi (4:45 AM) Last Train Dwarka Sector 21 (11:15 PM), New Delhi (11:30 PM) Ticket Machines Available Terminal 3 & Terminal 2 Arrivals Need Help? Call 155370 (24x7 Helpline) Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Delhi Metro (Magenta Line) – Connects You to Terminal 1 The Mag",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "Terminal 2 is a short walk or shuttle ride from Terminal 3, allowing easy access to the Airport Express Line as well.",
+        "quote_lang": "en",
+        "snippet": "al 1 Terminal 2 Terminal 3 Airport Express Line (Orange Line) The line runs between New Delhi Railway Station and YASHOBHOOMI DWARKA SECTOR - 25, offering direct access to Terminal 3 of Indira Gandhi International Airport. Travel time is just around 25 minutes from New Delhi Railway Station, making it one of the quickest ways to reach the airport. Terminal 2 is a short walk or shuttle ride from Terminal 3, allowing easy access to the Airport Express Line as well. Metro - To/From Terminal 2, 3 Details First Train Dwarka Sector 21 (4:45 AM), New Delhi (4:45 AM) Last Train Dwarka Sector 21 (11:15 PM), New Delhi (11:30 PM) Ticket Machines Available Terminal 3 & Terminal 2 Arrivals Need Help? Call 155370 (24x7 Helpline) Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for ref",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archived_url": "https://web.archive.org/web/20261202110509/https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:05:09Z",
+        "quote": "Last Train Dwarka Sector 21 (11:15 PM), New Delhi (11:30 PM) Ticket Machines Available Terminal 3 & Terminal 2 Arrivals",
+        "quote_lang": "en",
+        "snippet": "rport. Travel time is just around 25 minutes from New Delhi Railway Station, making it one of the quickest ways to reach the airport. Terminal 2 is a short walk or shuttle ride from Terminal 3, allowing easy access to the Airport Express Line as well. Metro - To/From Terminal 2, 3 Details First Train Dwarka Sector 21 (4:45 AM), New Delhi (4:45 AM) Last Train Dwarka Sector 21 (11:15 PM), New Delhi (11:30 PM) Ticket Machines Available Terminal 3 & Terminal 2 Arrivals Need Help? Call 155370 (24x7 Helpline) Call 155370 (24x7 Helpline) + - Reset T3IGI Airport T1DIGI Airport Note: This map is for reference only. Please check the official metro website or app for the latest updates and timings. Delhi Metro (Magenta Line) – Connects You to Terminal 1 The Magenta Line of Delhi Metro offers convenient, efficient metro",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/metro/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:05:09Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://delhimetrorail.com/station/APOT",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:36:51Z"
+      }
+    ]
+  }
+}

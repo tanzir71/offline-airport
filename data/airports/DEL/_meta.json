@@ -1,0 +1,110 @@
+{
+  "iata": "DEL",
+  "name": "Indira Gandhi International Airport",
+  "short_name": "Indira Gandhi",
+  "city": "New Delhi",
+  "country": "IN",
+  "tz": "Asia/Kolkata",
+  "terminals": [
+    "T1",
+    "T2",
+    "T3"
+  ],
+  "levels": [],
+  "gates": [
+    "15-62"
+  ],
+  "bbox": [
+    77.0611,
+    28.5361,
+    77.1331,
+    28.5772
+  ],
+  "same_city": [],
+  "arrival_card": {
+    "subtitle": "Terminals 1, 2 and 3",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: GMR FREE WIFI",
+        "text": "The code comes by SMS to an Indian mobile number. Without one, scan your passport at a Wi-Fi kiosk or an Information Desk for a coupon.",
+        "text_wide": "SMS code to an Indian number, or a passport coupon from a kiosk.",
+        "short": "SMS or passport coupon",
+        "where": "Whole airport · Wi-Fi kiosks and Information Desks",
+        "where_wide": "Whole airport",
+        "warning": "Nobody has checked the SIM desks or currency exchange here yet.",
+        "warning_short": "SIM desks not checked yet.",
+        "refs": [
+          {
+            "record_id": "DEL:wifi_network:gmr-free-wifi",
+            "field": "ssid"
+          },
+          {
+            "record_id": "DEL:wifi_network:gmr-free-wifi",
+            "field": "access_methods"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in the arrival zone",
+        "title_wide": "ATMs in the arrival zone",
+        "text": "Terminal 2 has ATMs in its arrival zone. The ATMs listed for T1 and T3 come from OpenStreetMap and nobody has checked them.",
+        "text_wide": "ATMs in the T2 arrival zone. T1 and T3 ATMs not checked.",
+        "short": "ATMs in the T2 arrival zone",
+        "where": "Terminal 2 · Arrival zone",
+        "where_wide": "T2 · Arrival zone",
+        "warning": "Taxi and bus fares are not checked yet. The T1–T2 metro feeder bus costs 40 INR; the terminal shuttle is free with a boarding pass.",
+        "warning_short": "Taxi fares not checked yet.",
+        "refs": [
+          {
+            "record_id": "DEL:atm:t2-arrival-zone",
+            "field": "existence"
+          },
+          {
+            "record_id": "DEL:bus:dmrc-feeder-t1-t2",
+            "field": "fare"
+          },
+          {
+            "record_id": "DEL:bus:t3-inter-terminal-shuttle",
+            "field": "fare"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Airport Express metro from T3",
+        "title_wide": "Airport Express metro, T3",
+        "text": "Orange Line from T3 to New Delhi Railway Station. DTC buses leave T3 and T1 arrivals 24 h. Taxis wait outside arrivals at every terminal, 24 h.",
+        "text_wide": "Metro to New Delhi station. DTC buses and taxis 24 h.",
+        "short": "Metro, DTC bus or taxi",
+        "where": "T3 · IGI Airport metro station",
+        "where_wide": "T3 · IGI Airport station",
+        "warning": "The airport gives first and last trains from the ends of the line, not from the airport station: last 23:15 from Dwarka Sector 21.",
+        "warning_short": "Last train times are from the line's end.",
+        "refs": [
+          {
+            "record_id": "DEL:metro:osm-n927873494",
+            "field": "routes"
+          },
+          {
+            "record_id": "DEL:metro:osm-n927873494",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "DEL:bus:t3-arrival-dtc",
+            "field": "hours"
+          }
+        ]
+      }
+    ]
+  },
+  "nearest": [
+    "DEL:wifi_network:gmr-free-wifi",
+    "DEL:taxi:t3-mlcp-prepaid-taxi",
+    "DEL:bus:t3-arrival-dtc",
+    "DEL:metro:osm-n927873494",
+    "DEL:bus:t3-inter-terminal-shuttle",
+    "DEL:luggage_storage:t3-airport-connect-cloakroom"
+  ]
+}

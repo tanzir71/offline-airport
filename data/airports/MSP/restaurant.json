@@ -1,0 +1,3719 @@
+{
+  "MSP:restaurant:ovt-021a94f7f3ae46b7": {
+    "id": "MSP:restaurant:ovt-021a94f7f3ae46b7",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Greek Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 44.880434,
+        "lon": -93.200599,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Greek restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.880434/-93.200599",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Greek Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Greek Kitchen; category: greek_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 021a94f7-f3ae-46b7-9d0c-2a075457a230",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-02382a0a815a496b": {
+    "id": "MSP:restaurant:ovt-02382a0a815a496b",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Food Truck Alley",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E6",
+      "geo": {
+        "lat": 44.885093,
+        "lon": -93.212568,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Food truck stand",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.885093/-93.212568",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Food Truck Alley",
+        "quote_lang": "en",
+        "snippet": "name: Food Truck Alley; category: food_truck_stand; confidence: 0.92; sources: meta, Overture-signals; id: 02382a0a-815a-496b-940e-3eb618361a3d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-09ceccd0ab9844ac": {
+    "id": "MSP:restaurant:ovt-09ceccd0ab9844ac",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Zona Cocina",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F8",
+      "geo": {
+        "lat": 44.883506,
+        "lon": -93.214799,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Texmex restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883506/-93.214799",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Zona Cocina",
+        "quote_lang": "en",
+        "snippet": "name: Zona Cocina; category: texmex_restaurant; confidence: 0.986; sources: meta, Overture-signals; id: 09ceccd0-ab98-44ac-b574-15e1c7ed9c1c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-0c1ba27cf31b4a7f": {
+    "id": "MSP:restaurant:ovt-0c1ba27cf31b4a7f",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Custom Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88355,
+        "lon": -93.21139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88355/-93.21139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Custom Burger",
+        "quote_lang": "en",
+        "snippet": "name: Custom Burger; category: burger_restaurant; confidence: 0.887; sources: Microsoft, BrightQuery; id: 0c1ba27c-f31b-4a7f-b8fd-f2efc7c5a455",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-0c8582736b0a4d91": {
+    "id": "MSP:restaurant:ovt-0c8582736b0a4d91",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rocky Mountain Chocolate Factory",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88352,
+        "lon": -93.211327,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88352/-93.211327",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Rocky Mountain Chocolate Factory",
+        "quote_lang": "en",
+        "snippet": "name: Rocky Mountain Chocolate Factory; category: candy_store; confidence: 0.922; sources: Foursquare, Overture-signals; id: 0c858273-6b0a-4d91-ad02-e6dcbc67681b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-127ac1b77a7648ad": {
+    "id": "MSP:restaurant:ovt-127ac1b77a7648ad",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Verdi Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C6",
+      "geo": {
+        "lat": 44.88365,
+        "lon": -93.207609,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88365/-93.207609",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Verdi Market",
+        "quote_lang": "en",
+        "snippet": "name: Verdi Market; category: cafe; confidence: 0.949; sources: meta, Overture-signals; id: 127ac1b7-7a76-48ad-a938-f952cc3586fc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-1548534ec5bc4c57": {
+    "id": "MSP:restaurant:ovt-1548534ec5bc4c57",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C12",
+      "geo": {
+        "lat": 44.882588,
+        "lon": -93.204954,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882588/-93.204954",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: 1548534e-c5bc-4c57-adb0-2db6e96101d5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-17ca7efebbde4f41": {
+    "id": "MSP:restaurant:ovt-17ca7efebbde4f41",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Voya",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.880931,
+        "lon": -93.213501,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "French restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.880931/-93.213501",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "La Voya",
+        "quote_lang": "en",
+        "snippet": "name: La Voya; category: french_restaurant; confidence: 0.904; sources: meta; id: 17ca7efe-bbde-4f41-9f2e-22c3fc137550",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-186c5f55d8b948d2": {
+    "id": "MSP:restaurant:ovt-186c5f55d8b948d2",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chick-fil-a",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Chick-fil-a",
+        "quote_lang": "en",
+        "snippet": "name: Chick-fil-a; category: chicken_restaurant; confidence: 0.976; sources: BrightQuery, Overture-signals; id: 186c5f55-d8b9-48d2-962b-12baf6f193f7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-25652d2316244f2a": {
+    "id": "MSP:restaurant:ovt-25652d2316244f2a",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Eggy Weggy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88355,
+        "lon": -93.21139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88355/-93.21139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Eggy Weggy",
+        "quote_lang": "en",
+        "snippet": "name: Eggy Weggy; category: breakfast_and_brunch_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 25652d23-1624-4f2a-9c0a-d6920efd141a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-2811b5a163fe4eff": {
+    "id": "MSP:restaurant:ovt-2811b5a163fe4eff",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Camden Food Co.",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F2",
+      "geo": {
+        "lat": 44.883152,
+        "lon": -93.213348,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883152/-93.213348",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Camden Food Co.",
+        "quote_lang": "en",
+        "snippet": "name: Camden Food Co.; category: cafe; confidence: 0.92; sources: meta, Overture-signals; id: 2811b5a1-63fe-4eff-b2d9-c2f51c722a07",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-29af41e9a75e40f5": {
+    "id": "MSP:restaurant:ovt-29af41e9a75e40f5",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Uptop Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88355,
+        "lon": -93.21139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88355/-93.21139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Uptop Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Uptop Pizza; category: pizza_restaurant; confidence: 0.85; sources: Microsoft; id: 29af41e9-a75e-40f5-b5b0-f6bc4a8f187b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-33550d3ac1ec4a5d": {
+    "id": "MSP:restaurant:ovt-33550d3ac1ec4a5d",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Moe's Southwest Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Moe's Southwest Grill",
+        "quote_lang": "en",
+        "snippet": "name: Moe's Southwest Grill; category: mexican_restaurant; confidence: 0.65; sources: BrightQuery; id: 33550d3a-c1ec-4a5d-a7c5-a26229e4f833",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-355907428274411c": {
+    "id": "MSP:restaurant:ovt-355907428274411c",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smashburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Smashburger",
+        "quote_lang": "en",
+        "snippet": "name: Smashburger; category: burger_restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 35590742-8274-411c-a2ee-98811212922e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-3a4e3b82666d4f6d": {
+    "id": "MSP:restaurant:ovt-3a4e3b82666d4f6d",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Breugger's Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C27",
+      "geo": {
+        "lat": 44.880569,
+        "lon": -93.200798,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.880569/-93.200798",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Breugger's Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Breugger's Bagels; category: bagel_shop; confidence: 0.954; sources: Microsoft, Overture-signals; id: 3a4e3b82-666d-4f6d-9759-3bfc3b819332",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-403e8c6ad37b4aeb": {
+    "id": "MSP:restaurant:ovt-403e8c6ad37b4aeb",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Subway",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H8",
+      "geo": {
+        "lat": 44.874834,
+        "lon": -93.227084,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.874834/-93.227084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Subway",
+        "quote_lang": "en",
+        "snippet": "name: Subway; brand: Subway; category: fast_food_restaurant; confidence: 0.981; sources: meta, Overture-signals; id: 403e8c6a-d37b-4aeb-9997-4700a0bd074c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-47ce288479264b02": {
+    "id": "MSP:restaurant:ovt-47ce288479264b02",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smashburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C12",
+      "geo": {
+        "lat": 44.882539,
+        "lon": -93.204868,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882539/-93.204868",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Smashburger",
+        "quote_lang": "en",
+        "snippet": "name: Smashburger; brand: Smashburger; category: burger_restaurant; confidence: 1; sources: meta, Overture-signals; id: 47ce2884-7926-4b02-b710-3d725dbc2ec0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-4fc64af995f94716": {
+    "id": "MSP:restaurant:ovt-4fc64af995f94716",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883783,
+        "lon": -93.211354,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883783/-93.211354",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: 4fc64af9-95f9-4716-b7a5-d8cf1dcd21c6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-565fd87f34c74a39": {
+    "id": "MSP:restaurant:ovt-565fd87f34c74a39",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Republic Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D6",
+      "geo": {
+        "lat": 44.884929,
+        "lon": -93.210061,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884929/-93.210061",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Republic Bar",
+        "quote_lang": "en",
+        "snippet": "name: Republic Bar; category: gastropub; confidence: 0.949; sources: meta, Overture-signals; id: 565fd87f-34c7-4a39-8e5c-d1e95923368b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-5cda7a9eccdc4e0d": {
+    "id": "MSP:restaurant:ovt-5cda7a9eccdc4e0d",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LoLo American Kitchen and Craft Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E11",
+      "geo": {
+        "lat": 44.885554,
+        "lon": -93.213487,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.885554/-93.213487",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "LoLo American Kitchen and Craft Bar",
+        "quote_lang": "en",
+        "snippet": "name: LoLo American Kitchen and Craft Bar; brand: Lolo American Kitchen Stillwater; category: american_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 5cda7a9e-ccdc-4e0d-b284-00f4fa0c707c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-602a64f140754e7a": {
+    "id": "MSP:restaurant:ovt-602a64f140754e7a",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Leeann Chin",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 44.884729,
+        "lon": -93.210655,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pan asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884729/-93.210655",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Leeann Chin",
+        "quote_lang": "en",
+        "snippet": "name: Leeann Chin; category: pan_asian_restaurant; confidence: 0.97; sources: Microsoft, Overture-signals; id: 602a64f1-4075-4e7a-a7a6-58ffef94734a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-628a55bc14e84ba7": {
+    "id": "MSP:restaurant:ovt-628a55bc14e84ba7",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lake Wine Kitchen + Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "European restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Lake Wine Kitchen + Bar",
+        "quote_lang": "en",
+        "snippet": "name: Lake Wine Kitchen + Bar; category: european_restaurant; confidence: 0.92; sources: BrightQuery, Overture-signals; id: 628a55bc-14e8-4ba7-b6fc-f3a5c4f68143",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-646dfb8e377c42a9": {
+    "id": "MSP:restaurant:ovt-646dfb8e377c42a9",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Camden Food Co.",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Camden Food Co.",
+        "quote_lang": "en",
+        "snippet": "name: Camden Food Co.; category: cafe; confidence: 0.95; sources: BrightQuery; id: 646dfb8e-377c-42a9-8d65-f4e9ae395c05",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-64c4cd5d5f9946b4": {
+    "id": "MSP:restaurant:ovt-64c4cd5d5f9946b4",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Crisp & Green",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88355,
+        "lon": -93.21139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88355/-93.21139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Crisp & Green",
+        "quote_lang": "en",
+        "snippet": "name: Crisp & Green; category: restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 64c4cd5d-5f99-46b4-ac81-9b1c571181a0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-65871c5729d844e8": {
+    "id": "MSP:restaurant:ovt-65871c5729d844e8",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Quiznos",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Quiznos",
+        "quote_lang": "en",
+        "snippet": "name: Quiznos; category: fast_food_restaurant; confidence: 0.78; sources: BrightQuery; id: 65871c57-29d8-44e8-bd32-d719c966ceab",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6689a66440114fe9": {
+    "id": "MSP:restaurant:ovt-6689a66440114fe9",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 44.884987,
+        "lon": -93.210395,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884987/-93.210395",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: 6689a664-4011-4fe9-a426-764e4cd1fb53",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6878fd5f24434466": {
+    "id": "MSP:restaurant:ovt-6878fd5f24434466",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lolo American Kitchen & Craft Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Lolo American Kitchen & Craft Bar",
+        "quote_lang": "en",
+        "snippet": "name: Lolo American Kitchen & Craft Bar; category: american_restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 6878fd5f-2443-4466-a858-24c71e80a568",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6adbc2077ba646f3": {
+    "id": "MSP:restaurant:ovt-6adbc2077ba646f3",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Cook & The Ox",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.884675,
+        "lon": -93.210824,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Steakhouse",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884675/-93.210824",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "The Cook & The Ox",
+        "quote_lang": "en",
+        "snippet": "name: The Cook & The Ox; category: steakhouse; confidence: 0.972; sources: meta, Overture-signals; id: 6adbc207-7ba6-46f3-bd70-d9b6ca710286",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6d642289bee646fa": {
+    "id": "MSP:restaurant:ovt-6d642289bee646fa",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Stone Arch",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.882756,
+        "lon": -93.212094,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882756/-93.212094",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Stone Arch",
+        "quote_lang": "en",
+        "snippet": "name: Stone Arch; category: american_restaurant; confidence: 0.982; sources: meta, Overture-signals; id: 6d642289-bee6-46fa-b588-0c24ee1cfbeb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6dab99916bf049bf": {
+    "id": "MSP:restaurant:ovt-6dab99916bf049bf",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Holy Land Deli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E4",
+      "geo": {
+        "lat": 44.884927,
+        "lon": -93.212212,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Delicatessen",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884927/-93.212212",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Holy Land Deli",
+        "quote_lang": "en",
+        "snippet": "name: Holy Land Deli; category: delicatessen; confidence: 0.978; sources: meta, Overture-signals; id: 6dab9991-6bf0-49bf-b310-2d4b394ec7f8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-6db32ecfc6874da4": {
+    "id": "MSP:restaurant:ovt-6db32ecfc6874da4",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cocina del Barrio",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H6",
+      "geo": {
+        "lat": 44.874864,
+        "lon": -93.228414,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Latin american restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.874864/-93.228414",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Cocina del Barrio",
+        "quote_lang": "en",
+        "snippet": "name: Cocina del Barrio; category: latin_american_restaurant; confidence: 0.967; sources: meta, Overture-signals; id: 6db32ecf-c687-4da4-a15d-b6e39ffdea6d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-716fc1d8af09468e": {
+    "id": "MSP:restaurant:ovt-716fc1d8af09468e",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caribou Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H5",
+      "geo": {
+        "lat": 44.874,
+        "lon": -93.228286,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.874/-93.228286",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Caribou Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Caribou Coffee; category: coffee_shop; confidence: 0.92; sources: Microsoft, Overture-signals; id: 716fc1d8-af09-468e-bad8-6ff8e0194972",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-78b340e23c0a4ef3": {
+    "id": "MSP:restaurant:ovt-78b340e23c0a4ef3",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Blue Door Pub",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C27",
+      "geo": {
+        "lat": 44.880733,
+        "lon": -93.201094,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.880733/-93.201094",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Blue Door Pub",
+        "quote_lang": "en",
+        "snippet": "name: Blue Door Pub; category: gastropub; confidence: 0.987; sources: meta, Overture-signals; id: 78b340e2-3c0a-4ef3-8f9d-16c1bc651d3e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-7b1e52829de34434": {
+    "id": "MSP:restaurant:ovt-7b1e52829de34434",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H5",
+      "geo": {
+        "lat": 44.873881,
+        "lon": -93.228462,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.873881/-93.228462",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta, Overture-signals; id: 7b1e5282-9de3-4434-9177-269e766374da",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-872fb87a9f004387": {
+    "id": "MSP:restaurant:ovt-872fb87a9f004387",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mill City Tavern",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G18",
+      "geo": {
+        "lat": 44.879781,
+        "lon": -93.20672,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.879781/-93.20672",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Mill City Tavern",
+        "quote_lang": "en",
+        "snippet": "name: Mill City Tavern; category: american_restaurant; confidence: 0.982; sources: meta, Overture-signals; id: 872fb87a-9f00-4387-bb1b-bafc8c25778c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-8dfc207c863e4b67": {
+    "id": "MSP:restaurant:ovt-8dfc207c863e4b67",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caribou Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F3",
+      "geo": {
+        "lat": 44.883225,
+        "lon": -93.213224,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883225/-93.213224",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Caribou Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Caribou Coffee; brand: Caribou Coffee; category: coffee_shop; confidence: 0.968; sources: meta, Overture-signals; id: 8dfc207c-863e-4b67-b2eb-1d5d5ac68147",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-8ef0628347504349": {
+    "id": "MSP:restaurant:ovt-8ef0628347504349",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MSP Airport, MN",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.882222,
+        "lon": -93.205616,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882222/-93.205616",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "MSP Airport, MN",
+        "quote_lang": "en",
+        "snippet": "name: MSP Airport, MN; brand: Shake Shack; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 8ef06283-4750-4349-8438-02ad207d8039",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-a2f38a4ac8b741dc": {
+    "id": "MSP:restaurant:ovt-a2f38a4ac8b741dc",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883214,
+        "lon": -93.211662,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883214/-93.211662",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.963; sources: meta, Overture-signals; id: a2f38a4a-c8b7-41dc-803e-a337ae8ec4ec",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-a4ce460d0832459b": {
+    "id": "MSP:restaurant:ovt-a4ce460d0832459b",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Roasting Plant Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E12",
+      "geo": {
+        "lat": 44.885659,
+        "lon": -93.213324,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.885659/-93.213324",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Roasting Plant Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Roasting Plant Coffee; brand: Roasting Plant Coffee; category: coffee_shop; confidence: 0.971; sources: meta, Overture-signals; id: a4ce460d-0832-459b-b839-1b79a4ea2fe8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-a5922288c1444064": {
+    "id": "MSP:restaurant:ovt-a5922288c1444064",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Tapenade Mediterranean Café (in Minneapolis–Saint Paul International Airport)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C13",
+      "geo": {
+        "lat": 44.88204,
+        "lon": -93.20496,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88204/-93.20496",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "La Tapenade Mediterranean Café (in Minneapolis–Saint Paul International Airport)",
+        "quote_lang": "en",
+        "snippet": "name: La Tapenade Mediterranean Café (in Minneapolis–Saint Paul International Airport); category: mediterranean_restaurant; confidence: 0.85; sources: Microsoft; id: a5922288-c144-4064-b0c0-d2a8cc662a82",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-a66a3929057d4286": {
+    "id": "MSP:restaurant:ovt-a66a3929057d4286",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Firehouse Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883497,
+        "lon": -93.212224,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883497/-93.212224",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Firehouse Subs",
+        "quote_lang": "en",
+        "snippet": "name: Firehouse Subs; brand: Firehouse Subs; category: sandwich_shop; confidence: 0.92; sources: meta, Overture-signals; id: a66a3929-057d-4286-9509-4b3038028e3a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-aa3c8e151266400b": {
+    "id": "MSP:restaurant:ovt-aa3c8e151266400b",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Red Cow",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E6",
+      "geo": {
+        "lat": 44.885073,
+        "lon": -93.212419,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.885073/-93.212419",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Red Cow",
+        "quote_lang": "en",
+        "snippet": "name: Red Cow; category: burger_restaurant; confidence: 0.932; sources: meta, Overture-signals; id: aa3c8e15-1266-400b-8876-16b9c3e6a70f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-acce78f632f24590": {
+    "id": "MSP:restaurant:ovt-acce78f632f24590",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "City Point Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 44.881048,
+        "lon": -93.199952,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.881048/-93.199952",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "City Point Bar",
+        "quote_lang": "en",
+        "snippet": "name: City Point Bar; category: gastropub; confidence: 0.835; sources: meta, Overture-signals; id: acce78f6-32f2-4590-85c5-6b5a628235dd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-b77be5b4764544a9": {
+    "id": "MSP:restaurant:ovt-b77be5b4764544a9",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Joe & The Juice",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.882032,
+        "lon": -93.205605,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882032/-93.205605",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Joe & The Juice",
+        "quote_lang": "en",
+        "snippet": "name: Joe & The Juice; brand: Joe & The Juice; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: b77be5b4-7645-44a9-aaf9-4b39328bef05",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-bae0251ccee4435c": {
+    "id": "MSP:restaurant:ovt-bae0251ccee4435c",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Voya Brasserie",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.87982,
+        "lon": -93.201396,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "French restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.87982/-93.201396",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "La Voya Brasserie",
+        "quote_lang": "en",
+        "snippet": "name: La Voya Brasserie; category: french_restaurant; confidence: 0.966; sources: meta, Overture-signals; id: bae0251c-cee4-435c-8a80-fd60bbd057b4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-baf29e1c40bd4bc7": {
+    "id": "MSP:restaurant:ovt-baf29e1c40bd4bc7",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shake Shack",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883815,
+        "lon": -93.211799,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883815/-93.211799",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Shake Shack",
+        "quote_lang": "en",
+        "snippet": "name: Shake Shack; brand: Shake Shack; category: burger_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: baf29e1c-40bd-4bc7-9823-226074532b6f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-c0b90f8702fc49ea": {
+    "id": "MSP:restaurant:ovt-c0b90f8702fc49ea",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panda Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F5",
+      "geo": {
+        "lat": 44.883507,
+        "lon": -93.214256,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883507/-93.214256",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Panda Express",
+        "quote_lang": "en",
+        "snippet": "name: Panda Express; brand: Panda Express México; category: fast_food_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: c0b90f87-02fc-49ea-ba82-c0d94ea5891d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-d1a80536270d4fc1": {
+    "id": "MSP:restaurant:ovt-d1a80536270d4fc1",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chili's Grill & Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883794,
+        "lon": -93.21155,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Texmex restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883794/-93.21155",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Chili's Grill & Bar",
+        "quote_lang": "en",
+        "snippet": "name: Chili's Grill & Bar; brand: Chili's Grill & Bar; category: texmex_restaurant; confidence: 0.983; sources: meta, Overture-signals; id: d1a80536-270d-4fc1-b1d6-c1ec0fe5a3a8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-d1ce47b0003841ae": {
+    "id": "MSP:restaurant:ovt-d1ce47b0003841ae",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Volante",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.88355,
+        "lon": -93.21139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.88355/-93.21139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Volante",
+        "quote_lang": "en",
+        "snippet": "name: Volante; category: restaurant; confidence: 0.85; sources: Microsoft; id: d1ce47b0-0038-41ae-be03-3d028260a51f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-d782f51e894b4fe1": {
+    "id": "MSP:restaurant:ovt-d782f51e894b4fe1",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ciao Bella. Bloomington MN",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D5",
+      "geo": {
+        "lat": 44.885328,
+        "lon": -93.209944,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.885328/-93.209944",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Ciao Bella. Bloomington MN",
+        "quote_lang": "en",
+        "snippet": "name: Ciao Bella. Bloomington MN; category: italian_restaurant; confidence: 0.972; sources: meta, Overture-signals; id: d782f51e-894b-4fe1-bd63-79d826b94fb3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-db2cbbf8d4704b37": {
+    "id": "MSP:restaurant:ovt-db2cbbf8d4704b37",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cibo Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Delicatessen",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Cibo Express",
+        "quote_lang": "en",
+        "snippet": "name: Cibo Express; category: delicatessen; confidence: 0.992; sources: BrightQuery; id: db2cbbf8-d470-4b37-ac1e-d815fc4fa0f0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e0ba131d73ed48f3": {
+    "id": "MSP:restaurant:ovt-e0ba131d73ed48f3",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Auntie Anne's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C6",
+      "geo": {
+        "lat": 44.883469,
+        "lon": -93.207575,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883469/-93.207575",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Auntie Anne's",
+        "quote_lang": "en",
+        "snippet": "name: Auntie Anne's; brand: Auntie Anne's; category: bakery; confidence: 1; sources: meta; id: e0ba131d-73ed-48f3-ad0b-1c91721b5a62",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e12632fd982e4833": {
+    "id": "MSP:restaurant:ovt-e12632fd982e4833",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chick-fil-A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C13",
+      "geo": {
+        "lat": 44.882337,
+        "lon": -93.204802,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882337/-93.204802",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Chick-fil-A",
+        "quote_lang": "en",
+        "snippet": "name: Chick-fil-A; brand: Chick-fil-A; category: fast_food_restaurant; confidence: 0.949; sources: meta, Overture-signals; id: e12632fd-982e-4833-939e-5b8d1d645886",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e19f995aec4f4b83": {
+    "id": "MSP:restaurant:ovt-e19f995aec4f4b83",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lolli And Pops",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Lolli And Pops",
+        "quote_lang": "en",
+        "snippet": "name: Lolli And Pops; category: candy_store; confidence: 0.897; sources: BrightQuery, Overture-signals; id: e19f995a-ec4f-4b83-b782-f1d306d8988e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e2b3bb5bd8fd40f3": {
+    "id": "MSP:restaurant:ovt-e2b3bb5bd8fd40f3",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Tapenade Mediterranean Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F6",
+      "geo": {
+        "lat": 44.883408,
+        "lon": -93.214348,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883408/-93.214348",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "La Tapenade Mediterranean Cafe",
+        "quote_lang": "en",
+        "snippet": "name: La Tapenade Mediterranean Cafe; category: mediterranean_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: e2b3bb5b-d8fd-40f3-bf6f-17ca1bc51c0a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e48c8cc25da84c04": {
+    "id": "MSP:restaurant:ovt-e48c8cc25da84c04",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C12",
+      "geo": {
+        "lat": 44.882337,
+        "lon": -93.205111,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882337/-93.205111",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; category: coffee_shop; confidence: 0.77; sources: Foursquare, Overture-signals; id: e48c8cc2-5da8-4c04-98dd-1a2f4116ded4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-e5fd0adffe8146a5": {
+    "id": "MSP:restaurant:ovt-e5fd0adffe8146a5",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Qdoba Mexican Eats",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Qdoba Mexican Eats",
+        "quote_lang": "en",
+        "snippet": "name: Qdoba Mexican Eats; category: mexican_restaurant; confidence: 0.92; sources: BrightQuery, Overture-signals; id: e5fd0adf-fe81-46a5-a350-0aee80b201b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-f17372eb967048cd": {
+    "id": "MSP:restaurant:ovt-f17372eb967048cd",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "People's Organic",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 44.884736,
+        "lon": -93.210985,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Health food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.884736/-93.210985",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "People's Organic",
+        "quote_lang": "en",
+        "snippet": "name: People's Organic; category: health_food_restaurant; confidence: 0.998; sources: meta, Overture-signals; id: f17372eb-9670-48cd-9901-075c2c6d23d0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-f31cc84903974743": {
+    "id": "MSP:restaurant:ovt-f31cc84903974743",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Angel Food Bakery & Donut Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 44.883711,
+        "lon": -93.211454,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883711/-93.211454",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Angel Food Bakery & Donut Bar",
+        "quote_lang": "en",
+        "snippet": "name: Angel Food Bakery & Donut Bar; category: bakery; confidence: 0.999; sources: BrightQuery, Overture-signals; id: f31cc849-0397-4743-9717-9eac082fe698",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-f69b76e9596f4303": {
+    "id": "MSP:restaurant:ovt-f69b76e9596f4303",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "People's Organic",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H5",
+      "geo": {
+        "lat": 44.874048,
+        "lon": -93.228618,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.874048/-93.228618",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "People's Organic",
+        "quote_lang": "en",
+        "snippet": "name: People's Organic; category: restaurant; confidence: 0.85; sources: Microsoft; id: f69b76e9-596f-4303-9fd6-ac03faaef345",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-f7ef535c9a804bfc": {
+    "id": "MSP:restaurant:ovt-f7ef535c9a804bfc",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bottle Rocket",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C6",
+      "geo": {
+        "lat": 44.883739,
+        "lon": -93.20782,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.883739/-93.20782",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Bottle Rocket",
+        "quote_lang": "en",
+        "snippet": "name: Bottle Rocket; category: restaurant; confidence: 0.942; sources: meta, Overture-signals; id: f7ef535c-9a80-4bfc-ad32-65659f062f1a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-f8da7c3f6e8346f6": {
+    "id": "MSP:restaurant:ovt-f8da7c3f6e8346f6",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shoyu",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G6A",
+      "geo": {
+        "lat": 44.882208,
+        "lon": -93.212187,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.882208/-93.212187",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Shoyu",
+        "quote_lang": "en",
+        "snippet": "name: Shoyu; category: japanese_restaurant; confidence: 0.975; sources: meta, Overture-signals; id: f8da7c3f-6e83-46f6-b805-dc9684e6d605",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MSP:restaurant:ovt-fcfdde340eae4977": {
+    "id": "MSP:restaurant:ovt-fcfdde340eae4977",
+    "airport": "MSP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jimmy John's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B8",
+      "geo": {
+        "lat": 44.880684,
+        "lon": -93.19882,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/44.880684/-93.19882",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:26.006Z",
+        "quote": "Jimmy John's",
+        "quote_lang": "en",
+        "snippet": "name: Jimmy John's; brand: Jimmy John's; category: sandwich_shop; confidence: 0.8; sources: AllThePlaces, Overture-signals; id: fcfdde34-0eae-4977-9d4b-ed2a6dc4c751",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

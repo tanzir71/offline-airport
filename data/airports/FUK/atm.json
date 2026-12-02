@@ -1,0 +1,562 @@
+{
+  "FUK:atm:osm-n11597705071": {
+    "id": "FUK:atm:osm-n11597705071",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 56",
+      "geo": {
+        "lat": 33.584575,
+        "lon": 130.445078,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597705071",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; operator=セブン銀行; operator:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7457182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Seven Bank",
+        "quote_lang": "en",
+        "snippet": "Q7457182; label (en): Seven Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:osm-n11597705072": {
+    "id": "FUK:atm:osm-n11597705072",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shinhan Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.584321,
+        "lon": 130.444832,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597705072",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:osm-n11597705073": {
+    "id": "FUK:atm:osm-n11597705073",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.584673,
+        "lon": 130.44418,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597705073",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; operator=セブン銀行; operator:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7457182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Seven Bank",
+        "quote_lang": "en",
+        "snippet": "Q7457182; label (en): Seven Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-1a5619d7943d48b4": {
+    "id": "FUK:atm:ovt-1a5619d7943d48b4",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lawson Bank",
+      "lang": "en",
+      "local": "ローソン銀行"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.593916,
+        "lon": 130.450368,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.593916/130.450368",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "ローソン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: ローソン銀行; brand: ローソン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 1a5619d7-943d-48b4-afeb-a692fba0f19c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-22b5544a2fde4144": {
+    "id": "FUK:atm:ovt-22b5544a2fde4144",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.597182,
+        "lon": 130.447801,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.597182/130.447801",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "セブン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: セブン銀行; brand: セブン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 22b5544a-2fde-4144-b687-b753aa71c415",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-8b304f356bfe4f85": {
+    "id": "FUK:atm:ovt-8b304f356bfe4f85",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeon Bank",
+      "lang": "en",
+      "local": "イオン銀行"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 7",
+      "geo": {
+        "lat": 33.598879,
+        "lon": 130.447283,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.598879/130.447283",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "イオン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: イオン銀行; brand: イオン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 8b304f35-6bfe-4f85-a229-ba2a696aa788",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-aca0ae8b35824a20": {
+    "id": "FUK:atm:ovt-aca0ae8b35824a20",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm",
+      "lang": "en",
+      "local": "セブン銀行ATM 福岡空港 国内線旅客ターミナルビル 共同出張所"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 6",
+      "geo": {
+        "lat": 33.59977,
+        "lon": 130.446542,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.59977/130.446542",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "セブン銀行ATM 福岡空港 国内線旅客ターミナルビル 共同出張所",
+        "quote_lang": "ja",
+        "snippet": "name: セブン銀行ATM 福岡空港 国内線旅客ターミナルビル 共同出張所; category: atm; confidence: 0.97; sources: Microsoft; id: aca0ae8b-3582-4a20-b50c-f84870c5328a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-b7df17b46e0e4ded": {
+    "id": "FUK:atm:ovt-b7df17b46e0e4ded",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm",
+      "lang": "en",
+      "local": "福岡銀行福岡空港地下鉄アクセスホール出張所"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.596735,
+        "lon": 130.448007,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.596735/130.448007",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "福岡銀行福岡空港地下鉄アクセスホール出張所",
+        "quote_lang": "ja",
+        "snippet": "name: 福岡銀行福岡空港地下鉄アクセスホール出張所; category: atm; confidence: 0.8; sources: AllThePlaces; id: b7df17b4-6e0e-4ded-8807-1c1991ac8bf3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:atm:ovt-b8a42e5c87be4d53": {
+    "id": "FUK:atm:ovt-b8a42e5c87be4d53",
+    "airport": "FUK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Atm",
+      "lang": "en",
+      "local": "福岡銀行国内線ターミナル出張所"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.597358,
+        "lon": 130.447475,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.597358/130.447475",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "福岡銀行国内線ターミナル出張所",
+        "quote_lang": "ja",
+        "snippet": "name: 福岡銀行国内線ターミナル出張所; category: atm; confidence: 0.8; sources: AllThePlaces; id: b8a42e5c-87be-4d53-8d7d-354c0d8994c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

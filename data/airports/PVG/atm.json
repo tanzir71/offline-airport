@@ -1,0 +1,61 @@
+{
+  "PVG:atm:osm-n7825284731": {
+    "id": "PVG:atm:osm-n7825284731",
+    "airport": "PVG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "SPD Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.152872,
+        "lon": 121.805464,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-09-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "SPD Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-09-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7825284731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; operator=SPD Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

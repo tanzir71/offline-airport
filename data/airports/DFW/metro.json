@@ -1,0 +1,152 @@
+{
+  "DFW:metro:osm-w1138464737": {
+    "id": "DFW:metro:osm-w1138464737",
+    "airport": "DFW",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "DFW Airport Terminal A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.907172,
+        "lon": -97.039505,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dallas Area Rapid Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-03-22",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1138464737",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=DART; network:wikidata=Q380660; operator=DART; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q380660",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Dallas Area Rapid Transit",
+        "quote_lang": "en",
+        "snippet": "Q380660; label (en): Dallas Area Rapid Transit",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:metro:osm-w1138464739": {
+    "id": "DFW:metro:osm-w1138464739",
+    "airport": "DFW",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "DFW Airport Terminal B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.906401,
+        "lon": -97.041249,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Trinity Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1138464739",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Trinity Metro;Dallas Area Rapid Transit; network:wikidata=Q5472408; operator=Trinity Metro;Dallas Area Rapid Transit; public_transport=station; station=train",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5472408",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Trinity Metro",
+        "quote_lang": "en",
+        "snippet": "Q5472408; label (en): Trinity Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

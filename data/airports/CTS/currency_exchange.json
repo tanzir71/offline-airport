@@ -1,0 +1,180 @@
+{
+  "CTS:currency_exchange:ovt-087a4971512d4f3a": {
+    "id": "CTS:currency_exchange:ovt-087a4971512d4f3a",
+    "airport": "CTS",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency exchange",
+      "lang": "en",
+      "local": "外貨両替専門店 トラベレックス 新千歳空港国内線到着ロビー JAL 店"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.786896,
+        "lon": 141.681387,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.786896/141.681387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "外貨両替専門店 トラベレックス 新千歳空港国内線到着ロビー JAL 店",
+        "quote_lang": "ja",
+        "snippet": "name: 外貨両替専門店 トラベレックス 新千歳空港国内線到着ロビー JAL 店; category: currency_exchange; confidence: 0.85; sources: Microsoft; id: 087a4971-512d-4f3a-9990-07175de797cf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:currency_exchange:ovt-5e8749cb35264c63": {
+    "id": "CTS:currency_exchange:ovt-5e8749cb35264c63",
+    "airport": "CTS",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.7845,
+        "lon": 141.6784,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.7845/141.6784",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; brand: Travelex; category: currency_exchange; confidence: 0.8; sources: AllThePlaces; id: 5e8749cb-3526-4c63-b4dd-b83c19c3e214",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:currency_exchange:ovt-e3e149d55014425e": {
+    "id": "CTS:currency_exchange:ovt-e3e149d55014425e",
+    "airport": "CTS",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.7876,
+        "lon": 141.6815,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.7876/141.6815",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; brand: Travelex; category: currency_exchange; confidence: 0.942; sources: AllThePlaces; id: e3e149d5-5014-425e-8a0b-1bb1b63e5492",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

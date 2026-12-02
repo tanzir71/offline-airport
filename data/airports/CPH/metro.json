@@ -1,0 +1,154 @@
+{
+  "CPH:metro:osm-n1742785276": {
+    "id": "CPH:metro:osm-n1742785276",
+    "airport": "CPH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Copenhagen Airport",
+      "lang": "en",
+      "local": "Københavns Lufthavn"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.630911,
+        "lon": 12.649224,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Copenhagen Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1742785276",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro; network:wikidata=Q212741; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q212741",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Copenhagen Metro",
+        "quote_lang": "en",
+        "snippet": "Q212741; label (en): Copenhagen Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CPH:metro:osm-n3739700409": {
+    "id": "CPH:metro:osm-n3739700409",
+    "airport": "CPH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Copenhagen Airport, Kastrup",
+      "lang": "en",
+      "local": "Københavns Lufthavn Kastrup"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.629555,
+        "lon": 12.649417,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DSB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-09",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3739700409",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=Both the danish and the english names are written on the station signs; operator=DSB; operator:wikidata=Q83824; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q83824",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DSB",
+        "quote_lang": "en",
+        "snippet": "Q83824; label (en): DSB",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

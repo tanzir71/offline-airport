@@ -1,0 +1,129 @@
+{
+  "PEK:atm:beijing-service-counter-t3": {
+    "id": "PEK:atm:beijing-service-counter-t3",
+    "airport": "PEK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs at the Beijing Service counter",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 3, Beijing Service counter, across from the international arrivals exit",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "Staff at the counter help with withdrawals",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/specials/beijingservice/pek/paymentthree/index.html",
+        "archived_url": "https://web.archive.org/web/20261202115831/https://english.beijing.gov.cn/specials/beijingservice/pek/paymentthree/index.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:28Z",
+        "quote": "The \"Beijing Service\" airport service counter offers ATM self-service machines, and the staff will assist you with the process.",
+        "quote_lang": "en",
+        "snippet": "PEK ATM Beijing Service PEK PEK ATM Cash Withdrawals from ATMs The \"Beijing Service\" airport service counter offers ATM self-service machines, and the staff will assist you with the process. You can click the video below to see the materials and procedures required to cash withdrawals from ATMs in the city. How Can Foreigners Exchange Foreign Currency in Beijing?",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "\"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "ports in Beijing english.beijing.gov.cn 2023-12-19 Beijing Capital International Airport China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 Beijing Daxing International Airport China Mobile China Mobile Service Hall S-AL03-",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:atm:osm-n7034576642": {
+    "id": "PEK:atm:osm-n7034576642",
+    "airport": "PEK",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.058423,
+        "lon": 116.60906,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-05-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7034576642",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:01.550Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "ICN:metro:osm-n5919544816": {
+    "id": "ICN:metro:osm-n5919544816",
+    "airport": "ICN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Incheon Int'l Airport Terminal 1",
+      "lang": "en",
+      "local": "인천공항1터미널"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.447159,
+        "lon": 126.452781,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Airport Railroad Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5919544816",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:53.214Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; int_name=Incheon Int’l Airport Terminal 1; operator=공항철도주식회사; operator:en=Airport Railroad Corporation; operator:wikidata=Q4675224; public_transport=station; ref=A10; station=train",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ICN:metro:osm-n5919544839": {
+    "id": "ICN:metro:osm-n5919544839",
+    "airport": "ICN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Incheon Int'l Airport Terminal 2",
+      "lang": "en",
+      "local": "인천공항2터미널"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.468942,
+        "lon": 126.433475,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Airport Railroad Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5919544839",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:53.214Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=공항철도주식회사; public_transport=station; ref=A11; station=train; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4675224",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Airport Railroad Corporation",
+        "quote_lang": "en",
+        "snippet": "Q4675224; label (en): Airport Railroad Corporation; label: 공항철도주식회사",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

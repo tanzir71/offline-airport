@@ -1,0 +1,511 @@
+{
+  "LAS:atm:osm-n11593902190": {
+    "id": "LAS:atm:osm-n11593902190",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wells Fargo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.084903,
+        "lon": -115.15068,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593902190",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Wells Fargo; brand:wikidata=Q744149; operator=Wells Fargo; operator:wikidata=Q744149",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q744149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Wells Fargo",
+        "quote_lang": "en",
+        "snippet": "Q744149; label (en): Wells Fargo",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n12148447944": {
+    "id": "LAS:atm:osm-n12148447944",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Wells Fargo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": 36.083267,
+        "lon": -115.151881,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12148447944",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Wells Fargo; brand:wikidata=Q744149; level=1; operator=Wells Fargo; operator:wikidata=Q744149",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q744149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Wells Fargo",
+        "quote_lang": "en",
+        "snippet": "Q744149; label (en): Wells Fargo",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n12409038613": {
+    "id": "LAS:atm:osm-n12409038613",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Wells Fargo ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D50",
+      "geo": {
+        "lat": 36.082169,
+        "lon": -115.138536,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo ATM",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12409038613",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Wells Fargo ATM",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n12910882951": {
+    "id": "LAS:atm:osm-n12910882951",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wells Fargo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C16",
+      "geo": {
+        "lat": 36.08079,
+        "lon": -115.146968,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12910882951",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Wells Fargo; brand:wikidata=Q744149; operator=Wells Fargo; operator:wikidata=Q744149",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q744149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Wells Fargo",
+        "quote_lang": "en",
+        "snippet": "Q744149; label (en): Wells Fargo",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n3864331932": {
+    "id": "LAS:atm:osm-n3864331932",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 36.081532,
+        "lon": -115.137309,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2015-11-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3864331932",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n3864331948": {
+    "id": "LAS:atm:osm-n3864331948",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wells Fargo ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E5",
+      "geo": {
+        "lat": 36.08595,
+        "lon": -115.135542,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Wells Fargo",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3864331948",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Wells Fargo; brand:wikidata=Q744149; level=2; operator=Wells Fargo; operator:wikidata=Q744149",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q744149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Wells Fargo",
+        "quote_lang": "en",
+        "snippet": "Q744149; label (en): Wells Fargo",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n5741951927": {
+    "id": "LAS:atm:osm-n5741951927",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D7",
+      "geo": {
+        "lat": 36.080579,
+        "lon": -115.135896,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-07-05",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5741951927",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAS:atm:osm-n7006792916": {
+    "id": "LAS:atm:osm-n7006792916",
+    "airport": "LAS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 36.081548,
+        "lon": -115.137511,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-11-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7006792916",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:47.052Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

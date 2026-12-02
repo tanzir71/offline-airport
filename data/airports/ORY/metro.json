@@ -1,0 +1,179 @@
+{
+  "ORY:metro:osm-n11992094812": {
+    "id": "ORY:metro:osm-n11992094812",
+    "airport": "ORY",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aéroport d'Orly",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.728439,
+        "lon": 2.362559,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RATP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11992094812",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:08.696Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=RATP; operator=RATP; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ORY:metro:osm-n6541344712": {
+    "id": "ORY:metro:osm-n6541344712",
+    "airport": "ORY",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Orly 4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.72901,
+        "lon": 2.369934,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RATP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6541344712",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:08.696Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=RATP; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ORY:metro:osm-n6541344713": {
+    "id": "ORY:metro:osm-n6541344713",
+    "airport": "ORY",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Orly 1, 2, 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.729678,
+        "lon": 2.360179,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RATP",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6541344713",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:08.696Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=RATP; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

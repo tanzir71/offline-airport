@@ -1,0 +1,62 @@
+{
+  "DMK:metro:osm-n7787093478": {
+    "id": "DMK:metro:osm-n7787093478",
+    "airport": "DMK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Don Muang",
+      "lang": "en",
+      "local": "ดอนเมือง"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.914688,
+        "lon": 100.597869,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "SRT Red Lines;State Railway of Thailand",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7787093478",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=รถไฟฟ้าชานเมือง สายสีแดง;การรถไฟแห่งประเทศไทย; network:en=SRT Red Lines;State Railway of Thailand; network:wikidata=Q2542280;Q2165702; operator=การรถไฟแห่งประเทศไทย; public_transport=station; ref=RN08",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

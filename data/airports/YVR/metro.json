@@ -1,0 +1,152 @@
+{
+  "YVR:metro:osm-n5324793019": {
+    "id": "YVR:metro:osm-n5324793019",
+    "airport": "YVR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sea Island Centre",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193025,
+        "lon": -123.158011,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "TransLink",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5324793019",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=TransLink; network:wikidata=Q1142140; operator=ProTrans BC; operator:wikidata=Q141170779; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1142140",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "TransLink",
+        "quote_lang": "en",
+        "snippet": "Q1142140; label (en): TransLink",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:metro:osm-n5330999693": {
+    "id": "YVR:metro:osm-n5330999693",
+    "airport": "YVR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "YVR–Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194269,
+        "lon": -123.178343,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "TransLink",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5330999693",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=TransLink; network:wikidata=Q1142140; operator=ProTrans BC; operator:wikidata=Q141170779; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1142140",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "TransLink",
+        "quote_lang": "en",
+        "snippet": "Q1142140; label (en): TransLink",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

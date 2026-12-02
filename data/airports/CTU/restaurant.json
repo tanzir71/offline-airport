@@ -1,0 +1,181 @@
+{
+  "CTU:restaurant:ovt-41048749432d47c5": {
+    "id": "CTU:restaurant:ovt-41048749432d47c5",
+    "airport": "CTU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "成都双流国际机场t1"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.584461,
+        "lon": 103.95669,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.584461/103.95669",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:10.807Z",
+        "quote": "成都双流国际机场t1",
+        "quote_lang": "zh",
+        "snippet": "name: 成都双流国际机场t1; brand: Starbucks; category: coffee_shop; confidence: 0.709; sources: meta; id: 41048749-432d-47c5-9be2-59b65f98ffa2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTU:restaurant:ovt-96d02574813d45ca": {
+    "id": "CTU:restaurant:ovt-96d02574813d45ca",
+    "airport": "CTU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.57301,
+        "lon": 103.953418,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.57301/103.953418",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:10.807Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; category: burger_restaurant; confidence: 0.958; sources: meta; id: 96d02574-813d-45ca-a256-074d4068479b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTU:restaurant:ovt-ed0e534dbac443be": {
+    "id": "CTU:restaurant:ovt-ed0e534dbac443be",
+    "airport": "CTU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en",
+      "local": "KFC 肯德基"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.56972,
+        "lon": 103.951322,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.56972/103.951322",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:10.807Z",
+        "quote": "KFC   肯德基",
+        "quote_lang": "zh",
+        "snippet": "name: KFC   肯德基; category: chicken_restaurant; confidence: 0.914; sources: meta; id: ed0e534d-bac4-43be-889d-aa452b3d104b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

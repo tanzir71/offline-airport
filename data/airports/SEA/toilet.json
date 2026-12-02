@@ -1,0 +1,1751 @@
+{
+  "SEA:toilet:osm-n13953189925": {
+    "id": "SEA:toilet:osm-n13953189925",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 47.444927,
+        "lon": -122.303257,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13953189925",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=2; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n3643223212": {
+    "id": "SEA:toilet:osm-n3643223212",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A20",
+      "geo": {
+        "lat": 47.438873,
+        "lon": -122.297395,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2015-07-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3643223212",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n3643290945": {
+    "id": "SEA:toilet:osm-n3643290945",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A10",
+      "geo": {
+        "lat": 47.440168,
+        "lon": -122.297779,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-21",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3643290945",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n3643290973": {
+    "id": "SEA:toilet:osm-n3643290973",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A4",
+      "geo": {
+        "lat": 47.441658,
+        "lon": -122.300436,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3643290973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n5264172721": {
+    "id": "SEA:toilet:osm-n5264172721",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 47.442461,
+        "lon": -122.301563,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5264172721",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n6720939061": {
+    "id": "SEA:toilet:osm-n6720939061",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D3",
+      "geo": {
+        "lat": 47.445346,
+        "lon": -122.30103,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-08-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6720939061",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-n6721009652": {
+    "id": "SEA:toilet:osm-n6721009652",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D22",
+      "geo": {
+        "lat": 47.445582,
+        "lon": -122.299778,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6721009652",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; level=0; male=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480315": {
+    "id": "SEA:toilet:osm-w1037480315",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N20",
+      "geo": {
+        "lat": 47.4489,
+        "lon": -122.302794,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480315",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=6",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480316": {
+    "id": "SEA:toilet:osm-w1037480316",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Family Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N20",
+      "geo": {
+        "lat": 47.448851,
+        "lon": -122.302807,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480316",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=6; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480323": {
+    "id": "SEA:toilet:osm-w1037480323",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pet Relief Area",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N10",
+      "geo": {
+        "lat": 47.448519,
+        "lon": -122.302461,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=2; unisex=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480325": {
+    "id": "SEA:toilet:osm-w1037480325",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N10",
+      "geo": {
+        "lat": 47.4484,
+        "lon": -122.302583,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480325",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=2; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480333": {
+    "id": "SEA:toilet:osm-w1037480333",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N8",
+      "geo": {
+        "lat": 47.447938,
+        "lon": -122.301959,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480333",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=5; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480335": {
+    "id": "SEA:toilet:osm-w1037480335",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Family Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N9",
+      "geo": {
+        "lat": 47.448078,
+        "lon": -122.302039,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480335",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=5; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480337": {
+    "id": "SEA:toilet:osm-w1037480337",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N9",
+      "geo": {
+        "lat": 47.44807,
+        "lon": -122.302186,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480337",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=5",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480347": {
+    "id": "SEA:toilet:osm-w1037480347",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Family Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N1",
+      "geo": {
+        "lat": 47.44856,
+        "lon": -122.302238,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480347",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=5; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037480348": {
+    "id": "SEA:toilet:osm-w1037480348",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N1",
+      "geo": {
+        "lat": 47.448634,
+        "lon": -122.302096,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037480348",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=5",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1037488219": {
+    "id": "SEA:toilet:osm-w1037488219",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B8",
+      "geo": {
+        "lat": 47.44144,
+        "lon": -122.303711,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-11-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-11-21",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1037488219",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; level=1; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1296568192": {
+    "id": "SEA:toilet:osm-w1296568192",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "All Gender Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 47.44259,
+        "lon": -122.303032,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1296568192",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; level=1; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1296568195": {
+    "id": "SEA:toilet:osm-w1296568195",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B9",
+      "geo": {
+        "lat": 47.441294,
+        "lon": -122.303973,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1296568195",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; male=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w1296568198": {
+    "id": "SEA:toilet:osm-w1296568198",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 47.442594,
+        "lon": -122.302953,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1296568198",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; female=yes; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w687883527": {
+    "id": "SEA:toilet:osm-w687883527",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Family Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N12",
+      "geo": {
+        "lat": 47.448872,
+        "lon": -122.303398,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/687883527",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=5; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w687883530": {
+    "id": "SEA:toilet:osm-w687883530",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate N12",
+      "geo": {
+        "lat": 47.448849,
+        "lon": -122.303512,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/687883530",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=5",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688101309": {
+    "id": "SEA:toilet:osm-w688101309",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate S6",
+      "geo": {
+        "lat": 47.438938,
+        "lon": -122.301489,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-11-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-11-30",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688101309",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; female=yes; level=1; male=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522619": {
+    "id": "SEA:toilet:osm-w688522619",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 47.444048,
+        "lon": -122.302575,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-08-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-08-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; female=yes; level=1; male=yes; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522631": {
+    "id": "SEA:toilet:osm-w688522631",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 47.44455,
+        "lon": -122.301877,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-01-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-01-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522631",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522633": {
+    "id": "SEA:toilet:osm-w688522633",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 47.444602,
+        "lon": -122.302114,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522633",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522648": {
+    "id": "SEA:toilet:osm-w688522648",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Women",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 47.444918,
+        "lon": -122.303748,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522648",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; female=yes; level=1; male=no; unisex=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522649": {
+    "id": "SEA:toilet:osm-w688522649",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Men",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 47.444813,
+        "lon": -122.303874,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-01-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-01-21",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522649",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; female=no; level=1; male=yes; unisex=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w688522663": {
+    "id": "SEA:toilet:osm-w688522663",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C11",
+      "geo": {
+        "lat": 47.445914,
+        "lon": -122.304061,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-27",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/688522663",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w700704121": {
+    "id": "SEA:toilet:osm-w700704121",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 47.443188,
+        "lon": -122.302578,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/700704121",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=1; male=yes; unisex=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w700704122": {
+    "id": "SEA:toilet:osm-w700704122",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Family Restroom",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 47.443165,
+        "lon": -122.302687,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/700704122",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w700704145": {
+    "id": "SEA:toilet:osm-w700704145",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D5",
+      "geo": {
+        "lat": 47.44594,
+        "lon": -122.300164,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/700704145",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SEA:toilet:osm-w700704151": {
+    "id": "SEA:toilet:osm-w700704151",
+    "airport": "SEA",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D11",
+      "geo": {
+        "lat": 47.446153,
+        "lon": -122.299334,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-03-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/700704151",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:47.459Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

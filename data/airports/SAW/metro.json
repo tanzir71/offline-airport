@@ -1,0 +1,86 @@
+{
+  "SAW:metro:osm-n6312448731": {
+    "id": "SAW:metro:osm-n6312448731",
+    "airport": "SAW",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sabiha Gökçen Havalimanı",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.90657,
+        "lon": 29.311459,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Fr 06:00-24:00; Sa-Su 00:00-24:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Istanbul Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6312448731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.236Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; changing_table=yes; network=İstanbul Metrosu; network:wikidata=Q498172; opening_hours=Mo-Fr 06:00-24:00; Sa-Su 00:00-24:00; operator=Metro İstanbul; operator:wikidata=Q344299; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q498172",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Istanbul Metro",
+        "quote_lang": "en",
+        "snippet": "Q498172; label (en): Istanbul Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

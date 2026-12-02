@@ -1,0 +1,968 @@
+{
+  "KIX:atm:osm-n11597689354": {
+    "id": "KIX:atm:osm-n11597689354",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.438558,
+        "lon": 135.233319,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597689354",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; operator=セブン銀行; operator:wikidata=Q7457182; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7457182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Seven Bank",
+        "quote_lang": "en",
+        "snippet": "Q7457182; label (en): Seven Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n11597689355": {
+    "id": "KIX:atm:osm-n11597689355",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lawson Bank",
+      "lang": "en",
+      "local": "ローソン銀行"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.436611,
+        "lon": 135.231886,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Lawson Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597689355",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ローソン銀行; brand:en=Lawson Bank; brand:wikidata=Q11350963",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n11597689356": {
+    "id": "KIX:atm:osm-n11597689356",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sumitomo Mitsui Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.437799,
+        "lon": 135.230784,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sumitomo Mitsui Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597689356",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=三井住友銀行; brand:en=Sumitomo Mitsui Banking Corporation; brand:wikidata=Q2660418; operator=三井住友銀行; operator:wikidata=Q2660418; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2660418",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sumitomo Mitsui Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2660418; label (en): Sumitomo Mitsui Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n11597689357": {
+    "id": "KIX:atm:osm-n11597689357",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Japan Post Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.43768,
+        "lon": 135.230484,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Japan Post Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597689357",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ゆうちょ銀行; brand:en=Japan Post Bank; brand:wikidata=Q907103; operator=ゆうちょ銀行; operator:wikidata=Q907103",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q907103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Japan Post Bank",
+        "quote_lang": "en",
+        "snippet": "Q907103; label (en): Japan Post Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n13022301865": {
+    "id": "KIX:atm:osm-n13022301865",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.435436,
+        "lon": 135.244496,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13022301865",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n13022526130": {
+    "id": "KIX:atm:osm-n13022526130",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Sumitomo Mitsui Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.435082,
+        "lon": 135.244272,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sumitomo Mitsui Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-07-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13022526130",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=三井住友銀行; brand:en=Sumitomo Mitsui Banking Corporation; brand:wikidata=Q2660418; operator=三井住友銀行; operator:wikidata=Q2660418",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2660418",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sumitomo Mitsui Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2660418; label (en): Sumitomo Mitsui Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n14077865282": {
+    "id": "KIX:atm:osm-n14077865282",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.43503,
+        "lon": 135.244968,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14077865282",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; level=2",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n14087155785": {
+    "id": "KIX:atm:osm-n14087155785",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.43585,
+        "lon": 135.244877,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Seven Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14087155785",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=セブン銀行; brand:en=Seven Bank; brand:wikidata=Q7457182; level=0",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n2089508359": {
+    "id": "KIX:atm:osm-n2089508359",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Sumitomo Mitsui Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.437966,
+        "lon": 135.230553,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-02-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sumitomo Mitsui Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-02-13",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2089508359",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=三井住友銀行;りそな銀行;大阪信用金庫; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2660418",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sumitomo Mitsui Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2660418; label (en): Sumitomo Mitsui Banking Corporation; label: 三井住友銀行",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:osm-n9198717272": {
+    "id": "KIX:atm:osm-n9198717272",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.435415,
+        "lon": 135.244576,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9198717272",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:ovt-146c575bd54442bd": {
+    "id": "KIX:atm:ovt-146c575bd54442bd",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sumitomo Mitsui Banking Corporation",
+      "lang": "en",
+      "local": "関西国際空港第2ターミナルビル"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.434585,
+        "lon": 135.232898,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.434585/135.232898",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "関西国際空港第2ターミナルビル",
+        "quote_lang": "ja",
+        "snippet": "name: 関西国際空港第2ターミナルビル; brand: 三井住友銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 146c575b-d544-42bd-8088-355acb13513d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:ovt-239b0ff770474583": {
+    "id": "KIX:atm:ovt-239b0ff770474583",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lawson Bank",
+      "lang": "en",
+      "local": "ローソン銀行"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.433424,
+        "lon": 135.245566,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.433424/135.245566",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "ローソン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: ローソン銀行; brand: ローソン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 239b0ff7-7047-4583-ad5b-876be11f920b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:ovt-6d2e65aa72d540ba": {
+    "id": "KIX:atm:ovt-6d2e65aa72d540ba",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeon Bank",
+      "lang": "en",
+      "local": "イオン銀行"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.434353,
+        "lon": 135.243728,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.434353/135.243728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "イオン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: イオン銀行; brand: イオン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 6d2e65aa-72d5-40ba-b4b7-4511fa64b407",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:ovt-8423c607a0ed4359": {
+    "id": "KIX:atm:ovt-8423c607a0ed4359",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeon Bank",
+      "lang": "en",
+      "local": "イオン銀行"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.43714,
+        "lon": 135.230736,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.43714/135.230736",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "イオン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: イオン銀行; brand: イオン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 8423c607-a0ed-4359-bc9c-06d4a0a76643",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:atm:ovt-ce1a270d9d664d14": {
+    "id": "KIX:atm:ovt-ce1a270d9d664d14",
+    "airport": "KIX",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seven Bank",
+      "lang": "en",
+      "local": "セブン銀行"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.437109,
+        "lon": 135.230639,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.437109/135.230639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "セブン銀行",
+        "quote_lang": "ja",
+        "snippet": "name: セブン銀行; brand: セブン銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: ce1a270d-9d66-4d14-b634-d81cca10d229",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "VIE:metro:osm-n62823673": {
+    "id": "VIE:metro:osm-n62823673",
+    "airport": "VIE",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vienna Airport",
+      "lang": "en",
+      "local": "Flughafen Wien"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.120226,
+        "lon": 16.564274,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Verkehrsverbund Ost-Region",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/62823673",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:07.862Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=VOR; network:wikidata=Q2516485; operator=ÖBB-Infrastruktur AG; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2516485",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Verkehrsverbund Ost-Region",
+        "quote_lang": "en",
+        "snippet": "Q2516485; label (en): Verkehrsverbund Ost-Region",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

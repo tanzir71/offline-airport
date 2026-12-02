@@ -1,0 +1,179 @@
+{
+  "AUH:prayer_room:ovt-57b8506923ba40a5": {
+    "id": "AUH:prayer_room:ovt-57b8506923ba40a5",
+    "airport": "AUH",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shiekh Zayed Mosque",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.428142,
+        "lon": 54.646985,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.428142/54.646985",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Shiekh Zayed Mosque",
+        "quote_lang": "en",
+        "snippet": "name: Shiekh Zayed Mosque; category: muslim_place_of_worship; confidence: 0.721; sources: meta; id: 57b85069-23ba-40a5-9ba6-92c60ead9a46",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:prayer_room:ovt-da4f5a1f3b954d54": {
+    "id": "AUH:prayer_room:ovt-da4f5a1f3b954d54",
+    "airport": "AUH",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sheikh Zayed Grand Mosque, Abu Dhabi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 19B",
+      "geo": {
+        "lat": 24.426899,
+        "lon": 54.646596,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.426899/54.646596",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Sheikh Zayed Grand Mosque, Abu Dhabi",
+        "quote_lang": "en",
+        "snippet": "name: Sheikh Zayed Grand Mosque, Abu Dhabi; category: muslim_place_of_worship; confidence: 0.818; sources: meta; id: da4f5a1f-3b95-4d54-ad43-55421eecdde7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:prayer_room:ovt-f22d002518604c79": {
+    "id": "AUH:prayer_room:ovt-f22d002518604c79",
+    "airport": "AUH",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sheikh Zayed Grand Mosque, Abu Dhabi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 34",
+      "geo": {
+        "lat": 24.430262,
+        "lon": 54.643108,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.430262/54.643108",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Sheikh Zayed Grand Mosque, Abu Dhabi",
+        "quote_lang": "en",
+        "snippet": "name: Sheikh Zayed Grand Mosque, Abu Dhabi; category: muslim_place_of_worship; confidence: 0.782; sources: meta; id: f22d0025-1860-4c79-8566-575a2d53a654",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

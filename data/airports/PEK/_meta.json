@@ -1,0 +1,120 @@
+{
+  "iata": "PEK",
+  "name": "Beijing Capital International Airport",
+  "short_name": "Beijing Capital",
+  "city": "Beijing",
+  "country": "CN",
+  "tz": "Asia/Shanghai",
+  "terminals": [
+    "T2",
+    "T3"
+  ],
+  "levels": [],
+  "gates": [
+    "103-116",
+    "205-240",
+    "C1-C8",
+    "C31-C37",
+    "D5-D10",
+    "E3-E62"
+  ],
+  "bbox": [
+    116.5657,
+    40.0456,
+    116.6219,
+    40.1151
+  ],
+  "same_city": [
+    {
+      "iata": "PKX",
+      "name": "Beijing Daxing"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "Terminals 2 and 3",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "SIM: China Mobile or China Unicom",
+        "title_wide": "SIM: China Mobile, China Unicom",
+        "text": "Service halls in the T3 international baggage claim, before customs, and on T2 level 1 inside door 7. Bring your passport.",
+        "text_wide": "T3 baggage claim, before customs. Bring your passport.",
+        "short": "SIM halls, passport needed",
+        "where": "T3 · International baggage claim",
+        "where_wide": "T3 · Baggage claim",
+        "warning": "Nobody has checked the airport Wi-Fi yet. The SIM hall locations come from a 2023 city guide.",
+        "warning_short": "Airport Wi-Fi not checked yet.",
+        "refs": [
+          {
+            "record_id": "PEK:sim_kiosk:china-mobile-t3-carousel-38",
+            "field": "existence"
+          },
+          {
+            "record_id": "PEK:sim_kiosk:china-unicom-t3-baggage-claim",
+            "field": "existence"
+          },
+          {
+            "record_id": "PEK:sim_kiosk:china-mobile-t3-carousel-38",
+            "field": "id_needed"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: Beijing Service counter",
+        "title_wide": "Beijing Service counter, T3",
+        "text": "Across from the T3 international arrivals exit. ATMs with staff to help, and machines that sell the BEIJING PASS travel card.",
+        "text_wide": "ATMs with staff to help, and BEIJING PASS machines.",
+        "short": "ATMs with staff, T3",
+        "where": "T3 · Opposite the international arrivals exit",
+        "where_wide": "T3 · Arrivals exit",
+        "warning": "Nobody has checked currency exchange or card payment on the trains and buses yet.",
+        "warning_short": "Exchange not checked yet.",
+        "refs": [
+          {
+            "record_id": "PEK:atm:beijing-service-counter-t3",
+            "field": "existence"
+          },
+          {
+            "record_id": "PEK:sim_kiosk:beijing-service-counter-t3",
+            "field": "description"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Airport Express to Dongzhimen",
+        "title_wide": "Airport Express, 25 CNY",
+        "text": "25 CNY, fixed. Via Sanyuanqiao to Dongzhimen, then on to Beixinqiao for Line 5. Airport buses also run to the main railway stations.",
+        "text_wide": "25 CNY to Dongzhimen and Beixinqiao. Airport buses to the railway stations.",
+        "short": "Airport Express or bus",
+        "where": "T3 · Parking building 3, level 2",
+        "where_wide": "T3 · Parking building 3, L2",
+        "warning": "Last trains are not checked yet. Airport buses to Beijing South and Fengtai stations leave until 02:00.",
+        "warning_short": "Last trains not checked yet.",
+        "refs": [
+          {
+            "record_id": "PEK:metro:osm-n9380267870",
+            "field": "fare"
+          },
+          {
+            "record_id": "PEK:metro:osm-n9380267870",
+            "field": "access"
+          },
+          {
+            "record_id": "PEK:bus:beijing-south-railway-station-line",
+            "field": "last_departure"
+          }
+        ]
+      }
+    ]
+  },
+  "nearest": [
+    "PEK:sim_kiosk:china-mobile-t3-carousel-38",
+    "PEK:sim_kiosk:china-unicom-t3-baggage-claim",
+    "PEK:atm:beijing-service-counter-t3",
+    "PEK:sim_kiosk:beijing-service-counter-t3",
+    "PEK:metro:osm-n9380267870",
+    "PEK:bus:beijing-west-railway-station-line"
+  ]
+}

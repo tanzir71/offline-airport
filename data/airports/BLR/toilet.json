@@ -1,0 +1,261 @@
+{
+  "BLR:toilet:osm-n11069650930": {
+    "id": "BLR:toilet:osm-n11069650930",
+    "airport": "BLR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 18",
+      "geo": {
+        "lat": 13.200895,
+        "lon": 77.709627,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11069650930",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BLR:toilet:osm-n11069650941": {
+    "id": "BLR:toilet:osm-n11069650941",
+    "airport": "BLR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 13.200907,
+        "lon": 77.708722,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-07-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11069650941",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BLR:toilet:osm-n11531669572": {
+    "id": "BLR:toilet:osm-n11531669572",
+    "airport": "BLR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 13.200858,
+        "lon": 77.710773,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11531669572",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BLR:toilet:osm-n13034200314": {
+    "id": "BLR:toilet:osm-n13034200314",
+    "airport": "BLR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 7",
+      "geo": {
+        "lat": 13.201136,
+        "lon": 77.710608,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13034200314",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BLR:toilet:osm-n3996911502": {
+    "id": "BLR:toilet:osm-n3996911502",
+    "airport": "BLR",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.200155,
+        "lon": 77.711124,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3996911502",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

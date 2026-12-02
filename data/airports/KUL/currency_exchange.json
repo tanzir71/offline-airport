@@ -1,0 +1,120 @@
+{
+  "KUL:currency_exchange:ovt-350f797c2c5a402e": {
+    "id": "KUL:currency_exchange:ovt-350f797c2c5a402e",
+    "airport": "KUL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex Worldwide Money",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.739559,
+        "lon": 101.68841,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/2.739559/101.68841",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "Travelex Worldwide Money",
+        "quote_lang": "en",
+        "snippet": "name: Travelex Worldwide Money; category: currency_exchange; confidence: 0.691; sources: meta; id: 350f797c-2c5a-402e-bb19-99f7b1293224",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KUL:currency_exchange:ovt-3dbaec0d4fff4f54": {
+    "id": "KUL:currency_exchange:ovt-3dbaec0d4fff4f54",
+    "airport": "KUL",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "RHB Bank Bureau De Change",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.754126,
+        "lon": 101.70404,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/2.754126/101.70404",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "RHB Bank Bureau De Change",
+        "quote_lang": "en",
+        "snippet": "name: RHB Bank Bureau De Change; category: currency_exchange; confidence: 0.63; sources: meta; id: 3dbaec0d-4fff-4f54-8af1-8a7aeacc5cbc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

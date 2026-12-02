@@ -1,0 +1,61 @@
+{
+  "ATL:metro:osm-n4172450831": {
+    "id": "ATL:metro:osm-n4172450831",
+    "airport": "ATL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.640712,
+        "lon": -84.446227,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MARTA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4172450831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:24.559Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=MARTA; operator=Metropolitan Atlanta Rapid Transit Authority; public_transport=station; station=subway; website=https://www.itsmarta.com/Airport.aspx; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

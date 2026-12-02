@@ -1,0 +1,121 @@
+{
+  "HND:prayer_room:ovt-3a15d7893b504d05": {
+    "id": "HND:prayer_room:ovt-3a15d7893b504d05",
+    "airport": "HND",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Christian place of worship",
+      "lang": "en",
+      "local": "羽田航空神社"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.549404,
+        "lon": 139.783669,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.549404/139.783669",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "羽田航空神社",
+        "quote_lang": "ja",
+        "snippet": "name: 羽田航空神社; category: christian_place_of_worship; confidence: 0.981; sources: meta; id: 3a15d789-3b50-4d05-b6fd-6c675b0568d0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:prayer_room:ovt-a5a801e8df304f8f": {
+    "id": "HND:prayer_room:ovt-a5a801e8df304f8f",
+    "airport": "HND",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prayer Room Haneda International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.545502,
+        "lon": 139.767991,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.545502/139.767991",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "Prayer Room Haneda International Airport",
+        "quote_lang": "en",
+        "snippet": "name: Prayer Room Haneda International Airport; category: christian_place_of_worship; confidence: 0.778; sources: meta; id: a5a801e8-df30-4f8f-909f-0f8e37e38760",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

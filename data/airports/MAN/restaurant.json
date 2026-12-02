@@ -1,0 +1,1300 @@
+{
+  "MAN:restaurant:ovt-35a4c1eaeb1444cc": {
+    "id": "MAN:restaurant:ovt-35a4c1eaeb1444cc",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 50",
+      "geo": {
+        "lat": 53.360686,
+        "lon": -2.270139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.360686/-2.270139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; category: sandwich_shop; confidence: 1; sources: Uberall; id: 35a4c1ea-eb14-44cc-8ea0-a72f8b281a10",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-39ec89f34e6b40ea": {
+    "id": "MAN:restaurant:ovt-39ec89f34e6b40ea",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 53.361421,
+        "lon": -2.27526,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361421/-2.27526",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta; id: 39ec89f3-4e6b-40ea-a7ee-225a68ca39ba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-4968cb6b10c342b4": {
+    "id": "MAN:restaurant:ovt-4968cb6b10c342b4",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D9",
+      "geo": {
+        "lat": 53.366641,
+        "lon": -2.279946,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.366641/-2.279946",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: burger_restaurant; confidence: 0.646; sources: meta; id: 4968cb6b-10c3-42b4-ad96-fb470887a365",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-58a79f13bdcf4a94": {
+    "id": "MAN:restaurant:ovt-58a79f13bdcf4a94",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Giraffe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 53.361774,
+        "lon": -2.275704,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361774/-2.275704",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Giraffe",
+        "quote_lang": "en",
+        "snippet": "name: Giraffe; category: cafe; confidence: 0.994; sources: Microsoft; id: 58a79f13-bdcf-4a94-aaca-e9023332c078",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-66a957797f7b4d0e": {
+    "id": "MAN:restaurant:ovt-66a957797f7b4d0e",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Archie’s",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 53.368154,
+        "lon": -2.282334,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.368154/-2.282334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Archie’s",
+        "quote_lang": "en",
+        "snippet": "name: Archie’s; category: burger_restaurant; confidence: 0.943; sources: meta; id: 66a95779-7f7b-4d0e-b361-febb101683ce",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-7a75adfbb2934cf4": {
+    "id": "MAN:restaurant:ovt-7a75adfbb2934cf4",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Joe's Kitchen - Manchester Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.361752,
+        "lon": -2.273121,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361752/-2.273121",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Joe's Kitchen - Manchester Airport",
+        "quote_lang": "en",
+        "snippet": "name: Joe's Kitchen - Manchester Airport; category: coffee_shop; confidence: 0.966; sources: Microsoft; id: 7a75adfb-b293-4cf4-97cf-77879e4e9e75",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-816d7895e39d4f2e": {
+    "id": "MAN:restaurant:ovt-816d7895e39d4f2e",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.368439,
+        "lon": -2.281464,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.368439/-2.281464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: coffee_shop; confidence: 1; sources: meta, Uberall; id: 816d7895-e39d-4f2e-958a-7c082832d4ca",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-9acefb00744f4bf3": {
+    "id": "MAN:restaurant:ovt-9acefb00744f4bf3",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.367452,
+        "lon": -2.288926,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367452/-2.288926",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.997; sources: meta; id: 9acefb00-744f-4bf3-82e5-9487f10ccd39",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-9f151fa692d04f29": {
+    "id": "MAN:restaurant:ovt-9f151fa692d04f29",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bridgewater Exchange - Manchester Airport T2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B9",
+      "geo": {
+        "lat": 53.367702,
+        "lon": -2.281511,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367702/-2.281511",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Bridgewater Exchange - Manchester Airport T2",
+        "quote_lang": "en",
+        "snippet": "name: Bridgewater Exchange - Manchester Airport T2; category: restaurant; confidence: 0.808; sources: meta; id: 9f151fa6-92d0-4f29-a6f3-f319017572f6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-a4724eab0d534537": {
+    "id": "MAN:restaurant:ovt-a4724eab0d534537",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Broderick's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.367379,
+        "lon": -2.279922,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367379/-2.279922",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Broderick's",
+        "quote_lang": "en",
+        "snippet": "name: Broderick's; category: restaurant; confidence: 0.989; sources: meta; id: a4724eab-0d53-4537-83fe-ed74041b6bfc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-a5257f8e5b044bb1": {
+    "id": "MAN:restaurant:ovt-a5257f8e5b044bb1",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Costa Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 141",
+      "geo": {
+        "lat": 53.360697,
+        "lon": -2.270315,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.360697/-2.270315",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Costa Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Costa Coffee; brand: Costa Coffee; category: coffee_shop; confidence: 1; sources: meta; id: a5257f8e-5b04-4bb1-b5e9-9aef92e418ea",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-aa3beb097ddd4baa": {
+    "id": "MAN:restaurant:ovt-aa3beb097ddd4baa",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Greggs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.367746,
+        "lon": -2.279815,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367746/-2.279815",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Greggs",
+        "quote_lang": "en",
+        "snippet": "name: Greggs; brand: Greggs; category: bakery; confidence: 0.978; sources: meta; id: aa3beb09-7ddd-4baa-875a-586c95505605",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-b6f1d4bf21614721": {
+    "id": "MAN:restaurant:ovt-b6f1d4bf21614721",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 53.361728,
+        "lon": -2.275016,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361728/-2.275016",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: burger_restaurant; confidence: 0.998; sources: meta; id: b6f1d4bf-2161-4721-bb82-5f365f457d1d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-b6fc9b7487c247d6": {
+    "id": "MAN:restaurant:ovt-b6fc9b7487c247d6",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Liverpool Uk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 142",
+      "geo": {
+        "lat": 53.360408,
+        "lon": -2.270622,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Food and drink",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.360408/-2.270622",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Liverpool Uk",
+        "quote_lang": "en",
+        "snippet": "name: Liverpool Uk; category: food_and_drink; confidence: 0.651; sources: meta; id: b6fc9b74-87c2-47d6-94eb-5f6e10824600",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-bc52864386e8477e": {
+    "id": "MAN:restaurant:ovt-bc52864386e8477e",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Collage Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.365106,
+        "lon": -2.275298,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "British restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.365106/-2.275298",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Collage Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Collage Restaurant; category: british_restaurant; confidence: 0.944; sources: meta; id: bc528643-86e8-477e-977f-540a46860eba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-bf96e70d57d4411f": {
+    "id": "MAN:restaurant:ovt-bf96e70d57d4411f",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mi Casa Burritos",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 53.361472,
+        "lon": -2.275455,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361472/-2.275455",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Mi Casa Burritos",
+        "quote_lang": "en",
+        "snippet": "name: Mi Casa Burritos; category: mexican_restaurant; confidence: 0.951; sources: meta; id: bf96e70d-57d4-411f-9be6-b8a15ab3038b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-c14c93400e424ac5": {
+    "id": "MAN:restaurant:ovt-c14c93400e424ac5",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.36747,
+        "lon": -2.28061,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.36747/-2.28061",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 0.999; sources: Uberall; id: c14c9340-0e42-4ac5-8796-1df2ac304285",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-c6df00a6de024419": {
+    "id": "MAN:restaurant:ovt-c6df00a6de024419",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Greggs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 53.361469,
+        "lon": -2.274689,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.361469/-2.274689",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Greggs",
+        "quote_lang": "en",
+        "snippet": "name: Greggs; brand: Greggs; category: bakery; confidence: 0.993; sources: meta; id: c6df00a6-de02-4419-ab72-001a8b9b6826",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-c75c7b55c5534b8e": {
+    "id": "MAN:restaurant:ovt-c75c7b55c5534b8e",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frankie And Benny's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D11",
+      "geo": {
+        "lat": 53.367102,
+        "lon": -2.280604,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367102/-2.280604",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Frankie And Benny's",
+        "quote_lang": "en",
+        "snippet": "name: Frankie And Benny's; category: restaurant; confidence: 0.85; sources: Microsoft; id: c75c7b55-c553-4b8e-a2de-b206180109f7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-d4909b8c70584210": {
+    "id": "MAN:restaurant:ovt-d4909b8c70584210",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.368332,
+        "lon": -2.281501,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.368332/-2.281501",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "KFC",
+        "quote_lang": "en",
+        "snippet": "name: KFC; brand: KFC; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: d4909b8c-7058-4210-9ceb-95e21b9dd558",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-d8794131b55844f6": {
+    "id": "MAN:restaurant:ovt-d8794131b55844f6",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Costa Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D10",
+      "geo": {
+        "lat": 53.366896,
+        "lon": -2.28045,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.366896/-2.28045",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Costa Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Costa Coffee; brand: Costa Coffee; category: coffee_shop; confidence: 0.906; sources: meta; id: d8794131-b558-44f6-8d3a-2812017fc812",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAN:restaurant:ovt-ea6d01a27e054a58": {
+    "id": "MAN:restaurant:ovt-ea6d01a27e054a58",
+    "airport": "MAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.362006,
+        "lon": -2.272189,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.362006/-2.272189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta, Uberall; id: ea6d01a2-7e05-4a58-88d2-08d19d5e766b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

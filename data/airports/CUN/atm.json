@@ -1,0 +1,136 @@
+{
+  "CUN:atm:osm-n11595032105": {
+    "id": "CUN:atm:osm-n11595032105",
+    "airport": "CUN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Santander",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 21.039736,
+        "lon": -86.873926,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Banco Santander",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11595032105",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:49.883Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Banco Santander; brand:wikidata=Q6496310; operator=Banco Santander; operator:wikidata=Q6496310",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q6496310",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Banco Santander",
+        "quote_lang": "en",
+        "snippet": "Q6496310; label (en): Banco Santander",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CUN:atm:osm-n4332705017": {
+    "id": "CUN:atm:osm-n4332705017",
+    "airport": "CUN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bansi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 21.039677,
+        "lon": -86.874115,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2016-08-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bansi",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2016-08-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4332705017",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:49.883Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Bansi",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

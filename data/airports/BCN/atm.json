@@ -1,0 +1,204 @@
+{
+  "BCN:atm:osm-n11277458069": {
+    "id": "BCN:atm:osm-n11277458069",
+    "airport": "BCN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Euronet Worldwide",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate S30",
+      "geo": {
+        "lat": 41.30304,
+        "lon": 2.079218,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Euronet Worldwide",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11277458069",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=no; level=1; network=Euronet Worldwide; opening_hours=24/7; operator=Euronet Worldwide",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:atm:osm-n11277473151": {
+    "id": "BCN:atm:osm-n11277473151",
+    "airport": "BCN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Caixabank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate R19",
+      "geo": {
+        "lat": 41.304021,
+        "lon": 2.081928,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "CaixaBank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11277473151",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Caixabank; brand:wikidata=Q847225; cash_in=yes; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q847225",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "CaixaBank",
+        "quote_lang": "en",
+        "snippet": "Q847225; label (en): CaixaBank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:atm:ovt-eacfd890a0a64d24": {
+    "id": "BCN:atm:ovt-eacfd890a0a64d24",
+    "airport": "BCN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aerop.Bcn T1-Dic",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.290479,
+        "lon": 2.078533,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.290479/2.078533",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "Aerop.Bcn T1-Dic",
+        "quote_lang": "en",
+        "snippet": "name: Aerop.Bcn T1-Dic; brand: Caixabank; category: atm; confidence: 0.8; sources: AllThePlaces; id: eacfd890-a0a6-4d24-a956-5e20f026a683",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

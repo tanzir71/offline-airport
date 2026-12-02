@@ -1,0 +1,779 @@
+{
+  "BKK:toilet:osm-n11658422487": {
+    "id": "BKK:toilet:osm-n11658422487",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.682746,
+        "lon": 100.74699,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-05",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11658422487",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13017671101": {
+    "id": "BKK:toilet:osm-n13017671101",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate S113",
+      "geo": {
+        "lat": 13.682308,
+        "lon": 100.749012,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-05",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13017671101",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13146190896": {
+    "id": "BKK:toilet:osm-n13146190896",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C5",
+      "geo": {
+        "lat": 13.68729,
+        "lon": 100.753414,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-09-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13146190896",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13343547101": {
+    "id": "BKK:toilet:osm-n13343547101",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692449,
+        "lon": 100.74635,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-01",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13343547101",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663918514": {
+    "id": "BKK:toilet:osm-n13663918514",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.682286,
+        "lon": 100.747695,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663918514",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663920699": {
+    "id": "BKK:toilet:osm-n13663920699",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.682952,
+        "lon": 100.745631,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663920699",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663930528": {
+    "id": "BKK:toilet:osm-n13663930528",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.681263,
+        "lon": 100.752575,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663930528",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663930529": {
+    "id": "BKK:toilet:osm-n13663930529",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.682741,
+        "lon": 100.746425,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663930529",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663931174": {
+    "id": "BKK:toilet:osm-n13663931174",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.681697,
+        "lon": 100.75068,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663931174",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n13663931913": {
+    "id": "BKK:toilet:osm-n13663931913",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Midfield Satellite Concourse 1",
+      "geo": {
+        "lat": 13.681985,
+        "lon": 100.749624,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-20",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13663931913",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n14076063992": {
+    "id": "BKK:toilet:osm-n14076063992",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.693211,
+        "lon": 100.74876,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-06",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14076063992",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; fee=no; level=3; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n4556013489": {
+    "id": "BKK:toilet:osm-n4556013489",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.692706,
+        "lon": 100.746423,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-01",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4556013489",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n4841221121": {
+    "id": "BKK:toilet:osm-n4841221121",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.704613,
+        "lon": 100.748747,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4841221121",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n6670700387": {
+    "id": "BKK:toilet:osm-n6670700387",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 13.691641,
+        "lon": 100.746471,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6670700387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:toilet:osm-n6670700390": {
+    "id": "BKK:toilet:osm-n6670700390",
+    "airport": "BKK",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.690629,
+        "lon": 100.753199,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-11-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6670700390",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

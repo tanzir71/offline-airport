@@ -1,0 +1,61 @@
+{
+  "LAX:sim_kiosk:ovt-cf6712709bd14355": {
+    "id": "LAX:sim_kiosk:ovt-cf6712709bd14355",
+    "airport": "LAX",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Virgin Mobile",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.946072,
+        "lon": -118.410257,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946072/-118.410257",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Virgin Mobile",
+        "quote_lang": "en",
+        "snippet": "name: Virgin Mobile; category: mobile_phone_store; confidence: 0.917; sources: meta, Overture-signals; id: cf671270-9bd1-4355-818b-3b67a77d73f8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

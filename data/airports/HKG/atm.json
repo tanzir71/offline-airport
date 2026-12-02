@@ -1,0 +1,388 @@
+{
+  "HKG:atm:osm-n13775293689": {
+    "id": "HKG:atm:osm-n13775293689",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 522",
+      "geo": {
+        "lat": 22.31455,
+        "lon": 113.933944,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13775293689",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=yes; level=0; operator=HSBC",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:atm:osm-n13900375629": {
+    "id": "HKG:atm:osm-n13900375629",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L5",
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315391,
+        "lon": 113.934923,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13900375629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=香港上海滙豐銀行 HSBC; brand:en=HSBC; brand:wikidata=Q190464; level=2; level:ref=5; operator=香港上海滙豐銀行 HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:atm:osm-n13900375630": {
+    "id": "HKG:atm:osm-n13900375630",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L5",
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315375,
+        "lon": 113.93488,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13900375630",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=中國銀行 Bank of China; brand:en=Bank of China; brand:wikidata=Q790068; level=2; level:ref=5; operator=中國銀行 Bank of China; operator:wikidata=Q790068",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q790068",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q790068; label (en): Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:atm:ovt-0a225e94ae8b47dd": {
+    "id": "HKG:atm:ovt-0a225e94ae8b47dd",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citibank Hong Kong ATM - Departures Boarding Level, Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315001,
+        "lon": 113.934006,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.315001/113.934006",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Citibank Hong Kong ATM - Departures Boarding Level, Terminal 1",
+        "quote_lang": "en",
+        "snippet": "name: Citibank Hong Kong ATM - Departures Boarding Level, Terminal 1; category: atm; confidence: 0.85; sources: Microsoft; id: 0a225e94-ae8b-47dd-8c62-211f27786dc9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:atm:ovt-638d13c6e3d24b7e": {
+    "id": "HKG:atm:ovt-638d13c6e3d24b7e",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport L6 Departures",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 216",
+      "geo": {
+        "lat": 22.308047,
+        "lon": 113.918481,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.308047/113.918481",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Airport L6 Departures",
+        "quote_lang": "en",
+        "snippet": "name: Airport L6 Departures; brand: Citibank; category: atm; confidence: 0.8; sources: AllThePlaces; id: 638d13c6-e3d2-4b7e-b1e2-2232d998a74e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:atm:ovt-f18712b1458a4be9": {
+    "id": "HKG:atm:ovt-f18712b1458a4be9",
+    "airport": "HKG",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport L7 Air Side",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 216",
+      "geo": {
+        "lat": 22.308047,
+        "lon": 113.918481,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.308047/113.918481",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Airport L7 Air Side",
+        "quote_lang": "en",
+        "snippet": "name: Airport L7 Air Side; brand: Citibank; category: atm; confidence: 0.8; sources: AllThePlaces; id: f18712b1-458a-4be9-8939-22803ba34ba8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

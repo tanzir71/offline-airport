@@ -1,0 +1,227 @@
+{
+  "MAD:metro:osm-n5302030284": {
+    "id": "MAD:metro:osm-n5302030284",
+    "airport": "MAD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto T1-T2-T3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.467914,
+        "lon": -3.571759,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Madrid Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5302030284",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:46.622Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro de Madrid; network:wikidata=Q191987; operator=Metro de Madrid; public_transport=station; station=subway; website=https://crtm.es/widgets/#/stop/4_159; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q191987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Madrid Metro",
+        "quote_lang": "en",
+        "snippet": "Q191987; label (en): Madrid Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAD:metro:osm-n5302030286": {
+    "id": "MAD:metro:osm-n5302030286",
+    "airport": "MAD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto T4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.492435,
+        "lon": -3.592839,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Madrid Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5302030286",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:46.622Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metro de Madrid; network:wikidata=Q191987; operator=Metro de Madrid; public_transport=station; station=subway; website=https://www.metromadrid.es/es/linea/linea-8#estacion-808; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q191987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Madrid Metro",
+        "quote_lang": "en",
+        "snippet": "Q191987; label (en): Madrid Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MAD:metro:osm-n5318548036": {
+    "id": "MAD:metro:osm-n5318548036",
+    "airport": "MAD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto T4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.492326,
+        "lon": -3.593591,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Cercanías Madrid",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-21",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5318548036",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:46.622Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Cercanías Madrid; network:wikidata=Q1054785; operator=Renfe; operator:wikidata=Q2476154; public_transport=station; website=https://www.adif.es/w/98305-aeropuerto-t4",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1054785",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Cercanías Madrid",
+        "quote_lang": "en",
+        "snippet": "Q1054785; label (en): Cercanías Madrid",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2625 @@
+{
+  "SVO:restaurant:ovt-0e5d46a7f9b54889": {
+    "id": "SVO:restaurant:ovt-0e5d46a7f9b54889",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pelmen Lab",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 14",
+      "geo": {
+        "lat": 55.96249,
+        "lon": 37.402457,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.96249/37.402457",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Pelmen Lab",
+        "quote_lang": "en",
+        "snippet": "name: Pelmen Lab; category: cafe; confidence: 0.695; sources: meta; id: 0e5d46a7-f9b5-4889-8491-4affd5cd810c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-11abd9a0a0ee4db8": {
+    "id": "SVO:restaurant:ovt-11abd9a0a0ee4db8",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mama Russia Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 55.965036,
+        "lon": 37.404905,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.965036/37.404905",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Mama Russia Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Mama Russia Cafe; category: restaurant; confidence: 0.658; sources: meta; id: 11abd9a0-a0ee-4db8-926e-09f7b4da6641",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-221d1a5c854f4889": {
+    "id": "SVO:restaurant:ovt-221d1a5c854f4889",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en",
+      "local": "Шереметьево 3 МВЛ"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.98097,
+        "lon": 37.409,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.98097/37.409",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шереметьево 3 МВЛ",
+        "quote_lang": "ru",
+        "snippet": "name: Шереметьево 3 МВЛ; brand: Крошка Картошка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 221d1a5c-854f-4889-8e43-9a13e606953a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-230ce06eb34047fa": {
+    "id": "SVO:restaurant:ovt-230ce06eb34047fa",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "«Surf’n’Fries»",
+      "lang": "en",
+      "local": "Кафе «Surf’n’Fries»"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.966557,
+        "lon": 37.416,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.966557/37.416",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Кафе «Surf’n’Fries»",
+        "quote_lang": "ru",
+        "snippet": "name: Кафе «Surf’n’Fries»; category: cafe; confidence: 0.702; sources: meta; id: 230ce06e-b340-47fa-ba99-c2014878cdb6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-2e415ee5389749fc": {
+    "id": "SVO:restaurant:ovt-2e415ee5389749fc",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Italian restaurant",
+      "lang": "en",
+      "local": "Il Патио"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981356,
+        "lon": 37.412613,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981356/37.412613",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Il Патио",
+        "quote_lang": "ru",
+        "snippet": "name: Il Патио; brand: IL Патио; category: italian_restaurant; confidence: 0.961; sources: meta; id: 2e415ee5-3897-49fc-be35-b4f6524d5584",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-34d37724c6864214": {
+    "id": "SVO:restaurant:ovt-34d37724c6864214",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "Шоколадница"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.98147,
+        "lon": 37.416075,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.98147/37.416075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шоколадница",
+        "quote_lang": "ru",
+        "snippet": "name: Шоколадница; category: coffee_shop; confidence: 0.943; sources: meta; id: 34d37724-c686-4214-a473-b15067018b3f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-4967ffbdeadf4ebe": {
+    "id": "SVO:restaurant:ovt-4967ffbdeadf4ebe",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pelmen Lab",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 30",
+      "geo": {
+        "lat": 55.963459,
+        "lon": 37.406905,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.963459/37.406905",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Pelmen Lab",
+        "quote_lang": "en",
+        "snippet": "name: Pelmen Lab; category: cafe; confidence: 0.709; sources: meta; id: 4967ffbd-eadf-4ebe-8ed3-fe1785363d5d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-49eb8d48dde44f2e": {
+    "id": "SVO:restaurant:ovt-49eb8d48dde44f2e",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 115",
+      "geo": {
+        "lat": 55.979062,
+        "lon": 37.417588,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979062/37.417588",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.719; sources: meta; id: 49eb8d48-dde4-4f2e-9090-7a0991c546d9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-4a899715dfea4bbb": {
+    "id": "SVO:restaurant:ovt-4a899715dfea4bbb",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Restaurant",
+      "lang": "en",
+      "local": "Ресторан «Лайнер»"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.964162,
+        "lon": 37.407831,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964162/37.407831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Ресторан «Лайнер»",
+        "quote_lang": "ru",
+        "snippet": "name: Ресторан «Лайнер»; category: restaurant; confidence: 0.705; sources: meta; id: 4a899715-dfea-4bbb-ab0b-6e9ac2d8f5d1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-4fe5994aa43a4f63": {
+    "id": "SVO:restaurant:ovt-4fe5994aa43a4f63",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe-Bar Vintage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 37",
+      "geo": {
+        "lat": 55.96454,
+        "lon": 37.413182,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.96454/37.413182",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Cafe-Bar Vintage",
+        "quote_lang": "en",
+        "snippet": "name: Cafe-Bar Vintage; category: cafe; confidence: 0.682; sources: meta; id: 4fe5994a-a43a-4f63-96ea-fe177b2aeb3e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-5ad82680b99c40fe": {
+    "id": "SVO:restaurant:ovt-5ad82680b99c40fe",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Magadan",
+      "lang": "en",
+      "local": "Magadan (Магадан)"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 105",
+      "geo": {
+        "lat": 55.981364,
+        "lon": 37.41614,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981364/37.41614",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Magadan (Магадан)",
+        "quote_lang": "ru",
+        "snippet": "name: Magadan (Магадан); category: seafood_restaurant; confidence: 0.847; sources: meta; id: 5ad82680-b99c-40fe-87d0-44c47ab27058",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-5e5395b2ab8f4562": {
+    "id": "SVO:restaurant:ovt-5e5395b2ab8f4562",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en",
+      "local": "Шереметьево B"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981386,
+        "lon": 37.415314,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981386/37.415314",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шереметьево B",
+        "quote_lang": "ru",
+        "snippet": "name: Шереметьево B; brand: Крошка Картошка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 5e5395b2-ab8f-4562-8acc-2b23af03ce47",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-5e900752af0a45e7": {
+    "id": "SVO:restaurant:ovt-5e900752af0a45e7",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Buy & Fly Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 51",
+      "geo": {
+        "lat": 55.967145,
+        "lon": 37.415939,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.967145/37.415939",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Buy & Fly Bar",
+        "quote_lang": "en",
+        "snippet": "name: Buy & Fly Bar; category: restaurant; confidence: 0.65; sources: meta; id: 5e900752-af0a-45e7-b2c9-cc63087888a5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-68a1605855ee4478": {
+    "id": "SVO:restaurant:ovt-68a1605855ee4478",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en",
+      "local": "Шереметьево С"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981013,
+        "lon": 37.411835,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981013/37.411835",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шереметьево С",
+        "quote_lang": "ru",
+        "snippet": "name: Шереметьево С; brand: Крошка Картошка; category: fast_food_restaurant; confidence: 0.987; sources: AllThePlaces; id: 68a16058-55ee-4478-a81e-ef8c49d76f0b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-69d9e04296534357": {
+    "id": "SVO:restaurant:ovt-69d9e04296534357",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pelmen Lab",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.979355,
+        "lon": 37.418769,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979355/37.418769",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Pelmen Lab",
+        "quote_lang": "en",
+        "snippet": "name: Pelmen Lab; category: cafe; confidence: 0.695; sources: meta; id: 69d9e042-9653-4357-b1da-c4623ef5b160",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-6c738137551b4892": {
+    "id": "SVO:restaurant:ovt-6c738137551b4892",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "FAR",
+      "lang": "en",
+      "local": "FARШ"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981459,
+        "lon": 37.415849,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981459/37.415849",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "FARШ",
+        "quote_lang": "ru",
+        "snippet": "name: FARШ; category: burger_restaurant; confidence: 0.629; sources: meta; id: 6c738137-551b-4892-9f60-2b7a8b574653",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-6cc889c9cd294369": {
+    "id": "SVO:restaurant:ovt-6cc889c9cd294369",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "Кофемания"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 38",
+      "geo": {
+        "lat": 55.964859,
+        "lon": 37.413445,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964859/37.413445",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Кофемания",
+        "quote_lang": "ru",
+        "snippet": "name: Кофемания; brand: Кофемания / Сoffeemania; category: coffee_shop; confidence: 0.923; sources: meta; id: 6cc889c9-cd29-4369-8b53-3470935f50ad",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-7845379d9c254a75": {
+    "id": "SVO:restaurant:ovt-7845379d9c254a75",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seafood restaurant",
+      "lang": "en",
+      "local": "Магадан"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 30",
+      "geo": {
+        "lat": 55.963158,
+        "lon": 37.40818,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.963158/37.40818",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Магадан",
+        "quote_lang": "ru",
+        "snippet": "name: Магадан; category: seafood_restaurant; confidence: 0.644; sources: meta; id: 7845379d-9c25-4a75-85f6-bf222849cdc4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-7dc36ad6a23a478d": {
+    "id": "SVO:restaurant:ovt-7dc36ad6a23a478d",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MR Sheremetyevo C Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.980679,
+        "lon": 37.409415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.980679/37.409415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "MR Sheremetyevo C Airport",
+        "quote_lang": "en",
+        "snippet": "name: MR Sheremetyevo C Airport; brand: Вкусно — и точка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 7dc36ad6-a23a-478d-9a04-0e7afb62c234",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-84f7ed08ab0147f1": {
+    "id": "SVO:restaurant:ovt-84f7ed08ab0147f1",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "AVA Bistro",
+      "lang": "en",
+      "local": "AVA Bistro Шереметьево"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.978593,
+        "lon": 37.401545,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.978593/37.401545",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "AVA Bistro Шереметьево",
+        "quote_lang": "ru",
+        "snippet": "name: AVA Bistro Шереметьево; category: restaurant; confidence: 0.85; sources: meta; id: 84f7ed08-ab01-47f1-a5d8-ac4950aed538",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-922c50f4840846e5": {
+    "id": "SVO:restaurant:ovt-922c50f4840846e5",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "offeemania",
+      "lang": "en",
+      "local": "Кофемания / Сoffeemania"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 110",
+      "geo": {
+        "lat": 55.980084,
+        "lon": 37.41701,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.980084/37.41701",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Кофемания / Сoffeemania",
+        "quote_lang": "ru",
+        "snippet": "name: Кофемания / Сoffeemania; brand: Кофемания / Сoffeemania; category: coffee_shop; confidence: 0.987; sources: meta; id: 922c50f4-8408-46e5-85dd-03facdae174e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-9aa0c94ba00d481f": {
+    "id": "SVO:restaurant:ovt-9aa0c94ba00d481f",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shofferhofer Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 28",
+      "geo": {
+        "lat": 55.964082,
+        "lon": 37.405464,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "German restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964082/37.405464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Shofferhofer Bar",
+        "quote_lang": "en",
+        "snippet": "name: Shofferhofer Bar; category: german_restaurant; confidence: 0.672; sources: meta; id: 9aa0c94b-a00d-481f-9d57-a091e21a5edc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-9de4e6da5e9e485d": {
+    "id": "SVO:restaurant:ovt-9de4e6da5e9e485d",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 60",
+      "geo": {
+        "lat": 55.966368,
+        "lon": 37.417123,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.966368/37.417123",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Kroshka Kartoshka",
+        "quote_lang": "en",
+        "snippet": "name: Kroshka Kartoshka; category: restaurant; confidence: 0.918; sources: meta; id: 9de4e6da-5e9e-485d-9df6-5a8561aa7b98",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-9f14377ba0c943dd": {
+    "id": "SVO:restaurant:ovt-9f14377ba0c943dd",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mama Russia Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 115",
+      "geo": {
+        "lat": 55.979062,
+        "lon": 37.417588,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979062/37.417588",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Mama Russia Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Mama Russia Cafe; category: restaurant; confidence: 0.658; sources: meta; id: 9f14377b-a0c9-43dd-8a76-4d6f7d0f8f34",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-ad3104b2356d4a75": {
+    "id": "SVO:restaurant:ovt-ad3104b2356d4a75",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe",
+      "lang": "en",
+      "local": "Хлеб & соль"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 110",
+      "geo": {
+        "lat": 55.979926,
+        "lon": 37.416631,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979926/37.416631",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Хлеб & соль",
+        "quote_lang": "ru",
+        "snippet": "name: Хлеб & соль; category: cafe; confidence: 0.927; sources: meta; id: ad3104b2-356d-4a75-8a90-f15669c9e90b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-b360e12eff3845a8": {
+    "id": "SVO:restaurant:ovt-b360e12eff3845a8",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Moscow Lounge & Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.96324,
+        "lon": 37.406683,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.96324/37.406683",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Moscow Lounge & Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Moscow Lounge & Cafe; category: cafe; confidence: 0.603; sources: meta; id: b360e12e-ff38-45a8-99e7-50a7b3aee7ef",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-b51c1441f19f4d9d": {
+    "id": "SVO:restaurant:ovt-b51c1441f19f4d9d",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "AVA Bistro",
+      "lang": "en",
+      "local": "AVA Bistro Шереметьево"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 30",
+      "geo": {
+        "lat": 55.963459,
+        "lon": 37.406905,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.963459/37.406905",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "AVA Bistro Шереметьево",
+        "quote_lang": "ru",
+        "snippet": "name: AVA Bistro Шереметьево; category: restaurant; confidence: 0.837; sources: meta; id: b51c1441-f19f-4d9d-8e29-7510d2df86f1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-b6188d19a2fc45b3": {
+    "id": "SVO:restaurant:ovt-b6188d19a2fc45b3",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "Шоколадница"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.964858,
+        "lon": 37.414665,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964858/37.414665",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шоколадница",
+        "quote_lang": "ru",
+        "snippet": "name: Шоколадница; brand: Шоколадница Казань; category: coffee_shop; confidence: 0.84; sources: meta; id: b6188d19-a2fc-45b3-90c7-6ca2de4baa31",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-c4fdb56c433f4953": {
+    "id": "SVO:restaurant:ovt-c4fdb56c433f4953",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "Кофемания"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 28",
+      "geo": {
+        "lat": 55.964082,
+        "lon": 37.405465,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964082/37.405465",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Кофемания",
+        "quote_lang": "ru",
+        "snippet": "name: Кофемания; brand: Кофемания / Сoffeemania; category: coffee_shop; confidence: 0.873; sources: meta; id: c4fdb56c-433f-4953-aa60-45b2ab93a43b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-c9b74a50cffa48b1": {
+    "id": "SVO:restaurant:ovt-c9b74a50cffa48b1",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en",
+      "local": "Шереметьево Д 3"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.962353,
+        "lon": 37.405884,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.962353/37.405884",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шереметьево Д 3",
+        "quote_lang": "ru",
+        "snippet": "name: Шереметьево Д 3; brand: Крошка Картошка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: c9b74a50-cffa-48b1-bb33-54e8501bff12",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d23398e0e693468b": {
+    "id": "SVO:restaurant:ovt-d23398e0e693468b",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mercedes-Benz Cafe",
+      "lang": "en",
+      "local": "Кофейня Mercedes-Benz Cafe"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981511,
+        "lon": 37.415874,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981511/37.415874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Кофейня Mercedes-Benz Cafe",
+        "quote_lang": "ru",
+        "snippet": "name: Кофейня Mercedes-Benz Cafe; category: cafe; confidence: 0.75; sources: meta; id: d23398e0-e693-468b-bb42-f36ad4e06062",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d2765474094f4573": {
+    "id": "SVO:restaurant:ovt-d2765474094f4573",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "FAR",
+      "lang": "en",
+      "local": "FARШ"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.978512,
+        "lon": 37.414851,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.978512/37.414851",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "FARШ",
+        "quote_lang": "ru",
+        "snippet": "name: FARШ; category: burger_restaurant; confidence: 0.6; sources: meta; id: d2765474-094f-4573-a37f-bf0d07441e8e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d2fefaaaf7ea466c": {
+    "id": "SVO:restaurant:ovt-d2fefaaaf7ea466c",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rostic's",
+      "lang": "en",
+      "local": "Ресторан Шереметьево В Химки"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981382,
+        "lon": 37.413573,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981382/37.413573",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Ресторан Шереметьево В Химки",
+        "quote_lang": "ru",
+        "snippet": "name: Ресторан Шереметьево В Химки; brand: Rostic's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: d2fefaaa-f7ea-466c-b842-e5f96821db5b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d39365f44a3243e5": {
+    "id": "SVO:restaurant:ovt-d39365f44a3243e5",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kolbasny Tceh",
+      "lang": "en",
+      "local": "Kolbasny Tceh (Колбасный цех)"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981414,
+        "lon": 37.415854,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Delicatessen",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981414/37.415854",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Kolbasny Tceh (Колбасный цех)",
+        "quote_lang": "ru",
+        "snippet": "name: Kolbasny Tceh (Колбасный цех); category: delicatessen; confidence: 0.812; sources: meta; id: d39365f4-4a32-43e5-b598-c131c566ea77",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d4effb80eb3a42d2": {
+    "id": "SVO:restaurant:ovt-d4effb80eb3a42d2",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Corte di Milano",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 121",
+      "geo": {
+        "lat": 55.978623,
+        "lon": 37.417747,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.978623/37.417747",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "La Corte di Milano",
+        "quote_lang": "en",
+        "snippet": "name: La Corte di Milano; category: pizza_restaurant; confidence: 0.64; sources: meta; id: d4effb80-eb3a-42d2-a276-75a4e5893ee8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-d6b06d17c9d34420": {
+    "id": "SVO:restaurant:ovt-d6b06d17c9d34420",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MR Sheremetyevo D Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.962483,
+        "lon": 37.40451,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.962483/37.40451",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "MR Sheremetyevo D Airport",
+        "quote_lang": "en",
+        "snippet": "name: MR Sheremetyevo D Airport; brand: Вкусно — и точка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: d6b06d17-c9d3-4420-a2df-c1525076d0c9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-e28efafa02b840bd": {
+    "id": "SVO:restaurant:ovt-e28efafa02b840bd",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Italian restaurant",
+      "lang": "en",
+      "local": "Патио Ресторан"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.962978,
+        "lon": 37.408082,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.962978/37.408082",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Патио Ресторан",
+        "quote_lang": "ru",
+        "snippet": "name: Патио Ресторан; category: italian_restaurant; confidence: 0.809; sources: meta; id: e28efafa-02b8-40bd-8cec-b23f51d84e6e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-e300d68c1b314a26": {
+    "id": "SVO:restaurant:ovt-e300d68c1b314a26",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Restaurant",
+      "lang": "en",
+      "local": "Колбасный цех"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.964732,
+        "lon": 37.414156,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964732/37.414156",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Колбасный цех",
+        "quote_lang": "ru",
+        "snippet": "name: Колбасный цех; category: restaurant; confidence: 0.664; sources: meta; id: e300d68c-1b31-4a26-a3ab-8c35d5890bd5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-e4d9d1e1b7fa4f33": {
+    "id": "SVO:restaurant:ovt-e4d9d1e1b7fa4f33",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kroshka Kartoshka",
+      "lang": "en",
+      "local": "Шереметьево В"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 114",
+      "geo": {
+        "lat": 55.979204,
+        "lon": 37.417319,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979204/37.417319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Шереметьево В",
+        "quote_lang": "ru",
+        "snippet": "name: Шереметьево В; brand: Крошка Картошка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: e4d9d1e1-b7fa-4f33-b0ca-f0300bedbed3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-eea193bc07f848bf": {
+    "id": "SVO:restaurant:ovt-eea193bc07f848bf",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "MR Sheremetyevo B Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981602,
+        "lon": 37.413499,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981602/37.413499",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "MR Sheremetyevo B Airport",
+        "quote_lang": "en",
+        "snippet": "name: MR Sheremetyevo B Airport; brand: Вкусно — и точка; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: eea193bc-07f8-48bf-9571-2dadc66b9fc9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-f174c4f023104009": {
+    "id": "SVO:restaurant:ovt-f174c4f023104009",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.965138,
+        "lon": 37.414703,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.965138/37.414703",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.676; sources: meta; id: f174c4f0-2310-4009-8067-cbe372264dad",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-f682c2463b28432f": {
+    "id": "SVO:restaurant:ovt-f682c2463b28432f",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Middle eastern restaurant",
+      "lang": "en",
+      "local": "Узбечка"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 113",
+      "geo": {
+        "lat": 55.979599,
+        "lon": 37.417198,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Middle eastern restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.979599/37.417198",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Узбечка",
+        "quote_lang": "ru",
+        "snippet": "name: Узбечка; category: middle_eastern_restaurant; confidence: 0.861; sources: meta; id: f682c246-3b28-432f-bfd7-ac59dc2d49e0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-ff2a77d0e841444d": {
+    "id": "SVO:restaurant:ovt-ff2a77d0e841444d",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 55.981456,
+        "lon": 37.413731,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.981456/37.413731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "KFC",
+        "quote_lang": "en",
+        "snippet": "name: KFC; brand: KFC; category: fast_food_restaurant; confidence: 0.771; sources: meta; id: ff2a77d0-e841-444d-be24-a60300a84025",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SVO:restaurant:ovt-ffcb271ed5de4492": {
+    "id": "SVO:restaurant:ovt-ffcb271ed5de4492",
+    "airport": "SVO",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "Русская Кухня"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 36",
+      "geo": {
+        "lat": 55.964299,
+        "lon": 37.413105,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.964299/37.413105",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:28.301Z",
+        "quote": "Русская Кухня",
+        "quote_lang": "ru",
+        "snippet": "name: Русская Кухня; category: coffee_shop; confidence: 0.777; sources: meta; id: ffcb271e-d5de-4492-81ae-b71613675515",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

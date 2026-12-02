@@ -1,0 +1,233 @@
+{
+  "SIN:luggage_storage:t2-arrival-hall-north": {
+    "id": "SIN:luggage_storage:t2-arrival-hall-north",
+    "airport": "SIN",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baggage storage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall North, next to Arrival North Taxi Queue",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Per item per 24 h: loose 6 SGD, small (under 10 kg) 11 SGD, big (over 10 kg) 16 SGD, extra large 19 SGD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "T2 Public Level1 Arrival Hall North (next to Arrival North Taxi Queue) +65 6241 8060 Open 24 Hours Daily",
+        "quote_lang": "en",
+        "snippet": "terminals All T1 T2 T3 T4 Jewel PUBLIC TRANSIT Jewel Level1 (near the Early Check-In Lounge) +65 6214 0628 Open 24 Hours Daily View On Map Share T2 Public Level1 Arrival Hall North (next to Arrival North Taxi Queue) +65 6241 8060 Open 24 Hours Daily View On Map Share T3 Public Level1 (near the Train to City) +65 6242 8936 Open 24 Hours Daily View On Map Share T4 Public Level1 (near the Terminal 4 - Terminal 2 Shuttle Bus) +65 6214 0927 Open 24 Hours Daily View On Map Share T1 Transit Level2 Departure Transit Hall West (near Guardian) +65 6214 0318 Open 24 Hours Daily View On Map Share T2 Tran",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19",
+        "quote_lang": "en",
+        "snippet": "If you need your luggage looked after, so you can shop hands-free at Jewel or leave Changi Airport comfortably for a sightseeing tour around Singapore, visit our Left Baggage counters. Please note that all bags or items that you decide to leave with Smarte Carte’s baggage storage services need to be inspected as part of our security requirements. BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19 Baggage Delivery Service Enjoy a seamless travel experience with our convenient Baggage Delivery Service. Simply drop off your luggage at any Public Baggage Storage stores in Jewel/T1 to T4 and we'll take care of the rest, delivering it safely to your hotel or destination of choice. Book now! Baggage Delivery Rates for Airport to Hotel First bag:",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:luggage_storage:t3-level-1-train-to-city": {
+    "id": "SIN:luggage_storage:t3-level-1-train-to-city",
+    "airport": "SIN",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baggage storage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1, near the Train to City",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Per item per 24 h: loose 6 SGD, small (under 10 kg) 11 SGD, big (over 10 kg) 16 SGD, extra large 19 SGD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "T3 Public Level1 (near the Train to City) +65 6242 8936 Open 24 Hours Daily",
+        "quote_lang": "en",
+        "snippet": "terminals All T1 T2 T3 T4 Jewel PUBLIC TRANSIT Jewel Level1 (near the Early Check-In Lounge) +65 6214 0628 Open 24 Hours Daily View On Map Share T2 Public Level1 Arrival Hall North (next to Arrival North Taxi Queue) +65 6241 8060 Open 24 Hours Daily View On Map Share T3 Public Level1 (near the Train to City) +65 6242 8936 Open 24 Hours Daily View On Map Share T4 Public Level1 (near the Terminal 4 - Terminal 2 Shuttle Bus) +65 6214 0927 Open 24 Hours Daily View On Map Share T1 Transit Level2 Departure Transit Hall West (near Guardian) +65 6214 0318 Open 24 Hours Daily View On Map Share T2 Transit Level2 Departure Transit Hall North (besides Raffles Medical) +65 6513 3671 Open 24 Hours",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19",
+        "quote_lang": "en",
+        "snippet": "If you need your luggage looked after, so you can shop hands-free at Jewel or leave Changi Airport comfortably for a sightseeing tour around Singapore, visit our Left Baggage counters. Please note that all bags or items that you decide to leave with Smarte Carte’s baggage storage services need to be inspected as part of our security requirements. BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19 Baggage Delivery Service Enjoy a seamless travel experience with our convenient Baggage Delivery Service. Simply drop off your luggage at any Public Baggage Storage stores in Jewel/T1 to T4 and we'll take care of the rest, delivering it safely to your hotel or destination of choice. Book now! Baggage Delivery Rates for Airport to Hotel First bag:",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:luggage_storage:t4-level-1-shuttle-bus": {
+    "id": "SIN:luggage_storage:t4-level-1-shuttle-bus",
+    "airport": "SIN",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baggage storage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1, near the Terminal 4 - Terminal 2 Shuttle Bus",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Per item per 24 h: loose 6 SGD, small (under 10 kg) 11 SGD, big (over 10 kg) 16 SGD, extra large 19 SGD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "T4 Public Level1 (near the Terminal 4 - Terminal 2 Shuttle Bus) +65 6214 0927 Open 24 Hours Daily",
+        "quote_lang": "en",
+        "snippet": "l T1 T2 T3 T4 Jewel PUBLIC TRANSIT Jewel Level1 (near the Early Check-In Lounge) +65 6214 0628 Open 24 Hours Daily View On Map Share T2 Public Level1 Arrival Hall North (next to Arrival North Taxi Queue) +65 6241 8060 Open 24 Hours Daily View On Map Share T3 Public Level1 (near the Train to City) +65 6242 8936 Open 24 Hours Daily View On Map Share T4 Public Level1 (near the Terminal 4 - Terminal 2 Shuttle Bus) +65 6214 0927 Open 24 Hours Daily View On Map Share T1 Transit Level2 Departure Transit Hall West (near Guardian) +65 6214 0318 Open 24 Hours Daily View On Map Share T2 Transit Level2 Departure Transit Hall North (besides Raffles Medical) +65 6513 3671 Open 24 Hours Daily View On Map Share T3 Transit Level2 Departure Transit Hall (behind Maison De Chronus) +65 6214 0672 Open 24 Ho",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archived_url": "https://web.archive.org/web/20261202101113/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/baggage-storage.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:06:05Z",
+        "quote": "BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19",
+        "quote_lang": "en",
+        "snippet": "If you need your luggage looked after, so you can shop hands-free at Jewel or leave Changi Airport comfortably for a sightseeing tour around Singapore, visit our Left Baggage counters. Please note that all bags or items that you decide to leave with Smarte Carte’s baggage storage services need to be inspected as part of our security requirements. BAGGAGE STORAGE RATES - PER 24 HOURS (INCLUSIVE OF GST) Loose items: S$6 Small items (below 10kg): S$11 Big / odd-sized items (above 10kg): S$16 Extra large-sized items: S$19 Baggage Delivery Service Enjoy a seamless travel experience with our convenient Baggage Delivery Service. Simply drop off your luggage at any Public Baggage Storage stores in Jewel/T1 to T4 and we'll take care of the rest, delivering it safely to your hotel or destination of choice. Book now! Baggage Delivery Rates for Airport to Hotel First bag:",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

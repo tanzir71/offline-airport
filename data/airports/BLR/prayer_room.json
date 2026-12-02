@@ -1,0 +1,61 @@
+{
+  "BLR:prayer_room:ovt-461633617f284c6c": {
+    "id": "BLR:prayer_room:ovt-461633617f284c6c",
+    "airport": "BLR",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "All christian fellowship ministry international",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.199978,
+        "lon": 77.710008,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.199978/77.710008",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:04.180Z",
+        "quote": "All christian fellowship ministry  international",
+        "quote_lang": "en",
+        "snippet": "name: All christian fellowship ministry  international; category: religious_organization; confidence: 0.833; sources: meta; id: 46163361-7f28-4c6c-83c7-b7b3d5c84727",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

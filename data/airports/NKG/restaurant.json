@@ -1,0 +1,62 @@
+{
+  "NKG:restaurant:ovt-2fa0e4b8c77d4ae3": {
+    "id": "NKG:restaurant:ovt-2fa0e4b8c77d4ae3",
+    "airport": "NKG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks - T2",
+      "lang": "en",
+      "local": "Starbucks - 南京禄口机场T2航站楼国内出发店"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.733337,
+        "lon": 118.870999,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.733337/118.870999",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:14.591Z",
+        "quote": "Starbucks - 南京禄口机场T2航站楼国内出发店",
+        "quote_lang": "zh",
+        "snippet": "name: Starbucks - 南京禄口机场T2航站楼国内出发店; brand: Starbucks; category: coffee_shop; confidence: 0.827; sources: meta; id: 2fa0e4b8-c77d-4ae3-b9c6-280741ebaa03",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

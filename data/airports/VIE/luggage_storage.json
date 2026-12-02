@@ -1,0 +1,61 @@
+{
+  "VIE:luggage_storage:ovt-168a50b500c84bc3": {
+    "id": "VIE:luggage_storage:ovt-168a50b500c84bc3",
+    "airport": "VIE",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Samsonite - Vienna Landside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.119365,
+        "lon": 16.563521,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Luggage storage",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.119365/16.563521",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:07.862Z",
+        "quote": "Samsonite - Vienna Landside",
+        "quote_lang": "en",
+        "snippet": "name: Samsonite - Vienna Landside; category: luggage_storage; confidence: 0.85; sources: Microsoft; id: 168a50b5-00c8-4bc3-9037-b85aa44c8cd7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

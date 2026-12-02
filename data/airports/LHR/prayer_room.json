@@ -1,0 +1,61 @@
+{
+  "LHR:prayer_room:ovt-7d7307659b6e444c": {
+    "id": "LHR:prayer_room:ovt-7d7307659b6e444c",
+    "airport": "LHR",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Harrow School Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.470334,
+        "lon": -0.458677,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Anglican or episcopal place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.470334/-0.458677",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Harrow School Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Harrow School Chapel; category: anglican_or_episcopal_place_of_worship; confidence: 0.711; sources: meta; id: 7d730765-9b6e-444c-8369-550054c88b00",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

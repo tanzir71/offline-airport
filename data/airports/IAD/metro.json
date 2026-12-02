@@ -1,0 +1,77 @@
+{
+  "IAD:metro:osm-n2471615966": {
+    "id": "IAD:metro:osm-n2471615966",
+    "airport": "IAD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Washington Dulles International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.955788,
+        "lon": -77.448319,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "WMATA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-27",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2471615966",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:46.203Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=1; network=Washington Metro; operator=Washington Metropolitan Area Transit Authority; operator:wikidata=Q7972051; public_transport=station; station=subway; website=https://wmata.com/rider-guide/stations/washington-dulles.cfm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7972051",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "WMATA",
+        "quote_lang": "en",
+        "snippet": "Q7972051; label (en): WMATA",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

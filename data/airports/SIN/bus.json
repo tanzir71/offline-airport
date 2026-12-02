@@ -1,0 +1,371 @@
+{
+  "SIN:bus:t1-t3-basement-bus-bays": {
+    "id": "SIN:bus:t1-t3-basement-bus-bays",
+    "airport": "SIN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Public bus stops, basement bus bays",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Basement bus bays, Terminals 1, 2 and 3",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "24, 27, 34, 36, 53, 110, 858",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "payment": {
+        "value": "Contactless Mastercard, Visa or NETS card, mobile wallet, EZ-Link or NETS FlashPay card, Singapore Tourist Pass, or exact cash (no change given). Admin fee on foreign-issued cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Most buses do not run through the night. Check the hours of your bus before you travel",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminals 1, 2 and 3: Bus stops are located at the basement bus bays. You can take buses 24, 27, 34, 36, 53, 110 and 858 from there.",
+        "quote_lang": "en",
+        "snippet": "ntre Download Changi App Cappyworld: Party Pop Parade Changi WeChat Contact Information Login/Sign Up Dashboard My Rewards Logout en zh &times; All Changi Sites: Language Select: Logout LEAVING CHANGI AIRPORT How to get to the city and other parts of Singapore from Changi Airport. bus train Taxi and Private Hire Car Car Airport Transfer PUBLIC BUS Terminals 1, 2 and 3: Bus stops are located at the basement bus bays. You can take buses 24, 27, 34, 36, 53, 110 and 858 from there. Terminal 4: At the bus stop next to Car Park 4B, you can take buses 24, 34, 36 and 110. At the bus stop near the SATS Inflight Catering Centre 1, you can take buses 27, 53 and 858. Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, Stored-value EZ-Link cards can be purchased from any Changi Re",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards.",
+        "quote_lang": "en",
+        "snippet": "East West Line towards Pasir Ris MRT Station (EW1). Get detailed train timings on the SMRT Journey Planner. Train Route First Train Last Train From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi Airport Station. Click here for more information on the payment options for public transport. TAXI Taxis are available for hire at the taxi stands in the Arrival areas of Terminals 1, 2, 3 and 4.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given.",
+        "quote_lang": "en",
+        "snippet": "store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and l",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling.",
+        "quote_lang": "en",
+        "snippet": "can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and last bus timings, please refer to the bus information boards located at the airport bus stops or visit the LTA/MyTransport.SG website. TRAIN To get to the city, take the train fro",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "last_departure",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T09:59:21Z"
+      }
+    ]
+  },
+  "SIN:bus:t4-car-park-4b": {
+    "id": "SIN:bus:t4-car-park-4b",
+    "airport": "SIN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Public bus stop, Car Park 4B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus stop next to Car Park 4B",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "24, 34, 36, 110",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "payment": {
+        "value": "Contactless Mastercard, Visa or NETS card, mobile wallet, EZ-Link or NETS FlashPay card, Singapore Tourist Pass, or exact cash (no change given). Admin fee on foreign-issued cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Most buses do not run through the night. Check the hours of your bus before you travel",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 4: At the bus stop next to Car Park 4B, you can take buses 24, 34, 36 and 110. At the bus stop near the SATS Inflight Catering Centre 1, you can take buses 27, 53 and 858.",
+        "quote_lang": "en",
+        "snippet": "zh &times; All Changi Sites: Language Select: Logout LEAVING CHANGI AIRPORT How to get to the city and other parts of Singapore from Changi Airport. bus train Taxi and Private Hire Car Car Airport Transfer PUBLIC BUS Terminals 1, 2 and 3: Bus stops are located at the basement bus bays. You can take buses 24, 27, 34, 36, 53, 110 and 858 from there. Terminal 4: At the bus stop next to Car Park 4B, you can take buses 24, 34, 36 and 110. At the bus stop near the SATS Inflight Catering Centre 1, you can take buses 27, 53 and 858. Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Stored-value EZ-Link cards can be purchased from any Changi Recommend",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards.",
+        "quote_lang": "en",
+        "snippet": "East West Line towards Pasir Ris MRT Station (EW1). Get detailed train timings on the SMRT Journey Planner. Train Route First Train Last Train From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi Airport Station. Click here for more information on the payment options for public transport. TAXI Taxis are available for hire at the taxi stands in the Arrival areas of Terminals 1, 2, 3 and 4.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given.",
+        "quote_lang": "en",
+        "snippet": "store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and l",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling.",
+        "quote_lang": "en",
+        "snippet": "can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and last bus timings, please refer to the bus information boards located at the airport bus stops or visit the LTA/MyTransport.SG website. TRAIN To get to the city, take the train fro",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "last_departure",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T09:59:21Z"
+      }
+    ]
+  },
+  "SIN:bus:t4-sats-inflight-catering-centre-1": {
+    "id": "SIN:bus:t4-sats-inflight-catering-centre-1",
+    "airport": "SIN",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Public bus stop, SATS Inflight Catering Centre 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Bus stop near the SATS Inflight Catering Centre 1",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "27, 53, 858",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "payment": {
+        "value": "Contactless Mastercard, Visa or NETS card, mobile wallet, EZ-Link or NETS FlashPay card, Singapore Tourist Pass, or exact cash (no change given). Admin fee on foreign-issued cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "summary": {
+        "value": "Most buses do not run through the night. Check the hours of your bus before you travel",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Terminal 4: At the bus stop next to Car Park 4B, you can take buses 24, 34, 36 and 110. At the bus stop near the SATS Inflight Catering Centre 1, you can take buses 27, 53 and 858.",
+        "quote_lang": "en",
+        "snippet": "zh &times; All Changi Sites: Language Select: Logout LEAVING CHANGI AIRPORT How to get to the city and other parts of Singapore from Changi Airport. bus train Taxi and Private Hire Car Car Airport Transfer PUBLIC BUS Terminals 1, 2 and 3: Bus stops are located at the basement bus bays. You can take buses 24, 27, 34, 36, 53, 110 and 858 from there. Terminal 4: At the bus stop next to Car Park 4B, you can take buses 24, 34, 36 and 110. At the bus stop near the SATS Inflight Catering Centre 1, you can take buses 27, 53 and 858. Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Stored-value EZ-Link cards can be purchased from any Changi Recommend",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards.",
+        "quote_lang": "en",
+        "snippet": "East West Line towards Pasir Ris MRT Station (EW1). Get detailed train timings on the SMRT Journey Planner. Train Route First Train Last Train From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi Airport Station. Click here for more information on the payment options for public transport. TAXI Taxis are available for hire at the taxi stands in the Arrival areas of Terminals 1, 2, 3 and 4.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given.",
+        "quote_lang": "en",
+        "snippet": "store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and l",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling.",
+        "quote_lang": "en",
+        "snippet": "can be purchased from any Changi Recommends store, at the Passenger Service Centre or TransitLink Ticket Office at Changi MRT Airport Station. Click here for more information on the payment options for public transport. Alternatively, you may use cash to pay for your bus fare. Please prepare the exact fare for your trip as no change will be given. Travelling after midnight? Most public bus and MRT services do not operate throughout the night. Please check the operating hours of your intended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and last bus timings, please refer to the bus information boards located at the airport bus stops or visit the LTA/MyTransport.SG website. TRAIN To get to the city, take the train fro",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "last_departure",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T09:59:21Z"
+      }
+    ]
+  }
+}

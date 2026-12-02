@@ -1,0 +1,715 @@
+{
+  "PVG:restaurant:ovt-02033c70c6214c87": {
+    "id": "PVG:restaurant:ovt-02033c70c6214c87",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hong kong style cafe",
+      "lang": "en",
+      "local": "翠華餐廳"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.15148,
+        "lon": 121.797545,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Hong kong style cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.15148/121.797545",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "翠華餐廳",
+        "quote_lang": "zh",
+        "snippet": "name: 翠華餐廳; category: hong_kong_style_cafe; confidence: 0.71; sources: meta; id: 02033c70-c621-4c87-bea3-1bcd6c6215bb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-1c2cdc6dc8124fec": {
+    "id": "PVG:restaurant:ovt-1c2cdc6dc8124fec",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 29",
+      "geo": {
+        "lat": 31.147537,
+        "lon": 121.798808,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Donut shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.147537/121.798808",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: donut_shop; confidence: 0.646; sources: meta; id: 1c2cdc6d-c812-4fec-9175-931ed56e86f1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-43e1e80002b4424e": {
+    "id": "PVG:restaurant:ovt-43e1e80002b4424e",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Halal Food Turkish Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.152798,
+        "lon": 121.805337,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Turkish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.152798/121.805337",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Halal Food Turkish Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Halal Food Turkish Restaurant; category: turkish_restaurant; confidence: 0.783; sources: meta; id: 43e1e800-02b4-424e-b820-0d8fb6cf924c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-555702cb28f9473e": {
+    "id": "PVG:restaurant:ovt-555702cb28f9473e",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks - T1",
+      "lang": "en",
+      "local": "Starbucks - 浦东机场T1国际禁区店"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.150419,
+        "lon": 121.799795,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.150419/121.799795",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Starbucks - 浦东机场T1国际禁区店",
+        "quote_lang": "zh",
+        "snippet": "name: Starbucks - 浦东机场T1国际禁区店; brand: Starbucks; category: coffee_shop; confidence: 0.861; sources: meta; id: 555702cb-28f9-473e-953f-006d5aef6189",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-5c368892fca9404b": {
+    "id": "PVG:restaurant:ovt-5c368892fca9404b",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hui Lau Shan",
+      "lang": "en",
+      "local": "Hui Lau Shan (许留山)"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.153381,
+        "lon": 121.806212,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Dessert shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.153381/121.806212",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Hui Lau Shan (许留山)",
+        "quote_lang": "zh",
+        "snippet": "name: Hui Lau Shan (许留山); category: dessert_shop; confidence: 0.606; sources: meta; id: 5c368892-fca9-404b-b41c-14619a9cb9fb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-7235ae7ddf40483e": {
+    "id": "PVG:restaurant:ovt-7235ae7ddf40483e",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tian Xia Dumplings",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.153731,
+        "lon": 121.806128,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.153731/121.806128",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Tian Xia Dumplings",
+        "quote_lang": "en",
+        "snippet": "name: Tian Xia Dumplings; category: restaurant; confidence: 0.689; sources: meta; id: 7235ae7d-df40-483e-b3fb-fe9279c728fd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-8abd96155cba4232": {
+    "id": "PVG:restaurant:ovt-8abd96155cba4232",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sunrise Restaurant",
+      "lang": "en",
+      "local": "Sunrise Restaurant (日上餐厅)"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 21",
+      "geo": {
+        "lat": 31.147842,
+        "lon": 121.798818,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.147842/121.798818",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Sunrise Restaurant (日上餐厅)",
+        "quote_lang": "zh",
+        "snippet": "name: Sunrise Restaurant (日上餐厅); category: asian_restaurant; confidence: 0.633; sources: meta; id: 8abd9615-5cba-4232-a8ba-e47637fe00d3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-8f16e80809a2488e": {
+    "id": "PVG:restaurant:ovt-8f16e80809a2488e",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hope Star Coffee Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.1534,
+        "lon": 121.806407,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.1534/121.806407",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Hope Star Coffee Bar",
+        "quote_lang": "en",
+        "snippet": "name: Hope Star Coffee Bar; brand: Costa; category: coffee_shop; confidence: 0.701; sources: meta; id: 8f16e808-09a2-488e-b8a6-dbd5de089d6f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-9a4a17d28d2f4dd9": {
+    "id": "PVG:restaurant:ovt-9a4a17d28d2f4dd9",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Soup and Noodle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.150503,
+        "lon": 121.79962,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ramen restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.150503/121.79962",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Soup and Noodle",
+        "quote_lang": "en",
+        "snippet": "name: Soup and Noodle; category: ramen_restaurant; confidence: 0.922; sources: meta; id: 9a4a17d2-8d2f-4dd9-89a5-626f01878ba9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-d4763071b5e74461": {
+    "id": "PVG:restaurant:ovt-d4763071b5e74461",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 31.151342,
+        "lon": 121.804591,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.151342/121.804591",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; category: burger_restaurant; confidence: 0.934; sources: meta; id: d4763071-b5e7-4461-a055-2bdbc4f32b1a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-d6e893ac7ea94c01": {
+    "id": "PVG:restaurant:ovt-d6e893ac7ea94c01",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tai Hing Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 15",
+      "geo": {
+        "lat": 31.151719,
+        "lon": 121.797035,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.151719/121.797035",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "Tai Hing Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Tai Hing Restaurant; category: restaurant; confidence: 0.69; sources: meta; id: d6e893ac-7ea9-4c01-9a65-ecf0bcdd24cc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PVG:restaurant:ovt-dacf924806bd4a24": {
+    "id": "PVG:restaurant:ovt-dacf924806bd4a24",
+    "airport": "PVG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Japanese restaurant",
+      "lang": "en",
+      "local": "味千拉面"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 67",
+      "geo": {
+        "lat": 31.155618,
+        "lon": 121.805872,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/31.155618/121.805872",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.449Z",
+        "quote": "味千拉面",
+        "quote_lang": "zh",
+        "snippet": "name: 味千拉面; category: japanese_restaurant; confidence: 0.6; sources: meta; id: dacf9248-06bd-4a24-b7c7-f276e89b70b6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

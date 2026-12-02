@@ -1,0 +1,61 @@
+{
+  "MXP:pharmacy:ovt-e33a4c5caf8c47d2": {
+    "id": "MXP:pharmacy:ovt-e33a4c5caf8c47d2",
+    "airport": "MXP",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Farmacia Partenze Malpensa",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 45.626823,
+        "lon": 8.712303,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/45.626823/8.712303",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:45.141Z",
+        "quote": "Farmacia Partenze Malpensa",
+        "quote_lang": "en",
+        "snippet": "name: Farmacia Partenze Malpensa; category: pharmacy; confidence: 0.958; sources: meta; id: e33a4c5c-af8c-47d2-8d14-437b0e766d13",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

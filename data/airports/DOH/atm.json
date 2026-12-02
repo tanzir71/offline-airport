@@ -1,0 +1,238 @@
+{
+  "DOH:atm:osm-n13371076071": {
+    "id": "DOH:atm:osm-n13371076071",
+    "airport": "DOH",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Dukhan Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse C",
+      "geo": {
+        "lat": 25.268901,
+        "lon": 51.610748,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Dukhan Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13371076071",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Dukhan Bank; cash_in=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DOH:atm:ovt-34970c82049c4b9e": {
+    "id": "DOH:atm:ovt-34970c82049c4b9e",
+    "airport": "DOH",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM - Arrivals (Before Customs)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.261536,
+        "lon": 51.613464,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.261536/51.613464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "ATM - Arrivals (Before Customs)",
+        "quote_lang": "en",
+        "snippet": "name: ATM - Arrivals (Before Customs); category: atm; confidence: 0.9; sources: PinMeTo; id: 34970c82-049c-4b9e-9bc0-85193321731c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DOH:atm:ovt-7a699633588b4fd1": {
+    "id": "DOH:atm:ovt-7a699633588b4fd1",
+    "airport": "DOH",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.260662,
+        "lon": 51.614341,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.260662/51.614341",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "ATM",
+        "quote_lang": "en",
+        "snippet": "name: ATM; category: atm; confidence: 0.9; sources: PinMeTo; id: 7a699633-588b-4fd1-b121-4539eb1a1b72",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DOH:atm:ovt-8143e3dbacc545e8": {
+    "id": "DOH:atm:ovt-8143e3dbacc545e8",
+    "airport": "DOH",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse C",
+      "geo": {
+        "lat": 25.268749,
+        "lon": 51.609428,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.268749/51.609428",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "ATM",
+        "quote_lang": "en",
+        "snippet": "name: ATM; category: atm; confidence: 0.9; sources: PinMeTo; id: 8143e3db-acc5-45e8-b2b1-55069dfcd043",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

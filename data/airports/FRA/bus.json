@@ -1,0 +1,136 @@
+{
+  "FRA:bus:osm-n5656693821": {
+    "id": "FRA:bus:osm-n5656693821",
+    "airport": "FRA",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Busbahnhof Frankfurt Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.052671,
+        "lon": 8.577781,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-09",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Flixbus, BlaBlaBus, Flibco, IC Bus, Blaguss Slovakia s.r.o, Josy Transport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-09",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5656693821",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; operator=Flixbus, BlaBlaBus, Flibco, IC Bus, Blaguss Slovakia s.r.o, Josy Transport; public_transport=platform; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:bus:osm-w1509126745": {
+    "id": "FRA:bus:osm-w1509126745",
+    "airport": "FRA",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Flughafen Terminal 3 Busbahnhof",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.027558,
+        "lon": 8.580493,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Rhein-Main-Verkehrsverbund",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1509126745",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=0; network=Rhein-Main-Verkehrsverbund; network:wikidata=Q314042; operator=Fraport AG; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q314042",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Rhein-Main-Verkehrsverbund",
+        "quote_lang": "en",
+        "snippet": "Q314042; label (en): Rhein-Main-Verkehrsverbund",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

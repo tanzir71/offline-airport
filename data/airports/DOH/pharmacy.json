@@ -1,0 +1,179 @@
+{
+  "DOH:pharmacy:ovt-4856f2cb6674430e": {
+    "id": "DOH:pharmacy:ovt-4856f2cb6674430e",
+    "airport": "DOH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Al Jahis Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C11",
+      "geo": {
+        "lat": 25.266151,
+        "lon": 51.611816,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.266151/51.611816",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "Al Jahis Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Al Jahis Pharmacy; category: pharmacy; confidence: 0.724; sources: meta; id: 4856f2cb-6674-430e-b5e1-f586d7b67391",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DOH:pharmacy:ovt-9d4d8c1d8fe948c3": {
+    "id": "DOH:pharmacy:ovt-9d4d8c1d8fe948c3",
+    "airport": "DOH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.261079,
+        "lon": 51.613319,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.261079/51.613319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Pharmacy; category: pharmacy; confidence: 0.9; sources: PinMeTo; id: 9d4d8c1d-8fe9-48c3-97a2-566b012a3934",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DOH:pharmacy:ovt-b2ab0e76b0014600": {
+    "id": "DOH:pharmacy:ovt-b2ab0e76b0014600",
+    "airport": "DOH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse C",
+      "geo": {
+        "lat": 25.267761,
+        "lon": 51.610241,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.267761/51.610241",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Pharmacy; category: pharmacy; confidence: 0.9; sources: PinMeTo; id: b2ab0e76-b001-4600-ac08-51eae64a0cf2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "BKK:metro:osm-n6711003839": {
+    "id": "BKK:metro:osm-n6711003839",
+    "airport": "BKK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Suvarnabhumi",
+      "lang": "en",
+      "local": "สุวรรณภูมิ"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.694295,
+        "lon": 100.751295,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Asia Era One Company Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-17",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6711003839",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; description=Suvarnabhumi Station Airport Rail Link; int_name=Suvarnabhumi; network=ARL; operator=เอเชียเอราวัน; operator:en=Asia Era One Company Limited; public_transport=station; ref=A1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "IST:pharmacy:ovt-d9701a6dcd8345d2": {
+    "id": "IST:pharmacy:ovt-d9701a6dcd8345d2",
+    "airport": "IST",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "İnternational Eczane İstanbul Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.261232,
+        "lon": 28.738554,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.261232/28.738554",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "İnternational Eczane İstanbul Airport",
+        "quote_lang": "en",
+        "snippet": "name: İnternational Eczane İstanbul Airport; category: pharmacy; confidence: 0.928; sources: meta; id: d9701a6d-cd83-45d2-9df9-c3db4213b698",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.istairport.com/en/flights/airport-guides/arrival-passenger-guide/services/other-services/health-services",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:49:44Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "KIX:pharmacy:ovt-81b5af44b2f44aec": {
+    "id": "KIX:pharmacy:ovt-81b5af44b2f44aec",
+    "airport": "KIX",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "株式会社ココカラファイン"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.43716,
+        "lon": 135.231164,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.43716/135.231164",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "株式会社ココカラファイン",
+        "quote_lang": "ja",
+        "snippet": "name: 株式会社ココカラファイン; brand: マツキヨココカラ; category: pharmacy; confidence: 0.98; sources: meta; id: 81b5af44-b2f4-4aec-876c-9ea363f10b69",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:pharmacy:ovt-f745b1ee8c994248": {
+    "id": "KIX:pharmacy:ovt-f745b1ee8c994248",
+    "airport": "KIX",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "株式会社ココカラファイン"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.434743,
+        "lon": 135.244595,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/34.434743/135.244595",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "株式会社ココカラファイン",
+        "quote_lang": "ja",
+        "snippet": "name: 株式会社ココカラファイン; brand: マツキヨココカラ; category: pharmacy; confidence: 0.978; sources: meta; id: f745b1ee-8c99-4248-b93b-d4ed9cd9baac",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

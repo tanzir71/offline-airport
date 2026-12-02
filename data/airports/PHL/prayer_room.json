@@ -1,0 +1,61 @@
+{
+  "PHL:prayer_room:ovt-0dca3c9bb8e741ff": {
+    "id": "PHL:prayer_room:ovt-0dca3c9bb8e741ff",
+    "airport": "PHL",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Philly",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F30",
+      "geo": {
+        "lat": 39.881886,
+        "lon": -75.237145,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.881886/-75.237145",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Philly",
+        "quote_lang": "en",
+        "snippet": "name: Philly; category: christian_place_of_worship; confidence: 0.715; sources: meta; id: 0dca3c9b-b8e7-41ff-9770-47c4121e20f2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

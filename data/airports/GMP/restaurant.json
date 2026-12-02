@@ -1,0 +1,779 @@
+{
+  "GMP:restaurant:ovt-1f56f253bd4d4ae1": {
+    "id": "GMP:restaurant:ovt-1f56f253bd4d4ae1",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hollys Coffee",
+      "lang": "en",
+      "local": "할리스"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.558981,
+        "lon": 126.803161,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558981/126.803161",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "할리스",
+        "quote_lang": "ko",
+        "snippet": "name: 할리스; brand: 할리스; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 1f56f253-bd4d-4ae1-9758-2694c7b303a2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-23dbfc713ca442af": {
+    "id": "GMP:restaurant:ovt-23dbfc713ca442af",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Illy",
+      "lang": "en",
+      "local": "일리 카페"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12",
+      "geo": {
+        "lat": 37.558563,
+        "lon": 126.802953,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558563/126.802953",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "일리 카페",
+        "quote_lang": "ko",
+        "snippet": "name: 일리 카페; brand: Illy; category: cafe; confidence: 0.812; sources: meta; id: 23dbfc71-3ca4-42af-8b5a-368ea4c5b653",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-2bde2fd8d7df4acd": {
+    "id": "GMP:restaurant:ovt-2bde2fd8d7df4acd",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "CaffÉ Pascucci",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 15",
+      "geo": {
+        "lat": 37.559366,
+        "lon": 126.801993,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.559366/126.801993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "CaffÉ Pascucci",
+        "quote_lang": "en",
+        "snippet": "name: CaffÉ Pascucci; category: coffee_shop; confidence: 0.93; sources: meta; id: 2bde2fd8-d7df-4acd-a8c2-66bd528e5608",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-2eedc926c05c4861": {
+    "id": "GMP:restaurant:ovt-2eedc926c05c4861",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe",
+      "lang": "en",
+      "local": "엔제리너스 김포공항 1층점"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.558775,
+        "lon": 126.803354,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558775/126.803354",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "엔제리너스 김포공항 1층점",
+        "quote_lang": "ko",
+        "snippet": "name: 엔제리너스 김포공항 1층점; category: cafe; confidence: 0.921; sources: meta; id: 2eedc926-c05c-4861-a1d4-67dafc072826",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-46601c1ad28e4693": {
+    "id": "GMP:restaurant:ovt-46601c1ad28e4693",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KONAYA",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.559218,
+        "lon": 126.803233,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.559218/126.803233",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "KONAYA",
+        "quote_lang": "en",
+        "snippet": "name: KONAYA; category: japanese_restaurant; confidence: 0.633; sources: meta; id: 46601c1a-d28e-4693-a5df-16f1218db1f2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-4955a8b52e1a4eeb": {
+    "id": "GMP:restaurant:ovt-4955a8b52e1a4eeb",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Korean restaurant",
+      "lang": "en",
+      "local": "명가소반"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.558775,
+        "lon": 126.803353,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Korean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558775/126.803353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "명가소반",
+        "quote_lang": "ko",
+        "snippet": "name: 명가소반; category: korean_restaurant; confidence: 0.714; sources: meta; id: 4955a8b5-2e1a-4eeb-b9a6-c968c1406672",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-641d5f15bd2c40e5": {
+    "id": "GMP:restaurant:ovt-641d5f15bd2c40e5",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dal.komm Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 13",
+      "geo": {
+        "lat": 37.55887,
+        "lon": 126.80292,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.55887/126.80292",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "Dal.komm Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Dal.komm Coffee; category: coffee_shop; confidence: 0.928; sources: meta; id: 641d5f15-bd2c-40e5-bedb-1f88d3117309",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-7c368f3e21164cf6": {
+    "id": "GMP:restaurant:ovt-7c368f3e21164cf6",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gong Cha",
+      "lang": "en",
+      "local": "공차"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.558959,
+        "lon": 126.803086,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bubble tea shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558959/126.803086",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "공차",
+        "quote_lang": "ko",
+        "snippet": "name: 공차; brand: Gong Cha; category: bubble_tea_shop; confidence: 0.8; sources: AllThePlaces; id: 7c368f3e-2116-4cf6-8bc9-68c369a6fd99",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-84f0f03547144776": {
+    "id": "GMP:restaurant:ovt-84f0f03547144776",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "까페 띠아모"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 37",
+      "geo": {
+        "lat": 37.567244,
+        "lon": 126.802064,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.567244/126.802064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "까페 띠아모",
+        "quote_lang": "ko",
+        "snippet": "name: 까페 띠아모; category: coffee_shop; confidence: 0.602; sources: meta; id: 84f0f035-4714-4776-b13b-e5b4320dfa01",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-a10c39c97725452a": {
+    "id": "GMP:restaurant:ovt-a10c39c97725452a",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Korean restaurant",
+      "lang": "en",
+      "local": "하늘찬"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.565711,
+        "lon": 126.801519,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Korean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.565711/126.801519",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "하늘찬",
+        "quote_lang": "ko",
+        "snippet": "name: 하늘찬; category: korean_restaurant; confidence: 0.806; sources: meta; id: a10c39c9-7725-452a-9c62-147864bf8960",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-bc79e292c68044f3": {
+    "id": "GMP:restaurant:ovt-bc79e292c68044f3",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lotteria",
+      "lang": "en",
+      "local": "롯데리아"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.558994,
+        "lon": 126.803069,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.558994/126.803069",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "롯데리아",
+        "quote_lang": "ko",
+        "snippet": "name: 롯데리아; brand: 롯데리아; category: fast_food_restaurant; confidence: 0.984; sources: AllThePlaces; id: bc79e292-c680-44f3-ae61-bb5e6975568a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-be618416a34d4983": {
+    "id": "GMP:restaurant:ovt-be618416a34d4983",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gong Cha",
+      "lang": "en",
+      "local": "貢茶(공차) / Gong Cha"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.565375,
+        "lon": 126.801121,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bubble tea shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.565375/126.801121",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "貢茶(공차) / Gong Cha",
+        "quote_lang": "ko",
+        "snippet": "name: 貢茶(공차) / Gong Cha; category: bubble_tea_shop; confidence: 0.683; sources: meta; id: be618416-a34d-4983-865b-32e601888417",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GMP:restaurant:ovt-d56b9784e6e64905": {
+    "id": "GMP:restaurant:ovt-d56b9784e6e64905",
+    "airport": "GMP",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paris Baguette",
+      "lang": "en",
+      "local": "파리바게뜨"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.566027,
+        "lon": 126.800904,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.566027/126.800904",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "파리바게뜨",
+        "quote_lang": "ko",
+        "snippet": "name: 파리바게뜨; brand: 파리바게뜨; category: bakery; confidence: 0.8; sources: AllThePlaces; id: d56b9784-e6e6-4905-a551-c7a360d50d0b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

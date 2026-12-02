@@ -1,0 +1,68 @@
+{
+  "iso2": "MY",
+  "name": "Malaysia",
+  "demonym": "Malaysian",
+  "currency": "MYR",
+  "language": {
+    "code": "ms",
+    "name": "Malay",
+    "dir": "ltr"
+  },
+  "essentials": "999, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "999",
+          "for": "ambulance, fire, police"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type G, 240 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q833",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 999 (ambulance, fire, police)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 999 (ambulance, fire, police)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q833",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type G",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type G; mains voltage: 240 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

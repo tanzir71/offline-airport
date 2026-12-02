@@ -1,0 +1,61 @@
+{
+  "EWR:prayer_room:ovt-135eacfcdd8440ea": {
+    "id": "EWR:prayer_room:ovt-135eacfcdd8440ea",
+    "airport": "EWR",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Interfaith Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.695669,
+        "lon": -74.177693,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.695669/-74.177693",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "Interfaith Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Interfaith Chapel; category: christian_place_of_worship; confidence: 0.92; sources: meta, Overture-signals; id: 135eacfc-dd84-40ea-943c-6194a16359d6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

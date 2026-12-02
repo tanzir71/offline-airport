@@ -1,0 +1,2824 @@
+{
+  "SFO:toilet:osm-n2009063429": {
+    "id": "SFO:toilet:osm-n2009063429",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A10",
+      "geo": {
+        "lat": 37.612221,
+        "lon": -122.390008,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2009063429",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=2; male=no; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-n2009063430": {
+    "id": "SFO:toilet:osm-n2009063430",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A8",
+      "geo": {
+        "lat": 37.612125,
+        "lon": -122.389702,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-08-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-08-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2009063430",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; female=no; level=2; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-n5172329029": {
+    "id": "SFO:toilet:osm-n5172329029",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 37.618297,
+        "lon": -122.386032,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5172329029",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; fee=no; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-n6493220971": {
+    "id": "SFO:toilet:osm-n6493220971",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E4",
+      "geo": {
+        "lat": 37.61806,
+        "lon": -122.384948,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-06-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6493220971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-n9508266007": {
+    "id": "SFO:toilet:osm-n9508266007",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 37.613429,
+        "lon": -122.38882,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9508266007",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; level=2; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-n9508266009": {
+    "id": "SFO:toilet:osm-n9508266009",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 37.613167,
+        "lon": -122.388989,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9508266009",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; changing_table=yes; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-r14267768": {
+    "id": "SFO:toilet:osm-r14267768",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 37.613307,
+        "lon": -122.388916,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/relation/14267768",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071375798": {
+    "id": "SFO:toilet:osm-w1071375798",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614571,
+        "lon": -122.387937,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071375798",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071375841": {
+    "id": "SFO:toilet:osm-w1071375841",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614915,
+        "lon": -122.388522,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071375841",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071375842": {
+    "id": "SFO:toilet:osm-w1071375842",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616488,
+        "lon": -122.389132,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071375842",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071379705": {
+    "id": "SFO:toilet:osm-w1071379705",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616516,
+        "lon": -122.390077,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071379705",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071379707": {
+    "id": "SFO:toilet:osm-w1071379707",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61452,
+        "lon": -122.389318,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071379707",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1071444939": {
+    "id": "SFO:toilet:osm-w1071444939",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61679,
+        "lon": -122.390134,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1071444939",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1072059728": {
+    "id": "SFO:toilet:osm-w1072059728",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G7",
+      "geo": {
+        "lat": 37.61809,
+        "lon": -122.392311,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1072059728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=2; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1072059729": {
+    "id": "SFO:toilet:osm-w1072059729",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G9",
+      "geo": {
+        "lat": 37.618303,
+        "lon": -122.392162,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1072059729",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1072059731": {
+    "id": "SFO:toilet:osm-w1072059731",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G2",
+      "geo": {
+        "lat": 37.61734,
+        "lon": -122.390493,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1072059731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1161598458": {
+    "id": "SFO:toilet:osm-w1161598458",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615859,
+        "lon": -122.38892,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1161598458",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=2; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1161598460": {
+    "id": "SFO:toilet:osm-w1161598460",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615556,
+        "lon": -122.388795,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1161598460",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=2; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386893": {
+    "id": "SFO:toilet:osm-w1162386893",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 37.61462,
+        "lon": -122.387426,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386893",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386894": {
+    "id": "SFO:toilet:osm-w1162386894",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 37.614523,
+        "lon": -122.387259,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386894",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386906": {
+    "id": "SFO:toilet:osm-w1162386906",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": 37.611477,
+        "lon": -122.38563,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386906",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386907": {
+    "id": "SFO:toilet:osm-w1162386907",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": 37.61134,
+        "lon": -122.385733,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386910": {
+    "id": "SFO:toilet:osm-w1162386910",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B13",
+      "geo": {
+        "lat": 37.612023,
+        "lon": -122.385286,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386910",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386911": {
+    "id": "SFO:toilet:osm-w1162386911",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B12",
+      "geo": {
+        "lat": 37.612303,
+        "lon": -122.385085,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386911",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386925": {
+    "id": "SFO:toilet:osm-w1162386925",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B6",
+      "geo": {
+        "lat": 37.613461,
+        "lon": -122.384424,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386925",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1162386926": {
+    "id": "SFO:toilet:osm-w1162386926",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 37.613687,
+        "lon": -122.384512,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1162386926",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1165017651": {
+    "id": "SFO:toilet:osm-w1165017651",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 37.614421,
+        "lon": -122.386839,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1165017651",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes; level=0; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1165017657": {
+    "id": "SFO:toilet:osm-w1165017657",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 37.614576,
+        "lon": -122.386986,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1165017657",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=0; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1165017667": {
+    "id": "SFO:toilet:osm-w1165017667",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G1",
+      "geo": {
+        "lat": 37.617051,
+        "lon": -122.388902,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1165017667",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; level=2; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439446": {
+    "id": "SFO:toilet:osm-w1167439446",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D4",
+      "geo": {
+        "lat": 37.617218,
+        "lon": -122.381232,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439446",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; male=yes; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439479": {
+    "id": "SFO:toilet:osm-w1167439479",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 37.617495,
+        "lon": -122.382053,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439479",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439480": {
+    "id": "SFO:toilet:osm-w1167439480",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D16",
+      "geo": {
+        "lat": 37.617452,
+        "lon": -122.382228,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439480",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439486": {
+    "id": "SFO:toilet:osm-w1167439486",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": 37.616955,
+        "lon": -122.382769,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439486",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439490": {
+    "id": "SFO:toilet:osm-w1167439490",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.617355,
+        "lon": -122.383573,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-11-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439490",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439548": {
+    "id": "SFO:toilet:osm-w1167439548",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 37.614265,
+        "lon": -122.38632,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439548",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1167439585": {
+    "id": "SFO:toilet:osm-w1167439585",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A3",
+      "geo": {
+        "lat": 37.614131,
+        "lon": -122.389018,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1167439585",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1179877878": {
+    "id": "SFO:toilet:osm-w1179877878",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61772,
+        "lon": -122.387733,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1179877878",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1179877879": {
+    "id": "SFO:toilet:osm-w1179877879",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.617862,
+        "lon": -122.387551,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1179877879",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1182156888": {
+    "id": "SFO:toilet:osm-w1182156888",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E3",
+      "geo": {
+        "lat": 37.618191,
+        "lon": -122.385791,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1182156888",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1210183292": {
+    "id": "SFO:toilet:osm-w1210183292",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.618229,
+        "lon": -122.386856,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-09-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1210183292",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=0",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1241804679": {
+    "id": "SFO:toilet:osm-w1241804679",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E6",
+      "geo": {
+        "lat": 37.618626,
+        "lon": -122.384834,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-15",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1241804679",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; changing_table=yes; fee=no; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1241804708": {
+    "id": "SFO:toilet:osm-w1241804708",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D15",
+      "geo": {
+        "lat": 37.617898,
+        "lon": -122.381501,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1241804708",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; level=1; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1241804737": {
+    "id": "SFO:toilet:osm-w1241804737",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616673,
+        "lon": -122.383284,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1241804737",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1293728176": {
+    "id": "SFO:toilet:osm-w1293728176",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 37.615412,
+        "lon": -122.383521,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-19",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1293728176",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1293728190": {
+    "id": "SFO:toilet:osm-w1293728190",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C5",
+      "geo": {
+        "lat": 37.615111,
+        "lon": -122.382939,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-03",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1293728190",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095174": {
+    "id": "SFO:toilet:osm-w1295095174",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G5",
+      "geo": {
+        "lat": 37.617759,
+        "lon": -122.390863,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095174",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; female=yes; level=2; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095216": {
+    "id": "SFO:toilet:osm-w1295095216",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F16",
+      "geo": {
+        "lat": 37.620477,
+        "lon": -122.389189,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095216",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; changing_table=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095247": {
+    "id": "SFO:toilet:osm-w1295095247",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F6",
+      "geo": {
+        "lat": 37.620392,
+        "lon": -122.387348,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "baby_changing": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-17",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095247",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; changing_table=yes; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095251": {
+    "id": "SFO:toilet:osm-w1295095251",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F5",
+      "geo": {
+        "lat": 37.619922,
+        "lon": -122.387246,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095251",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; level=1; unisex=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095254": {
+    "id": "SFO:toilet:osm-w1295095254",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F5",
+      "geo": {
+        "lat": 37.620061,
+        "lon": -122.387238,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-17",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095254",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=yes; fee=no; female=yes; level=1; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095349": {
+    "id": "SFO:toilet:osm-w1295095349",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614291,
+        "lon": -122.38519,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095349",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; female=yes; level=1; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1295095350": {
+    "id": "SFO:toilet:osm-w1295095350",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 37.614234,
+        "lon": -122.385418,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1295095350",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1340856377": {
+    "id": "SFO:toilet:osm-w1340856377",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 37.615703,
+        "lon": -122.383845,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1340856377",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=permissive; fee=no; level=1; male=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1421661270": {
+    "id": "SFO:toilet:osm-w1421661270",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toilets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 37.618378,
+        "lon": -122.386173,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1421661270",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; level=1; male=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:toilet:osm-w1510314267": {
+    "id": "SFO:toilet:osm-w1510314267",
+    "airport": "SFO",
+    "category": "toilet",
+    "lifecycle": "active",
+    "name": {
+      "value": "Companion Care",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 37.614201,
+        "lon": -122.385349,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/1510314267",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "amenity=toilets",
+        "quote_lang": "en",
+        "snippet": "amenity=toilets; access=customers; fee=no; level=1; ref=T2-1-146; unisex=yes; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

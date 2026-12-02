@@ -1,0 +1,152 @@
+{
+  "SYD:metro:osm-n1572445621": {
+    "id": "SYD:metro:osm-n1572445621",
+    "airport": "SYD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.934975,
+        "lon": 151.165875,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sydney rail network",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1572445621",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:42.795Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Sydney Trains; network:wikidata=Q7660181; operator=Sydney Trains; public_transport=station; ref=202030; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7660181",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sydney rail network",
+        "quote_lang": "en",
+        "snippet": "Q7660181; label (en): Sydney rail network",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SYD:metro:osm-n433584509": {
+    "id": "SYD:metro:osm-n433584509",
+    "airport": "SYD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Domestic Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.93363,
+        "lon": 151.180872,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sydney rail network",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/433584509",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:42.795Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Sydney Trains; network:wikidata=Q7660181; operator=Sydney Trains; public_transport=station; ref=202020; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7660181",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Sydney rail network",
+        "quote_lang": "en",
+        "snippet": "Q7660181; label (en): Sydney rail network",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,1654 @@
+{
+  "SLC:restaurant:ovt-00c5c804a09a47e3": {
+    "id": "SLC:restaurant:ovt-00c5c804a09a47e3",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Market Street Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse A",
+      "geo": {
+        "lat": 40.785871,
+        "lon": -111.984887,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785871/-111.984887",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Market Street Grill",
+        "quote_lang": "en",
+        "snippet": "name: Market Street Grill; brand: Market Street; category: seafood_restaurant; confidence: 0.989; sources: meta, Overture-signals; id: 00c5c804-a09a-47e3-b8f7-8ff22121448c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-02de881321484276": {
+    "id": "SLC:restaurant:ovt-02de881321484276",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Blue Iguana",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Salt Lake City International Airport Terminal",
+      "geo": {
+        "lat": 40.784563,
+        "lon": -111.984812,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.784563/-111.984812",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Blue Iguana",
+        "quote_lang": "en",
+        "snippet": "name: Blue Iguana; category: mexican_restaurant; confidence: 0.957; sources: Microsoft, Overture-signals; id: 02de8813-2148-4276-9b1e-3ef101855cd6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-28c2f2d52a2443db": {
+    "id": "SLC:restaurant:ovt-28c2f2d52a2443db",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Maggiano's Little Italy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B14",
+      "geo": {
+        "lat": 40.7888,
+        "lon": -111.988485,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.7888/-111.988485",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Maggiano's Little Italy",
+        "quote_lang": "en",
+        "snippet": "name: Maggiano's Little Italy; category: italian_restaurant; confidence: 1; sources: DAC, Overture-signals; id: 28c2f2d5-2a24-43db-81b5-bbaf171d5e96",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-36bafc42a2d14e8f": {
+    "id": "SLC:restaurant:ovt-36bafc42a2d14e8f",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panda Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A25",
+      "geo": {
+        "lat": 40.785562,
+        "lon": -111.985402,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785562/-111.985402",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Panda Express",
+        "quote_lang": "en",
+        "snippet": "name: Panda Express; category: chinese_restaurant; confidence: 0.77; sources: Foursquare, Overture-signals; id: 36bafc42-a2d1-4e8f-a33b-8cd8d1acc62d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-55e481c9366e448f": {
+    "id": "SLC:restaurant:ovt-55e481c9366e448f",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Salt Lake City International Airport Terminal",
+      "geo": {
+        "lat": 40.784551,
+        "lon": -111.98478,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.784551/-111.98478",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.955; sources: meta, Overture-signals; id: 55e481c9-366e-448f-8344-502ca8b05d8f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-5d808d2d6df1468b": {
+    "id": "SLC:restaurant:ovt-5d808d2d6df1468b",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wendy's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.788535,
+        "lon": -111.978578,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.788535/-111.978578",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Wendy's",
+        "quote_lang": "en",
+        "snippet": "name: Wendy's; category: burger_restaurant; confidence: 0.97; sources: Microsoft; id: 5d808d2d-6df1-468b-ae27-35efc7835ffb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-6fcb036d08f84a59": {
+    "id": "SLC:restaurant:ovt-6fcb036d08f84a59",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pick Up Stix",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B13",
+      "geo": {
+        "lat": 40.789017,
+        "lon": -111.987663,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.789017/-111.987663",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Pick Up Stix",
+        "quote_lang": "en",
+        "snippet": "name: Pick Up Stix; brand: Pick Up Stix; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 6fcb036d-08f8-4a59-8146-318e1aaad7c3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-817f8c145eec4381": {
+    "id": "SLC:restaurant:ovt-817f8c145eec4381",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Popeyes Louisiana Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A45",
+      "geo": {
+        "lat": 40.786534,
+        "lon": -111.979319,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.786534/-111.979319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Popeyes Louisiana Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Popeyes Louisiana Kitchen; brand: Popeyes Louisiana Kitchen; category: chicken_restaurant; confidence: 0.838; sources: meta; id: 817f8c14-5eec-4381-bf38-2167f15fbe6b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-8292f97f8b4f4a61": {
+    "id": "SLC:restaurant:ovt-8292f97f8b4f4a61",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Auntie Anne's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A35",
+      "geo": {
+        "lat": 40.786613,
+        "lon": -111.981854,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pretzel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.786613/-111.981854",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Auntie Anne's",
+        "quote_lang": "en",
+        "snippet": "name: Auntie Anne's; category: pretzel_shop; confidence: 0.977; sources: Microsoft; id: 8292f97f-8b4f-4a61-a5b3-d9f39484309b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-85cb5fce40404c31": {
+    "id": "SLC:restaurant:ovt-85cb5fce40404c31",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Costa Vida Mexican Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.77712,
+        "lon": -111.981452,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.77712/-111.981452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Costa Vida Mexican Grill",
+        "quote_lang": "en",
+        "snippet": "name: Costa Vida Mexican Grill; category: mexican_restaurant; confidence: 0.973; sources: DAC, Overture-signals; id: 85cb5fce-4040-4c31-95be-a0cb8bad2d81",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-8ae6fc35cd194259": {
+    "id": "SLC:restaurant:ovt-8ae6fc35cd194259",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Beans & Brews Coffeehouse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.777123,
+        "lon": -111.981374,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.777123/-111.981374",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Beans & Brews Coffeehouse",
+        "quote_lang": "en",
+        "snippet": "name: Beans & Brews Coffeehouse; category: coffee_shop; confidence: 0.958; sources: Microsoft, Overture-signals; id: 8ae6fc35-cd19-4259-927d-6318f98a0734",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-900dc03ca6194397": {
+    "id": "SLC:restaurant:ovt-900dc03ca6194397",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garbanzo Mediterranean Fresh",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A13",
+      "geo": {
+        "lat": 40.785511,
+        "lon": -111.989039,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785511/-111.989039",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Garbanzo Mediterranean Fresh",
+        "quote_lang": "en",
+        "snippet": "name: Garbanzo Mediterranean Fresh; brand: Garbanzo Mediterranean Fresh; category: mediterranean_restaurant; confidence: 0.934; sources: meta, Overture-signals; id: 900dc03c-a619-4397-8a3b-57a9f71837c8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-9ab6967da48e4d69": {
+    "id": "SLC:restaurant:ovt-9ab6967da48e4d69",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panera Bread",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 40.785724,
+        "lon": -111.986562,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785724/-111.986562",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Panera Bread",
+        "quote_lang": "en",
+        "snippet": "name: Panera Bread; brand: Panera Bread; category: bakery; confidence: 0.917; sources: meta, Overture-signals; id: 9ab6967d-a48e-4d69-8899-caf19b772630",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-9e243d5e8d7644be": {
+    "id": "SLC:restaurant:ovt-9e243d5e8d7644be",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Beans & Brews Coffeehouse",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A18",
+      "geo": {
+        "lat": 40.785551,
+        "lon": -111.988794,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785551/-111.988794",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Beans & Brews Coffeehouse",
+        "quote_lang": "en",
+        "snippet": "name: Beans & Brews Coffeehouse; brand: Beans & Brews Coffee House; category: coffee_shop; confidence: 1; sources: meta, Overture-signals; id: 9e243d5e-8d76-44be-8369-d4d050ee977d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-a7a1fc064f1f4eec": {
+    "id": "SLC:restaurant:ovt-a7a1fc064f1f4eec",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.776983,
+        "lon": -111.981621,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.776983/-111.981621",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: burger_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: a7a1fc06-4f1f-4eec-9b83-62c90d8ff86e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-ae13b369755b45ff": {
+    "id": "SLC:restaurant:ovt-ae13b369755b45ff",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vivace Cucina Toscana",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.788171,
+        "lon": -111.984426,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.788171/-111.984426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Vivace Cucina Toscana",
+        "quote_lang": "en",
+        "snippet": "name: Vivace Cucina Toscana; category: italian_restaurant; confidence: 0.798; sources: meta; id: ae13b369-755b-45ff-986f-0502fac9f7cc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-b637134934534048": {
+    "id": "SLC:restaurant:ovt-b637134934534048",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "U Food Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.788371,
+        "lon": -111.981397,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.788371/-111.981397",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "U Food Grill",
+        "quote_lang": "en",
+        "snippet": "name: U Food Grill; category: burger_restaurant; confidence: 0.893; sources: meta; id: b6371349-3453-4048-9660-8d0a42896b7a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-bb5c7db464b74765": {
+    "id": "SLC:restaurant:ovt-bb5c7db464b74765",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jimmy John's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A42",
+      "geo": {
+        "lat": 40.785977,
+        "lon": -111.979356,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785977/-111.979356",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Jimmy John's",
+        "quote_lang": "en",
+        "snippet": "name: Jimmy John's; category: fast_food_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: bb5c7db4-64b7-4765-961e-8f54ce49de6e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-c4421b6ab1944b7b": {
+    "id": "SLC:restaurant:ovt-c4421b6ab1944b7b",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Beecher's Handmade Cheese - Salt Lake City Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Salt Lake City International Airport Terminal",
+      "geo": {
+        "lat": 40.784843,
+        "lon": -111.984884,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.784843/-111.984884",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Beecher's Handmade Cheese - Salt Lake City Airport",
+        "quote_lang": "en",
+        "snippet": "name: Beecher's Handmade Cheese - Salt Lake City Airport; brand: Beecher's Handmade Cheese; category: restaurant; confidence: 0.92; sources: meta, Overture-signals; id: c4421b6a-b194-4b7b-bda9-1c922d40b675",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-c9a0898362f2453c": {
+    "id": "SLC:restaurant:ovt-c9a0898362f2453c",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sunday's Best SLC Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A27",
+      "geo": {
+        "lat": 40.78578,
+        "lon": -111.98449,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.78578/-111.98449",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Sunday's Best SLC Airport",
+        "quote_lang": "en",
+        "snippet": "name: Sunday's Best SLC Airport; brand: Sunday's Best; category: restaurant; confidence: 0.65; sources: meta; id: c9a08983-62f2-453c-b99c-3e2efb20fe34",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-ce15fda37f3148d5": {
+    "id": "SLC:restaurant:ovt-ce15fda37f3148d5",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shake Shack",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Concourse A",
+      "geo": {
+        "lat": 40.785247,
+        "lon": -111.985319,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785247/-111.985319",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Shake Shack",
+        "quote_lang": "en",
+        "snippet": "name: Shake Shack; brand: Shake Shack; category: burger_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: ce15fda3-7f31-48d5-9b8c-eea4ee2967ae",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-da3c1558ef29403b": {
+    "id": "SLC:restaurant:ovt-da3c1558ef29403b",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "QDOBA Mexican Eats",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A43",
+      "geo": {
+        "lat": 40.786083,
+        "lon": -111.979873,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.786083/-111.979873",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "QDOBA Mexican Eats",
+        "quote_lang": "en",
+        "snippet": "name: QDOBA Mexican Eats; category: fast_food_restaurant; confidence: 0.85; sources: Microsoft; id: da3c1558-ef29-403b-8588-685c9f85df38",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-e0b9107d699340b3": {
+    "id": "SLC:restaurant:ovt-e0b9107d699340b3",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smash Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 40.788838,
+        "lon": -111.990532,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.788838/-111.990532",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Smash Burger",
+        "quote_lang": "en",
+        "snippet": "name: Smash Burger; brand: Smashburger; category: burger_restaurant; confidence: 0.929; sources: meta, Overture-signals; id: e0b9107d-6993-40b3-9db2-925383e931df",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-e1a6a815445f4f85": {
+    "id": "SLC:restaurant:ovt-e1a6a815445f4f85",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Salt Lake City International Airport Terminal",
+      "geo": {
+        "lat": 40.78511,
+        "lon": -111.98474,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.78511/-111.98474",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 1; sources: Uberall, Overture-signals; id: e1a6a815-445f-4f85-95ce-6e1a9a14d4fe",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-ee6afc7fd9b94383": {
+    "id": "SLC:restaurant:ovt-ee6afc7fd9b94383",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.787064,
+        "lon": -111.982531,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.787064/-111.982531",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; category: burger_restaurant; confidence: 0.85; sources: Microsoft; id: ee6afc7f-d9b9-4383-90c8-e6512081d771",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-f79b96b4df014625": {
+    "id": "SLC:restaurant:ovt-f79b96b4df014625",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pinkberry",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.788274,
+        "lon": -111.981446,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Frozen yogurt shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.788274/-111.981446",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Pinkberry",
+        "quote_lang": "en",
+        "snippet": "name: Pinkberry; brand: Pinkberry Türkiye; category: frozen_yogurt_shop; confidence: 0.664; sources: meta; id: f79b96b4-df01-4625-9073-24c122a3554a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-fbaf1bc232334d85": {
+    "id": "SLC:restaurant:ovt-fbaf1bc232334d85",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Rio Fresh Modern Mexican",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.78687,
+        "lon": -111.98239,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.78687/-111.98239",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Cafe Rio Fresh Modern Mexican",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Rio Fresh Modern Mexican; category: fast_food_restaurant; confidence: 0.966; sources: Microsoft; id: fbaf1bc2-3233-4d85-a6f5-1a5337411700",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:restaurant:ovt-fe5ec35776a14bda": {
+    "id": "SLC:restaurant:ovt-fe5ec35776a14bda",
+    "airport": "SLC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Rio",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A17",
+      "geo": {
+        "lat": 40.785653,
+        "lon": -111.987814,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.785653/-111.987814",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "Cafe Rio",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Rio; brand: Cafe Rio Mexican Grill; category: mexican_restaurant; confidence: 0.997; sources: meta, Overture-signals; id: fe5ec357-76a1-4bda-a0e5-89a5f13493c0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

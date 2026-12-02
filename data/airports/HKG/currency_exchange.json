@@ -1,0 +1,120 @@
+{
+  "HKG:currency_exchange:ovt-ab2db62821294c0a": {
+    "id": "HKG:currency_exchange:ovt-ab2db62821294c0a",
+    "airport": "HKG",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315873,
+        "lon": 113.93567,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.315873/113.93567",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Currency Exchange",
+        "quote_lang": "en",
+        "snippet": "name: Currency Exchange; category: currency_exchange; confidence: 0.671; sources: meta; id: ab2db628-2129-4c0a-8641-24976eb2855b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:currency_exchange:ovt-cf3b32ff5de6451e": {
+    "id": "HKG:currency_exchange:ovt-cf3b32ff5de6451e",
+    "airport": "HKG",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Global Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315585,
+        "lon": 113.933651,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/22.315585/113.933651",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "Global Exchange",
+        "quote_lang": "en",
+        "snippet": "name: Global Exchange; category: currency_exchange; confidence: 0.73; sources: meta; id: cf3b32ff-5de6-451e-826f-b4ca070b64ba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "ORY:pharmacy:ovt-7205bfae4ba94523": {
+    "id": "ORY:pharmacy:ovt-7205bfae4ba94523",
+    "airport": "ORY",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "PHARMACIE ORLY OUEST - Elsie Santé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.727226,
+        "lon": 2.36232,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.727226/2.36232",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:08.696Z",
+        "quote": "PHARMACIE ORLY OUEST - Elsie Santé",
+        "quote_lang": "en",
+        "snippet": "name: PHARMACIE ORLY OUEST - Elsie Santé; brand: Elsie Santé; category: pharmacy; confidence: 0.8; sources: AllThePlaces; id: 7205bfae-4ba9-4523-b748-2a7f971d0068",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

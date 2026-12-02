@@ -1,0 +1,3804 @@
+{
+  "SIN:atm:osm-n10012534381": {
+    "id": "SIN:atm:osm-n10012534381",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, State Bank of India",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361076,
+        "lon": 103.990186,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "State Bank of India",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534381",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=State Bank of India; brand:wikidata=Q1340361; level=0; operator=State Bank of India; operator:wikidata=Q1340361",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1340361",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "State Bank of India",
+        "quote_lang": "en",
+        "snippet": "Q1340361; label (en): State Bank of India",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10012534382": {
+    "id": "SIN:atm:osm-n10012534382",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361115,
+        "lon": 103.990057,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534382",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; level=0; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10012534383": {
+    "id": "SIN:atm:osm-n10012534383",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361041,
+        "lon": 103.990174,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534383",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; level=0; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10012534384": {
+    "id": "SIN:atm:osm-n10012534384",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361094,
+        "lon": 103.990054,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534384",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=DBS; brand:en=DBS; brand:wikidata=Q705417; level=0",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10012534385": {
+    "id": "SIN:atm:osm-n10012534385",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Industrial and Commercial Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361067,
+        "lon": 103.990184,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Industrial and Commercial Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534385",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ICBC; brand:wikidata=Q26463; level=0; operator=ICBC; operator:wikidata=Q26463",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26463",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Industrial and Commercial Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q26463; label (en): Industrial and Commercial Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10012534386": {
+    "id": "SIN:atm:osm-n10012534386",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Oversea-Chinese Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361054,
+        "lon": 103.990179,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Oversea-Chinese Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10012534386",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=OCBC Bank; brand:en=OCBC Bank; brand:wikidata=Q2042423; level=0; operator=OCBC Bank; operator:wikidata=Q2042423",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2042423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Oversea-Chinese Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2042423; label (en): Oversea-Chinese Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10940922581": {
+    "id": "SIN:atm:osm-n10940922581",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.338287,
+        "lon": 103.983651,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10940922581",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=DBS; brand:en=DBS; brand:wikidata=Q705417; operator=DBS; operator:wikidata=Q705417",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q705417",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DBS Bank",
+        "quote_lang": "en",
+        "snippet": "Q705417; label (en): DBS Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10940947600": {
+    "id": "SIN:atm:osm-n10940947600",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Oversea-Chinese Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.338263,
+        "lon": 103.98368,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Oversea-Chinese Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10940947600",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=OCBC Bank; brand:en=OCBC Bank; brand:wikidata=Q2042423; operator=OCBC Bank; operator:wikidata=Q2042423",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2042423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Oversea-Chinese Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2042423; label (en): Oversea-Chinese Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n10940948678": {
+    "id": "SIN:atm:osm-n10940948678",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.338276,
+        "lon": 103.983664,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10940948678",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154055": {
+    "id": "SIN:atm:osm-n11543154055",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361625,
+        "lon": 103.990534,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154055",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=DBS; brand:en=DBS; brand:wikidata=Q705417; operator=DBS",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154056": {
+    "id": "SIN:atm:osm-n11543154056",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361841,
+        "lon": 103.99039,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154056",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154057": {
+    "id": "SIN:atm:osm-n11543154057",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.362099,
+        "lon": 103.990064,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154057",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154058": {
+    "id": "SIN:atm:osm-n11543154058",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361045,
+        "lon": 103.99065,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154058",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154060": {
+    "id": "SIN:atm:osm-n11543154060",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.360546,
+        "lon": 103.990256,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154060",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154063": {
+    "id": "SIN:atm:osm-n11543154063",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355067,
+        "lon": 103.989176,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=DBS; brand:en=DBS; brand:wikidata=Q705417",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154064": {
+    "id": "SIN:atm:osm-n11543154064",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355406,
+        "lon": 103.989199,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154064",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154065": {
+    "id": "SIN:atm:osm-n11543154065",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355903,
+        "lon": 103.989619,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154065",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154066": {
+    "id": "SIN:atm:osm-n11543154066",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355917,
+        "lon": 103.988932,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154066",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154067": {
+    "id": "SIN:atm:osm-n11543154067",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355777,
+        "lon": 103.988587,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154067",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543154068": {
+    "id": "SIN:atm:osm-n11543154068",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355335,
+        "lon": 103.988392,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543154068",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161869": {
+    "id": "SIN:atm:osm-n11543161869",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355548,
+        "lon": 103.988768,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161869",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; cash_in=no; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161871": {
+    "id": "SIN:atm:osm-n11543161871",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Oversea-Chinese Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355696,
+        "lon": 103.987232,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Oversea-Chinese Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161871",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=OCBC Bank; brand:en=OCBC Bank; brand:wikidata=Q2042423; operator=OCBC Bank; operator:wikidata=Q2042423",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2042423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Oversea-Chinese Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2042423; label (en): Oversea-Chinese Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161872": {
+    "id": "SIN:atm:osm-n11543161872",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356345,
+        "lon": 103.987459,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161872",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161873": {
+    "id": "SIN:atm:osm-n11543161873",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355689,
+        "lon": 103.986946,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161873",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; cash_in=no; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161874": {
+    "id": "SIN:atm:osm-n11543161874",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Industrial and Commercial Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355587,
+        "lon": 103.986638,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Industrial and Commercial Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ICBC; brand:wikidata=Q26463; cash_in=no; operator=ICBC; operator:wikidata=Q26463",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26463",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Industrial and Commercial Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q26463; label (en): Industrial and Commercial Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161875": {
+    "id": "SIN:atm:osm-n11543161875",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of China",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355631,
+        "lon": 103.986374,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of China",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161875",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=BOC; brand:en=Bank of China; brand:wikidata=Q790068; cash_in=no; operator=BOC; operator:wikidata=Q790068",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q790068",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of China",
+        "quote_lang": "en",
+        "snippet": "Q790068; label (en): Bank of China",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161876": {
+    "id": "SIN:atm:osm-n11543161876",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356499,
+        "lon": 103.98632,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161876",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161877": {
+    "id": "SIN:atm:osm-n11543161877",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356574,
+        "lon": 103.986384,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161877",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161878": {
+    "id": "SIN:atm:osm-n11543161878",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, HSBC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.357292,
+        "lon": 103.986845,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161878",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=HSBC; brand:wikidata=Q190464; operator=HSBC; operator:wikidata=Q190464",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q190464",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "HSBC",
+        "quote_lang": "en",
+        "snippet": "Q190464; label (en): HSBC",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161879": {
+    "id": "SIN:atm:osm-n11543161879",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, State Bank of India",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356595,
+        "lon": 103.98737,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "State Bank of India",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161879",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=State Bank of India; brand:wikidata=Q1340361; operator=State Bank of India; operator:wikidata=Q1340361",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1340361",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "State Bank of India",
+        "quote_lang": "en",
+        "snippet": "Q1340361; label (en): State Bank of India",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n11543161880": {
+    "id": "SIN:atm:osm-n11543161880",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356713,
+        "lon": 103.987319,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11543161880",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13378095347": {
+    "id": "SIN:atm:osm-n13378095347",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citibank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H2",
+      "geo": {
+        "lat": 1.339257,
+        "lon": 103.984237,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13378095347",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13378095348": {
+    "id": "SIN:atm:osm-n13378095348",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Oversea-Chinese Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H2",
+      "geo": {
+        "lat": 1.339236,
+        "lon": 103.984207,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Oversea-Chinese Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13378095348",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=OCBC Bank; brand:en=OCBC Bank; brand:wikidata=Q2042423; operator=OCBC Bank; operator:wikidata=Q2042423",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2042423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Oversea-Chinese Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2042423; label (en): Oversea-Chinese Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13378095349": {
+    "id": "SIN:atm:osm-n13378095349",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate H2",
+      "geo": {
+        "lat": 1.339203,
+        "lon": 103.98419,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13378095349",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; level=1; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13447145534": {
+    "id": "SIN:atm:osm-n13447145534",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.35576,
+        "lon": 103.986155,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13447145534",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13447160379": {
+    "id": "SIN:atm:osm-n13447160379",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Oversea-Chinese Banking Corporation",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355745,
+        "lon": 103.986187,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Oversea-Chinese Banking Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13447160379",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=OCBC Bank; brand:en=OCBC Bank; brand:wikidata=Q2042423; operator=OCBC Bank; operator:wikidata=Q2042423",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2042423",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Oversea-Chinese Banking Corporation",
+        "quote_lang": "en",
+        "snippet": "Q2042423; label (en): Oversea-Chinese Banking Corporation",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n13447162426": {
+    "id": "SIN:atm:osm-n13447162426",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355752,
+        "lon": 103.98617,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13447162426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=DBS",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n3684764342": {
+    "id": "SIN:atm:osm-n3684764342",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355936,
+        "lon": 103.985869,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3684764342",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n3684764396": {
+    "id": "SIN:atm:osm-n3684764396",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356979,
+        "lon": 103.986702,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3684764396",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n4455753778": {
+    "id": "SIN:atm:osm-n4455753778",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.361943,
+        "lon": 103.991376,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4455753778",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n4869134197": {
+    "id": "SIN:atm:osm-n4869134197",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.35349,
+        "lon": 103.98568,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4869134197",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n4869134198": {
+    "id": "SIN:atm:osm-n4869134198",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, United Overseas Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.352131,
+        "lon": 103.987495,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "United Overseas Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4869134198",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=UOB; brand:en=UOB; brand:wikidata=Q2064074; operator=UOB; operator:wikidata=Q2064074",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2064074",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "United Overseas Bank",
+        "quote_lang": "en",
+        "snippet": "Q2064074; label (en): United Overseas Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:osm-n6008885885": {
+    "id": "SIN:atm:osm-n6008885885",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, DBS, OCBC Bank, and UOB",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.354293,
+        "lon": 103.988708,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS, OCBC Bank, and UOB",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-03-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6008885885",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=DBS, OCBC Bank, and UOB",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-42c2f76d95b14604": {
+    "id": "SIN:atm:ovt-42c2f76d95b14604",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Contactless ATM - Changi Airport Terminal 2 - Departure Check In Hall North",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.356708,
+        "lon": 103.989231,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.356708/103.989231",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "Contactless ATM - Changi Airport Terminal 2 - Departure Check In Hall North",
+        "quote_lang": "en",
+        "snippet": "name: Contactless ATM - Changi Airport Terminal 2 - Departure Check In Hall North; category: atm; confidence: 0.85; sources: Microsoft; id: 42c2f76d-95b1-4604-b12a-6e52a099a83b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-9a28d147b2e74107": {
+    "id": "SIN:atm:ovt-9a28d147b2e74107",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "HSBC, Changi Airport Terminal 3 Arrival",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.355966,
+        "lon": 103.987024,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.355966/103.987024",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "HSBC, Changi Airport Terminal 3 Arrival",
+        "quote_lang": "en",
+        "snippet": "name: HSBC, Changi Airport Terminal 3 Arrival; brand: 渣打國際商業銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: 9a28d147-b2e7-4107-aa4a-d75686a4a7f1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-c33e201c584249a3": {
+    "id": "SIN:atm:ovt-c33e201c584249a3",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Singapore Changi Airport T2 ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.360223,
+        "lon": 103.989619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.360223/103.989619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "Singapore Changi Airport T2 ATM",
+        "quote_lang": "en",
+        "snippet": "name: Singapore Changi Airport T2 ATM; brand: Citibank; category: atm; confidence: 0.8; sources: AllThePlaces; id: c33e201c-5842-49a3-8dd8-14139a0d96e6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-d4e13635f3334368": {
+    "id": "SIN:atm:ovt-d4e13635f3334368",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "HSBC, Changi Airport Terminal 4 Arrival",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.364402,
+        "lon": 103.9915,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.364402/103.9915",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "HSBC, Changi Airport Terminal 4 Arrival",
+        "quote_lang": "en",
+        "snippet": "name: HSBC, Changi Airport Terminal 4 Arrival; brand: 渣打國際商業銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: d4e13635-f333-4368-92ce-56ab8381b034",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-d73a1aeca438426b": {
+    "id": "SIN:atm:ovt-d73a1aeca438426b",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BOC, Changi Airport Terminal 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.35964,
+        "lon": 103.99057,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.35964/103.99057",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "BOC, Changi Airport Terminal 3",
+        "quote_lang": "en",
+        "snippet": "name: BOC, Changi Airport Terminal 3; brand: 渣打國際商業銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: d73a1aec-a438-426b-b13a-8faa046c5206",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:ovt-f0a7a0d8341642ae": {
+    "id": "SIN:atm:ovt-f0a7a0d8341642ae",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "BOC, Changi Airport Terminal 2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.35964,
+        "lon": 103.99057,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Atm",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.35964/103.99057",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "BOC, Changi Airport Terminal 2",
+        "quote_lang": "en",
+        "snippet": "name: BOC, Changi Airport Terminal 2; brand: 渣打國際商業銀行; category: atm; confidence: 0.8; sources: AllThePlaces; id: f0a7a0d8-3416-42ae-ade1-5098143de667",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SIN:atm:t1-arrival-hall-central": {
+    "id": "SIN:atm:t1-arrival-hall-central",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (DBS, UOB, HSBC, ICBC, OCBC, SBI)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall Central",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS, UOB, HSBC, ICBC, OCBC, SBI",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T1 Public Level1 Arrival Hall Central [DBS, UOB] Open 24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [HSBC, ICBC, OCBC, SBI] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "h : DBS, OCBC, UOB Terminal 4 ATMs Arrival Hall Central : DBS, OCBC, UOB, HSBC Departure Hall Central : DBS, OCBC, UOB Transit North : DBS, OCBC, UOB All T1 T2 T3 T4 Jewel PUBLIC TRANSIT Jewel LevelB1 near Lobby E [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share Jewel LevelB1 near Lobby C [UOB, Citibank] Open 24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [DBS, UOB] Open 24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [HSBC, ICBC, OCBC, SBI] Open 24 hours Daily View On Map Share T1 Public Level2 Departure Hall Central [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall South (near Coach Stand) [DBS, OCBC, UOB, Citibank] Open 24 hours Daily View On Map",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:atm:t2-arrival-hall-north": {
+    "id": "SIN:atm:t2-arrival-hall-north",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (OCBC, UOB, Maybank, HSBC)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall North, near Train to City",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "OCBC, UOB, Maybank, HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T2 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "near Lobby C [UOB, Citibank] Open 24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [DBS, UOB] Open 24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [HSBC, ICBC, OCBC, SBI] Open 24 hours Daily View On Map Share T1 Public Level2 Departure Hall Central [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall South (near Coach Stand) [DBS, OCBC, UOB, Citibank] Open 24 hours Daily View On Map Share T2 Public Level2 Departure Hall North (near Train to City) [DBS, OCBC, UOB, Bank of China] Open 24 hours Daily View On Map Share T3 Public LevelB2 (near Information Counter) [DBS, OCBC, UOB] Open 24 hours Daily",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:atm:t2-arrival-hall-south": {
+    "id": "SIN:atm:t2-arrival-hall-south",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (DBS, OCBC, UOB, Citibank)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall South, near Coach Stand",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS, OCBC, UOB, Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T2 Public Level1 Arrival Hall South (near Coach Stand) [DBS, OCBC, UOB, Citibank] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "24 hours Daily View On Map Share T1 Public Level1 Arrival Hall Central [HSBC, ICBC, OCBC, SBI] Open 24 hours Daily View On Map Share T1 Public Level2 Departure Hall Central [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T2 Public Level1 Arrival Hall South (near Coach Stand) [DBS, OCBC, UOB, Citibank] Open 24 hours Daily View On Map Share T2 Public Level2 Departure Hall North (near Train to City) [DBS, OCBC, UOB, Bank of China] Open 24 hours Daily View On Map Share T3 Public LevelB2 (near Information Counter) [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Dail",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:atm:t3-arrival-hall-north": {
+    "id": "SIN:atm:t3-arrival-hall-north",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (OCBC, UOB, Maybank, HSBC)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall North, near Train to City",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "OCBC, UOB, Maybank, HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T3 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "T2 Public Level1 Arrival Hall South (near Coach Stand) [DBS, OCBC, UOB, Citibank] Open 24 hours Daily View On Map Share T2 Public Level2 Departure Hall North (near Train to City) [DBS, OCBC, UOB, Bank of China] Open 24 hours Daily View On Map Share T3 Public LevelB2 (near Information Counter) [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall South (near McDonald’s) [Bank of China, ICBC] Open 24 hours Daily View On Map Share T3 Public Level2 Departure Hall North (near Train to City) [DBS, UOB] Open 24 hours Daily View On Map Share T4 Public Level1 Arrival Hall Central [DBS, OCBC, UOB, HSBC] Open 24 hours Daily View On Map Share T4 Public",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:atm:t3-arrival-hall-south": {
+    "id": "SIN:atm:t3-arrival-hall-south",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (Bank of China, ICBC)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall South, near McDonald’s",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of China, ICBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T3 Public Level1 Arrival Hall South (near McDonald’s) [Bank of China, ICBC] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "2 Public Level2 Departure Hall North (near Train to City) [DBS, OCBC, UOB, Bank of China] Open 24 hours Daily View On Map Share T3 Public LevelB2 (near Information Counter) [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall South (near McDonald’s) [Bank of China, ICBC] Open 24 hours Daily View On Map Share T3 Public Level2 Departure Hall North (near Train to City) [DBS, UOB] Open 24 hours Daily View On Map Share T4 Public Level1 Arrival Hall Central [DBS, OCBC, UOB, HSBC] Open 24 hours Daily View On Map Share T4 Public Level2 Departure Hall Central [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T1 Transit Level2 Departure T",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "SIN:atm:t4-arrival-hall-central": {
+    "id": "SIN:atm:t4-arrival-hall-central",
+    "airport": "SIN",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs (DBS, OCBC, UOB, HSBC)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Level 1 Arrival Hall Central",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DBS, OCBC, UOB, HSBC",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archived_url": "https://web.archive.org/web/20261202100516/https://www.changiairport.com/en/at-changi/facilities-and-services-directory/banking-services-and-cash-machines.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "T4 Public Level1 Arrival Hall Central [DBS, OCBC, UOB, HSBC] Open 24 hours Daily",
+        "quote_lang": "en",
+        "snippet": "Share T3 Public Level1 Arrival Hall North (near Train to City) [OCBC, UOB, Maybank, HSBC] Open 24 hours Daily View On Map Share T3 Public Level1 Arrival Hall South (near McDonald’s) [Bank of China, ICBC] Open 24 hours Daily View On Map Share T3 Public Level2 Departure Hall North (near Train to City) [DBS, UOB] Open 24 hours Daily View On Map Share T4 Public Level1 Arrival Hall Central [DBS, OCBC, UOB, HSBC] Open 24 hours Daily View On Map Share T4 Public Level2 Departure Hall Central [DBS, OCBC, UOB] Open 24 hours Daily View On Map Share T1 Transit Level2 Departure Transit Hall West (near Money Changers) [DBS] Open 24 hours Daily View On Map Share T1 Transit Level2 Departure Transit Hall East (near Money Changers) [OCBC, UOB] Open 24 hours Daily View On Map Share T2 Tra",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

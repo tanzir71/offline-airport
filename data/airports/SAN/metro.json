@@ -1,0 +1,120 @@
+{
+  "SAN:metro:osm-n6184516693": {
+    "id": "SAN:metro:osm-n6184516693",
+    "airport": "SAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Middletown",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.733653,
+        "lon": -117.174862,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "SDMTS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-07",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6184516693",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SDMTS; operator=San Diego Metropolitan Transit System; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:metro:osm-n6184516698": {
+    "id": "SAN:metro:osm-n6184516698",
+    "airport": "SAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Washington Street",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.741559,
+        "lon": -117.184244,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "SDMTS",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6184516698",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SDMTS; operator=San Diego Metropolitan Transit System; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

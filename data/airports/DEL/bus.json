@@ -1,0 +1,735 @@
+{
+  "DEL:bus:dmrc-feeder-t1-t2": {
+    "id": "DEL:bus:dmrc-feeder-t1-t2",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "DMRC feeder bus, Terminal 1 to Terminal 2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "DMRC bus stand at Terminal 1 and at Terminal 2",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "routes": {
+        "value": "Between Terminal 1 and Terminal 2, every 20 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "40 INR",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "operator": {
+        "value": "Delhi Metro Rail Corporation (DMRC)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "Terminal 1 Terminal 2 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "ls smooth, simple and stress-free for you. Find Transfer Option Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 1 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 1 Terminal 2 Airport Shuttle Lane 1 Arrivals → To T2 Every 20 minutes, 24/7 Terminal 1 Terminal 2 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 1 Terminal 2 Cabs/Taxi Arrival Area → To T2 (Gate no. 14) 24/7 Terminal 1 Terminal 3 Airport Shuttle Lane 1 Arrival → To T3 (Gate 14) Every 20 minutes Terminal 1 Terminal 3 Cabs/Taxi T1 Arrivals Area → To T3, Gate No. 14 24/7 Terminal 2 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "To utilize the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40.",
+        "quote_lang": "en",
+        "snippet": "e. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travelers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilize the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis You can take prepaid cabs, fixed rate inter-terminal cabs, rent a car, or book OLA /Uber from your smartphone to transit to other terminals. All cabs are equipped with air conditioners, digital cab meters, and credit card/cash payments. The taxi fares vary depending on the time and distance. FAQs Have more queries? Click Here to know th",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "Terminal 2 Terminal 1 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "rminals smooth, simple and stress-free for you. Find Transfer Option Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 2 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 2 Terminal 1 Airport Shuttle Near VIP Parking > to T1 Every 20 minutes Terminal 2 Terminal 1 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 2 Terminal 1 Cabs/Taxi T2 Arrivals > T1 Airport 24/7 Terminal 2 Terminal 3 Airport Shuttle Near Piller 10 > to T3 Every 20 minutes Terminal 2 Terminal 3 Walking Exit terminal, walk approximately 500 meters to T3 - Terminal 2 Terminal 3 Cabs/Taxis Domestic & International Arrivals > T3 Airport 24/7 Terminal 2 Terminal 3 Buggy Service Ask S",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "Travelers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2.",
+        "quote_lang": "en",
+        "snippet": "ttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travelers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilize the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis You can take prepaid cabs, fixed rate inter-terminal cabs, rent a car, or book OLA /Uber from your smartphone to transit to other terminals. All cabs are equipped with air conditioners, digital cab meters, and credit card/cash payments. The t",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:17:20Z"
+      }
+    ]
+  },
+  "DEL:bus:t1-arrival-dtc": {
+    "id": "DEL:bus:t1-arrival-dtc",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "DTC bus, Terminal 1 arrival",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrival",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "DTC: Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archived_url": "https://web.archive.org/web/20261202110925/https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:09:25Z",
+        "quote": "From T1 Arrival DTC Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7",
+        "quote_lang": "en",
+        "snippet": "New Delhi railway station, Old Delhi railway station, ISBT 24x7 From T2 near ATC Rout no:- 717, 534, AR08, AR05, AR06, 772, 801, 392, DW01, 709, 717C, 780 Badarpur Border, Anand Vihar, Najafgarh, Azadpur, Sultanpuri, Uttam Nagar, Inderlok, Noida Sec 62, Dwarka Sector-10, Sultanpuri, Ambedkar Nagar, New Delhi railway station 05: 00 to 23: 00 hours From T1 Arrival DTC Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7 From PTC PRTC, PUN Bus Ludhiana, Jalandhar, Amritsar, Pathankot 09:00,12:00,13:00,14:40,14:50,15:50,16:25,17:20,18:00,21:00,21:40,22:30,22:4 From PTC Haryana Roadways Karnal, Ambala, Chandigarh 10:00, 11:45, 17:00, 21:00 *PTC- PUBLIC TRANSPORTATION CENTRE To know more about railway transport options [**click here.**](https://www.indianrail.gov.in/",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      }
+    ]
+  },
+  "DEL:bus:t1-inter-terminal-shuttle": {
+    "id": "DEL:bus:t1-inter-terminal-shuttle",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Free inter-terminal shuttle bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Lane 1, Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Terminal 2 and Terminal 3 (Gate 14), every 20 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Show your boarding pass at the kiosk to get a transit bus coupon",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "Terminal 1 Terminal 2 Airport Shuttle Lane 1 Arrivals → To T2 Every 20 minutes, 24/7",
+        "quote_lang": "en",
+        "snippet": "shuttle buses, cabs & taxis and buggy services. Let’s make traveling between terminals smooth, simple and stress-free for you. Find Transfer Option Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 1 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 1 Terminal 2 Airport Shuttle Lane 1 Arrivals → To T2 Every 20 minutes, 24/7 Terminal 1 Terminal 2 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 1 Terminal 2 Cabs/Taxi Arrival Area → To T2 (Gate no. 14) 24/7 Terminal 1 Terminal 3 Airport Shuttle Lane 1 Arrival → To T3 (Gate 14) Every 20 minutes Terminal 1 Terminal 3 Cabs/Taxi T1 Arrivals Area → To T3, Gate No. 14 24/7 Terminal 2 Terminal 3 Airport Shu",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus.",
+        "quote_lang": "en",
+        "snippet": "inal 1 Terminal 2 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 1 Terminal 2 Cabs/Taxi Arrival Area → To T2 (Gate no. 14) 24/7 Terminal 1 Terminal 3 Airport Shuttle Lane 1 Arrival → To T3 (Gate 14) Every 20 minutes Terminal 1 Terminal 3 Cabs/Taxi T1 Arrivals Area → To T3, Gate No. 14 24/7 Terminal 2 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travelers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilize the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis Yo",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "Terminal 1 Terminal 3 Airport Shuttle Lane 1 Arrival → To T3 (Gate 14) Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "ursday, 03 December 2026 Search Terminal 1 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 1 Terminal 2 Airport Shuttle Lane 1 Arrivals → To T2 Every 20 minutes, 24/7 Terminal 1 Terminal 2 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 1 Terminal 2 Cabs/Taxi Arrival Area → To T2 (Gate no. 14) 24/7 Terminal 1 Terminal 3 Airport Shuttle Lane 1 Arrival → To T3 (Gate 14) Every 20 minutes Terminal 1 Terminal 3 Cabs/Taxi T1 Arrivals Area → To T3, Gate No. 14 24/7 Terminal 2 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get t",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/commute-from-t1/",
+        "archived_url": "https://web.archive.org/web/20261202111720/https://www.newdelhiairport.in/commute-from-t1/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:17:20Z",
+        "quote": "Operation: 24*7Every 20 Mins",
+        "quote_lang": "en",
+        "snippet": "3, Gate No. 14 24/7 Terminal 2 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travelers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilize the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis You can take prepaid cabs, fixed rate inter-terminal cab",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "DEL:bus:t2-inter-terminal-shuttle": {
+    "id": "DEL:bus:t2-inter-terminal-shuttle",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Free inter-terminal shuttle bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 2: near VIP Parking (to T1), near Pillar 10 (to T3)",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Terminal 1 and Terminal 3, every 20 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Show your boarding pass at the kiosk to get a transit bus coupon",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "Terminal 2 Terminal 1 Airport Shuttle Near VIP Parking > to T1 Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "shuttle buses, cabs & taxis and buggy services. Let’s make traveling between terminals smooth, simple and stress-free for you. Find Transfer Option Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 2 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 2 Terminal 1 Airport Shuttle Near VIP Parking > to T1 Every 20 minutes Terminal 2 Terminal 1 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 2 Terminal 1 Cabs/Taxi T2 Arrivals > T1 Airport 24/7 Terminal 2 Terminal 3 Airport Shuttle Near Piller 10 > to T3 Every 20 minutes Terminal 2 Terminal 3 Walking Exit terminal, walk approximately 500 meters to T3 - Terminal 2 Terminal 3 Cabs/Taxis Domestic & I",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus.",
+        "quote_lang": "en",
+        "snippet": "/7 Terminal 2 Terminal 3 Airport Shuttle Near Piller 10 > to T3 Every 20 minutes Terminal 2 Terminal 3 Walking Exit terminal, walk approximately 500 meters to T3 - Terminal 2 Terminal 3 Cabs/Taxis Domestic & International Arrivals > T3 Airport 24/7 Terminal 2 Terminal 3 Buggy Service Ask Staff or Helpdesk 24/7 Terminal 1 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travellers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilise the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis Y",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "Terminal 2 Terminal 3 Airport Shuttle Near Piller 10 > to T3 Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "6 Tomorrow - Thursday, 03 December 2026 Search Terminal 2 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 2 Terminal 1 Airport Shuttle Near VIP Parking > to T1 Every 20 minutes Terminal 2 Terminal 1 DMRC Feeder Bus Service At DMRC bus stand Every 20 minutes Terminal 2 Terminal 1 Cabs/Taxi T2 Arrivals > T1 Airport 24/7 Terminal 2 Terminal 3 Airport Shuttle Near Piller 10 > to T3 Every 20 minutes Terminal 2 Terminal 3 Walking Exit terminal, walk approximately 500 meters to T3 - Terminal 2 Terminal 3 Cabs/Taxis Domestic & International Arrivals > T3 Airport 24/7 Terminal 2 Terminal 3 Buggy Service Ask Staff or Helpdesk 24/7 Terminal 1 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minu",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "Operation: 24*7Every 20 Mins",
+        "quote_lang": "en",
+        "snippet": "ff or Helpdesk 24/7 Terminal 1 Terminal 3 Airport Shuttle A complimentary bus service transfers passengers between terminals every 20 minutes. After the baggage check, follow signage to reach the free shuttle service. Present your boarding pass to the officials in charge at the kiosks to get the coupon for the transit bus. Then, board the shuttle. Operation: 24*7Every 20 Mins DMRC Feeder Bus Service Travellers have the option to use the Metro feeder Bus Service provided by DMRC (Delhi Metro Rail Corporation) for transferring between Terminal 1 and Terminal 2. To utilise the DMRC feeder bus service, passengers are required to pay a nominal fee of INR 40. Cabs/Taxis You can take prepaid cabs, fixed rate inter-terminal ca",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "DEL:bus:t2-near-atc": {
+    "id": "DEL:bus:t2-near-atc",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "City buses near ATC, Terminal 2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 2, near ATC",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "Routes 717, 534, AR08, AR05, AR06, 772, 801, 392, DW01, 709, 717C, 780. To Badarpur Border, Anand Vihar, Najafgarh, Azadpur, Sultanpuri, Uttam Nagar, Inderlok, Noida Sec 62, Dwarka Sector-10, Ambedkar Nagar, New Delhi railway station",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "05:00 to 23:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archived_url": "https://web.archive.org/web/20261202110925/https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:09:25Z",
+        "quote": "From T2 near ATC Rout no:- 717, 534, AR08, AR05, AR06, 772, 801, 392, DW01, 709, 717C, 780 Badarpur Border, Anand Vihar, Najafgarh, Azadpur, Sultanpuri, Uttam Nagar, Inderlok, Noida Sec 62, Dwarka Sector-10, Sultanpuri, Ambedkar Nagar, New Delhi railway station 05: 00 to 23: 00 hours",
+        "quote_lang": "en",
+        "snippet": "ce from Terminals 2 km from Terminal 3 - 6.5 km from Terminal 1 Bus Stop Location PTC- (PUBLIC TRANSPORTATION CENTRE) Opposite Centaur Hotel To know more about DTC bus route, please visit https://dtc.delhi.gov.in Location Transport Mode Route Time From T3 Arrival DTC T-1, Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7 From T2 near ATC Rout no:- 717, 534, AR08, AR05, AR06, 772, 801, 392, DW01, 709, 717C, 780 Badarpur Border, Anand Vihar, Najafgarh, Azadpur, Sultanpuri, Uttam Nagar, Inderlok, Noida Sec 62, Dwarka Sector-10, Sultanpuri, Ambedkar Nagar, New Delhi railway station 05: 00 to 23: 00 hours From T1 Arrival DTC Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7 From PTC PRTC, PUN Bus Ludhiana, Jalandhar, Amritsar, Pathankot 09:00,12:00,13:00,14:40,14:50,15:50,16:25,17:20,18:00,21:00,21:40,22:30,22:4 From PTC Haryana Roadways Karnal, Ambala, Chandigarh 10:00, 11:45, 17:00, 21:00 *PTC- PUBLIC TRANSPORTATION CEN",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      }
+    ]
+  },
+  "DEL:bus:t3-arrival-dtc": {
+    "id": "DEL:bus:t3-arrival-dtc",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "DTC bus, Terminal 3 arrival",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrival",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "DTC: T-1, Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archived_url": "https://web.archive.org/web/20261202110925/https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:09:25Z",
+        "quote": "From T3 Arrival DTC T-1, Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7",
+        "quote_lang": "en",
+        "snippet": "7 Bus Stop Location Airport Central Delhi (including Connaught Place & Interstate Bus Terminal) Distance from Terminals 2 km from Terminal 3 - 6.5 km from Terminal 1 Bus Stop Location PTC- (PUBLIC TRANSPORTATION CENTRE) Opposite Centaur Hotel To know more about DTC bus route, please visit https://dtc.delhi.gov.in Location Transport Mode Route Time From T3 Arrival DTC T-1, Dhaula Kuan, New Delhi railway station, Old Delhi railway station, ISBT 24x7 From T2 near ATC Rout no:- 717, 534, AR08, AR05, AR06, 772, 801, 392, DW01, 709, 717C, 780 Badarpur Border, Anand Vihar, Najafgarh, Azadpur, Sultanpuri, Uttam Nagar, Inderlok, Noida Sec 62, Dwarka Sector-10, Sultanpuri, Ambedkar Nagar, New Delhi railway station 05: 00 to 23: 00 hours From T1 Arrival DTC Dhaula Kuan, New Delhi railway station, Old",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/bus/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:09:25Z"
+      },
+      {
+        "field": "routes",
+        "url": "https://dtc.delhi.gov.in/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:02:30Z"
+      }
+    ]
+  },
+  "DEL:bus:t3-inter-terminal-shuttle": {
+    "id": "DEL:bus:t3-inter-terminal-shuttle",
+    "airport": "DEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Free inter-terminal shuttle bus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Near Pillar no 10, after baggage claim",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Terminal 1 and Terminal 2, every 20 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "fare": {
+        "value": "Free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Show your boarding pass at the kiosk to get a transit bus coupon",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/commute-from-t3/",
+        "archived_url": "https://web.archive.org/web/20261202111555/https://www.newdelhiairport.in/commute-from-t3/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:15:55Z",
+        "quote": "Terminal 3 Terminal 1 Airport Shuttle Near Pillar no 10 > T1 Airport Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "shuttle buses, cabs & taxis and buggy services. Let’s make traveling between terminals smooth, simple and stress-free for you. Find Transfer Option Flight Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 3 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 3 Terminal 1 Airport Shuttle Near Pillar no 10 > T1 Airport Every 20 minutes Terminal 3 Terminal 1 Cabs/Taxi Arrival Forecourt > T1 Airport 24/7 Terminal 3 Terminal 2 Airport Shuttle Near Pillar no 10 > T2 Airport Every 20 minutes Terminal 3 Terminal 2 Walking Locate Pillar no 18 > Tunnel to T2 N/D Terminal 3 Terminal 2 Cabs/Taxi Arrival Forecourt > T2 Airport 24/7 Terminal 3 Terminal 2 Buggy Service Ask Staff of Helpdesk",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/commute-from-t3/",
+        "archived_url": "https://web.archive.org/web/20261202111555/https://www.newdelhiairport.in/commute-from-t3/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:15:55Z",
+        "quote": "Catch our free shuttle bus, departing every 20 minutes, for easy transfers between terminals. Just follow the signs after baggage claim. Carry your boarding pass and show it to the official in charge at the kiosks to get a transit bus coupon.",
+        "quote_lang": "en",
+        "snippet": "recourt > T1 Airport 24/7 Terminal 3 Terminal 2 Airport Shuttle Near Pillar no 10 > T2 Airport Every 20 minutes Terminal 3 Terminal 2 Walking Locate Pillar no 18 > Tunnel to T2 N/D Terminal 3 Terminal 2 Cabs/Taxi Arrival Forecourt > T2 Airport 24/7 Terminal 3 Terminal 2 Buggy Service Ask Staff of Helpdesk 24/7 Terminal 1 Terminal 2 Airport Shuttle Catch our free shuttle bus, departing every 20 minutes, for easy transfers between terminals. Just follow the signs after baggage claim. Carry your boarding pass and show it to the official in charge at the kiosks to get a transit bus coupon. Next, proceed to board the shuttle. Operation: 24*7Every 20 Mins Cabs/Taxis Catch a prepaid cab, opt for the fixed-rate inter-terminal cabs, rent a car, or book OLA/Uber on your phone. Transit Offerings Terminal 1 – Domestic Only Arrival Layover Options Passengers with a long layover can head to Aerocity (just 10-15 minutes by cab) for premium hot",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.newdelhiairport.in/commute-from-t3/",
+        "archived_url": "https://web.archive.org/web/20261202111555/https://www.newdelhiairport.in/commute-from-t3/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:15:55Z",
+        "quote": "Terminal 3 Terminal 2 Airport Shuttle Near Pillar no 10 > T2 Airport Every 20 minutes",
+        "quote_lang": "en",
+        "snippet": "t Number Select Date Choose a date Today - Wednesday, 02 December 2026 Tomorrow - Thursday, 03 December 2026 Search Terminal 3 Arrival Terminal Departure Terminal Transport Pickup Point Frequency Terminal 3 Terminal 1 Airport Shuttle Near Pillar no 10 > T1 Airport Every 20 minutes Terminal 3 Terminal 1 Cabs/Taxi Arrival Forecourt > T1 Airport 24/7 Terminal 3 Terminal 2 Airport Shuttle Near Pillar no 10 > T2 Airport Every 20 minutes Terminal 3 Terminal 2 Walking Locate Pillar no 18 > Tunnel to T2 N/D Terminal 3 Terminal 2 Cabs/Taxi Arrival Forecourt > T2 Airport 24/7 Terminal 3 Terminal 2 Buggy Service Ask Staff of Helpdesk 24/7 Terminal 1 Terminal 2 Airport Shuttle Catch our free shuttle bus, departing every 20 minutes, for easy transfers between terminals. Just follow the s",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.newdelhiairport.in/commute-from-t3/",
+        "archived_url": "https://web.archive.org/web/20261202111555/https://www.newdelhiairport.in/commute-from-t3/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:15:55Z",
+        "quote": "Operation: 24*7Every 20 Mins",
+        "quote_lang": "en",
+        "snippet": "rvice Ask Staff of Helpdesk 24/7 Terminal 1 Terminal 2 Airport Shuttle Catch our free shuttle bus, departing every 20 minutes, for easy transfers between terminals. Just follow the signs after baggage claim. Carry your boarding pass and show it to the official in charge at the kiosks to get a transit bus coupon. Next, proceed to board the shuttle. Operation: 24*7Every 20 Mins Cabs/Taxis Catch a prepaid cab, opt for the fixed-rate inter-terminal cabs, rent a car, or book OLA/Uber on your phone. Transit Offerings Terminal 1 – Domestic Only Arrival Layover Options Passengers with a long layover can head to Aerocity (just 10-15 minutes by cab) for premium hotels and services. Shop & Dine A modest range of quick-service res",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

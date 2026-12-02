@@ -1,0 +1,120 @@
+{
+  "DFW:prayer_room:ovt-116a2a30392b4347": {
+    "id": "DFW:prayer_room:ovt-116a2a30392b4347",
+    "airport": "DFW",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "DFW Chapel - Terminal B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B25",
+      "geo": {
+        "lat": 32.905464,
+        "lon": -97.044825,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.905464/-97.044825",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "DFW Chapel - Terminal B",
+        "quote_lang": "en",
+        "snippet": "name: DFW Chapel - Terminal B; category: religious_organization; confidence: 0.837; sources: meta; id: 116a2a30-392b-4347-b361-1ea7751e31db",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:prayer_room:ovt-e0e220f88a824985": {
+    "id": "DFW:prayer_room:ovt-e0e220f88a824985",
+    "airport": "DFW",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "DFW Airport Interfaith Chaplaincy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.900027,
+        "lon": -97.041761,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.900027/-97.041761",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "DFW Airport Interfaith Chaplaincy",
+        "quote_lang": "en",
+        "snippet": "name: DFW Airport Interfaith Chaplaincy; category: religious_organization; confidence: 0.948; sources: meta; id: e0e220f8-8a82-4985-9537-d0cb118b44a7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

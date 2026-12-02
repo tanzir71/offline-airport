@@ -1,0 +1,302 @@
+{
+  "SLC:atm:osm-n10293958091": {
+    "id": "SLC:atm:osm-n10293958091",
+    "airport": "SLC",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, U.S. Bancorp",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B12",
+      "geo": {
+        "lat": 40.788571,
+        "lon": -111.989123,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "U.S. Bancorp",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10293958091",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=U.S. Bank; brand:wikidata=Q739084; cash_in=yes; operator=U.S. Bank; operator:wikidata=Q739084",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q739084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "U.S. Bancorp",
+        "quote_lang": "en",
+        "snippet": "Q739084; label (en): U.S. Bancorp",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:atm:osm-n11597531898": {
+    "id": "SLC:atm:osm-n11597531898",
+    "airport": "SLC",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "U.S. Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Salt Lake City International Airport Terminal",
+      "geo": {
+        "lat": 40.784269,
+        "lon": -111.984768,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "U.S. Bancorp",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597531898",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=U.S. Bank; brand:wikidata=Q739084; operator=U.S. Bank; operator:wikidata=Q739084",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q739084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "U.S. Bancorp",
+        "quote_lang": "en",
+        "snippet": "Q739084; label (en): U.S. Bancorp",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:atm:osm-n11597531899": {
+    "id": "SLC:atm:osm-n11597531899",
+    "airport": "SLC",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "U.S. Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": "L2",
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A25",
+      "geo": {
+        "lat": 40.785723,
+        "lon": -111.985563,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "U.S. Bancorp",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597531899",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=U.S. Bank; brand:wikidata=Q739084; cash_in=no; level=1; level:ref=2; operator=U.S. Bank; operator:wikidata=Q739084",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q739084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "U.S. Bancorp",
+        "quote_lang": "en",
+        "snippet": "Q739084; label (en): U.S. Bancorp",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SLC:atm:osm-n11882686995": {
+    "id": "SLC:atm:osm-n11882686995",
+    "airport": "SLC",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, U.S. Bancorp",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": "L2",
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A37",
+      "geo": {
+        "lat": 40.786,
+        "lon": -111.981343,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "U.S. Bancorp",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-27",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11882686995",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:10.490Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=U.S. Bank; brand:wikidata=Q739084; cash_in=no; level=1; level:ref=2; operator=U.S. Bank; operator:wikidata=Q739084",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q739084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "U.S. Bancorp",
+        "quote_lang": "en",
+        "snippet": "Q739084; label (en): U.S. Bancorp",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

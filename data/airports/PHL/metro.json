@@ -1,0 +1,302 @@
+{
+  "PHL:metro:osm-n1077682161": {
+    "id": "PHL:metro:osm-n1077682161",
+    "airport": "PHL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876336,
+        "lon": -75.244655,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Southeastern Pennsylvania Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1077682161",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SEPTA; network:wikidata=Q2037863; operator=SEPTA; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2037863",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Southeastern Pennsylvania Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q2037863; label (en): Southeastern Pennsylvania Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:metro:osm-n1077682224": {
+    "id": "PHL:metro:osm-n1077682224",
+    "airport": "PHL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.875981,
+        "lon": -75.246433,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Southeastern Pennsylvania Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-08-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1077682224",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SEPTA; network:wikidata=Q2037863; operator=SEPTA; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2037863",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Southeastern Pennsylvania Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q2037863; label (en): Southeastern Pennsylvania Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:metro:osm-n1077682282": {
+    "id": "PHL:metro:osm-n1077682282",
+    "airport": "PHL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminals E & F",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.879049,
+        "lon": -75.239959,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Southeastern Pennsylvania Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1077682282",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SEPTA; network:wikidata=Q2037863; operator=SEPTA; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2037863",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Southeastern Pennsylvania Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q2037863; label (en): Southeastern Pennsylvania Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:metro:osm-n1077682288": {
+    "id": "PHL:metro:osm-n1077682288",
+    "airport": "PHL",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminals C & D",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.877296,
+        "lon": -75.241489,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Southeastern Pennsylvania Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-17",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1077682288",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SEPTA; network:wikidata=Q2037863; operator=SEPTA; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2037863",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Southeastern Pennsylvania Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q2037863; label (en): Southeastern Pennsylvania Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,481 @@
+{
+  "PEK:bus:beijing-south-railway-station-line": {
+    "id": "PEK:bus:beijing-south-railway-station-line",
+    "airport": "PEK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Bus, Beijing South Railway Station Line",
+      "lang": "en",
+      "local": "首都机场—北京南站线"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "last_departure": {
+        "value": "02:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Beijing South Railway Station. City-bound stops include Baijiazhuang",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Buy at the ticket window on site or in the 机场巴士官方平台 mini program",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archived_url": "https://web.archive.org/web/20261202115148/https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:33Z",
+        "quote": "The last departure time of the Beijing South Railway Station Line and the Beijing Fengtai Railway Station Line (both operating from the Capital Airport to downtown) will be extended to 2:00.",
+        "quote_lang": "en",
+        "snippet": "hat of the Beijing Railway Station Line from the Daxing Airport will increase to 102 (including 24 trips on the Night Route to the Agricultural Exhibition Center). These 24/7 services will ensure continuous coverage and timely departures. Two routes will see their late-night service hours extended. The last departure time of the Beijing South Railway Station Line and the Beijing Fengtai Railway Station Line (both operating from the Capital Airport to downtown) will be extended to 2:00. This change will benefit passengers connecting to late-night flights or trains. Optimized Routes: New Stops and Adjusted Driving Paths Routes have been adjusted with the addition of new stops and adjustments to driving paths. These changes will establish direct connections between airports and key",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。",
+        "quote_lang": "zh",
+        "quote_translation": "5. Capital Airport–Beijing South Railway Station Line: new pick-up stops Jinsongqiao North and Baijiazhuang towards the airport; new drop-off stop Baijiazhuang towards the city.",
+        "snippet": "都机场—北京西站线：日发班次由66班增至88班，高峰期发班间隔由30分钟缩短至20分钟，市区至机场方向新增西直门南、雍和宫桥东上客站，机场至市区方向新增朝阳门南下客站。 2、首都机场—北京朝阳站线：日发班次由16班增至34班，发班频次加密至每小时1班；市区至机场方向新增京密路丽都饭店、西八间房、大山桥东中途站点，机场至市区方向新增大山桥西、西八间房、京密路丽都饭店中途站点覆盖更多客流节点。 3、首都机场—通州线：通州北苑站调整为有人值守站，增配专职人员提供售检票、候车引导等服务，提升站点服务水平。 4、首都机场—丰台站线：首都机场2号航站楼、3号航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。后续，机场巴士公司将根据客流实时变化动态调整发班密度，持续优化服务细节，为旅客带来更优质的出",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。",
+        "quote_lang": "zh",
+        "quote_translation": "Tickets can be bought in the “机场巴士官方平台” (official airport bus platform) mini program or at the ticket windows on site.",
+        "snippet": "航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。后续，机场巴士公司将根据客流实时变化动态调整发班密度，持续优化服务细节，为旅客带来更优质的出行体验。 首都机场巴士24小时服务电话： 010-64378900 大兴机场巴士24小时服务电话： 010-81698565 北京民航机场巴士有限公司 2026年3月29日 便民经验 热点推荐 评价建议 您访问的链接即将离开“首都之窗”门户网站 是否继续？ 放弃 交通出行",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "location",
+        "url": "https://www.bcia.com.cn/jcbs.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:bus:beijing-west-railway-station-line": {
+    "id": "PEK:bus:beijing-west-railway-station-line",
+    "airport": "PEK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Bus, Beijing West Railway Station Line",
+      "lang": "en",
+      "local": "首都机场—北京西站线"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Runs day and night, about 90 departures a day from the airport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Beijing West Railway Station. City-bound stops include Chaoyangmen South, Dongsishitiaoqiao South, Yabao Road and Chongwenmen West",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Buy at the ticket window on site or in the 机场巴士官方平台 mini program",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archived_url": "https://web.archive.org/web/20261202115148/https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:33Z",
+        "quote": "Two routes will operate around the clock. The number of daily departures of the Beijing West Railway Station Line from the Capital Airport will be raised to 90, while that of the Beijing Railway Station Line from the Daxing Airport will increase to 102",
+        "quote_lang": "en",
+        "snippet": "nt, and accessible options of land-air combined transportation. Fully Optimized Service Schedules The two airports will expand capacities and extend operating hours of several key bus routes to better meet the travel needs of passengers taking flights early in the morning or arriving late at night. Two routes will operate around the clock. The number of daily departures of the Beijing West Railway Station Line from the Capital Airport will be raised to 90, while that of the Beijing Railway Station Line from the Daxing Airport will increase to 102 (including 24 trips on the Night Route to the Agricultural Exhibition Center). These 24/7 services will ensure continuous coverage and timely departures. Two routes will see their late-night service hours extended. The last departure time of the Beijing South Railway Station Line and the Beijing Fe",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "1、首都机场—北京西站线：日发班次由66班增至88班，高峰期发班间隔由30分钟缩短至20分钟，市区至机场方向新增西直门南、雍和宫桥东上客站，机场至市区方向新增朝阳门南下客站。",
+        "quote_lang": "zh",
+        "quote_translation": "1. Capital Airport–Beijing West Railway Station Line: daily departures up from 66 to 88, peak interval cut from 30 to 20 minutes; new pick-up stops Xizhimen South and Yonghegongqiao East towards the airport; new drop-off stop Chaoyangmen South towards the city.",
+        "snippet": "> 信息提示 北京：4月7日起 机场巴士首都机场、大兴机场线部分线路优化调整 日期：2026-03-30 10:40 来源：机场巴士官方平台 分享： X 字号： 大 中 小 ScreenShot_2026-03-30_104122_357 ScreenShot_2026-03-30_104122_357 尊敬的机场巴士乘客： 为进一步配合首都机场、大兴机场航班换季，优化机场巴士与市区枢纽的交通衔接，提升旅客出行效率与服务品质，机场巴士拟定于2026年4月7日起，对两场部分线路进行优化调整，通过加密班次、新增站点、升级服务、优化运力配置，全面提升公共交通接驳保障能力。 一、首都机场线路优化内容 1、首都机场—北京西站线：日发班次由66班增至88班，高峰期发班间隔由30分钟缩短至20分钟，市区至机场方向新增西直门南、雍和宫桥东上客站，机场至市区方向新增朝阳门南下客站。 2、首都机场—北京朝阳站线：日发班次由16班增至34班，发班频次加密至每小时1班；市区至机场方向新增京密路丽都饭店、西八间房、大山桥东中途站点，机场至市区方向新增大山桥西、西八间房、京密路丽都饭店中途站点覆盖更多客流节点。 3、首都机场—通州线：通州北苑站调整为有人值守站，增配专职人员提供售检票、候车引导等服务，提升站点服务水平。 4、首都机场—丰台站线：首都机场2号航站楼、3号航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archived_url": "https://web.archive.org/web/20261202115148/https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:33Z",
+        "quote": "Three new drop-off stops will be opened on the downtown-bound Beijing West Railway Station Line: Dongsishitiaoqiao South (东四十条桥南), Yabao Road (雅宝路) and Chongwenmen West (崇文门西).",
+        "quote_lang": "en",
+        "snippet": "e addition of new stops and adjustments to driving paths. These changes will establish direct connections between airports and key destinations, such as hospitals, commercial districts, venues, Universal Beijing Resort, and major subway interchange stations. (1) Optimized Capital Airport Bus Routes Three new drop-off stops will be opened on the downtown-bound Beijing West Railway Station Line: Dongsishitiaoqiao South (东四十条桥南), Yabao Road (雅宝路) and Chongwenmen West (崇文门西). The new stops will improve access to destinations such as the Workers' Stadium, the Capital Institute of Pediatrics, the Beijing Tongren Hospital, the Beijing Hospital, and the Beijing Xinqiao Hotel. This improvement is expected to better serve passengers traveling for medical visits, cultural even",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。",
+        "quote_lang": "zh",
+        "quote_translation": "Tickets can be bought in the “机场巴士官方平台” (official airport bus platform) mini program or at the ticket windows on site.",
+        "snippet": "航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。后续，机场巴士公司将根据客流实时变化动态调整发班密度，持续优化服务细节，为旅客带来更优质的出行体验。 首都机场巴士24小时服务电话： 010-64378900 大兴机场巴士24小时服务电话： 010-81698565 北京民航机场巴士有限公司 2026年3月29日 便民经验 热点推荐 评价建议 您访问的链接即将离开“首都之窗”门户网站 是否继续？ 放弃 交通出行",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "location",
+        "url": "https://www.bcia.com.cn/jcbs.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:bus:chaoyang-railway-station-line": {
+    "id": "PEK:bus:chaoyang-railway-station-line",
+    "airport": "PEK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Bus, Beijing Chaoyang Railway Station Line",
+      "lang": "en",
+      "local": "首都机场—北京朝阳站线"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": null,
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "About one bus an hour, 34 a day",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "To Beijing Chaoyang Railway Station. City-bound stops include Dashanqiao West, Xibajianfang and Jingmi Road Lido Hotel",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "payment": {
+        "value": "Buy at the ticket window on site or in the 机场巴士官方平台 mini program",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "2、首都机场—北京朝阳站线：日发班次由16班增至34班，发班频次加密至每小时1班；市区至机场方向新增京密路丽都饭店、西八间房、大山桥东中途站点，机场至市区方向新增大山桥西、西八间房、京密路丽都饭店中途站点覆盖更多客流节点。",
+        "quote_lang": "zh",
+        "quote_translation": "2. Capital Airport–Beijing Chaoyang Station Line: daily departures up from 16 to 34, one bus an hour; towards the city it adds the stops Dashanqiao West, Xibajianfang and Jingmi Road Lido Hotel.",
+        "snippet": "creenShot_2026-03-30_104122_357 ScreenShot_2026-03-30_104122_357 尊敬的机场巴士乘客： 为进一步配合首都机场、大兴机场航班换季，优化机场巴士与市区枢纽的交通衔接，提升旅客出行效率与服务品质，机场巴士拟定于2026年4月7日起，对两场部分线路进行优化调整，通过加密班次、新增站点、升级服务、优化运力配置，全面提升公共交通接驳保障能力。 一、首都机场线路优化内容 1、首都机场—北京西站线：日发班次由66班增至88班，高峰期发班间隔由30分钟缩短至20分钟，市区至机场方向新增西直门南、雍和宫桥东上客站，机场至市区方向新增朝阳门南下客站。 2、首都机场—北京朝阳站线：日发班次由16班增至34班，发班频次加密至每小时1班；市区至机场方向新增京密路丽都饭店、西八间房、大山桥东中途站点，机场至市区方向新增大山桥西、西八间房、京密路丽都饭店中途站点覆盖更多客流节点。 3、首都机场—通州线：通州北苑站调整为有人值守站，增配专职人员提供售检票、候车引导等服务，提升站点服务水平。 4、首都机场—丰台站线：首都机场2号航站楼、3号航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。",
+        "quote_lang": "zh",
+        "quote_translation": "Tickets can be bought in the “机场巴士官方平台” (official airport bus platform) mini program or at the ticket windows on site.",
+        "snippet": "航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。后续，机场巴士公司将根据客流实时变化动态调整发班密度，持续优化服务细节，为旅客带来更优质的出行体验。 首都机场巴士24小时服务电话： 010-64378900 大兴机场巴士24小时服务电话： 010-81698565 北京民航机场巴士有限公司 2026年3月29日 便民经验 热点推荐 评价建议 您访问的链接即将离开“首都之窗”门户网站 是否继续？ 放弃 交通出行",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "location",
+        "url": "https://www.bcia.com.cn/jcbs.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:bus:fengtai-railway-station-line": {
+    "id": "PEK:bus:fengtai-railway-station-line",
+    "airport": "PEK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Bus, Beijing Fengtai Railway Station Line",
+      "lang": "en",
+      "local": "首都机场—丰台站线"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "From Terminals 2 and 3",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "last_departure": {
+        "value": "02:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "35 CNY from T2 or T3 to Beijing Fengtai Railway Station",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Buy at the ticket window on site or in the 机场巴士官方平台 mini program",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archived_url": "https://web.archive.org/web/20261202115148/https://english.beijing.gov.cn/livinginbeijing/transportation/bus/202607/t20260727_4792045.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:33Z",
+        "quote": "The last departure time of the Beijing South Railway Station Line and the Beijing Fengtai Railway Station Line (both operating from the Capital Airport to downtown) will be extended to 2:00.",
+        "quote_lang": "en",
+        "snippet": "hat of the Beijing Railway Station Line from the Daxing Airport will increase to 102 (including 24 trips on the Night Route to the Agricultural Exhibition Center). These 24/7 services will ensure continuous coverage and timely departures. Two routes will see their late-night service hours extended. The last departure time of the Beijing South Railway Station Line and the Beijing Fengtai Railway Station Line (both operating from the Capital Airport to downtown) will be extended to 2:00. This change will benefit passengers connecting to late-night flights or trains. Optimized Routes: New Stops and Adjusted Driving Paths Routes have been adjusted with the addition of new stops and adjustments to driving paths. These changes will establish direct connections between airports and key",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "4、首都机场—丰台站线：首都机场2号航站楼、3号航站楼往返北京丰台站票价由30元调整为35元。",
+        "quote_lang": "zh",
+        "quote_translation": "4. Capital Airport–Fengtai Station Line: the fare between Capital Airport Terminals 2 and 3 and Beijing Fengtai Railway Station changes from 30 yuan to 35 yuan.",
+        "snippet": "增站点、升级服务、优化运力配置，全面提升公共交通接驳保障能力。 一、首都机场线路优化内容 1、首都机场—北京西站线：日发班次由66班增至88班，高峰期发班间隔由30分钟缩短至20分钟，市区至机场方向新增西直门南、雍和宫桥东上客站，机场至市区方向新增朝阳门南下客站。 2、首都机场—北京朝阳站线：日发班次由16班增至34班，发班频次加密至每小时1班；市区至机场方向新增京密路丽都饭店、西八间房、大山桥东中途站点，机场至市区方向新增大山桥西、西八间房、京密路丽都饭店中途站点覆盖更多客流节点。 3、首都机场—通州线：通州北苑站调整为有人值守站，增配专职人员提供售检票、候车引导等服务，提升站点服务水平。 4、首都机场—丰台站线：首都机场2号航站楼、3号航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archived_url": "https://web.archive.org/web/20261202115228/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202603/t20260330_4569298.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:39Z",
+        "quote": "购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。",
+        "quote_lang": "zh",
+        "quote_translation": "Tickets can be bought in the “机场巴士官方平台” (official airport bus platform) mini program or at the ticket windows on site.",
+        "snippet": "航站楼往返北京丰台站票价由30元调整为35元。 5、首都机场—北京南站线：市区至机场方向新增劲松桥北、白家庄上客站点；机场至市区方向新增白家庄下客站点。 二、大兴机场线路优化内容 1、大兴机场—北京朝阳站线：日发班次由22班增至46班，每小时1班，高峰期发班间隔由每小时缩短至30分钟，强化机场与朝阳站交通联动。 2、大兴机场—通州线：双向新增杜仲公园、郭家场桥、翠屏北里北3处中途站点，方便沿线群众出行。 3、大兴机场夜间中关村线（夜航1线）末班车由凌晨2点延长至凌晨3点，间隔按照30分钟1班，客满即发。 4、线路停运调整：大兴机场丰台站线、大兴机场夜间北京南站线（夜航2线）自4月7日起停运。 购票可通过“机场巴士官方平台”小程序或现场售票窗口进行购票。后续，机场巴士公司将根据客流实时变化动态调整发班密度，持续优化服务细节，为旅客带来更优质的出行体验。 首都机场巴士24小时服务电话： 010-64378900 大兴机场巴士24小时服务电话： 010-81698565 北京民航机场巴士有限公司 2026年3月29日 便民经验 热点推荐 评价建议 您访问的链接即将离开“首都之窗”门户网站 是否继续？ 放弃 交通出行",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "location",
+        "url": "https://www.bcia.com.cn/jcbs.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "routes",
+        "url": "https://english.beijing.gov.cn/latest/news/202512/t20251216_4344782.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  }
+}

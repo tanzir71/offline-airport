@@ -1,0 +1,92 @@
+{
+  "iso2": "CH",
+  "name": "Switzerland",
+  "demonym": "Swiss",
+  "currency": "CHF",
+  "language": {
+    "code": "de",
+    "name": "German",
+    "dir": "ltr"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "144",
+          "for": "ambulance"
+        },
+        {
+          "number": "1414",
+          "for": "ambulance"
+        },
+        {
+          "number": "117",
+          "for": "police"
+        },
+        {
+          "number": "118",
+          "for": "fire"
+        },
+        {
+          "number": "140",
+          "for": "roadside assistance"
+        },
+        {
+          "number": "145",
+          "for": "poisoning"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, Type J, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q39",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (emergency); 144 (ambulance); 1414 (ambulance); 117 (police); 118 (fire); 140 (roadside assistance); 145 (poisoning)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (emergency); 144 (ambulance); 1414 (ambulance); 117 (police); 118 (fire); 140 (roadside assistance); 145 (poisoning)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q39",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C, Type J",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C, Type J; mains voltage: 230 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

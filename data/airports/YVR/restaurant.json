@@ -1,0 +1,1359 @@
+{
+  "YVR:restaurant:ovt-02e4e9ab733845b4": {
+    "id": "YVR:restaurant:ovt-02e4e9ab733845b4",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Root98",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 87",
+      "geo": {
+        "lat": 49.197068,
+        "lon": -123.176855,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vegetarian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.197068/-123.176855",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Root98",
+        "quote_lang": "en",
+        "snippet": "name: Root98; brand: Airport Dining; category: vegetarian_restaurant; confidence: 0.865; sources: meta; id: 02e4e9ab-7338-45b4-8d3e-d91866467638",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-0d30155e0b4448f9": {
+    "id": "YVR:restaurant:ovt-0d30155e0b4448f9",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vancouver Airport (YVR) - White Spot Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193293,
+        "lon": -123.181131,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.193293/-123.181131",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Vancouver Airport (YVR) - White Spot Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Vancouver Airport (YVR) - White Spot Restaurant; category: restaurant; confidence: 0.791; sources: meta; id: 0d30155e-0b44-48f9-a13f-f938e0481a17",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-0e91348121804aca": {
+    "id": "YVR:restaurant:ovt-0e91348121804aca",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A&W Canada",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193426,
+        "lon": -123.181597,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.193426/-123.181597",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "A&W Canada",
+        "quote_lang": "en",
+        "snippet": "name: A&W Canada; category: burger_restaurant; confidence: 0.999; sources: Uberall; id: 0e913481-2180-4aca-aff4-eaa457342288",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-1298bb6f23ae4729": {
+    "id": "YVR:restaurant:ovt-1298bb6f23ae4729",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Green Bean Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.19313,
+        "lon": -123.180768,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19313/-123.180768",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Green Bean Café",
+        "quote_lang": "en",
+        "snippet": "name: Green Bean Café; category: cafe; confidence: 0.989; sources: meta; id: 1298bb6f-23ae-4729-8b0a-9629076f6bd9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-16f45dc4f9f44ae6": {
+    "id": "YVR:restaurant:ovt-16f45dc4f9f44ae6",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 73",
+      "geo": {
+        "lat": 49.197329,
+        "lon": -123.176744,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.197329/-123.176744",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.984; sources: meta; id: 16f45dc4-f9f4-4ae6-9b1e-81fe2892ff33",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-1f74a8ebe9854b73": {
+    "id": "YVR:restaurant:ovt-1f74a8ebe9854b73",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pajo's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.1951,
+        "lon": -123.177756,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fish and chips restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.1951/-123.177756",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Pajo's",
+        "quote_lang": "en",
+        "snippet": "name: Pajo's; brand: Pajo's Fish and Chips; category: fish_and_chips_restaurant; confidence: 0.772; sources: meta; id: 1f74a8eb-e985-4b73-ab29-148950f95158",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-2151af2b9eac4118": {
+    "id": "YVR:restaurant:ovt-2151af2b9eac4118",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Banh Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 85",
+      "geo": {
+        "lat": 49.19729,
+        "lon": -123.175498,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vietnamese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19729/-123.175498",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Banh Shop",
+        "quote_lang": "en",
+        "snippet": "name: Banh Shop; category: vietnamese_restaurant; confidence: 0.732; sources: meta; id: 2151af2b-9eac-4118-be73-c7c5b4eee9c2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-292eb30ded8f433a": {
+    "id": "YVR:restaurant:ovt-292eb30ded8f433a",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tim Hortons",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194983,
+        "lon": -123.178589,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.194983/-123.178589",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Tim Hortons",
+        "quote_lang": "en",
+        "snippet": "name: Tim Hortons; brand: Tim Hortons Cafe and Bake Shop; category: coffee_shop; confidence: 1; sources: meta; id: 292eb30d-ed8f-433a-a28a-d1509061fc32",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-420ec935102245ce": {
+    "id": "YVR:restaurant:ovt-420ec935102245ce",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Subway Vancouver Interantional Airpor",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193818,
+        "lon": -123.181427,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.193818/-123.181427",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Subway Vancouver Interantional Airpor",
+        "quote_lang": "en",
+        "snippet": "name: Subway Vancouver Interantional Airpor; brand: Subway; category: sandwich_shop; confidence: 0.954; sources: AllThePlaces; id: 420ec935-1022-45ce-b602-3c2e07673e12",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-46377314af7a4a2c": {
+    "id": "YVR:restaurant:ovt-46377314af7a4a2c",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sweet Maple Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 51",
+      "geo": {
+        "lat": 49.195153,
+        "lon": -123.179921,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.195153/-123.179921",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Sweet Maple Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Sweet Maple Lounge; category: cafe; confidence: 0.702; sources: meta; id: 46377314-af7a-4a2c-a7d5-257de6365716",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-67b9b12d19e14100": {
+    "id": "YVR:restaurant:ovt-67b9b12d19e14100",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 13",
+      "geo": {
+        "lat": 49.192395,
+        "lon": -123.180043,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.192395/-123.180043",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta, Uberall; id: 67b9b12d-19e1-4100-8151-b6eaa3ca106e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-71d6e527ae284aca": {
+    "id": "YVR:restaurant:ovt-71d6e527ae284aca",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Japadog",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193398,
+        "lon": -123.181117,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Hot dog restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.193398/-123.181117",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Japadog",
+        "quote_lang": "en",
+        "snippet": "name: Japadog; brand: JAPADOG; category: hot_dog_restaurant; confidence: 0.924; sources: meta; id: 71d6e527-ae28-4aca-ad2c-6ff7d5396cda",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-9f621bfb2aa24556": {
+    "id": "YVR:restaurant:ovt-9f621bfb2aa24556",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A&W Restaurants",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194743,
+        "lon": -123.178766,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.194743/-123.178766",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "A&W Restaurants",
+        "quote_lang": "en",
+        "snippet": "name: A&W Restaurants; brand: A&W Canada; category: fast_food_restaurant; confidence: 0.981; sources: meta; id: 9f621bfb-2aa2-4556-bff4-0192a07ad02f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-a197bcbfa41a4f5a": {
+    "id": "YVR:restaurant:ovt-a197bcbfa41a4f5a",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "A&W Restaurants",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.19373,
+        "lon": -123.181639,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19373/-123.181639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "A&W Restaurants",
+        "quote_lang": "en",
+        "snippet": "name: A&W Restaurants; brand: A&W Canada; category: burger_restaurant; confidence: 0.984; sources: meta; id: a197bcbf-a41a-4f5a-bbfa-a66ac29bf4eb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-a323e8b607a74f22": {
+    "id": "YVR:restaurant:ovt-a323e8b607a74f22",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wendy's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.19552,
+        "lon": -123.177645,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19552/-123.177645",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Wendy's",
+        "quote_lang": "en",
+        "snippet": "name: Wendy's; brand: Wendy's; category: fast_food_restaurant; confidence: 0.999; sources: meta; id: a323e8b6-07a7-4f22-a6a4-7dd22710cac1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-a9a54e929fab42e1": {
+    "id": "YVR:restaurant:ovt-a9a54e929fab42e1",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Purebread",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.19505,
+        "lon": -123.177632,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19505/-123.177632",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Purebread",
+        "quote_lang": "en",
+        "snippet": "name: Purebread; brand: Purebread; category: bakery; confidence: 0.912; sources: meta; id: a9a54e92-9fab-42e1-bc24-9138702cafcc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-ae41c630d0634fe3": {
+    "id": "YVR:restaurant:ovt-ae41c630d0634fe3",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Church's Chicken",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194797,
+        "lon": -123.178232,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.194797/-123.178232",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Church's Chicken",
+        "quote_lang": "en",
+        "snippet": "name: Church's Chicken; category: chicken_restaurant; confidence: 0.988; sources: Microsoft; id: ae41c630-d063-4fe3-9d99-b86884180481",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-bc3502a850d7469b": {
+    "id": "YVR:restaurant:ovt-bc3502a850d7469b",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "YVR Airport, BC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.19474,
+        "lon": -123.178768,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.19474/-123.178768",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "YVR Airport, BC",
+        "quote_lang": "en",
+        "snippet": "name: YVR Airport, BC; brand: A&W; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: bc3502a8-50d7-469b-a366-5c22a8d1cb6f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-d264eb7662154f24": {
+    "id": "YVR:restaurant:ovt-d264eb7662154f24",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Globe at YVR",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194915,
+        "lon": -123.176002,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Canadian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.194915/-123.176002",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Globe at YVR",
+        "quote_lang": "en",
+        "snippet": "name: Globe at YVR; category: canadian_restaurant; confidence: 0.999; sources: meta; id: d264eb76-6215-4f24-b6f2-72a13d09be6a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-d4868732b52743eb": {
+    "id": "YVR:restaurant:ovt-d4868732b52743eb",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Subway",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 71",
+      "geo": {
+        "lat": 49.197824,
+        "lon": -123.178677,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.197824/-123.178677",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Subway",
+        "quote_lang": "en",
+        "snippet": "name: Subway; category: sandwich_shop; confidence: 0.993; sources: Microsoft; id: d4868732-b527-43eb-8122-f21c43c32364",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-dac96a1d3814469e": {
+    "id": "YVR:restaurant:ovt-dac96a1d3814469e",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Carl's Jr. Canada",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 14",
+      "geo": {
+        "lat": 49.192496,
+        "lon": -123.180804,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.192496/-123.180804",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Carl's Jr. Canada",
+        "quote_lang": "en",
+        "snippet": "name: Carl's Jr. Canada; brand: Carl's Jr.; category: burger_restaurant; confidence: 0.856; sources: meta; id: dac96a1d-3814-469e-99d9-19544bc4a6b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-df2f3a7726964a2c": {
+    "id": "YVR:restaurant:ovt-df2f3a7726964a2c",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Milestones",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 55",
+      "geo": {
+        "lat": 49.198397,
+        "lon": -123.180223,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.198397/-123.180223",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Milestones",
+        "quote_lang": "en",
+        "snippet": "name: Milestones; brand: Milestones; category: american_restaurant; confidence: 0.859; sources: meta; id: df2f3a77-2696-4a2c-a2c3-e6fab393dd86",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "YVR:restaurant:ovt-ed662532248445e9": {
+    "id": "YVR:restaurant:ovt-ed662532248445e9",
+    "airport": "YVR",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vancouver Int'l Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.193722,
+        "lon": -123.181639,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.193722/-123.181639",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Vancouver Int'l Airport",
+        "quote_lang": "en",
+        "snippet": "name: Vancouver Int'l Airport; brand: A&W; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: ed662532-2484-45e9-ad20-b1db7afed126",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

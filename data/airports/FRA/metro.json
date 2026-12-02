@@ -1,0 +1,154 @@
+{
+  "FRA:metro:osm-n30221936": {
+    "id": "FRA:metro:osm-n30221936",
+    "airport": "FRA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frankfurt am Main Airport Long distance trains",
+      "lang": "en",
+      "local": "Frankfurt am Main Flughafen Fernbahnhof"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.052932,
+        "lon": 8.569915,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DB InfraGO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/30221936",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; note=Fernbahnhof ICE/IC/EC; operator=DB InfraGO AG; operator:wikidata=Q122870674; public_transport=station; website=https://www.bahnhof.de/frankfurt-am-main-flughafen-fernbahnhof; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q122870674",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DB InfraGO",
+        "quote_lang": "en",
+        "snippet": "Q122870674; label (en): DB InfraGO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FRA:metro:osm-n668982247": {
+    "id": "FRA:metro:osm-n668982247",
+    "airport": "FRA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frankfurt am Main Airport Regional trains",
+      "lang": "en",
+      "local": "Frankfurt am Main Flughafen Regionalbahnhof"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 50.051299,
+        "lon": 8.571755,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DB InfraGO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/668982247",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; int_name=Frankfurt Airport – Regional / Suburban Trains; level=-2; note=Die offizielle Bezeichnung lautet 'Frankfurt am Main Flughafen Regionalbf'; operator=DB InfraGO; operator:wikidata=Q122870674; public_transport=station; website=https://www.bahnhof.de/frankfurt-main-flughafen-regionalbahnhof; wheelchair=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q122870674",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DB InfraGO",
+        "quote_lang": "en",
+        "snippet": "Q122870674; label (en): DB InfraGO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

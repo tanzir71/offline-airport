@@ -1,0 +1,61 @@
+{
+  "BOS:prayer_room:ovt-5fcaad6bc7194506": {
+    "id": "BOS:prayer_room:ovt-5fcaad6bc7194506",
+    "airport": "BOS",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Our Lady of the Airways Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C23",
+      "geo": {
+        "lat": 42.365194,
+        "lon": -71.017947,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Roman catholic place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.365194/-71.017947",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.132Z",
+        "quote": "Our Lady of the Airways Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Our Lady of the Airways Chapel; category: roman_catholic_place_of_worship; confidence: 0.934; sources: meta, Overture-signals; id: 5fcaad6b-c719-4506-aca4-bbb2efb2cef3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

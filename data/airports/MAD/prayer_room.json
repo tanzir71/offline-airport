@@ -1,0 +1,61 @@
+{
+  "MAD:prayer_room:ovt-3ca772eef3754b8d": {
+    "id": "MAD:prayer_room:ovt-3ca772eef3754b8d",
+    "airport": "MAD",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ermita de la Soledad de Barajas",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.49277,
+        "lon": -3.56721,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Roman catholic place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.49277/-3.56721",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:46.622Z",
+        "quote": "Ermita de la Soledad de Barajas",
+        "quote_lang": "en",
+        "snippet": "name: Ermita de la Soledad de Barajas; category: roman_catholic_place_of_worship; confidence: 0.946; sources: meta; id: 3ca772ee-f375-4b8d-8bd1-914723faf514",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

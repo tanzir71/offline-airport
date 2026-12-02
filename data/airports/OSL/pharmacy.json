@@ -1,0 +1,61 @@
+{
+  "OSL:pharmacy:ovt-77bc6f2d17fd4b3f": {
+    "id": "OSL:pharmacy:ovt-77bc6f2d17fd4b3f",
+    "airport": "OSL",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vitusapotek",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.192416,
+        "lon": 11.102388,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.192416/11.102388",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Vitusapotek",
+        "quote_lang": "en",
+        "snippet": "name: Vitusapotek; brand: Vitusapotek; category: pharmacy; confidence: 0.8; sources: AllThePlaces; id: 77bc6f2d-17fd-4b3f-9034-d0694d0f675f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

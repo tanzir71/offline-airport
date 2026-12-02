@@ -1,0 +1,238 @@
+{
+  "BCN:restaurant:ovt-2de0b874b0c2460d": {
+    "id": "BCN:restaurant:ovt-2de0b874b0c2460d",
+    "airport": "BCN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King -T1 -PL1- Salidas",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 14",
+      "geo": {
+        "lat": 41.303739,
+        "lon": 2.081845,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.303739/2.081845",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "Burger King -T1 -PL1- Salidas",
+        "quote_lang": "en",
+        "snippet": "name: Burger King -T1 -PL1- Salidas; category: fast_food_restaurant; confidence: 0.85; sources: Microsoft; id: 2de0b874-b0c2-460d-83d3-5bc564e6c818",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:restaurant:ovt-438250b497ff405c": {
+    "id": "BCN:restaurant:ovt-438250b497ff405c",
+    "airport": "BCN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee Roasters",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate S26",
+      "geo": {
+        "lat": 41.303151,
+        "lon": 2.079871,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.303151/2.079871",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "Coffee Roasters",
+        "quote_lang": "en",
+        "snippet": "name: Coffee Roasters; category: coffee_shop; confidence: 0.778; sources: meta; id: 438250b4-97ff-405c-ac0a-79135dddd90f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:restaurant:ovt-872bbdac33e04628": {
+    "id": "BCN:restaurant:ovt-872bbdac33e04628",
+    "airport": "BCN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Deli&Cia",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.29149,
+        "lon": 2.081612,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.29149/2.081612",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "Deli&Cia",
+        "quote_lang": "en",
+        "snippet": "name: Deli&Cia; category: cafe; confidence: 0.85; sources: Microsoft; id: 872bbdac-33e0-4628-8c6c-f08c0b66b93d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BCN:restaurant:ovt-b202a8bd74de45f3": {
+    "id": "BCN:restaurant:ovt-b202a8bd74de45f3",
+    "airport": "BCN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "SLAM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate U38",
+      "geo": {
+        "lat": 41.30216,
+        "lon": 2.076991,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.30216/2.076991",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "SLAM",
+        "quote_lang": "en",
+        "snippet": "name: SLAM; category: restaurant; confidence: 0.828; sources: meta; id: b202a8bd-74de-45f3-bef7-5ba615ee4af8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

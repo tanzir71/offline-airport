@@ -1,0 +1,120 @@
+{
+  "HGH:lounge:ovt-0fff1026355341fc": {
+    "id": "HGH:lounge:ovt-0fff1026355341fc",
+    "airport": "HGH",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "China Eastern VIP Lounge 5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B13",
+      "geo": {
+        "lat": 30.238457,
+        "lon": 120.432786,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.238457/120.432786",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:24.903Z",
+        "quote": "China Eastern VIP Lounge 5",
+        "quote_lang": "en",
+        "snippet": "name: China Eastern VIP Lounge 5; category: airport_lounge; confidence: 0.863; sources: meta; id: 0fff1026-3553-41fc-8938-1732924d1391",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HGH:lounge:ovt-ddc23fb283ae4c4e": {
+    "id": "HGH:lounge:ovt-ddc23fb283ae4c4e",
+    "airport": "HGH",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "HNA Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.2386,
+        "lon": 120.432246,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/30.2386/120.432246",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:24.903Z",
+        "quote": "HNA Club",
+        "quote_lang": "en",
+        "snippet": "name: HNA Club; category: airport_lounge; confidence: 0.729; sources: meta; id: ddc23fb2-83ae-4c4e-af1e-b7959a1eec6f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

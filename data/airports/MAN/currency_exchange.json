@@ -1,0 +1,61 @@
+{
+  "MAN:currency_exchange:ovt-ba3d747bc15a4c4d": {
+    "id": "MAN:currency_exchange:ovt-ba3d747bc15a4c4d",
+    "airport": "MAN",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex UK",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.367177,
+        "lon": -2.278943,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/53.367177/-2.278943",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "Travelex UK",
+        "quote_lang": "en",
+        "snippet": "name: Travelex UK; brand: Travelex; category: currency_exchange; confidence: 0.908; sources: meta; id: ba3d747b-c15a-4c4d-a016-e0eb37e490cf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

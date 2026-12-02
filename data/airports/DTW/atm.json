@@ -1,0 +1,495 @@
+{
+  "DTW:atm:osm-n11597502873": {
+    "id": "DTW:atm:osm-n11597502873",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citizens Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A60",
+      "geo": {
+        "lat": 42.211584,
+        "lon": -83.355754,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Financial Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597502873",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citizens Bank; brand:wikidata=Q5122694; operator=Citizens Bank; operator:wikidata=Q5122694",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5122694",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citizens Financial Group",
+        "quote_lang": "en",
+        "snippet": "Q5122694; label (en): Citizens Financial Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n11597502874": {
+    "id": "DTW:atm:osm-n11597502874",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.207685,
+        "lon": -83.355728,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597502874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n11597502875": {
+    "id": "DTW:atm:osm-n11597502875",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citizens Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A34",
+      "geo": {
+        "lat": 42.206936,
+        "lon": -83.359176,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Financial Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597502875",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citizens Bank; brand:wikidata=Q5122694; operator=Citizens Bank; operator:wikidata=Q5122694",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5122694",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citizens Financial Group",
+        "quote_lang": "en",
+        "snippet": "Q5122694; label (en): Citizens Financial Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n11597502876": {
+    "id": "DTW:atm:osm-n11597502876",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citizens Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A8",
+      "geo": {
+        "lat": 42.203238,
+        "lon": -83.361897,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-06",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Financial Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-06",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597502876",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citizens Bank; brand:wikidata=Q5122694; cash_in=no; operator=Citizens Bank; operator:wikidata=Q5122694",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5122694",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citizens Financial Group",
+        "quote_lang": "en",
+        "snippet": "Q5122694; label (en): Citizens Financial Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n12290750726": {
+    "id": "DTW:atm:osm-n12290750726",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citizens",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D27",
+      "geo": {
+        "lat": 42.229232,
+        "lon": -83.3461,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-05",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Financial Group",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-05",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12290750726",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citizens Bank; brand:wikidata=Q5122694; level=1; operator=Citizens Bank; operator:wikidata=Q5122694",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q5122694",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citizens Financial Group",
+        "quote_lang": "en",
+        "snippet": "Q5122694; label (en): Citizens Financial Group",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n5939723392": {
+    "id": "DTW:atm:osm-n5939723392",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citizens Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D6",
+      "geo": {
+        "lat": 42.222784,
+        "lon": -83.350567,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5939723392",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; operator=Citizens Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:atm:osm-n5952846080": {
+    "id": "DTW:atm:osm-n5952846080",
+    "airport": "DTW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Citizens Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D17",
+      "geo": {
+        "lat": 42.22618,
+        "lon": -83.348158,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citizens Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5952846080",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; operator=Citizens Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "iso2": "CN",
+  "name": "China",
+  "demonym": "Chinese",
+  "currency": "CNY",
+  "language": {
+    "code": "zh",
+    "name": "Chinese",
+    "dir": "ltr"
+  },
+  "essentials": "120, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "120",
+          "for": "ambulance"
+        },
+        {
+          "number": "110",
+          "for": "police"
+        },
+        {
+          "number": "119",
+          "for": "fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type A, Type C, Type I, 220 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q148",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 120 (ambulance); 110 (police); 119 (fire)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 120 (ambulance); 110 (police); 119 (fire)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q148",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type A, Type C, Type I",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type A, Type C, Type I; mains voltage: 220 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "BWI:lounge:ovt-5ee5c6dc3fe848cd": {
+    "id": "BWI:lounge:ovt-5ee5c6dc3fe848cd",
+    "airport": "BWI",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Club BWI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D10",
+      "geo": {
+        "lat": 39.179372,
+        "lon": -76.665084,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.179372/-76.665084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:39.625Z",
+        "quote": "The Club BWI",
+        "quote_lang": "en",
+        "snippet": "name: The Club BWI; brand: The Club Airport Lounges; category: airport_lounge; confidence: 0.917; sources: meta, Overture-signals; id: 5ee5c6dc-3fe8-48cd-857a-b23de827fee1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BWI:lounge:ovt-6996b26f598c4e3c": {
+    "id": "BWI:lounge:ovt-6996b26f598c4e3c",
+    "airport": "BWI",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Minute Suites - BWI",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C3",
+      "geo": {
+        "lat": 39.178729,
+        "lon": -76.66774,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.178729/-76.66774",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:39.625Z",
+        "quote": "Minute Suites - BWI",
+        "quote_lang": "en",
+        "snippet": "name: Minute Suites - BWI; brand: Minute Suites; category: airport_lounge; confidence: 0.99; sources: meta, Overture-signals; id: 6996b26f-598c-4e3c-b7df-6bb0c352e0cf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

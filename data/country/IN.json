@@ -1,0 +1,84 @@
+{
+  "iso2": "IN",
+  "name": "India",
+  "demonym": "Indian",
+  "currency": "INR",
+  "language": {
+    "code": "hi",
+    "name": "Hindi",
+    "dir": "ltr"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "108",
+          "for": "emergency"
+        },
+        {
+          "number": "102",
+          "for": "ambulance"
+        },
+        {
+          "number": "100",
+          "for": "police"
+        },
+        {
+          "number": "101",
+          "for": "fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, Type D, 230 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q668",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (emergency); 108 (emergency); 102 (ambulance); 100 (police); 101 (fire)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (emergency); 108 (emergency); 102 (ambulance); 100 (police); 101 (fire)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q668",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C, Type D",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C, Type D; mains voltage: 230 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

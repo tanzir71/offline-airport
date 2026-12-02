@@ -1,0 +1,979 @@
+{
+  "DFW:atm:osm-n11253896698": {
+    "id": "DFW:atm:osm-n11253896698",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E33",
+      "geo": {
+        "lat": 32.888225,
+        "lon": -97.03708,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11253896698",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n11593867976": {
+    "id": "DFW:atm:osm-n11593867976",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E14",
+      "geo": {
+        "lat": 32.890783,
+        "lon": -97.035734,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-07",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11593867976",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n14138567460": {
+    "id": "DFW:atm:osm-n14138567460",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, American Airlines Credit Union",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A24",
+      "geo": {
+        "lat": 32.90393,
+        "lon": -97.036036,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "American Airlines Credit Union",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-01",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14138567460",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; cash_in=yes; level=1; level:ref=UL; operator=American Airlines Credit Union",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n1960692189": {
+    "id": "DFW:atm:osm-n1960692189",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C7",
+      "geo": {
+        "lat": 32.899597,
+        "lon": -97.036899,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-12-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-12-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-12-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1960692189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; opening_hours=24/7; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n1967747063": {
+    "id": "DFW:atm:osm-n1967747063",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.896037,
+        "lon": -97.044501,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1967747063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n1967747077": {
+    "id": "DFW:atm:osm-n1967747077",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D12",
+      "geo": {
+        "lat": 32.89585,
+        "lon": -97.044342,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1967747077",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n3516114651": {
+    "id": "DFW:atm:osm-n3516114651",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B28",
+      "geo": {
+        "lat": 32.905772,
+        "lon": -97.044537,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3516114651",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n3516116030": {
+    "id": "DFW:atm:osm-n3516116030",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B22",
+      "geo": {
+        "lat": 32.904806,
+        "lon": -97.044892,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3516116030",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n3516124505": {
+    "id": "DFW:atm:osm-n3516124505",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B15",
+      "geo": {
+        "lat": 32.903619,
+        "lon": -97.044546,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3516124505",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n4523205791": {
+    "id": "DFW:atm:osm-n4523205791",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A22",
+      "geo": {
+        "lat": 32.904518,
+        "lon": -97.035912,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-25",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4523205791",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n4612592770": {
+    "id": "DFW:atm:osm-n4612592770",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chase",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.899027,
+        "lon": -97.043998,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chase Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4612592770",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Chase; brand:wikidata=Q524629; operator=Chase; operator:wikidata=Q524629",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q524629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chase Bank",
+        "quote_lang": "en",
+        "snippet": "Q524629; label (en): Chase Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n4612592916": {
+    "id": "DFW:atm:osm-n4612592916",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D24",
+      "geo": {
+        "lat": 32.898175,
+        "lon": -97.04474,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2017-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4612592916",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n5796327943": {
+    "id": "DFW:atm:osm-n5796327943",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Back of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C14",
+      "geo": {
+        "lat": 32.898576,
+        "lon": -97.035904,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5796327943",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DFW:atm:osm-n9115464027": {
+    "id": "DFW:atm:osm-n9115464027",
+    "airport": "DFW",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bank of America",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E7",
+      "geo": {
+        "lat": 32.892505,
+        "lon": -97.037354,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of America",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9115464027",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:09.998Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of America; brand:wikidata=Q487907; operator=Bank of America; operator:wikidata=Q487907",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487907",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of America",
+        "quote_lang": "en",
+        "snippet": "Q487907; label (en): Bank of America",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

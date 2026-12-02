@@ -1,0 +1,1237 @@
+{
+  "LHR:metro:heathrow-express": {
+    "id": "LHR:metro:heathrow-express",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Heathrow Central station (Terminals 2 and 3) and Terminal 5 station",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "routes": {
+        "value": "Non-stop to London Paddington: 15 min from Heathrow Central (Terminals 2 and 3), 21 min from Terminal 5",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Adult single to Paddington: 26 GBP Standard, 32 GBP PREMIER+ when bought on the day; 10 GBP Advance Single booked 30+ days ahead. Children 15 and under free",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3",
+          "ev4"
+        ]
+      },
+      "payment": {
+        "value": "Tap in and out with a contactless bank card, Oyster, Apple Pay or Google Pay (charged the 26 GBP single), or buy a ticket online, in the app or at the station",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5",
+          "ev6"
+        ]
+      },
+      "summary": {
+        "value": "Non-stop train to London Paddington, every 15 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev7"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.heathrowexpress.com/heathrow-airport/heathrow-airport-train-station-information",
+        "archived_url": "https://web.archive.org/web/20261202103852/https://www.heathrowexpress.com/heathrow-airport/heathrow-airport-train-station-information",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:31:40Z",
+        "quote": "There are two train stations at Heathrow: Heathrow Central and Terminal 5. The Heathrow Express and Elizabeth Line serve both stations. Heathrow Central station is within walking distance of Terminals 2 and 3",
+        "quote_lang": "en",
+        "snippet": "Heathrow Train Station Information Home page / Heathrow Airport / Heathrow's Train Station Information Heathrow Train Station Information Terminal Map Flight departures & arrivals Heathrow's Train Station Information Additional Travel Services at Heathrow Heathrow Train Stations There are two train stations at Heathrow: Heathrow Central and Terminal 5. The Heathrow Express and Elizabeth Line serve both stations. Heathrow Central station is within walking distance of Terminals 2 and 3, and a free train ride away from Terminal 4. Terminal 5 station serves Terminal 5. How many train stations does Heathrow have? Heathrow (LHR) has two main train stations: Heathrow Central station and Terminal 5 station. Closest Train Station Connection Method Terminal 2 Heathrow Central Walking Route Terminal 3 Heathrow Central Walking Route Termi",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.heathrowexpress.com/journey-planning/heathrow-london",
+        "archived_url": "https://web.archive.org/web/20261202103808/https://www.heathrowexpress.com/journey-planning/heathrow-london",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:32:23Z",
+        "quote": "Our trains take 15 minutes to travel non-stop from Heathrow Central to London Paddington, and 21 minutes from Terminal 5.",
+        "quote_lang": "en",
+        "snippet": "Heathrow Leicester to Heathrow London to Heathrow Coventry to Heathrow Reading to HeathrowPlan your fastest route from Reading to Heathrow, or Heathrow to Reading, via Paddington and the Heathrow Express. Portsmouth to Heathrow Getting from Heathrow Airport to London Heathrow Express is the fastest rail connection from Heathrow to Central London. Our trains take 15 minutes to travel non-stop from Heathrow Central to London Paddington, and 21 minutes from Terminal 5. Once you land at Heathrow, head to either Heathrow Central station or Terminal 5 station. Heathrow Central is within walking distance of Terminals 2 and 3, and a short free train ride from Terminal 4. Terminal 5 station is on the ground floor of the terminal. For passengers arriving into Terminal 2 or 3 at Heathrow Airport, simply board the Heathr",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.heathrowexpress.com/ticket-fares/pay-as-you-go",
+        "archived_url": "https://web.archive.org/web/20261202103718/https://www.heathrowexpress.com/ticket-fares/pay-as-you-go",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:30:43Z",
+        "quote": "Buying a Fully Flexible Single ticket at the station on the day will cost £26 for Standard Class and £32 for PREMIER+. But if you were to purchase an Advanced Discounted Single ticket in advance (30+ days before you travel), it will cost you just £10.",
+        "quote_lang": "en",
+        "snippet": "for a single ticket at a cost of £26, unless you have a valid Railcard applied to your Oyster Card, in which case the appropriate discount will be applied. Is it cheaper to book your Heathrow Express ticket in advance or pay on the day? Whilst you can pay as you go on Heathrow Express and buy your tickets on the day, it's not your cheapest option. Buying a Fully Flexible Single ticket at the station on the day will cost £26 for Standard Class and £32 for PREMIER+. But if you were to purchase an Advanced Discounted Single ticket in advance (30+ days before you travel), it will cost you just £10. To get the best deals when travelling on Heathrow Express, it's always best to plan your travel early and buy in advance – either online or via our app. What tickets can you buy at the station for Heathrow Express? If you’re planning to buy Heathrow Express tickets at the station, your options are limited. You can only buy Fully Flexible Single ti",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archived_url": "https://web.archive.org/web/20261202103633/https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:30:34Z",
+        "quote": "Children aged 15 and under travel for free on Heathrow Express.",
+        "quote_lang": "en",
+        "snippet": "ere arrow_forward Carnet tickets Available as a Carnet x6 or Carnet x12 in both Standard Class and PREMIER+, you'll save money on your journeys by buying your tickets in bulk. With a Carnet x6 you get 6 journeys for the price of 5, whilst a Carnet x12 will give you 12 journeys for the price of 9. All carnet options here arrow_forward Family travel Children aged 15 and under travel for free on Heathrow Express. If you're travelling as a family from Heathrow – whether to see friends or for the holiday of a lifetime – book tickets for the whole family, but only pay for the adults. Family travel benefits arrow_forward Single Ticket FAQs Can I use a single ticket to return the same day? keyboard_arrow_down Can I change my single ticket to a different time or",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.heathrowexpress.com/ticket-fares/where-to-buy",
+        "archived_url": "https://web.archive.org/web/20261202104823/https://www.heathrowexpress.com/ticket-fares/where-to-buy",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:36:49Z",
+        "quote": "You can tap in at the barriers at the station using a contactless bank card, Oyster card, Apple Pay or Google Pay. Tapping in and out at the barriers counts as pay-as-you-go, and you’ll be charged a single fare at £26.",
+        "quote_lang": "en",
+        "snippet": "e to use and quick to pay with a Credit or Debit Card. Just remember, you'll save money if you buy your tickets online – either via our website or app. Plus, it will save you time at the station too. Heathrow Express ticket offices are open from 06:10 to 22:15 Monday to Saturday and from 07:00 to 22:15 on Sundays. Tap in with contactless or Oyster You can tap in at the barriers at the station using a contactless bank card, Oyster card, Apple Pay or Google Pay. Tapping in and out at the barriers counts as pay-as-you-go, and you’ll be charged a single fare at £26. Railcard discounts are automatically applied when your Railcard is linked to your Oyster card. Where to buy FAQs Can you get your Heathrow Express tickets on the train? keyboard_arrow_down Can you get your Heathrow Express ticket through a third-party app? keyboard_arrow_down Can I use a Railcard to get a discount on Heathrow Express tickets? keyb",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archived_url": "https://web.archive.org/web/20261202103633/https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:30:34Z",
+        "quote": "The best way to buy a Heathrow Express single ticket is online or on the Heathrow Express mobile app. You can also buy one at the station",
+        "quote_lang": "en",
+        "snippet": "need. When is a Single Ticket the right one for you? A Single Ticket is the best choice for you when: You’re landing at Heathrow and need to get into London quickly You’re flying from London Heathrow without a return flight You’re catching a flight from London Heathrow and flying back to a different UK airport How can you purchase a Single Ticket? The best way to buy a Heathrow Express single ticket is online or on the Heathrow Express mobile app. You can also buy one at the station, but doing so online or via the app saves you time and hassle at the station before you hop on your train. With a single ticket, there are no time restrictions on the day – you can choose any Heathrow Express service (remember they run every 15 minutes). The only restriction is that you'll need to jump on a train on the same day you booked to trav",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev7": {
+        "url": "https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archived_url": "https://web.archive.org/web/20261202103633/https://www.heathrowexpress.com/ticket-fares/one-way",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:30:34Z",
+        "quote": "you can choose any Heathrow Express service (remember they run every 15 minutes)",
+        "quote_lang": "en",
+        "snippet": "How can you purchase a Single Ticket? The best way to buy a Heathrow Express single ticket is online or on the Heathrow Express mobile app. You can also buy one at the station, but doing so online or via the app saves you time and hassle at the station before you hop on your train. With a single ticket, there are no time restrictions on the day – you can choose any Heathrow Express service (remember they run every 15 minutes). The only restriction is that you'll need to jump on a train on the same day you booked to travel on. You can buy a fully flexible Single ticket on both Standard Class and in PREMIER+. 10% off your first purchase Download the Heathrow Express App Download our App arrow_forward The small print Travel on a fixed day Amendable (Advance Discounted Sin",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://www.heathrowexpress.com/help-centre/train-times",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:31:58Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.heathrowexpress.com/help-centre/train-times",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:31:58Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n1645907858": {
+    "id": "LHR:metro:osm-n1645907858",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminal 4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.458809,
+        "lon": -0.445472,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "London Underground",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Piccadilly line: 5.90 GBP adult pay-as-you-go single to Piccadilly Circus, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Pay as you go: touch your card on the yellow card reader at the start and at the end of the journey, or you may be charged a maximum fare",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Piccadilly line through central London: Piccadilly Circus, Leicester Square, Covent Garden, towards Cockfosters",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1645907858",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; description=Heathrow Terminal 4 - Piccadilly Line - Westbound -> to Terminal 1,2,3; level=-2; network=London Underground; network:wikidata=Q20075; operator=London Underground; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q20075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "London Underground",
+        "quote_lang": "en",
+        "snippet": "Q20075; label (en): London Underground",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHR4/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202105638/https://api.tfl.gov.uk/StopPoint/940GZZLUHR4/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:48:01Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHR4\",\"commonName\":\"Heathrow Terminal 4 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 4 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHR4\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHR4/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202105638/https://api.tfl.gov.uk/StopPoint/940GZZLUHR4/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:48:01Z",
+        "quote": "When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHR4\",\"commonName\":\"Heathrow Terminal 4 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 4 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHR4\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archived_url": "https://web.archive.org/web/20261202104907/https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:31:27Z",
+        "quote": "The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden.",
+        "quote_lang": "en",
+        "snippet": "the tube. So you can make an informed decision on the best way to travel. Grab your tickets now Purchase Your Heathrow Express Tickets Here Book Tickets arrow_forward The Heathrow Express runs non-stop from London Paddington to Heathrow, and takes just 15 minutes to arrive at Heathrow Central with an extra six minutes to reach Terminal 5 station. The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden. The average journey time on the Piccadilly Line to Heathrow from Central London is around 49 minutes. Travel need to knows Instead of getting the tube to Heathrow, hop on the Heathrow Express. Relax in your comfy seat and stretch out to enjoy your legroom. There are loads of places to store your luggage, as well as free Wi-Fi and accessible toilet",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n248576871": {
+    "id": "LHR:metro:osm-n248576871",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminal 4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.459089,
+        "lon": -0.445999,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "National Rail;Elizabeth line",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "Elizabeth line: 14.60 GBP adult pay-as-you-go single to Paddington, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "payment": {
+        "value": "Elizabeth line: contactless card or Oyster, pay as you go",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "routes": {
+        "value": "Elizabeth line to London Paddington, about 30 to 35 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/248576871",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=National Rail;Elizabeth line; operator=Heathrow Express; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://api.tfl.gov.uk/StopPoint/910GHTRWTM4/FareTo/910GPADTLL",
+        "archived_url": "https://web.archive.org/web/20261202105606/https://api.tfl.gov.uk/StopPoint/910GHTRWTM4/FareTo/910GPADTLL",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:47:57Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GHTRWTM4\",\"commonName\":\"Heathrow Terminal 4 Rail Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GPADTLL\",\"commonName\":\"Paddington\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 4 Rail Station\",\"to\":\"Paddington\",\"fromStation\":\"910GHTRWTM4\",\"toStation\":\"910GPADTLL\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line.",
+        "quote_lang": "en",
+        "snippet": ", or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick options before security. After security, each Terminal has plenty more places for eating and drinking. Terminal 2’s dining options include Leon, Shan Shui and London’s Pride. Terminal 3 has Th",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington.",
+        "quote_lang": "en",
+        "snippet": "s a world of options. Getting to Heathrow Airport by train Heathrow Airport is very well connected by rail. The Heathrow Express is the speediest option, whisking you direct from London Paddington to Terminals 2&3 in just 15 minutes, or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n5182384971": {
+    "id": "LHR:metro:osm-n5182384971",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminals 2 & 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471342,
+        "lon": -0.452483,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "London Underground",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Piccadilly line: 5.90 GBP adult pay-as-you-go single to Piccadilly Circus, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Pay as you go: touch your card on the yellow card reader at the start and at the end of the journey, or you may be charged a maximum fare",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Piccadilly line through central London: Piccadilly Circus, Leicester Square, Covent Garden, towards Cockfosters",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5182384971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=London Underground; network:wikidata=Q20075; operator=London Underground; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q20075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "London Underground",
+        "quote_lang": "en",
+        "snippet": "Q20075; label (en): London Underground",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHRC/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202103945/https://api.tfl.gov.uk/StopPoint/940GZZLUHRC/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:34:33Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHRC\",\"commonName\":\"Heathrow Terminals 2 & 3 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminals 2 & 3 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHRC\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHRC/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202103945/https://api.tfl.gov.uk/StopPoint/940GZZLUHRC/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:34:33Z",
+        "quote": "When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHRC\",\"commonName\":\"Heathrow Terminals 2 & 3 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminals 2 & 3 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHRC\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archived_url": "https://web.archive.org/web/20261202104907/https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:31:27Z",
+        "quote": "The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden.",
+        "quote_lang": "en",
+        "snippet": "the tube. So you can make an informed decision on the best way to travel. Grab your tickets now Purchase Your Heathrow Express Tickets Here Book Tickets arrow_forward The Heathrow Express runs non-stop from London Paddington to Heathrow, and takes just 15 minutes to arrive at Heathrow Central with an extra six minutes to reach Terminal 5 station. The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden. The average journey time on the Piccadilly Line to Heathrow from Central London is around 49 minutes. Travel need to knows Instead of getting the tube to Heathrow, hop on the Heathrow Express. Relax in your comfy seat and stretch out to enjoy your legroom. There are loads of places to store your luggage, as well as free Wi-Fi and accessible toilet",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n5182384972": {
+    "id": "LHR:metro:osm-n5182384972",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminal 5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.472515,
+        "lon": -0.487733,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "London Underground",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Piccadilly line: 5.90 GBP adult pay-as-you-go single to Piccadilly Circus, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Pay as you go: touch your card on the yellow card reader at the start and at the end of the journey, or you may be charged a maximum fare",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Piccadilly line through central London: Piccadilly Circus, Leicester Square, Covent Garden, towards Cockfosters",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5182384972",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-3; network=London Underground; network:wikidata=Q20075; operator=Heathrow Airport Holdings; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q20075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "London Underground",
+        "quote_lang": "en",
+        "snippet": "Q20075; label (en): London Underground",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHR5/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202104017/https://api.tfl.gov.uk/StopPoint/940GZZLUHR5/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:35:04Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHR5\",\"commonName\":\"Heathrow Terminal 5 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 5 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHR5\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://api.tfl.gov.uk/StopPoint/940GZZLUHR5/FareTo/940GZZLUPCC",
+        "archived_url": "https://web.archive.org/web/20261202104017/https://api.tfl.gov.uk/StopPoint/940GZZLUHR5/FareTo/940GZZLUPCC",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:35:04Z",
+        "quote": "When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUHR5\",\"commonName\":\"Heathrow Terminal 5 Underground Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"940GZZLUPCC\",\"commonName\":\"Piccadilly Circus Underground Station\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 5 Underground Station\",\"to\":\"Piccadilly Circus Underground Station\",\"fromStation\":\"940GZZLUHR5\",\"toStation\":\"940GZZLUPCC\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"CashSingle\",\"description\":\"CashSingle\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"7.00\",\"description\":\"CashSingle\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]},{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"5.90\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":2,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archived_url": "https://web.archive.org/web/20261202104907/https://www.heathrowexpress.com/the-route/heathrow-express-vs-the-piccadilly-line",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:31:27Z",
+        "quote": "The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden.",
+        "quote_lang": "en",
+        "snippet": "the tube. So you can make an informed decision on the best way to travel. Grab your tickets now Purchase Your Heathrow Express Tickets Here Book Tickets arrow_forward The Heathrow Express runs non-stop from London Paddington to Heathrow, and takes just 15 minutes to arrive at Heathrow Central with an extra six minutes to reach Terminal 5 station. The Piccadilly Line to Heathrow runs from Cockfosters to Heathrow Airport Terminal 4 crossing central London in the process with stations including Piccadilly Circus, Leicester Square and Covent Garden. The average journey time on the Piccadilly Line to Heathrow from Central London is around 49 minutes. Travel need to knows Instead of getting the tube to Heathrow, hop on the Heathrow Express. Relax in your comfy seat and stretch out to enjoy your legroom. There are loads of places to store your luggage, as well as free Wi-Fi and accessible toilet",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n6312643867": {
+    "id": "LHR:metro:osm-n6312643867",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hatton Cross",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.466536,
+        "lon": -0.423994,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "London Underground",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-02-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6312643867",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; network=London Underground; network:wikidata=Q20075; operator=London Underground; public_transport=station; station=subway; wheelchair=no",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q20075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "London Underground",
+        "quote_lang": "en",
+        "snippet": "Q20075; label (en): London Underground",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LHR:metro:osm-n6539853773": {
+    "id": "LHR:metro:osm-n6539853773",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminal 5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.472222,
+        "lon": -0.487725,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "National Rail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Elizabeth line: 14.60 GBP adult pay-as-you-go single to Paddington, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Elizabeth line: contactless card or Oyster, pay as you go",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Elizabeth line to London Paddington, about 30 to 35 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "step_free": {
+        "value": "Yes, step-free access to all platforms",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6539853773",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-3; network=National Rail;Elizabeth line; network:wikidata=Q26334; operator=Heathrow Express; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "National Rail",
+        "quote_lang": "en",
+        "snippet": "Q26334; label (en): National Rail",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://api.tfl.gov.uk/StopPoint/910GHTRWTM5/FareTo/910GPADTLL",
+        "archived_url": "https://web.archive.org/web/20261202104124/https://api.tfl.gov.uk/StopPoint/910GHTRWTM5/FareTo/910GPADTLL",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:35:00Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GHTRWTM5\",\"commonName\":\"Heathrow Terminal 5 Rail Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GPADTLL\",\"commonName\":\"Paddington\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminal 5 Rail Station\",\"to\":\"Paddington\",\"fromStation\":\"910GHTRWTM5\",\"toStation\":\"910GPADTLL\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line.",
+        "quote_lang": "en",
+        "snippet": ", or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick options before security. After security, each Terminal has plenty more places for eating and drinking. Terminal 2’s dining options include Leon, Shan Shui and London’s Pride. Terminal 3 has Th",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington.",
+        "quote_lang": "en",
+        "snippet": "s a world of options. Getting to Heathrow Airport by train Heathrow Airport is very well connected by rail. The Heathrow Express is the speediest option, whisking you direct from London Paddington to Terminals 2&3 in just 15 minutes, or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://www.nationalrail.co.uk/stations/heathrow-terminal-5-rail/",
+        "archived_url": "https://web.archive.org/web/20261202105125/https://www.nationalrail.co.uk/stations/heathrow-terminal-5-rail/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:38Z",
+        "quote": "Step-free category A: there is step-free access to all platforms",
+        "quote_lang": "en",
+        "snippet": "Heathrow Terminal 5 (Rail Station Only) Station | National Rail Skip to main content Advertisement Live Departures Disruptions Plan a Journey My Travel Magnifying Glass Icon Tickets, Railcards and Offers Stations Travel Information Help and Assistance Status Updates Engineering Works Home Stations Heathrow Terminal 5 (Rail Station Only) Heathrow Terminal 5 (Rail Station Only) ( HWV ) Heathrow Airport Terminal 5 station, Terminal 5, Heathrow Airport, Greater London, TW6 2GA Open in Google Maps(external link, opens in a new tab) Station managed by Heathrow Express Transport links Station highlights Station accessibility Step-free access Step-free category A: there is step-free access to all platforms Passenger Assistance meeting points, Available Lifts Icon Lifts There are lifts Toilets and baby changing Toilets Accessible toilets Changing Places toilets Baby changing Staff assistance Staff help, Available Monday to Friday : 05:00 - 00:00 Saturday : 05:00 - 00:00 Sunday : 05:00 - 00:00 Helpline, Available Help Points, Available Help Points are available inside and outside this station View live departures and arrivals Radio buttons view-live-departures-and-arrivals-_R_9j5l3j6am_ Departures Arrivals Loading schedules... Key details Ticket buying and collection Ticket Office opening hours Monday to Sunday : 05:00 - 23:59 Ticket machines, Available Lounges and waiting areas Sheltered waiting area, Available Seating area, Unavailable Station Icon Station facilities and services CCTV, Available Public Wi-Fi, Unavailable Refreshments, Unavailable At the station Help and support Customer information screens, Unavailable Information available from staff, Available Help Points, Available Announcements, Available Induction loop, Available Printed local information, Available Platform facilities The platforms are below the level of the main entrance of the station There are tactile warnings on all platforms in use How busy is the station? Usually, the following passenger levels are expected at this station. Events, seasonal trends and disruption can make the station busier than normal. We use historic travel patterns to determine how busy a station is expected to be. Find out how expected station passenger levels are calculated. Getting to and from the station Station parking No parking spaces No accessible parking spaces Drop-off / Pick-up points Drop-off / Pick-up point Cycling Bicycle storage Bicycle hire available Transport links Maps Heathrow Terminal 5 station map Find Another Station Enter station name Search ArrowRight Icon Tickets, Railcards and Offers Buying a Ticket Ticket Types Railcards Saving Money Stations and Train Companies Find a Station Find a Train Company Discover by Train Children and Families Train Travel with Children Great British Destinations Seasonal Inspiration Places to Visit by Train Destinations Trains from Paddington to Heathrow Airport Trains from Stansted Airport to London Trains to Luton Airport Trains to Manchester Airport Trains from Gatwick Airport to London Trains from St Pancras International Help and Assistance Compensation and Refunds Contact Us Complaints Passenger Assist Media Text 61016 On the Train Accessible Train Travel and Facilities Train Travel with Bicycles Train Travel with Pets Train Travel with Children Food and Drink © 2026 About This Site Accessible Information Careers Cookies Privacy Notice Terms and Conditions",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  },
+  "LHR:metro:osm-n6652280936": {
+    "id": "LHR:metro:osm-n6652280936",
+    "airport": "LHR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Terminals 2 & 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471928,
+        "lon": -0.454312,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "National Rail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-21",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "fare": {
+        "value": "Elizabeth line: 14.60 GBP adult pay-as-you-go single to Paddington, any time",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "payment": {
+        "value": "Elizabeth line: contactless card or Oyster, pay as you go",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "routes": {
+        "value": "Elizabeth line to London Paddington, about 30 to 35 minutes",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "step_free": {
+        "value": "Yes, step-free access to all platforms",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6652280936",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=National Rail;Elizabeth line; network:wikidata=Q26334; operator=Heathrow Express; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "National Rail",
+        "quote_lang": "en",
+        "snippet": "Q26334; label (en): National Rail",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://api.tfl.gov.uk/StopPoint/910GHTRWAPT/FareTo/910GPADTLL",
+        "archived_url": "https://web.archive.org/web/20261202104050/https://api.tfl.gov.uk/StopPoint/910GHTRWAPT/FareTo/910GPADTLL",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:34:56Z",
+        "quote": "\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\"",
+        "quote_lang": "en",
+        "snippet": "[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FaresSection, Tfl.Api.Presentation.Entities\",\"header\":\"Single Fare Finder\",\"index\":1,\"journey\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Journey, Tfl.Api.Presentation.Entities\",\"fromStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GHTRWAPT\",\"commonName\":\"Heathrow Terminals 2 & 3 Rail Station\",\"fareCategory\":\"All\"},\"toStation\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareStation, Tfl.Api.Presentation.Entities\",\"atcoCode\":\"910GPADTLL\",\"commonName\":\"Paddington\",\"fareCategory\":\"All\"}},\"rows\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.FareDetails, Tfl.Api.Presentation.Entities\",\"startDate\":\"2026-11-01T00:00:00Z\",\"endDate\":\"2027-11-01T00:00:00Z\",\"passengerType\":\"Adult\",\"contactlessPAYGOnlyFare\":false,\"from\":\"Heathrow Terminals 2 & 3 Rail Station\",\"to\":\"Paddington\",\"fromStation\":\"910GHTRWAPT\",\"toStation\":\"910GPADTLL\",\"displayName\":\"Default Route\",\"displayOrder\":0,\"routeDescription\":\"Default route\",\"specialFare\":false,\"throughFare\":false,\"isTour\":false,\"ticketsAvailable\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.Ticket, Tfl.Api.Presentation.Entities\",\"passengerType\":\"Adult\",\"ticketType\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketType, Tfl.Api.Presentation.Entities\",\"type\":\"Pay as you go\",\"description\":\"Pay as you go\"},\"ticketTime\":{\"$type\":\"Tfl.Api.Presentation.Entities.Fares.TicketTime, Tfl.Api.Presentation.Entities\",\"type\":\"Anytime\",\"description\":\"At any time.\"},\"cost\":\"14.60\",\"description\":\"Pay as you go\",\"mode\":\"tube\",\"displayOrder\":1,\"messages\":[]}],\"messages\":[]}],\"messages\":[{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"When you pay as you go, you must touch your card on a yellow card reader at the start and end of your journey. If you do not, you may be charged a maximum fare.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Some journeys are charged via Zone 1 irrespective of the route taken.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Paper single and return tickets are valid for travel only on the date shown on the ticket and up to 04:29 the next day.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Where a fare for a paper ticket is shown, a return journey will be double the equivalent single fare. In some cases a Day Travelcard may be cheaper.\"},{\"$type\":\"Tfl.Api.Presentation.Entities.Message, Tfl.Api.Presentation.Entities\",\"bulletOrder\":0,\"messageText\":\"Fares shown do not include travel on Gatwick Express, Heathrow Express or Southeastern high speed services unless stated.\"}]}]",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line.",
+        "quote_lang": "en",
+        "snippet": ", or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick options before security. After security, each Terminal has plenty more places for eating and drinking. Terminal 2’s dining options include Leon, Shan Shui and London’s Pride. Terminal 3 has Th",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archived_url": "https://web.archive.org/web/20261202104951/https://www.nationalrail.co.uk/destinations/trains-to-heathrow-airport/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:56Z",
+        "quote": "The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington.",
+        "quote_lang": "en",
+        "snippet": "s a world of options. Getting to Heathrow Airport by train Heathrow Airport is very well connected by rail. The Heathrow Express is the speediest option, whisking you direct from London Paddington to Terminals 2&3 in just 15 minutes, or Terminal 5 in 21 minutes. Trains leave every 15 minutes, with services starting at 4:51 and running until 23:25. The Elizabeth Line also runs from Paddington, stopping at all Heathrow terminals, and takes around 30 to 35 minutes from Paddington. The Elizabeth line also provides direct routes from other locations such as Reading and Shenfield. You can use contactless payments and Oyster on both the Heathrow Express and Elizabeth Line. Food and drink at Heathrow Airport Heathrow Airport has dining options to suit all tastes and budgets. You’ll find Pret A Manger, Caffè Nero and other quick",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://www.nationalrail.co.uk/stations/heathrow-terminal-2-3-rail/",
+        "archived_url": "https://web.archive.org/web/20261202105035/https://www.nationalrail.co.uk/stations/heathrow-terminal-2-3-rail/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:37:31Z",
+        "quote": "Step-free category A: there is step-free access to all platforms",
+        "quote_lang": "en",
+        "snippet": "Heathrow Terminals 2 & 3 (Rail Station Only) Station | National Rail Skip to main content Advertisement Live Departures Disruptions Plan a Journey My Travel Magnifying Glass Icon Tickets, Railcards and Offers Stations Travel Information Help and Assistance Status Updates Engineering Works Home Stations Heathrow Terminals 2 & 3 (Rail Station Only) Heathrow Terminals 2 & 3 (Rail Station Only) ( HXX ) Heathrow Airport Terminals 2 & 3 st, Inner Ring Road, Heathrow Airport, Greater London, TW6 1WD Open in Google Maps(external link, opens in a new tab) Station managed by Heathrow Express Transport links Tube, Metro and Tram links Bus Station highlights Station accessibility Step-free access Step-free category A: there is step-free access to all platforms Passenger Assistance meeting points, Available Lifts Icon Lifts There are lifts Toilets and baby changing Toilets Accessible toilets Changing Places toilets Baby changing Staff assistance Staff help, Available Monday to Friday : 05:00 - 00:00 Saturday : 05:00 - 00:00 Sunday : 05:00 - 00:00 Helpline, Available Help Points, Available Help Points are available inside and outside this station View live departures and arrivals Radio buttons view-live-departures-and-arrivals-_R_9j5l3j6am_ Departures Arrivals Loading schedules... Key details Ticket buying and collection Ticket Office opening hours Monday to Sunday : 05:00 - 23:59 Ticket machines, Available Lounges and waiting areas Sheltered waiting area, Available Seating area, Available Station Icon Station facilities and services CCTV, Available Public Wi-Fi, Available Refreshments, Unavailable Shops, Available At the station Help and support Customer information screens, Unavailable Information available from staff, Available Help Points, Available Announcements, Available Induction loop, Available Printed local information, Available Platform facilities The platforms are below the level of the main entrance of the station There are tactile warnings on all platforms in use How busy is the station? Usually, the following passenger levels are expected at this station. Events, seasonal trends and disruption can make the station busier than normal. We use historic travel patterns to determine how busy a station is expected to be. Find out how expected station passenger levels are calculated. Getting to and from the station Station parking No parking spaces No accessible parking spaces Drop-off / Pick-up points Drop-off / Pick-up point Cycling Bicycle storage Bicycle hire available Transport links Tube, Metro and Tram links Bus Car hire Maps Heathrow Terminals 2 & 3 station map Heathrow Terminals 2 & 3 station map (sub-surface platform level) Heathrow Terminals 2 & 3 station map (Terminal 1 concourse) Find Another Station Enter station name Search ArrowRight Icon Tickets, Railcards and Offers Buying a Ticket Ticket Types Railcards Saving Money Stations and Train Companies Find a Station Find a Train Company Discover by Train Children and Families Train Travel with Children Great British Destinations Seasonal Inspiration Places to Visit by Train Destinations Trains from Paddington to Heathrow Airport Trains from Stansted Airport to London Trains to Luton Airport Trains to Manchester Airport Trains from Gatwick Airport to London Trains from St Pancras International Help and Assistance Compensation and Refunds Contact Us Complaints Passenger Assist Media Text 61016 On the Train Accessible Train Travel and Facilities Train Travel with Bicycles Train Travel with Pets Train Travel with Children Food and Drink © 2026 About This Site Accessible Information Careers Cookies Privacy Notice Terms and Conditions",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  }
+}

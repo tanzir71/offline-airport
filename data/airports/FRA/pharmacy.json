@@ -1,0 +1,61 @@
+{
+  "FRA:pharmacy:ovt-a19a666b6e4b4d7b": {
+    "id": "FRA:pharmacy:ovt-a19a666b6e4b4d7b",
+    "airport": "FRA",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Metropolitan Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A1",
+      "geo": {
+        "lat": 50.049501,
+        "lon": 8.571362,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/50.049501/8.571362",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:42.786Z",
+        "quote": "Metropolitan Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Metropolitan Pharmacy; brand: Metropolitan Pharmacy; category: pharmacy; confidence: 0.931; sources: meta; id: a19a666b-6e4b-4d7b-b9ce-c751364fa844",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

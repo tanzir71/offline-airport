@@ -1,0 +1,78 @@
+{
+  "IST:luggage_storage:left-luggage-arrivals-floor": {
+    "id": "IST:luggage_storage:left-luggage-arrivals-floor",
+    "airport": "IST",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Left luggage office",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, next to the domestic exit, opposite exit 13",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "price": {
+        "value": "Per bag per 24 h: small 210 TRY, cabin size 270 TRY, large 550 TRY, XL 690 TRY, XXL 860 TRY (2026 tariff)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers",
+        "archived_url": "https://web.archive.org/web/20261202112437/https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Left luggage offices can be found in the iGA Istanbul Airport terminal building next to the domestic passenger exit and opposite exit number 13 on the arrivals floor.",
+        "quote_lang": "en",
+        "snippet": "nd Strategy Certificates and Awards Policies Aviation VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Airport Facilities Left Luggage Offices and Storage Lockers Left luggage offices can be found in the iGA Istanbul Airport terminal building next to the domestic passenger exit and opposite exit number 13 on the arrivals floor. The updated price tariff for 2026 is as follows: Small-sized Bag (duty-free): TRY 210 for 24 hours, Medium-sized Baggage (cabin-sized bag): TRY 270 for 24 hours, Large-sized Baggage (Maximum size hold baggage): TRY 550 for 24 hours, XL-sized Baggage (TV, surfboard, bicycle, etc.): TRY 690 for 24 hours. XXL-sized Baggage: TRY 860 for 24 hours. Lugg",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers",
+        "archived_url": "https://web.archive.org/web/20261202112437/https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Small-sized Bag (duty-free): TRY 210 for 24 hours, Medium-sized Baggage (cabin-sized bag): TRY 270 for 24 hours, Large-sized Baggage (Maximum size hold baggage): TRY 550 for 24 hours, XL-sized Baggage (TV, surfboard, bicycle, etc.): TRY 690 for 24 hours. XXL-sized Baggage: TRY 860 for 24 hours.",
+        "quote_lang": "en",
+        "snippet": "d for the searched word. Please try searching again with different words. Airport Facilities Left Luggage Offices and Storage Lockers Left luggage offices can be found in the iGA Istanbul Airport terminal building next to the domestic passenger exit and opposite exit number 13 on the arrivals floor. The updated price tariff for 2026 is as follows: Small-sized Bag (duty-free): TRY 210 for 24 hours, Medium-sized Baggage (cabin-sized bag): TRY 270 for 24 hours, Large-sized Baggage (Maximum size hold baggage): TRY 550 for 24 hours, XL-sized Baggage (TV, surfboard, bicycle, etc.): TRY 690 for 24 hours. XXL-sized Baggage: TRY 860 for 24 hours. Luggage lockers are also available near Gates 1 and 6 on the departures level of the terminal building. The updated price tariff for 2026 is as follows: Small size: TRY 210 for 24 hours, Medium size: TRY 270 for 24 hours, Large size: TRY 550 for 24 hours, XL size: TRY 690 for 24 hours, Payment Option: Cash (TL) and credit cards. Luggage Locker Dep",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://www.istairport.com/en/services/discover/airport-facilities/left-luggage-offices-and-storage-lockers",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "iso2": "FR",
+  "name": "France",
+  "demonym": "French",
+  "currency": "EUR",
+  "language": {
+    "code": "fr",
+    "name": "French",
+    "dir": "ltr"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "15",
+          "for": "ambulance"
+        },
+        {
+          "number": "17",
+          "for": "police"
+        },
+        {
+          "number": "18",
+          "for": "fire"
+        },
+        {
+          "number": "114",
+          "for": "deaf community"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, 230 V or 400 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q142",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (emergency); 15 (ambulance); 17 (police); 18 (fire); 114 (deaf community)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (emergency); 15 (ambulance); 17 (police); 18 (fire); 114 (deaf community)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q142",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C; mains voltage: 230 V, 400 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

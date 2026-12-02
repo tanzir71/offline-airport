@@ -1,0 +1,61 @@
+{
+  "DOH:prayer_room:ovt-f1cb242047fa4e5c": {
+    "id": "DOH:prayer_room:ovt-f1cb242047fa4e5c",
+    "airport": "DOH",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Blue Mosque Doha, Qatar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Main",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.261396,
+        "lon": 51.613266,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Muslim place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/25.261396/51.613266",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:44.813Z",
+        "quote": "The Blue Mosque Doha, Qatar",
+        "quote_lang": "en",
+        "snippet": "name: The Blue Mosque Doha, Qatar; category: muslim_place_of_worship; confidence: 0.808; sources: meta; id: f1cb2420-47fa-4e5c-9442-60765d51f318",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,3070 @@
+{
+  "CDG:restaurant:ovt-01ed004734db4c42": {
+    "id": "CDG:restaurant:ovt-01ed004734db4c42",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B28",
+      "geo": {
+        "lat": 49.00493,
+        "lon": 2.56211,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00493/2.56211",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul",
+        "quote_lang": "en",
+        "snippet": "name: Paul; brand: Paul; category: bakery; confidence: 0.8; sources: AllThePlaces; id: 01ed0047-34db-4c42-b5f0-d56e44331403",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-1585323c8db04e94": {
+    "id": "CDG:restaurant:ovt-1585323c8db04e94",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McCafé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A50",
+      "geo": {
+        "lat": 49.003055,
+        "lon": 2.563012,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003055/2.563012",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McCafé",
+        "quote_lang": "en",
+        "snippet": "name: McCafé; brand: McCafé; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 1585323c-8db0-4e94-95bf-244458f29ba1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-1cbd95b2c4534b49": {
+    "id": "CDG:restaurant:ovt-1cbd95b2c4534b49",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Exki",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A47",
+      "geo": {
+        "lat": 49.002652,
+        "lon": 2.562322,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vegetarian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.002652/2.562322",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Exki",
+        "quote_lang": "en",
+        "snippet": "name: Exki; brand: EXKi; category: vegetarian_restaurant; confidence: 0.774; sources: meta; id: 1cbd95b2-c453-4b49-839a-f6d3ac16e48f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-314ef1e91c8f426b": {
+    "id": "CDG:restaurant:ovt-314ef1e91c8f426b",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D51",
+      "geo": {
+        "lat": 49.00562,
+        "lon": 2.56518,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00562/2.56518",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul",
+        "quote_lang": "en",
+        "snippet": "name: Paul; brand: Paul; category: bakery; confidence: 0.8; sources: AllThePlaces; id: 314ef1e9-1c8f-426b-aa2e-c00b7f1a4547",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-369305627b6a4e96": {
+    "id": "CDG:restaurant:ovt-369305627b6a4e96",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D58",
+      "geo": {
+        "lat": 49.00486,
+        "lon": 2.56677,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00486/2.56677",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: 36930562-7b6a-4e96-a18b-90bfcb4be9c9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-38e46f7d4156444a": {
+    "id": "CDG:restaurant:ovt-38e46f7d4156444a",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McCafé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F21",
+      "geo": {
+        "lat": 49.005159,
+        "lon": 2.574158,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005159/2.574158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McCafé",
+        "quote_lang": "en",
+        "snippet": "name: McCafé; brand: McCafé; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 38e46f7d-4156-444a-980f-2537e1e256d6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-3a02a9132a0a4302": {
+    "id": "CDG:restaurant:ovt-3a02a9132a0a4302",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Yo sushi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F54",
+      "geo": {
+        "lat": 49.006255,
+        "lon": 2.5788,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.006255/2.5788",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Yo sushi",
+        "quote_lang": "en",
+        "snippet": "name: Yo sushi; brand: Yo Sushi; category: sushi_restaurant; confidence: 0.973; sources: meta; id: 3a02a913-2a0a-4302-b91b-54042f4d5740",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-3fd2c0894ba34c6e": {
+    "id": "CDG:restaurant:ovt-3fd2c0894ba34c6e",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pergola Cafė",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 49.012338,
+        "lon": 2.558257,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.012338/2.558257",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Pergola Cafė",
+        "quote_lang": "en",
+        "snippet": "name: Pergola Cafė; category: cafe; confidence: 0.609; sources: meta; id: 3fd2c089-4ba3-4c6e-9a98-44611d4a7eaa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-4185bca0ef314719": {
+    "id": "CDG:restaurant:ovt-4185bca0ef314719",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "M&M's Store",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D59",
+      "geo": {
+        "lat": 49.004662,
+        "lon": 2.567303,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004662/2.567303",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "M&M's Store",
+        "quote_lang": "en",
+        "snippet": "name: M&M's Store; category: candy_store; confidence: 0.793; sources: meta; id: 4185bca0-ef31-4719-bb6b-a005d6ee4665",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-4da4e204c17848c2": {
+    "id": "CDG:restaurant:ovt-4da4e204c17848c2",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.012576,
+        "lon": 2.558564,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.012576/2.558564",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 1; sources: meta, Uberall; id: 4da4e204-c178-48c2-8c26-4b4dfcb6b717",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-4f7ce145b4774040": {
+    "id": "CDG:restaurant:ovt-4f7ce145b4774040",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Le Fauchon",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A47",
+      "geo": {
+        "lat": 49.0026,
+        "lon": 2.562428,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.0026/2.562428",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Le Fauchon",
+        "quote_lang": "en",
+        "snippet": "name: Le Fauchon; category: restaurant; confidence: 0.899; sources: meta; id: 4f7ce145-b477-4040-b0e0-7039f2e68ca0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-6286a82bef2d42e2": {
+    "id": "CDG:restaurant:ovt-6286a82bef2d42e2",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Naked",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate L48",
+      "geo": {
+        "lat": 49.007026,
+        "lon": 2.584819,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.007026/2.584819",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Naked",
+        "quote_lang": "en",
+        "snippet": "name: Naked; category: restaurant; confidence: 0.978; sources: meta; id: 6286a82b-ef2d-42e2-8dfd-f6ba915bde5d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-638bde7870bd4707": {
+    "id": "CDG:restaurant:ovt-638bde7870bd4707",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hippopotamus",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.014501,
+        "lon": 2.541919,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.014501/2.541919",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Hippopotamus",
+        "quote_lang": "en",
+        "snippet": "name: Hippopotamus; category: fast_food_restaurant; confidence: 0.956; sources: meta; id: 638bde78-70bd-4707-a75f-49fb80d3472b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-69e1d6d161e843c5": {
+    "id": "CDG:restaurant:ovt-69e1d6d161e843c5",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks - Terminal 2BD",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004498,
+        "lon": 2.564172,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004498/2.564172",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks - Terminal 2BD",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks - Terminal 2BD; brand: Starbucks; category: coffee_shop; confidence: 0.929; sources: meta; id: 69e1d6d1-61e8-43c5-b46d-1338f6d4a059",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-6aa5c9d80a684902": {
+    "id": "CDG:restaurant:ovt-6aa5c9d80a684902",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks-Terminal 1-Paris Charles de Gaulle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.015334,
+        "lon": 2.541795,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.015334/2.541795",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks-Terminal 1-Paris Charles de Gaulle",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks-Terminal 1-Paris Charles de Gaulle; brand: Starbucks; category: coffee_shop; confidence: 0.771; sources: meta; id: 6aa5c9d8-0a68-4902-a038-86b4a77644a8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-6ef214b55ac94968": {
+    "id": "CDG:restaurant:ovt-6ef214b55ac94968",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.01424,
+        "lon": 2.54187,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.01424/2.54187",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: 6ef214b5-5ac9-4968-8b68-e87b01eaaf1a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-74b01fcff1004713": {
+    "id": "CDG:restaurant:ovt-74b01fcff1004713",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ramen Jiro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.00529,
+        "lon": 2.578398,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00529/2.578398",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Ramen Jiro",
+        "quote_lang": "en",
+        "snippet": "name: Ramen Jiro; category: japanese_restaurant; confidence: 0.633; sources: meta; id: 74b01fcf-f100-4713-8f26-420b6c5b0f02",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-7d09b4969ef942b8": {
+    "id": "CDG:restaurant:ovt-7d09b4969ef942b8",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003425,
+        "lon": 2.574084,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003425/2.574084",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.998; sources: meta; id: 7d09b496-9ef9-42b8-9776-4720aa0461d3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-7d436e0c38c54c58": {
+    "id": "CDG:restaurant:ovt-7d436e0c38c54c58",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004396,
+        "lon": 2.562095,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004396/2.562095",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 1; sources: meta, Uberall; id: 7d436e0c-38c5-4c58-bc79-54d2f9b5a981",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-7e7e76da1eef4315": {
+    "id": "CDG:restaurant:ovt-7e7e76da1eef4315",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate L30",
+      "geo": {
+        "lat": 49.002064,
+        "lon": 2.585441,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.002064/2.585441",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 0.994; sources: meta; id: 7e7e76da-1eef-4315-8702-5c526681358f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-80125ea665484ac9": {
+    "id": "CDG:restaurant:ovt-80125ea665484ac9",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.002779,
+        "lon": 2.566983,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.002779/2.566983",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul",
+        "quote_lang": "en",
+        "snippet": "name: Paul; brand: Paul; category: bakery; confidence: 0.8; sources: AllThePlaces; id: 80125ea6-6548-4ac9-8087-916e45f462df",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-854a97d2537c4769": {
+    "id": "CDG:restaurant:ovt-854a97d2537c4769",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "EXKi Roissy CDG Terminal 2G",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.00545,
+        "lon": 2.601687,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00545/2.601687",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "EXKi Roissy CDG Terminal 2G",
+        "quote_lang": "en",
+        "snippet": "name: EXKi Roissy CDG Terminal 2G; category: restaurant; confidence: 0.964; sources: meta; id: 854a97d2-537c-4769-b964-c4bb6f3eefb7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-8cb6f80e06174a70": {
+    "id": "CDG:restaurant:ovt-8cb6f80e06174a70",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bert's Cafe Contemporain Aeropott Paris Charles De Gaulle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003128,
+        "lon": 2.568075,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003128/2.568075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Bert's Cafe Contemporain Aeropott Paris Charles De Gaulle",
+        "quote_lang": "en",
+        "snippet": "name: Bert's Cafe Contemporain Aeropott Paris Charles De Gaulle; category: cafe; confidence: 0.948; sources: meta; id: 8cb6f80e-0617-4a70-a2f2-15b2e54b7ce6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-934929bb22054f8d": {
+    "id": "CDG:restaurant:ovt-934929bb22054f8d",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Brioche Dorée - Terminal 2D - Portes D68 - D69",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004648,
+        "lon": 2.568501,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004648/2.568501",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Brioche Dorée - Terminal 2D - Portes D68 - D69",
+        "quote_lang": "en",
+        "snippet": "name: Brioche Dorée - Terminal 2D - Portes D68 - D69; brand: Brioche Dorée Romania; category: bakery; confidence: 0.784; sources: meta; id: 934929bb-2205-4f8d-902d-8107e2beea87",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-93a05a7f7be24d0e": {
+    "id": "CDG:restaurant:ovt-93a05a7f7be24d0e",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "TEPPAN Daily Marx Cuisine",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.01413,
+        "lon": 2.542122,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.01413/2.542122",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "TEPPAN Daily Marx Cuisine",
+        "quote_lang": "en",
+        "snippet": "name: TEPPAN Daily Marx Cuisine; category: japanese_restaurant; confidence: 0.789; sources: meta; id: 93a05a7f-7be2-4d0e-8561-25d5f8e6c602",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-a0be2acbbfe7406f": {
+    "id": "CDG:restaurant:ovt-a0be2acbbfe7406f",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McCafé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004204,
+        "lon": 2.564664,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004204/2.564664",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McCafé",
+        "quote_lang": "en",
+        "snippet": "name: McCafé; brand: McCafé; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: a0be2acb-bfe7-406f-aa33-43261f71e96a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-ac05cb2e59ef4733": {
+    "id": "CDG:restaurant:ovt-ac05cb2e59ef4733",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Maison du Chocolat",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F36",
+      "geo": {
+        "lat": 49.005641,
+        "lon": 2.575117,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005641/2.575117",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "La Maison du Chocolat",
+        "quote_lang": "en",
+        "snippet": "name: La Maison du Chocolat; brand: La Maison du Chocolat; category: chocolatier; confidence: 0.889; sources: meta; id: ac05cb2e-59ef-4733-aef4-39c5c9ec2c18",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-af2ee9709e8f4bc6": {
+    "id": "CDG:restaurant:ovt-af2ee9709e8f4bc6",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ladurée",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004171,
+        "lon": 2.585165,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004171/2.585165",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Ladurée",
+        "quote_lang": "en",
+        "snippet": "name: Ladurée; brand: Ladurée; category: bakery; confidence: 0.976; sources: meta; id: af2ee970-9e8f-4bc6-a2a8-78c7695e4996",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-b1b1b03794b9436c": {
+    "id": "CDG:restaurant:ovt-b1b1b03794b9436c",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Brioche Dorée - Terminal 2D - Portes D54 - D55",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D58",
+      "geo": {
+        "lat": 49.004919,
+        "lon": 2.566778,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004919/2.566778",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Brioche Dorée - Terminal 2D - Portes D54 - D55",
+        "quote_lang": "en",
+        "snippet": "name: Brioche Dorée - Terminal 2D - Portes D54 - D55; brand: Brioche Dorée Romania; category: bakery; confidence: 0.966; sources: meta; id: b1b1b037-94b9-436c-a840-fd5975eeb089",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-b4d0e90bbee541aa": {
+    "id": "CDG:restaurant:ovt-b4d0e90bbee541aa",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Roissy CDG",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.005008,
+        "lon": 2.589689,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005008/2.589689",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Roissy CDG",
+        "quote_lang": "en",
+        "snippet": "name: Roissy CDG; brand: Exki; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: b4d0e90b-bee5-41aa-99cb-c1e55040a7db",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-b670920002fb439c": {
+    "id": "CDG:restaurant:ovt-b670920002fb439c",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.014373,
+        "lon": 2.541884,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.014373/2.541884",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.999; sources: meta; id: b6709200-02fb-439c-ac0c-278501bcd03f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-b7796561808f4dc4": {
+    "id": "CDG:restaurant:ovt-b7796561808f4dc4",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ladurée Roissy Terminal 2F Zone publique",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.005259,
+        "lon": 2.57686,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005259/2.57686",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Ladurée Roissy Terminal 2F Zone publique",
+        "quote_lang": "en",
+        "snippet": "name: Ladurée Roissy Terminal 2F Zone publique; brand: Ladurée; category: bakery; confidence: 0.996; sources: meta; id: b7796561-808f-4dc4-b43d-39e558dfe3fa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-b96b577c6fed4d0d": {
+    "id": "CDG:restaurant:ovt-b96b577c6fed4d0d",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.0141,
+        "lon": 2.5419,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.0141/2.5419",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul",
+        "quote_lang": "en",
+        "snippet": "name: Paul; brand: Paul; category: bakery; confidence: 0.954; sources: AllThePlaces; id: b96b577c-6fed-4d0d-be05-c5ae1257ba8f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-ba855274848b4f9e": {
+    "id": "CDG:restaurant:ovt-ba855274848b4f9e",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.0028,
+        "lon": 2.57705,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.0028/2.57705",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.987; sources: AllThePlaces; id: ba855274-848b-4f9e-87c7-6e1410f79d58",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-bb7ffd94e45f4513": {
+    "id": "CDG:restaurant:ovt-bb7ffd94e45f4513",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Brioche Dorée",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.01437,
+        "lon": 2.54178,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.01437/2.54178",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Brioche Dorée",
+        "quote_lang": "en",
+        "snippet": "name: Brioche Dorée; brand: Brioche Dorée; category: bakery; confidence: 0.979; sources: AllThePlaces; id: bb7ffd94-e45f-4513-809f-5c2a43ea1e43",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-c99ef7dd8b8f49a3": {
+    "id": "CDG:restaurant:ovt-c99ef7dd8b8f49a3",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Café Eiffel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003423,
+        "lon": 2.576786,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003423/2.576786",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Café Eiffel",
+        "quote_lang": "en",
+        "snippet": "name: Café Eiffel; category: cafe; confidence: 0.972; sources: meta; id: c99ef7dd-8b8f-49a3-981f-032ff5e274d5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-ce20d8c1ddbb45e4": {
+    "id": "CDG:restaurant:ovt-ce20d8c1ddbb45e4",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.005175,
+        "lon": 2.577843,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005175/2.577843",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 1; sources: meta, Uberall; id: ce20d8c1-ddbb-45e4-865c-bf7db7aa5866",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-d0dfd9288eb041d1": {
+    "id": "CDG:restaurant:ovt-d0dfd9288eb041d1",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bellota-Bellota",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F53",
+      "geo": {
+        "lat": 49.006447,
+        "lon": 2.578835,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Spanish restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.006447/2.578835",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Bellota-Bellota",
+        "quote_lang": "en",
+        "snippet": "name: Bellota-Bellota; brand: Bellota-Bellota®; category: spanish_restaurant; confidence: 0.991; sources: meta; id: d0dfd928-8eb0-41d1-90d0-c40bc448ac96",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-d407c1e787624e21": {
+    "id": "CDG:restaurant:ovt-d407c1e787624e21",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 24",
+      "geo": {
+        "lat": 49.0151,
+        "lon": 2.54495,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.0151/2.54495",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: d407c1e7-8762-4e21-adcb-d78f551c0cb5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-db5a21d2f3a342c8": {
+    "id": "CDG:restaurant:ovt-db5a21d2f3a342c8",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.00555,
+        "lon": 2.60203,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00555/2.60203",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.954; sources: AllThePlaces; id: db5a21d2-f3a3-42c8-927e-e16616f85419",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-db98d667b624451f": {
+    "id": "CDG:restaurant:ovt-db98d667b624451f",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "I Love Paris by Guy Martin",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004206,
+        "lon": 2.584973,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "French restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.004206/2.584973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "I Love Paris by Guy Martin",
+        "quote_lang": "en",
+        "snippet": "name: I Love Paris by Guy Martin; category: french_restaurant; confidence: 0.981; sources: meta; id: db98d667-b624-451f-8e3f-08f07eee3d03",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-db9c15e726c44a4b": {
+    "id": "CDG:restaurant:ovt-db9c15e726c44a4b",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A50",
+      "geo": {
+        "lat": 49.002885,
+        "lon": 2.56397,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.002885/2.56397",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee; brand: Starbucks; category: coffee_shop; confidence: 0.955; sources: meta; id: db9c15e7-26c4-4a4b-98e3-3bc064da5d22",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-e62e0ea9c38d41b2": {
+    "id": "CDG:restaurant:ovt-e62e0ea9c38d41b2",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McCafé",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003355,
+        "lon": 2.574217,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003355/2.574217",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McCafé",
+        "quote_lang": "en",
+        "snippet": "name: McCafé; brand: McCafé; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: e62e0ea9-c38d-41b2-bca5-59a5eb2c2884",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-e9f1dadf19404e57": {
+    "id": "CDG:restaurant:ovt-e9f1dadf19404e57",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003237,
+        "lon": 2.564174,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003237/2.564174",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.999; sources: meta; id: e9f1dadf-1940-4e57-8915-755bd9c468a6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-ec07df37a7f948e9": {
+    "id": "CDG:restaurant:ovt-ec07df37a7f948e9",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Exki",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F46",
+      "geo": {
+        "lat": 49.006241,
+        "lon": 2.578778,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Vegetarian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.006241/2.578778",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Exki",
+        "quote_lang": "en",
+        "snippet": "name: Exki; category: vegetarian_restaurant; confidence: 0.695; sources: meta; id: ec07df37-a7f9-48e9-9d86-bc6b5986af7e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-eddb4356f7c244bb": {
+    "id": "CDG:restaurant:ovt-eddb4356f7c244bb",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Eat Healthy Be Happy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate L46",
+      "geo": {
+        "lat": 49.006716,
+        "lon": 2.584769,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.006716/2.584769",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Eat Healthy Be Happy",
+        "quote_lang": "en",
+        "snippet": "name: Eat Healthy Be Happy; category: cafe; confidence: 0.718; sources: meta; id: eddb4356-f7c2-44bb-8c4b-5eda04087547",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-ef24f212b8d54c89": {
+    "id": "CDG:restaurant:ovt-ef24f212b8d54c89",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate L26",
+      "geo": {
+        "lat": 49.00291,
+        "lon": 2.585039,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.00291/2.585039",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.991; sources: meta; id: ef24f212-b8d5-4c89-acde-0544d84f664d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-f107c3679dfe4c05": {
+    "id": "CDG:restaurant:ovt-f107c3679dfe4c05",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul at Charles De Gaulle",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F53",
+      "geo": {
+        "lat": 49.006398,
+        "lon": 2.578872,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.006398/2.578872",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul at Charles De Gaulle",
+        "quote_lang": "en",
+        "snippet": "name: Paul at Charles De Gaulle; category: cafe; confidence: 0.993; sources: meta; id: f107c367-9dfe-4c05-85c1-04248e449547",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-f8466871933b4377": {
+    "id": "CDG:restaurant:ovt-f8466871933b4377",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Brioche Dorée",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.0125,
+        "lon": 2.55893,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.0125/2.55893",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Brioche Dorée",
+        "quote_lang": "en",
+        "snippet": "name: Brioche Dorée; brand: Brioche Dorée; category: bakery; confidence: 0.954; sources: AllThePlaces; id: f8466871-933b-4377-ac9f-33796c36cceb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-f9382fb11ffa4feb": {
+    "id": "CDG:restaurant:ovt-f9382fb11ffa4feb",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paul",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.005436,
+        "lon": 2.603731,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005436/2.603731",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Paul",
+        "quote_lang": "en",
+        "snippet": "name: Paul; brand: Paul; category: bakery; confidence: 0.954; sources: AllThePlaces; id: f9382fb1-1ffa-4feb-86df-1af27716ae26",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-f9e21bb2dfe44aba": {
+    "id": "CDG:restaurant:ovt-f9e21bb2dfe44aba",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Frenchy's Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003174,
+        "lon": 2.565215,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "French restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.003174/2.565215",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "Frenchy's Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Frenchy's Bistro; category: french_restaurant; confidence: 0.904; sources: meta; id: f9e21bb2-dfe4-4aba-822b-18dc676d31a9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:restaurant:ovt-fd7e38be937b4025": {
+    "id": "CDG:restaurant:ovt-fd7e38be937b4025",
+    "airport": "CDG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The French Taste",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F45",
+      "geo": {
+        "lat": 49.005947,
+        "lon": 2.578547,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.005947/2.578547",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "The French Taste",
+        "quote_lang": "en",
+        "snippet": "name: The French Taste; category: restaurant; confidence: 0.986; sources: meta; id: fd7e38be-937b-4025-a93f-c63db0e48c0f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

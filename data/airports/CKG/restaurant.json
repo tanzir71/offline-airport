@@ -1,0 +1,181 @@
+{
+  "CKG:restaurant:ovt-27a0137410b94886": {
+    "id": "CKG:restaurant:ovt-27a0137410b94886",
+    "airport": "CKG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en",
+      "local": "星巴克"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate G03",
+      "geo": {
+        "lat": 29.715312,
+        "lon": 106.654732,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/29.715312/106.654732",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "星巴克",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克; brand: 星巴克; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 27a01374-10b9-4886-b672-1309417e09e2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:restaurant:ovt-47810b3957c0401c": {
+    "id": "CKG:restaurant:ovt-47810b3957c0401c",
+    "airport": "CKG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Runn Ramen (Plaza Premium Lounge CKG, T3)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E10",
+      "geo": {
+        "lat": 29.713998,
+        "lon": 106.650295,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/29.713998/106.650295",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "Runn Ramen (Plaza Premium Lounge CKG, T3)",
+        "quote_lang": "en",
+        "snippet": "name: Runn Ramen (Plaza Premium Lounge CKG, T3); brand: Airport Dining; category: restaurant; confidence: 0.907; sources: meta; id: 47810b39-57c0-401c-824a-32bd80c78fd6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:restaurant:ovt-a8ef7efa28af46ac": {
+    "id": "CKG:restaurant:ovt-a8ef7efa28af46ac",
+    "airport": "CKG",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee shop",
+      "lang": "en",
+      "local": "星巴克(江北机场T3国内出发内店)"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.71156,
+        "lon": 106.65519,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/29.71156/106.65519",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "星巴克(江北机场T3国内出发内店)",
+        "quote_lang": "zh",
+        "snippet": "name: 星巴克(江北机场T3国内出发内店); category: coffee_shop; confidence: 0.85; sources: Microsoft; id: a8ef7efa-28af-46ac-b089-9924e91c759f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

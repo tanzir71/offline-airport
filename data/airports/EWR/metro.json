@@ -1,0 +1,377 @@
+{
+  "EWR:metro:osm-n7754734426": {
+    "id": "EWR:metro:osm-n7754734426",
+    "airport": "EWR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.687353,
+        "lon": -74.190772,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Port Authority of New York and New Jersey",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7754734426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain Newark; operator=Alstom; operator:wikidata=Q908666; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q908666",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Port Authority of New York and New Jersey",
+        "quote_lang": "en",
+        "snippet": "Q908666; label (en): Port Authority of New York and New Jersey",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:metro:osm-n7754734427": {
+    "id": "EWR:metro:osm-n7754734427",
+    "airport": "EWR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "P3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.689647,
+        "lon": -74.187375,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Port Authority of New York and New Jersey",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7754734427",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain Newark; operator=Alstom; operator:wikidata=Q908666; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q908666",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Port Authority of New York and New Jersey",
+        "quote_lang": "en",
+        "snippet": "Q908666; label (en): Port Authority of New York and New Jersey",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:metro:osm-n7754734429": {
+    "id": "EWR:metro:osm-n7754734429",
+    "airport": "EWR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal B",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.690757,
+        "lon": -74.176632,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Port Authority of New York and New Jersey",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7754734429",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain Newark; operator=Alstom; operator:wikidata=Q908666; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q908666",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Port Authority of New York and New Jersey",
+        "quote_lang": "en",
+        "snippet": "Q908666; label (en): Port Authority of New York and New Jersey",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:metro:osm-n7754734430": {
+    "id": "EWR:metro:osm-n7754734430",
+    "airport": "EWR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal C",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.695997,
+        "lon": -74.177522,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Port Authority of New York and New Jersey",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7754734430",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain Newark; operator=Alstom; operator:wikidata=Q908666; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q908666",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Port Authority of New York and New Jersey",
+        "quote_lang": "en",
+        "snippet": "Q908666; label (en): Port Authority of New York and New Jersey",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "EWR:metro:osm-n7754734431": {
+    "id": "EWR:metro:osm-n7754734431",
+    "airport": "EWR",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "P4",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.696751,
+        "lon": -74.182182,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Port Authority of New York and New Jersey",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-20",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7754734431",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:55.097Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=AirTrain Newark; operator=Alstom; operator:wikidata=Q908666; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q908666",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Port Authority of New York and New Jersey",
+        "quote_lang": "en",
+        "snippet": "Q908666; label (en): Port Authority of New York and New Jersey",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

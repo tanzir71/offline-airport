@@ -1,0 +1,77 @@
+{
+  "DCA:atm:osm-n993824455": {
+    "id": "DCA:atm:osm-n993824455",
+    "airport": "DCA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Capital One",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D36",
+      "geo": {
+        "lat": 38.855648,
+        "lon": -77.043591,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Capital One",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-17",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/993824455",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:47.668Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Capital One; brand:wikidata=Q1034654; operator=Capital One; operator:wikidata=Q1034654",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1034654",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Capital One",
+        "quote_lang": "en",
+        "snippet": "Q1034654; label (en): Capital One",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

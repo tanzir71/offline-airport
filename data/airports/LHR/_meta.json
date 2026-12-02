@@ -1,0 +1,131 @@
+{
+  "iata": "LHR",
+  "name": "London Heathrow Airport",
+  "short_name": "London Heathrow",
+  "city": "London",
+  "country": "GB",
+  "tz": "Europe/London",
+  "terminals": [
+    "T1",
+    "T2",
+    "T3",
+    "T4",
+    "T5"
+  ],
+  "levels": [],
+  "gates": [
+    "1-42",
+    "223-236",
+    "401-432",
+    "611-616",
+    "A1-A26",
+    "B31-B49",
+    "C52-C66"
+  ],
+  "bbox": [
+    -0.4944,
+    51.456,
+    -0.4151,
+    51.4795
+  ],
+  "same_city": [
+    {
+      "iata": "LGW",
+      "name": "London Gatwick"
+    },
+    {
+      "iata": "STN",
+      "name": "London Stansted"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "Terminals 2 to 5",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "SIM cards: Sim Local in arrivals",
+        "title_wide": "SIM: Sim Local in arrivals",
+        "text": "Sim Local stores in the arrivals of T2, T3, T4 and T5, open from 05:30 or 06:00. eSIM kiosks in the T2 and T5 baggage halls, 24 h.",
+        "text_wide": "Stores in T2 to T5 arrivals. eSIM kiosks in the T2 and T5 baggage halls, 24 h.",
+        "short": "Sim Local, all terminals",
+        "where": "Arrivals · T2 to T5",
+        "where_wide": "Arrivals · T2 to T5",
+        "warning": "Nobody has checked the airport Wi-Fi yet. Look for the network name on signs.",
+        "warning_short": "Airport Wi-Fi not checked yet.",
+        "refs": [
+          {
+            "record_id": "LHR:sim_kiosk:sim-local-t3-arrivals",
+            "field": "hours"
+          },
+          {
+            "record_id": "LHR:sim_kiosk:ovt-b8238a4932454509",
+            "field": "hours"
+          },
+          {
+            "record_id": "LHR:sim_kiosk:sim-local-esim-kiosk-t5-baggage-hall",
+            "field": "hours"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Tap a contactless card",
+        "text": "The Tube, the Elizabeth line and Heathrow Express all take contactless cards at the gates. Global Exchange counters in arrivals, 05:00 to 22:00.",
+        "text_wide": "Trains take contactless cards. Global Exchange in arrivals, 05:00 to 22:00.",
+        "short": "Contactless at the gates",
+        "where": "Arrivals · Global Exchange, T2 to T5",
+        "where_wide": "Arrivals · T2 to T5",
+        "warning": "On the Tube, touch in and out on the yellow reader, or you may pay a maximum fare.",
+        "warning_short": "Touch in and out on the Tube.",
+        "refs": [
+          {
+            "record_id": "LHR:metro:osm-n5182384971",
+            "field": "payment"
+          },
+          {
+            "record_id": "LHR:metro:heathrow-express",
+            "field": "payment"
+          },
+          {
+            "record_id": "LHR:currency_exchange:global-exchange-t2-arrivals",
+            "field": "hours"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Train to central London",
+        "title_wide": "Tube, Elizabeth line or Express",
+        "text": "Piccadilly line 5.90 GBP through central London. Elizabeth line 14.60 GBP, about 30 to 35 min to Paddington. Heathrow Express 26 GBP, 15 to 21 min.",
+        "text_wide": "Tube 5.90 GBP, Elizabeth line 14.60 GBP, Heathrow Express 26 GBP on the day.",
+        "short": "Tube, Elizabeth line, Express",
+        "where": "Heathrow Central (T2 and T3), T4 and T5 stations",
+        "where_wide": "Stations at T2–3, T4 and T5",
+        "warning": "Heathrow Express costs 26 GBP on the day but 10 GBP booked 30 or more days ahead. Last trains are not checked yet.",
+        "warning_short": "Last trains not checked yet.",
+        "refs": [
+          {
+            "record_id": "LHR:metro:osm-n5182384971",
+            "field": "fare"
+          },
+          {
+            "record_id": "LHR:metro:osm-n6652280936",
+            "field": "fare"
+          },
+          {
+            "record_id": "LHR:metro:heathrow-express",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "nearest": [
+    "LHR:sim_kiosk:ovt-b8238a4932454509",
+    "LHR:sim_kiosk:sim-local-esim-kiosk-t2-baggage-hall",
+    "LHR:currency_exchange:global-exchange-t2-arrivals",
+    "LHR:metro:heathrow-express",
+    "LHR:metro:osm-n6652280936",
+    "LHR:metro:osm-n5182384971"
+  ]
+}

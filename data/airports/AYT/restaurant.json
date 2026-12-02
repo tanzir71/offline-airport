@@ -1,0 +1,1418 @@
+{
+  "AYT:restaurant:ovt-0d07f210043b4292": {
+    "id": "AYT:restaurant:ovt-0d07f210043b4292",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sbarro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.904331,
+        "lon": 30.801876,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.904331/30.801876",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Sbarro",
+        "quote_lang": "en",
+        "snippet": "name: Sbarro; brand: Sbarro; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 0d07f210-043b-4292-ba07-ad10d09fb62e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-0eede0feed9b4126": {
+    "id": "AYT:restaurant:ovt-0eede0feed9b4126",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pinion",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 4",
+      "geo": {
+        "lat": 36.911996,
+        "lon": 30.801629,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.911996/30.801629",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Pinion",
+        "quote_lang": "en",
+        "snippet": "name: Pinion; category: cafe; confidence: 0.75; sources: meta; id: 0eede0fe-ed9b-4126-a4f3-bfc9796a080b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-0ff32b11e97c46fe": {
+    "id": "AYT:restaurant:ovt-0ff32b11e97c46fe",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Popeyes Louisiana Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.914747,
+        "lon": 30.802646,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914747/30.802646",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Popeyes Louisiana Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Popeyes Louisiana Kitchen; brand: Popeyes Louisiana Kitchen; category: chicken_restaurant; confidence: 0.759; sources: meta; id: 0ff32b11-e97c-46fe-8c28-937223acc037",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-2d6d5d9119554e25": {
+    "id": "AYT:restaurant:ovt-2d6d5d9119554e25",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Sausage Factory",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 2",
+      "geo": {
+        "lat": 36.897839,
+        "lon": 30.801325,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.897839/30.801325",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "The Sausage Factory",
+        "quote_lang": "en",
+        "snippet": "name: The Sausage Factory; category: fast_food_restaurant; confidence: 0.754; sources: meta; id: 2d6d5d91-1955-4e25-8f7d-814ec0147bcf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-3444e0f312ea4a4a": {
+    "id": "AYT:restaurant:ovt-3444e0f312ea4a4a",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Antalya Dış Hatlar T1 Ps",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.9144,
+        "lon": 30.8027,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.9144/30.8027",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Antalya Dış Hatlar T1 Ps",
+        "quote_lang": "en",
+        "snippet": "name: Antalya Dış Hatlar T1 Ps; brand: Popeyes; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 3444e0f3-12ea-4a4a-89df-3017646f44d8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-689f224a9b484b76": {
+    "id": "AYT:restaurant:ovt-689f224a9b484b76",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 2",
+      "geo": {
+        "lat": 36.898698,
+        "lon": 30.801434,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.898698/30.801434",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.997; sources: meta; id: 689f224a-9b48-4b76-b19b-8929d5c3d183",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-6bbe5776c2d4415d": {
+    "id": "AYT:restaurant:ovt-6bbe5776c2d4415d",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "AntaLya Lara BaLıkçıLar Derneği",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 36.914957,
+        "lon": 30.802139,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914957/30.802139",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "AntaLya Lara BaLıkçıLar Derneği",
+        "quote_lang": "en",
+        "snippet": "name: AntaLya Lara BaLıkçıLar Derneği; category: seafood_restaurant; confidence: 0.726; sources: meta; id: 6bbe5776-c2d4-415d-a8f4-56ad05741559",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-743b19d53f61414a": {
+    "id": "AYT:restaurant:ovt-743b19d53f61414a",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Via Pub",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 5",
+      "geo": {
+        "lat": 36.912453,
+        "lon": 30.801702,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912453/30.801702",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Via Pub",
+        "quote_lang": "en",
+        "snippet": "name: Via Pub; category: cafe; confidence: 0.809; sources: meta; id: 743b19d5-3f61-414a-89ca-f4bd934eafe3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-825719e724fb4103": {
+    "id": "AYT:restaurant:ovt-825719e724fb4103",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Puro Gusto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.899442,
+        "lon": 30.800711,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.899442/30.800711",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Puro Gusto",
+        "quote_lang": "en",
+        "snippet": "name: Puro Gusto; category: coffee_shop; confidence: 0.779; sources: meta; id: 825719e7-24fb-4103-9e8a-7f2aead0a9ab",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-844d63dc9def460f": {
+    "id": "AYT:restaurant:ovt-844d63dc9def460f",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Taksiciler Kahvesi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.909154,
+        "lon": 30.802315,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.909154/30.802315",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Taksiciler Kahvesi",
+        "quote_lang": "en",
+        "snippet": "name: Taksiciler Kahvesi; category: cafe; confidence: 0.77; sources: meta; id: 844d63dc-9def-460f-8b8a-3e7bcc10b3c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-89eb9081d6094437": {
+    "id": "AYT:restaurant:ovt-89eb9081d6094437",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.900127,
+        "lon": 30.801597,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.900127/30.801597",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 89eb9081-d609-4437-aad8-7e26d6929069",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-9fcdf223de43426f": {
+    "id": "AYT:restaurant:ovt-9fcdf223de43426f",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.913994,
+        "lon": 30.802795,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.913994/30.802795",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.996; sources: meta; id: 9fcdf223-de43-426f-a0b4-8547a9eaae53",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-a224ca676d7e43bc": {
+    "id": "AYT:restaurant:ovt-a224ca676d7e43bc",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Rigoletto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.912628,
+        "lon": 30.802475,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912628/30.802475",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Cafe Rigoletto",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Rigoletto; category: cafe; confidence: 0.982; sources: meta; id: a224ca67-6d7e-43bc-80f1-b624649e9395",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-a613dbed1f1a4de9": {
+    "id": "AYT:restaurant:ovt-a613dbed1f1a4de9",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Usta Dönerci",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.904333,
+        "lon": 30.801877,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.904333/30.801877",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Usta Dönerci",
+        "quote_lang": "en",
+        "snippet": "name: Usta Dönerci; brand: Usta Dönerci; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: a613dbed-1f1a-4de9-a5fe-174e52d808a3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-ab7755be3c474807": {
+    "id": "AYT:restaurant:ovt-ab7755be3c474807",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Sera",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.913906,
+        "lon": 30.802255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.913906/30.802255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Cafe Sera",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Sera; category: coffee_shop; confidence: 0.958; sources: meta; id: ab7755be-3c47-4807-b3ef-efafd9fab43a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-ac674b8bd799420d": {
+    "id": "AYT:restaurant:ovt-ac674b8bd799420d",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.912229,
+        "lon": 30.799297,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.912229/30.799297",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: ac674b8b-d799-420d-a68b-2262d669318b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-ad8286802fb74313": {
+    "id": "AYT:restaurant:ovt-ad8286802fb74313",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Miko Cafe Starbuc",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.90601,
+        "lon": 30.803358,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.90601/30.803358",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Miko Cafe Starbuc",
+        "quote_lang": "en",
+        "snippet": "name: Miko Cafe Starbuc; category: coffee_shop; confidence: 0.789; sources: meta; id: ad828680-2fb7-4313-9e3a-e9a11b2fb65e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-bb0b36c2b5eb4aae": {
+    "id": "AYT:restaurant:ovt-bb0b36c2b5eb4aae",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Arby's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.914345,
+        "lon": 30.802684,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914345/30.802684",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Arby's",
+        "quote_lang": "en",
+        "snippet": "name: Arby's; brand: Arby's; category: fast_food_restaurant; confidence: 0.791; sources: meta; id: bb0b36c2-b5eb-4aae-b56a-ba1c09b65b8b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-cd72c5d26f52482d": {
+    "id": "AYT:restaurant:ovt-cd72c5d26f52482d",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Millennium Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 7",
+      "geo": {
+        "lat": 36.913233,
+        "lon": 30.801706,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.913233/30.801706",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Millennium Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Millennium Bistro; category: cafe; confidence: 0.65; sources: meta; id: cd72c5d2-6f52-482d-90c3-7c1dec39c4c1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-d218b2d20e514e50": {
+    "id": "AYT:restaurant:ovt-d218b2d20e514e50",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KITCHEN by via AIRPORT",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 1",
+      "geo": {
+        "lat": 36.914997,
+        "lon": 30.802546,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.914997/30.802546",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "KITCHEN by via AIRPORT",
+        "quote_lang": "en",
+        "snippet": "name: KITCHEN by via AIRPORT; category: restaurant; confidence: 0.699; sources: meta; id: d218b2d2-0e51-4e50-b18e-765735c94b96",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-d26a8bf3d0e54ee2": {
+    "id": "AYT:restaurant:ovt-d26a8bf3d0e54ee2",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe Park",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.91314,
+        "lon": 30.803127,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.91314/30.803127",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Cafe Park",
+        "quote_lang": "en",
+        "snippet": "name: Cafe Park; category: coffee_shop; confidence: 0.92; sources: meta; id: d26a8bf3-d0e5-4ee2-8574-921c65f0378e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-d9904909703142e1": {
+    "id": "AYT:restaurant:ovt-d9904909703142e1",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mado",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.910365,
+        "lon": 30.800948,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ice cream shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.910365/30.800948",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Mado",
+        "quote_lang": "en",
+        "snippet": "name: Mado; brand: MADO; category: ice_cream_shop; confidence: 0.988; sources: meta; id: d9904909-7031-42e1-a6dd-3a3131beacd4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-e34545aebbd1499b": {
+    "id": "AYT:restaurant:ovt-e34545aebbd1499b",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Popeyes Louisiana Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Dış Hatlar Terminali 2",
+      "geo": {
+        "lat": 36.898043,
+        "lon": 30.801277,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.898043/30.801277",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Popeyes Louisiana Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Popeyes Louisiana Kitchen; brand: Popeyes Louisiana Kitchen; category: chicken_restaurant; confidence: 0.957; sources: meta; id: e34545ae-bbd1-499b-9ab6-74a862f945b2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AYT:restaurant:ovt-ea3d15faa1824a71": {
+    "id": "AYT:restaurant:ovt-ea3d15faa1824a71",
+    "airport": "AYT",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sbarro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.89991,
+        "lon": 30.80275,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.89991/30.80275",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Sbarro",
+        "quote_lang": "en",
+        "snippet": "name: Sbarro; brand: Sbarro; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: ea3d15fa-a182-4a71-bf7a-c986f9fa4c2b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

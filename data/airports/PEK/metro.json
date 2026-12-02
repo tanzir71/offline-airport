@@ -1,0 +1,366 @@
+{
+  "PEK:metro:osm-n9380267870": {
+    "id": "PEK:metro:osm-n9380267870",
+    "airport": "PEK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Capital Airport Terminal 3",
+      "lang": "en",
+      "local": "首都机场3号航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.051534,
+        "lon": 116.609773,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "25 CNY one way, fixed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Board on level 2 of parking building No. 3 (T3)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "routes": {
+        "value": "Terminal 3 → Terminal 2 → Sanyuanqiao → Dongzhimen",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "description": {
+        "value": "Trains run on from Dongzhimen to Beixinqiao, where you can change to Line 5",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9380267870",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:01.550Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+        "archived_url": "https://web.archive.org/web/20261202114920/https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:25Z",
+        "quote": "The Capital Airport Express operates as a designated airport line. Since its opening in 2008, it has followed the pricing standards set by the Beijing Municipal Commission of Development and Reform, with a fixed fare of CNY 25.",
+        "quote_lang": "en",
+        "snippet": "rneys within six kilometers, CNY 4 for distances between 6 and 12 kilometers, CNY 5 for distances between 12 and 22 kilometers, and CNY 6 for distances between 22 and 32 kilometers. For trips longer than 32 kilometers, CNY 1 is added for every additional 20 kilometers. There is no maximum fare cap. The Capital Airport Express operates as a designated airport line. Since its opening in 2008, it has followed the pricing standards set by the Beijing Municipal Commission of Development and Reform, with a fixed fare of CNY 25. For more information on fares, please check the Beijing Subway App or visit the official website of Beijing Subway. (Source: Beijing Subway Co., Ltd.) Attachment Related Articles",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archived_url": "https://web.archive.org/web/20261202120053/https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:52Z",
+        "quote": "Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking",
+        "quote_lang": "en",
+        "snippet": "t, Beijing Chaoyang District Terminal 3 (T3) Address: Terminal 3, Capital International Airport, Beijing Chaoyang District Transportation: 1) Metro Airport Line One-way ticket price: CNY ¥25 / person Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen (Inside airport) Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking 2) Airport bus (return between city and airport) Bus route: Within the city route: Fangzhuang / Xidan / Beijing Station / Gongzhufen / Zhongguancun Line / Shangdi, Olympic Village / Beijingxi Railway Station / Huilongguan / Tongzhou / Beijingnan Railway Station / Sihui Line / Wangfujing Jinbao Stre",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archived_url": "https://web.archive.org/web/20261202120053/https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:52Z",
+        "quote": "Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen",
+        "quote_lang": "en",
+        "snippet": "Airport, Beijing Chaoyang District Terminal 2 (T2) Address: Terminal 2, Capital International Airport, Beijing Chaoyang District Terminal 3 (T3) Address: Terminal 3, Capital International Airport, Beijing Chaoyang District Transportation: 1) Metro Airport Line One-way ticket price: CNY ¥25 / person Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen (Inside airport) Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking 2) Airport bus (return between city and airport) Bus route: Within the city route: Fangzhuang / Xidan / Beijing Station / Gongzhufen / Zhongguancun Line / Shangdi, Olympic Vill",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202201/t20220101_2581335.html",
+        "archived_url": "https://web.archive.org/web/20261202120219/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202201/t20220101_2581335.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:58Z",
+        "quote": "首都机场线西延段与既有首都机场线贯通试运营，在北新桥站与5号线换乘",
+        "quote_lang": "zh",
+        "quote_translation": "The western extension of the Capital Airport Line runs through with the existing line, with a transfer to Line 5 at Beixinqiao station.",
+        "snippet": "022-01-01 09:51 来源：北京地铁 分享： X 字号： 大 中 小 2021年12月31日首班车起，北京地铁公司所辖8号线三期北段(中国美术馆-珠市口站)、11号线西段(金安桥-新首钢站)、S1线剩余段(金安桥-苹果园站)、昌平线南延一期北段(西二旗-清河站)、首都机场线西延段(东直门-北新桥站)以及6号线苹果园站开通试运营。 其中8号线三期北段与既有8号线贯通试运营，在王府井站与1号线换乘，在前门站与2号线换乘；11号线西段与6号线、S1线在金安桥站换乘；S1线剩余段与既有S1线贯通试运营，在苹果园站与6号线换乘；昌平线南延一期北段与既有昌平线贯通试运营，在清河站与13号线换乘；首都机场线西延段与既有首都机场线贯通试运营，在北新桥站与5号线换乘。 此外，6号线金安桥站E口、F口，8号线林萃桥站C2口，9号线六里桥站B2口随新线开通同步投入使用。 8号线三期北段 8号线三期北段设金鱼胡同、王府井、前门站3座车站，与既有8号线贯通试运营，在王府井站与1号线换乘，在前门站与2号线换乘，列车最小运行间隔2分。 11号线西段 11号线西段，开通金安桥、北辛安、新首钢站3座车站，在金安桥站与S1线、6号线换乘，列车最小运行间隔5分30秒。 S1线剩余段 S1线剩余段与既有S1线贯通试运营，在苹果园站与6号线换乘，列车最小运行间隔5分10秒。 昌平线南延一期北段 昌平线南延一期北段与既有昌平线贯通试运营，在清河站与13号线换乘，列车最小运行间隔2",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://www.bcia.com.cn/dtjcx.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://www.bjsubway.com/jcsk.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.bcia.com.cn/dtjcx.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.bjsubway.com/jcsk.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "name",
+        "url": "https://en.bcia.com.cn/",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:metro:osm-n9380267871": {
+    "id": "PEK:metro:osm-n9380267871",
+    "airport": "PEK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Capital Airport Terminal 2",
+      "lang": "en",
+      "local": "首都机场2号航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.078012,
+        "lon": 116.587149,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "fare": {
+        "value": "25 CNY one way, fixed",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "access": {
+        "value": "Board on basement level 2 of parking building No. 2 (T2)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "routes": {
+        "value": "Terminal 2 → Sanyuanqiao → Dongzhimen",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "description": {
+        "value": "Trains run on from Dongzhimen to Beixinqiao, where you can change to Line 5",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9380267871",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:01.550Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+        "archived_url": "https://web.archive.org/web/20261202114920/https://english.beijing.gov.cn/specials/beijinglifeonthesubway/noticeforpassengers/202504/t20250423_4072294.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:25Z",
+        "quote": "The Capital Airport Express operates as a designated airport line. Since its opening in 2008, it has followed the pricing standards set by the Beijing Municipal Commission of Development and Reform, with a fixed fare of CNY 25.",
+        "quote_lang": "en",
+        "snippet": "rneys within six kilometers, CNY 4 for distances between 6 and 12 kilometers, CNY 5 for distances between 12 and 22 kilometers, and CNY 6 for distances between 22 and 32 kilometers. For trips longer than 32 kilometers, CNY 1 is added for every additional 20 kilometers. There is no maximum fare cap. The Capital Airport Express operates as a designated airport line. Since its opening in 2008, it has followed the pricing standards set by the Beijing Municipal Commission of Development and Reform, with a fixed fare of CNY 25. For more information on fares, please check the Beijing Subway App or visit the official website of Beijing Subway. (Source: Beijing Subway Co., Ltd.) Attachment Related Articles",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archived_url": "https://web.archive.org/web/20261202120053/https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:52Z",
+        "quote": "Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking",
+        "quote_lang": "en",
+        "snippet": "t, Beijing Chaoyang District Terminal 3 (T3) Address: Terminal 3, Capital International Airport, Beijing Chaoyang District Transportation: 1) Metro Airport Line One-way ticket price: CNY ¥25 / person Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen (Inside airport) Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking 2) Airport bus (return between city and airport) Bus route: Within the city route: Fangzhuang / Xidan / Beijing Station / Gongzhufen / Zhongguancun Line / Shangdi, Olympic Village / Beijingxi Railway Station / Huilongguan / Tongzhou / Beijingnan Railway Station / Sihui Line / Wangfujing Jinbao Stre",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archived_url": "https://web.archive.org/web/20261202120053/https://english.beijing.gov.cn/travellinginbeijing/transportation/airport/202005/t20200516_1899219.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:52Z",
+        "quote": "Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen",
+        "quote_lang": "en",
+        "snippet": "Airport, Beijing Chaoyang District Terminal 2 (T2) Address: Terminal 2, Capital International Airport, Beijing Chaoyang District Terminal 3 (T3) Address: Terminal 3, Capital International Airport, Beijing Chaoyang District Transportation: 1) Metro Airport Line One-way ticket price: CNY ¥25 / person Airport route: Dongzhimen-Sanyuanqiao-Terminal 3-Terminal 2-Sanyuanqiao-Dongzhimen (Inside airport) Location: Terminal 2: The second basement of No. 2 parking building Terminal 3: 2nd floor of No.3 Parking 2) Airport bus (return between city and airport) Bus route: Within the city route: Fangzhuang / Xidan / Beijing Station / Gongzhufen / Zhongguancun Line / Shangdi, Olympic Vill",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202201/t20220101_2581335.html",
+        "archived_url": "https://web.archive.org/web/20261202120219/https://www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202201/t20220101_2581335.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:58Z",
+        "quote": "首都机场线西延段与既有首都机场线贯通试运营，在北新桥站与5号线换乘",
+        "quote_lang": "zh",
+        "quote_translation": "The western extension of the Capital Airport Line runs through with the existing line, with a transfer to Line 5 at Beixinqiao station.",
+        "snippet": "022-01-01 09:51 来源：北京地铁 分享： X 字号： 大 中 小 2021年12月31日首班车起，北京地铁公司所辖8号线三期北段(中国美术馆-珠市口站)、11号线西段(金安桥-新首钢站)、S1线剩余段(金安桥-苹果园站)、昌平线南延一期北段(西二旗-清河站)、首都机场线西延段(东直门-北新桥站)以及6号线苹果园站开通试运营。 其中8号线三期北段与既有8号线贯通试运营，在王府井站与1号线换乘，在前门站与2号线换乘；11号线西段与6号线、S1线在金安桥站换乘；S1线剩余段与既有S1线贯通试运营，在苹果园站与6号线换乘；昌平线南延一期北段与既有昌平线贯通试运营，在清河站与13号线换乘；首都机场线西延段与既有首都机场线贯通试运营，在北新桥站与5号线换乘。 此外，6号线金安桥站E口、F口，8号线林萃桥站C2口，9号线六里桥站B2口随新线开通同步投入使用。 8号线三期北段 8号线三期北段设金鱼胡同、王府井、前门站3座车站，与既有8号线贯通试运营，在王府井站与1号线换乘，在前门站与2号线换乘，列车最小运行间隔2分。 11号线西段 11号线西段，开通金安桥、北辛安、新首钢站3座车站，在金安桥站与S1线、6号线换乘，列车最小运行间隔5分30秒。 S1线剩余段 S1线剩余段与既有S1线贯通试运营，在苹果园站与6号线换乘，列车最小运行间隔5分10秒。 昌平线南延一期北段 昌平线南延一期北段与既有昌平线贯通试运营，在清河站与13号线换乘，列车最小运行间隔2",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://www.bcia.com.cn/dtjcx.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://www.bjsubway.com/jcsk.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.bcia.com.cn/dtjcx.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.bjsubway.com/jcsk.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "name",
+        "url": "https://en.bcia.com.cn/",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://english.beijing.gov.cn/latest/specials/essentialtipsfornewarrivals/transportation/202408/t20240830_3785706.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  }
+}

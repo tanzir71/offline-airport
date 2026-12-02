@@ -1,0 +1,151 @@
+{
+  "iata": "SIN",
+  "name": "Singapore Changi Airport",
+  "short_name": "Singapore Changi",
+  "city": "Singapore",
+  "country": "SG",
+  "tz": "Asia/Singapore",
+  "terminals": [
+    "T1",
+    "T2",
+    "T3",
+    "T4"
+  ],
+  "levels": [],
+  "gates": [
+    "A1-A21",
+    "B1-B10",
+    "C1-C26",
+    "D30-D49",
+    "E2-E28",
+    "F31-F60",
+    "G1-G21",
+    "H1-H8"
+  ],
+  "bbox": [
+    103.9708,
+    1.3134,
+    104.0194,
+    1.3892
+  ],
+  "same_city": [],
+  "arrival_card": {
+    "subtitle": "All terminals",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: #WiFi@Changi",
+        "text": "Pick #WiFi@Changi and tap CONNECT NOW. No account or phone number needed.",
+        "text_wide": "Tap CONNECT NOW. No account or phone number needed.",
+        "short": "Free, no phone number",
+        "where": "All terminals · Public and transit areas",
+        "where_wide": "All terminals",
+        "warning": "SIM desks in the arrival halls ask for your passport or another ID.",
+        "warning_short": "SIM desks ask for ID.",
+        "refs": [
+          {
+            "record_id": "SIN:wifi_network:wifi-at-changi",
+            "field": "ssid"
+          },
+          {
+            "record_id": "SIN:wifi_network:wifi-at-changi",
+            "field": "access_methods"
+          },
+          {
+            "record_id": "SIN:sim_kiosk:changi-recommends-t1-arrival-hall",
+            "field": "id_needed"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs in the arrival hall",
+        "text": "Bank ATMs in the Level 1 arrival hall of every terminal, open 24 h. Money changers in T2, T3 and T4.",
+        "text_wide": "Level 1 arrival hall of every terminal, open 24 h.",
+        "short": "ATMs in the arrival hall",
+        "where": "Level 1 · Landside · Arrival hall",
+        "where_wide": "Level 1 · Arrival hall",
+        "warning": "Trains and buses take contactless cards, but foreign-issued cards pay an admin fee.",
+        "warning_short": "Foreign cards pay a fee on transit.",
+        "refs": [
+          {
+            "record_id": "SIN:atm:t1-arrival-hall-central",
+            "field": "hours"
+          },
+          {
+            "record_id": "SIN:atm:t2-arrival-hall-north",
+            "field": "hours"
+          },
+          {
+            "record_id": "SIN:metro:osm-w231290543",
+            "field": "payment"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "MRT to the city",
+        "title_wide": "MRT, last train 23:18",
+        "text": "Last train for the city 23:18. Change at Tanah Merah for the East West Line. Taxis wait at the arrival stands all night.",
+        "text_wide": "Change at Tanah Merah. Taxis wait at the arrival stands all night.",
+        "short": "MRT or taxi stand",
+        "where": "T2 and T3 · Follow the Train to City signs",
+        "where_wide": "T2 and T3 · Train to City",
+        "warning": "Taxis add an airport surcharge, and 50% more from midnight to 05:59.",
+        "warning_short": "Taxis cost 50% more after midnight.",
+        "refs": [
+          {
+            "record_id": "SIN:metro:osm-w231290543",
+            "field": "last_departure"
+          },
+          {
+            "record_id": "SIN:metro:osm-w231290543",
+            "field": "routes"
+          },
+          {
+            "record_id": "SIN:taxi:arrival-taxi-stands",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "night_plan": {
+    "after": "22:00",
+    "headline": "Trains stop soon",
+    "last_train": {
+      "line": "MRT to the city",
+      "ref": {
+        "record_id": "SIN:metro:osm-w231290543",
+        "field": "last_departure"
+      },
+      "allow_minutes": 20
+    },
+    "alternatives": [
+      {
+        "record_id": "SIN:taxi:arrival-taxi-stands",
+        "title": "Taxi stands",
+        "text": "Arrival areas of T1 to T4, all night. Metered, 50% more after midnight."
+      },
+      {
+        "record_id": "SIN:taxi:ground-transport-concierge",
+        "title": "Fixed-price car",
+        "text": "70 SGD to any address in Singapore, day and night. Counters in the arrival halls."
+      }
+    ],
+    "open_all_night": [
+      "SIN:atm:t1-arrival-hall-central",
+      "SIN:luggage_storage:t2-arrival-hall-north",
+      "SIN:taxi:ground-transport-concierge"
+    ]
+  },
+  "nearest": [
+    "SIN:wifi_network:wifi-at-changi",
+    "SIN:atm:t1-arrival-hall-central",
+    "SIN:sim_kiosk:changi-recommends-t1-arrival-hall",
+    "SIN:currency_exchange:money-changers-t2-arrival-hall",
+    "SIN:taxi:arrival-taxi-stands",
+    "SIN:taxi:ground-transport-concierge",
+    "SIN:luggage_storage:t2-arrival-hall-north"
+  ]
+}

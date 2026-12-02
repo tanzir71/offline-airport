@@ -1,0 +1,347 @@
+{
+  "GRU:bus:osm-n6361507618": {
+    "id": "GRU:bus:osm-n6361507618",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Transfer CPTM-GRU",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.432585,
+        "lon": -46.492263,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-03-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6361507618",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:bus:osm-w373003248": {
+    "id": "GRU:bus:osm-w373003248",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal Metropolitano do Taboão",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.435038,
+        "lon": -46.495131,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "EMTU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-04",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/373003248",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; operator=EMTU; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:bus:osm-w515654493": {
+    "id": "GRU:bus:osm-w515654493",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Parada Alberto Leimer",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.442227,
+        "lon": -46.495994,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "EMTU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/515654493",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=EMTU; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:bus:osm-w515654494": {
+    "id": "GRU:bus:osm-w515654494",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Parada Albert Leimer",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.441154,
+        "lon": -46.495946,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "EMTU",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/515654494",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=EMTU; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:bus:osm-w734946721": {
+    "id": "GRU:bus:osm-w734946721",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal Urbano São João",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.418154,
+        "lon": -46.456656,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Sistem Municipal de Transporte de Guarulhos",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/734946721",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; network=Sistem Municipal de Transporte de Guarulhos; operator=Prefeitura Municipal de Guarulhos; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "GRU:bus:osm-w777204902": {
+    "id": "GRU:bus:osm-w777204902",
+    "airport": "GRU",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal de Ônibus GRU",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -23.424895,
+        "lon": -46.479853,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-22",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "GRU Airport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-22",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/777204902",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:30:54.807Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; operator=GRU Airport; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

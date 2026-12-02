@@ -1,0 +1,599 @@
+{
+  "CJU:restaurant:ovt-07a2e2767bc54613": {
+    "id": "CJU:restaurant:ovt-07a2e2767bc54613",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe",
+      "lang": "en",
+      "local": "바램목장&카페"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 33.507449,
+        "lon": 126.49526,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.507449/126.49526",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "바램목장&카페",
+        "quote_lang": "ko",
+        "snippet": "name: 바램목장&카페; category: cafe; confidence: 0.88; sources: meta; id: 07a2e276-7bc5-4613-a118-d32f187eafb3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-3946128f43564b18": {
+    "id": "CJU:restaurant:ovt-3946128f43564b18",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lotteria",
+      "lang": "en",
+      "local": "롯데리아"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 33.507887,
+        "lon": 126.493115,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.507887/126.493115",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "롯데리아",
+        "quote_lang": "ko",
+        "snippet": "name: 롯데리아; brand: 롯데리아; category: fast_food_restaurant; confidence: 0.957; sources: AllThePlaces; id: 3946128f-4356-4b18-8fb4-10aba27ef81a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-64ae837a57e84645": {
+    "id": "CJU:restaurant:ovt-64ae837a57e84645",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Thai restaurant",
+      "lang": "en",
+      "local": "콘타이 제주공항점"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11",
+      "geo": {
+        "lat": 33.50691,
+        "lon": 126.492539,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Thai restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.50691/126.492539",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "콘타이 제주공항점",
+        "quote_lang": "ko",
+        "snippet": "name: 콘타이 제주공항점; category: thai_restaurant; confidence: 0.603; sources: meta; id: 64ae837a-57e8-4645-9612-03c4f730c364",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-9455f835dec1481f": {
+    "id": "CJU:restaurant:ovt-9455f835dec1481f",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Restaurant",
+      "lang": "en",
+      "local": "엔제리너스 제주공항T/O점"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.506676,
+        "lon": 126.49416,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.506676/126.49416",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "엔제리너스 제주공항T/O점",
+        "quote_lang": "ko",
+        "snippet": "name: 엔제리너스 제주공항T/O점; category: restaurant; confidence: 0.629; sources: meta; id: 9455f835-dec1-481f-bd08-2502bdd13d7c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-a1da0792f2e04bb8": {
+    "id": "CJU:restaurant:ovt-a1da0792f2e04bb8",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paris Baguette",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 1A",
+      "geo": {
+        "lat": 33.507288,
+        "lon": 126.495426,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.507288/126.495426",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "Paris Baguette",
+        "quote_lang": "en",
+        "snippet": "name: Paris Baguette; brand: Paris Baguette Singapore; category: bakery; confidence: 0.932; sources: meta; id: a1da0792-f2e0-4bb8-bd87-7ec682ac04ff",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-add94706081c452b": {
+    "id": "CJU:restaurant:ovt-add94706081c452b",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Korean restaurant",
+      "lang": "en",
+      "local": "올레반상"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.506583,
+        "lon": 126.492956,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Korean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.506583/126.492956",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "올레반상",
+        "quote_lang": "ko",
+        "snippet": "name: 올레반상; category: korean_restaurant; confidence: 0.819; sources: meta; id: add94706-081c-452b-b755-5ea565f72b03",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-e0578b30edfe4d88": {
+    "id": "CJU:restaurant:ovt-e0578b30edfe4d88",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Angel-in-us Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.506636,
+        "lon": 126.493809,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.506636/126.493809",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "Angel-in-us Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Angel-in-us Coffee; category: coffee_shop; confidence: 0.882; sources: meta; id: e0578b30-edfe-4d88-97fb-8e2d01191c7b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-f545b7f17f6c410d": {
+    "id": "CJU:restaurant:ovt-f545b7f17f6c410d",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paris Baguette",
+      "lang": "en",
+      "local": "파리바게뜨"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 8",
+      "geo": {
+        "lat": 33.506923,
+        "lon": 126.492993,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.506923/126.492993",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "파리바게뜨",
+        "quote_lang": "ko",
+        "snippet": "name: 파리바게뜨; brand: 파리바게뜨; category: bakery; confidence: 0.8; sources: AllThePlaces; id: f545b7f1-7f6c-410d-a38b-a8be278393c2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-f99286e6c7be49d3": {
+    "id": "CJU:restaurant:ovt-f99286e6c7be49d3",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cafe",
+      "lang": "en",
+      "local": "큐티파이 카페&호텔"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 2",
+      "geo": {
+        "lat": 33.507457,
+        "lon": 126.495233,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.507457/126.495233",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "큐티파이 카페&호텔",
+        "quote_lang": "ko",
+        "snippet": "name: 큐티파이 카페&호텔; category: cafe; confidence: 0.881; sources: meta; id: f99286e6-c7be-49d3-b083-af45aa9bd811",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CJU:restaurant:ovt-ff661485e48d40e2": {
+    "id": "CJU:restaurant:ovt-ff661485e48d40e2",
+    "airport": "CJU",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Misoya",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.506456,
+        "lon": 126.493136,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.506456/126.493136",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:45.767Z",
+        "quote": "Misoya",
+        "quote_lang": "en",
+        "snippet": "name: Misoya; category: japanese_restaurant; confidence: 0.616; sources: meta; id: ff661485-e48d-40e2-82a0-a695af24f52d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

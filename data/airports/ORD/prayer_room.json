@@ -1,0 +1,120 @@
+{
+  "ORD:prayer_room:ovt-65f52afa6c454e50": {
+    "id": "ORD:prayer_room:ovt-65f52afa6c454e50",
+    "airport": "ORD",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Interfaith",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.976676,
+        "lon": -87.90511,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.976676/-87.90511",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.608Z",
+        "quote": "Interfaith",
+        "quote_lang": "en",
+        "snippet": "name: Interfaith; category: christian_place_of_worship; confidence: 0.92; sources: meta, Overture-signals; id: 65f52afa-6c45-4e50-a171-21d5e9f2af9e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ORD:prayer_room:ovt-cb43c7c110d74aef": {
+    "id": "ORD:prayer_room:ovt-cb43c7c110d74aef",
+    "airport": "ORD",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "OHare Airport Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.976535,
+        "lon": -87.904992,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.976535/-87.904992",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.608Z",
+        "quote": "OHare Airport Chapel",
+        "quote_lang": "en",
+        "snippet": "name: OHare Airport Chapel; category: christian_place_of_worship; confidence: 0.996; sources: meta, Overture-signals; id: cb43c7c1-10d7-4aef-8d61-9152776bd9d0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

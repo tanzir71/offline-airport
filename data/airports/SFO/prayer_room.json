@@ -1,0 +1,61 @@
+{
+  "SFO:prayer_room:ovt-87faae0edee643aa": {
+    "id": "SFO:prayer_room:ovt-87faae0edee643aa",
+    "airport": "SFO",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Christian Science Reading Room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615695,
+        "lon": -122.384255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.615695/-122.384255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "Christian Science Reading Room",
+        "quote_lang": "en",
+        "snippet": "name: Christian Science Reading Room; category: christian_place_of_worship; confidence: 0.934; sources: meta; id: 87faae0e-dee6-43aa-b83a-28808c9758f5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

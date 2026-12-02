@@ -1,0 +1,61 @@
+{
+  "AYT:sim_kiosk:ovt-6bfb42dbb0334778": {
+    "id": "AYT:sim_kiosk:ovt-6bfb42dbb0334778",
+    "airport": "AYT",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vodafone",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "İç Hatlar Terminali",
+      "geo": {
+        "lat": 36.91389,
+        "lon": 30.802118,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/36.91389/30.802118",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:07.777Z",
+        "quote": "Vodafone",
+        "quote_lang": "en",
+        "snippet": "name: Vodafone; brand: Vodafone; category: mobile_phone_store; confidence: 0.8; sources: AllThePlaces; id: 6bfb42db-b033-4778-aa4e-c549949a03d1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "PKX:bus:osm-n8742092450": {
+    "id": "PKX:bus:osm-n8742092450",
+    "airport": "PKX",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Daxing Airport Bus Station",
+      "lang": "en",
+      "local": "大兴机场站"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Terminal Building",
+      "geo": {
+        "lat": 39.512271,
+        "lon": 116.413009,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/8742092450",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:35.909Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=1; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

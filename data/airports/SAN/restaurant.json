@@ -1,0 +1,1005 @@
+{
+  "SAN:restaurant:ovt-130ce26612be405b": {
+    "id": "SAN:restaurant:ovt-130ce26612be405b",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 25",
+      "geo": {
+        "lat": 32.733127,
+        "lon": -117.201387,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.733127/-117.201387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Peet's Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee; brand: Peet's Coffee; category: coffee_shop; confidence: 0.787; sources: meta, Overture-signals; id: 130ce266-12be-405b-aa11-92c7e13f0136",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-303e100f38e247df": {
+    "id": "SAN:restaurant:ovt-303e100f38e247df",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Einstein Bros. Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.732574,
+        "lon": -117.196253,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732574/-117.196253",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Einstein Bros. Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Einstein Bros. Bagels; brand: Einstein Bros. Bagels; category: bagel_shop; confidence: 0.92; sources: meta, Overture-signals; id: 303e100f-38e2-47df-8f9b-76a5b1275c88",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-30c6e556baa947bd": {
+    "id": "SAN:restaurant:ovt-30c6e556baa947bd",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jack in the Box",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 27",
+      "geo": {
+        "lat": 32.733336,
+        "lon": -117.201313,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.733336/-117.201313",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Jack in the Box",
+        "quote_lang": "en",
+        "snippet": "name: Jack in the Box; brand: Jack in the Box; category: fast_food_restaurant; confidence: 0.945; sources: meta, Overture-signals; id: 30c6e556-baa9-47bd-a502-0a40a63d8785",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-35da325c19d648b9": {
+    "id": "SAN:restaurant:ovt-35da325c19d648b9",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bubbles",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.730094,
+        "lon": -117.19137,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.730094/-117.19137",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Bubbles",
+        "quote_lang": "en",
+        "snippet": "name: Bubbles; category: seafood_restaurant; confidence: 0.965; sources: Microsoft, Overture-signals; id: 35da325c-19d6-48b9-b5e1-b43845968668",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-37f99e339bb84b2f": {
+    "id": "SAN:restaurant:ovt-37f99e339bb84b2f",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pannikin Coffee & Tea",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 38",
+      "geo": {
+        "lat": 32.733754,
+        "lon": -117.203892,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.733754/-117.203892",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Pannikin Coffee & Tea",
+        "quote_lang": "en",
+        "snippet": "name: Pannikin Coffee & Tea; category: coffee_shop; confidence: 0.97; sources: Foursquare, Overture-signals; id: 37f99e33-9bb8-4b2f-8e27-cf572dd3b5c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-40ca3457887a4b92": {
+    "id": "SAN:restaurant:ovt-40ca3457887a4b92",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "San Diego Bar & Grill T1E",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.732054,
+        "lon": -117.197367,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732054/-117.197367",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "San Diego Bar & Grill T1E",
+        "quote_lang": "en",
+        "snippet": "name: San Diego Bar & Grill T1E; category: restaurant; confidence: 0.679; sources: meta; id: 40ca3457-887a-4b92-84ed-a87c59527400",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-59c16f30496a42a9": {
+    "id": "SAN:restaurant:ovt-59c16f30496a42a9",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 37",
+      "geo": {
+        "lat": 32.733114,
+        "lon": -117.204031,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.733114/-117.204031",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; brand: Starbucks; category: coffee_shop; confidence: 0.958; sources: meta, Overture-signals; id: 59c16f30-496a-42a9-9374-beb1ac38a18b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-5fb566df96be469b": {
+    "id": "SAN:restaurant:ovt-5fb566df96be469b",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bubbles",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 48",
+      "geo": {
+        "lat": 32.732417,
+        "lon": -117.204705,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732417/-117.204705",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Bubbles",
+        "quote_lang": "en",
+        "snippet": "name: Bubbles; category: seafood_restaurant; confidence: 0.959; sources: meta, Overture-signals; id: 5fb566df-96be-469b-958e-4a4a83d485c3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-7777d397b3ff43cc": {
+    "id": "SAN:restaurant:ovt-7777d397b3ff43cc",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Phil's BBQ",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 45",
+      "geo": {
+        "lat": 32.733908,
+        "lon": -117.204081,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Barbecue restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.733908/-117.204081",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Phil's BBQ",
+        "quote_lang": "en",
+        "snippet": "name: Phil's BBQ; brand: Phil's BBQ Santee; category: barbecue_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: 7777d397-b3ff-43cc-b3ee-9c29158f2be3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-844c933d245449f4": {
+    "id": "SAN:restaurant:ovt-844c933d245449f4",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Luna Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.732698,
+        "lon": -117.196249,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Greek restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732698/-117.196249",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Luna Grill",
+        "quote_lang": "en",
+        "snippet": "name: Luna Grill; category: greek_restaurant; confidence: 0.963; sources: Microsoft, Overture-signals; id: 844c933d-2454-49f4-b5ae-2f56822b984a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-a989b32a95f64db0": {
+    "id": "SAN:restaurant:ovt-a989b32a95f64db0",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Qdoba Mexican Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.732334,
+        "lon": -117.204468,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732334/-117.204468",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Qdoba Mexican Grill",
+        "quote_lang": "en",
+        "snippet": "name: Qdoba Mexican Grill; brand: Qdoba; category: mexican_restaurant; confidence: 0.979; sources: meta, Overture-signals; id: a989b32a-95f6-4db0-8c02-ded70c50c779",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-aa3ea54744bd4e28": {
+    "id": "SAN:restaurant:ovt-aa3ea54744bd4e28",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "PGA Tour Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 35",
+      "geo": {
+        "lat": 32.731994,
+        "lon": -117.203821,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.731994/-117.203821",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "PGA Tour Grill",
+        "quote_lang": "en",
+        "snippet": "name: PGA Tour Grill; category: restaurant; confidence: 0.982; sources: meta, Overture-signals; id: aa3ea547-44bd-4e28-a0cf-a89795e90d96",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-cad28f99aa8940cb": {
+    "id": "SAN:restaurant:ovt-cad28f99aa8940cb",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Qdoba",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.730273,
+        "lon": -117.191451,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.730273/-117.191451",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Qdoba",
+        "quote_lang": "en",
+        "snippet": "name: Qdoba; brand: Qdoba; category: fast_food_restaurant; confidence: 0.954; sources: AllThePlaces; id: cad28f99-aa89-40cb-9888-847f81a44c1a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-d585126521dd4d24": {
+    "id": "SAN:restaurant:ovt-d585126521dd4d24",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet’s Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 36",
+      "geo": {
+        "lat": 32.732426,
+        "lon": -117.20415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732426/-117.20415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Peet’s Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet’s Coffee; category: coffee_shop; confidence: 0.972; sources: meta, Overture-signals; id: d5851265-21dd-4d24-8eb4-0a4f8a000771",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-def82103acf546f3": {
+    "id": "SAN:restaurant:ovt-def82103acf546f3",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Artisan Market",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 32.73189,
+        "lon": -117.201217,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.73189/-117.201217",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Artisan Market",
+        "quote_lang": "en",
+        "snippet": "name: Artisan Market; category: cafe; confidence: 0.961; sources: meta, Overture-signals; id: def82103-acf5-46f3-a040-c8016b8a7214",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-ed981f7130314505": {
+    "id": "SAN:restaurant:ovt-ed981f7130314505",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 32.730354,
+        "lon": -117.191619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.730354/-117.191619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Peet's Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee; brand: Peet's Coffee; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: ed981f71-3031-4505-8633-d0d9935789d4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SAN:restaurant:ovt-fdc854cf00014ed7": {
+    "id": "SAN:restaurant:ovt-fdc854cf00014ed7",
+    "airport": "SAN",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Taco Surf Taco Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 48",
+      "geo": {
+        "lat": 32.732456,
+        "lon": -117.204699,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/32.732456/-117.204699",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:01.920Z",
+        "quote": "Taco Surf Taco Shop",
+        "quote_lang": "en",
+        "snippet": "name: Taco Surf Taco Shop; category: mexican_restaurant; confidence: 0.639; sources: meta; id: fdc854cf-0001-4ed7-a910-2023a779072e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

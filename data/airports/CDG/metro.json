@@ -1,0 +1,227 @@
+{
+  "CDG:metro:osm-n3530909557": {
+    "id": "CDG:metro:osm-n3530909557",
+    "airport": "CDG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aéroport Charles de Gaulle 2 TGV (RER)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.003965,
+        "lon": 2.570674,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Réseau express régional",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3530909557",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; description=Gare RER; level=-3; network=RER; network:wikidata=Q216125; operator=SNCF Gares & Connexions; operator:wikidata=Q3098278; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q216125",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Réseau express régional",
+        "quote_lang": "en",
+        "snippet": "Q216125; label (en): Réseau express régional",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:metro:osm-n4269245656": {
+    "id": "CDG:metro:osm-n4269245656",
+    "airport": "CDG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aéroport Charles de Gaulle 2 TGV",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.004016,
+        "lon": 2.571108,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "TGV",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4269245656",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-3; network=Eurostar;TGV; network:wikidata=Q129337;Q156013; note=Please do not add the tag public_transport=station, it is already on the way that defines the footprint of the station; operator=SNCF Gares & Connexions; operator:wikidata=Q3098278; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q129337",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "TGV",
+        "quote_lang": "en",
+        "snippet": "Q129337; label (en): TGV",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CDG:metro:osm-n5401451329": {
+    "id": "CDG:metro:osm-n5401451329",
+    "airport": "CDG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aéroport Charles de Gaulle 1 (Terminal 3)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.009797,
+        "lon": 2.561347,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Réseau express régional",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-11-04",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5401451329",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:57.526Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=RER; network:wikidata=Q216125; note=Please do not add the tag public_transport=station, it is already on the way that defines the footprint of the station; operator=SNCF Gares & Connexions; operator:wikidata=Q3098278; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q216125",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Réseau express régional",
+        "quote_lang": "en",
+        "snippet": "Q216125; label (en): Réseau express régional",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

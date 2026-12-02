@@ -1,0 +1,61 @@
+{
+  "KUL:bus:osm-n12803410832": {
+    "id": "KUL:bus:osm-n12803410832",
+    "airport": "KUL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal Bas KLIA T2 (Door 2 Level 1)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 2.745267,
+        "lon": 101.684714,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Airport Liner;Jetbus;Aero Bus;SkyBus;Transnasional",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12803410832",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:53.201Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=1; note=A4-A8,B4-B8; operator=Airport Liner;Jetbus;Aero Bus;SkyBus;Transnasional; public_transport=station; website=https://ttklia.com/; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

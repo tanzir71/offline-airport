@@ -1,0 +1,230 @@
+{
+  "TPE:metro:osm-n4653352235": {
+    "id": "TPE:metro:osm-n4653352235",
+    "airport": "TPE",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Hotel",
+      "lang": "en",
+      "local": "機場旅館"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.069179,
+        "lon": 121.220626,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Taoyuan Airport MRT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4653352235",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:39.955Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=桃園機場捷運; operator=桃園大眾捷運股份有限公司; public_transport=station; ref=A14a; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4268353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Taoyuan Airport MRT",
+        "quote_lang": "en",
+        "snippet": "Q4268353; label (en): Taoyuan Airport MRT; label: 桃園機場捷運",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "TPE:metro:osm-n4653352237": {
+    "id": "TPE:metro:osm-n4653352237",
+    "airport": "TPE",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal 2",
+      "lang": "en",
+      "local": "機場第二航廈"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.077227,
+        "lon": 121.232256,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Taoyuan Airport MRT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4653352237",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:39.955Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=桃園機場捷運; operator=桃園大眾捷運股份有限公司; public_transport=station; ref=A13; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4268353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Taoyuan Airport MRT",
+        "quote_lang": "en",
+        "snippet": "Q4268353; label (en): Taoyuan Airport MRT; label: 桃園機場捷運",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "TPE:metro:osm-n4653352238": {
+    "id": "TPE:metro:osm-n4653352238",
+    "airport": "TPE",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Terminal 1",
+      "lang": "en",
+      "local": "機場第一航廈"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.080498,
+        "lon": 121.238398,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Taoyuan Airport MRT",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-10-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4653352238",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:39.955Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=桃園機場捷運; operator=桃園大眾捷運股份有限公司; public_transport=station; ref=A12; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4268353",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Taoyuan Airport MRT",
+        "quote_lang": "en",
+        "snippet": "Q4268353; label (en): Taoyuan Airport MRT; label: 桃園機場捷運",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

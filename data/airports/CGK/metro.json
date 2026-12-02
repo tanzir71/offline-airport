@@ -1,0 +1,314 @@
+{
+  "CGK:metro:osm-n12035137991": {
+    "id": "CGK:metro:osm-n12035137991",
+    "airport": "CGK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bandara Soekarno-Hatta",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.127279,
+        "lon": 106.652516,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "KAI Commuter",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12035137991",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=KAI Commuter; network:wikidata=Q12501611; note=Karena berbeda jenis kereta api, dibuat dua titik stasiun berbeda walaupun bangunan stasiun terhubung.; operator=KAI Commuter; operator:wikidata=Q12501611; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q12501611",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "KAI Commuter",
+        "quote_lang": "en",
+        "snippet": "Q12501611; label (en): KAI Commuter",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:metro:osm-n13257085881": {
+    "id": "CGK:metro:osm-n13257085881",
+    "airport": "CGK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "SHIA Railway Station",
+      "lang": "en",
+      "local": "Bandara Soekarno-Hatta"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.127128,
+        "lon": 106.652947,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kalayang Bandar Udara",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13257085881",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Kalayang Bandar Udara; operator=Injourney Airports; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:metro:osm-n13257085882": {
+    "id": "CGK:metro:osm-n13257085882",
+    "airport": "CGK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.130291,
+        "lon": 106.655816,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kalayang Bandar Udara",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13257085882",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Kalayang Bandar Udara; operator=Injourney Airports; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:metro:osm-n13257085883": {
+    "id": "CGK:metro:osm-n13257085883",
+    "airport": "CGK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 2",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.123135,
+        "lon": 106.653021,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kalayang Bandar Udara",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13257085883",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Kalayang Bandar Udara; operator=Injourney Airports; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CGK:metro:osm-n13257085884": {
+    "id": "CGK:metro:osm-n13257085884",
+    "airport": "CGK",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -6.11948,
+        "lon": 106.665914,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kalayang Bandar Udara",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-30",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13257085884",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:37.782Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Kalayang Bandar Udara; operator=Injourney Airports; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

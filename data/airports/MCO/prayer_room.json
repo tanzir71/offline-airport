@@ -1,0 +1,61 @@
+{
+  "MCO:prayer_room:ovt-1142c2df44d34182": {
+    "id": "MCO:prayer_room:ovt-1142c2df44d34182",
+    "airport": "MCO",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Orlando International Airport Chapel",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.431162,
+        "lon": -81.30934,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.431162/-81.30934",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:13.388Z",
+        "quote": "Orlando International Airport Chapel",
+        "quote_lang": "en",
+        "snippet": "name: Orlando International Airport Chapel; category: christian_place_of_worship; confidence: 0.98; sources: meta, Overture-signals; id: 1142c2df-44d3-4182-a716-3085fa5a1c52",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

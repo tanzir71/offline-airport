@@ -1,0 +1,61 @@
+{
+  "DEN:metro:osm-n6725337692": {
+    "id": "DEN:metro:osm-n6725337692",
+    "airport": "DEN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Denver Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.846889,
+        "lon": -104.674013,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "RTD",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6725337692",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:14.681Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=RTD; operator=Denver Transit Partners; public_transport=station; ref=34503; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,179 @@
+{
+  "ZRH:pharmacy:ovt-0d0543c0499d43b5": {
+    "id": "ZRH:pharmacy:ovt-0d0543c0499d43b5",
+    "airport": "ZRH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "AMAVITA Flughafen, Airside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D58",
+      "geo": {
+        "lat": 47.451078,
+        "lon": 8.557874,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/47.451078/8.557874",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:04.790Z",
+        "quote": "AMAVITA Flughafen, Airside",
+        "quote_lang": "en",
+        "snippet": "name: AMAVITA Flughafen, Airside; brand: Amavita; category: pharmacy; confidence: 0.828; sources: meta; id: 0d0543c0-499d-43b5-8700-24f161568bfa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ZRH:pharmacy:ovt-111fcc4043584dea": {
+    "id": "ZRH:pharmacy:ovt-111fcc4043584dea",
+    "airport": "ZRH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Amavita Flight & Care",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D31",
+      "geo": {
+        "lat": 47.451222,
+        "lon": 8.560829,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/47.451222/8.560829",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:04.790Z",
+        "quote": "Amavita Flight & Care",
+        "quote_lang": "en",
+        "snippet": "name: Amavita Flight & Care; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 111fcc40-4358-4dea-ab7b-f9563aadff86",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ZRH:pharmacy:ovt-466283a744dd460f": {
+    "id": "ZRH:pharmacy:ovt-466283a744dd460f",
+    "airport": "ZRH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "AMAVITA Flughafen, Check-In",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D58",
+      "geo": {
+        "lat": 47.45107,
+        "lon": 8.557877,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/47.45107/8.557877",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:04.790Z",
+        "quote": "AMAVITA Flughafen, Check-In",
+        "quote_lang": "en",
+        "snippet": "name: AMAVITA Flughafen, Check-In; category: pharmacy; confidence: 0.966; sources: Microsoft; id: 466283a7-44dd-460f-a75c-18553295003d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

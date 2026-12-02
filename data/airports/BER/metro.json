@@ -1,0 +1,304 @@
+{
+  "BER:metro:osm-n13038171956": {
+    "id": "BER:metro:osm-n13038171956",
+    "airport": "BER",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Schönefeld (bei Berlin)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.391434,
+        "lon": 13.512684,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Verkehrsverbund Berlin-Brandenburg",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13038171956",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Verkehrsverbund Berlin-Brandenburg; network:wikidata=Q315451; operator=DB InfraGO AG; public_transport=station; website=https://www.bahnhof.de/schoenefeld-bei-berlin; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q315451",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Verkehrsverbund Berlin-Brandenburg",
+        "quote_lang": "en",
+        "snippet": "Q315451; label (en): Verkehrsverbund Berlin-Brandenburg",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:metro:osm-n1450481793": {
+    "id": "BER:metro:osm-n1450481793",
+    "airport": "BER",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "BER Airport station",
+      "lang": "en",
+      "local": "Flughafen BER"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364284,
+        "lon": 13.508157,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DB InfraGO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1450481793",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; level:ref=U2; operator=DB InfraGO AG; operator:wikidata=Q122870674; public_transport=station; station=light_rail; website=https://www.bahnhof.de/en/flughafen-ber; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q122870674",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DB InfraGO",
+        "quote_lang": "en",
+        "snippet": "Q122870674; label (en): DB InfraGO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:metro:osm-n1736633839": {
+    "id": "BER:metro:osm-n1736633839",
+    "airport": "BER",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "BER Airport station",
+      "lang": "en",
+      "local": "Flughafen BER"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.363991,
+        "lon": 13.508331,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "DB InfraGO",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1736633839",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; level:ref=U2; operator=DB InfraGO AG; operator:wikidata=Q122870674; public_transport=station; website=https://www.bahnhof.de/flughafen-ber; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q122870674",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "DB InfraGO",
+        "quote_lang": "en",
+        "snippet": "Q122870674; label (en): DB InfraGO",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:metro:osm-n3541526943": {
+    "id": "BER:metro:osm-n3541526943",
+    "airport": "BER",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Schönefeld (bei Berlin)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.390907,
+        "lon": 13.513047,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Verkehrsverbund Berlin-Brandenburg",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3541526943",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Verkehrsverbund Berlin-Brandenburg; network:wikidata=Q315451; operator=DB InfraGO AG; public_transport=station; station=light_rail; website=https://sbahn.berlin/fahren/bahnhofsuebersicht/flughafen-ber-terminal-5/; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q315451",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Verkehrsverbund Berlin-Brandenburg",
+        "quote_lang": "en",
+        "snippet": "Q315451; label (en): Verkehrsverbund Berlin-Brandenburg",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

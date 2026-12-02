@@ -1,0 +1,421 @@
+{
+  "PEK:sim_kiosk:beijing-service-counter-t3": {
+    "id": "PEK:sim_kiosk:beijing-service-counter-t3",
+    "airport": "PEK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Beijing Service counter",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 3, across from the international arrivals exit",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Listed as a SIM card service point for both China Mobile and China Unicom",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2",
+          "ev3"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "description": {
+        "value": "Also sells the BEIJING PASS travel card from machines, and has ATMs with staff to help",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5",
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "\"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "ports in Beijing english.beijing.gov.cn 2023-12-19 Beijing Capital International Airport China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 Beijing Daxing International Airport China Mobile China Mobile Service Hall S-AL03-",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "ints in Airports in Beijing Home Quick Guide Services PurchasingSIMcards SIMcards Tips Service Points in Airports in Beijing english.beijing.gov.cn 2023-12-19 Beijing Capital International Airport China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 Beijing Daxing International Airport China Mobile China Mobile Service Hall S-AL03-",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "ile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 Beijing Daxing International Airport China Mobile China Mobile Service Hall S-AL03-003, Terminal of Beijing Daxing International Airport (within the airport) Contact Number: +86-13911129437 \"Beijing Service\" airport service counter Across From the International Arrivals Exit China Unicom China Unic",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archived_url": "https://web.archive.org/web/20261202115618/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:48Z",
+        "quote": "Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number.",
+        "quote_lang": "en",
+        "snippet": "A Guide for Purchasing SIM Cards in Beijing A Guide for Purchasing SIM Cards in Beijing Prepare Your Passport Procedure for Applying for a SIM Card step1 Prepare Your Passport Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number. step2 Procedure for Applying for a SIM Card Submit an application online and collect the card offline at the Beijing Capital International Airport and Beijing Daxing International Airport. Locations for Application and Collection: China Unicom Online application： https://img.client.10010.com/fjyyt/",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://english.beijing.gov.cn/specials/beijingservice/pek/trafficone/index.html",
+        "archived_url": "https://web.archive.org/web/20261202113125/https://english.beijing.gov.cn/specials/beijingservice/pek/trafficone/index.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:33:18Z",
+        "quote": "You can purchase it at the BEIJING PASS self-service machines at the \"Beijing Service\" airport service counter.",
+        "quote_lang": "en",
+        "snippet": "JING PASS BEIJING PASS is a multi-purpose travel card issued by Beijing for overseas visitors coming to China. This rechargeable card is distributed through sales, and supports usage in the transportation field in Beijing as well as in designated (authorized) commercial and cultural tourism fields. You can purchase it at the BEIJING PASS self-service machines at the \"Beijing Service\" airport service counter. Staff at the ''Beijing Service'' airport service counter will provide you with related consultation services on-site. If you need additional purchases or recharge the card, you can go to the manned service windows or self-service devices at each station of the Beijing Subway in accordance with rele",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://english.beijing.gov.cn/specials/beijingservice/pek/paymentthree/index.html",
+        "archived_url": "https://web.archive.org/web/20261202115831/https://english.beijing.gov.cn/specials/beijingservice/pek/paymentthree/index.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:28Z",
+        "quote": "The \"Beijing Service\" airport service counter offers ATM self-service machines, and the staff will assist you with the process.",
+        "quote_lang": "en",
+        "snippet": "PEK ATM Beijing Service PEK PEK ATM Cash Withdrawals from ATMs The \"Beijing Service\" airport service counter offers ATM self-service machines, and the staff will assist you with the process. You can click the video below to see the materials and procedures required to cash withdrawals from ATMs in the city. How Can Foreigners Exchange Foreign Currency in Beijing?",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "summary",
+        "url": "https://english.beijing.gov.cn/specials/beijingservice/pek/sim/index.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "description",
+        "url": "https://english.beijing.gov.cn/specials/beijingservice/pek/paymentfive/index.html",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:45:00Z"
+      },
+      {
+        "field": "hours",
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:sim_kiosk:china-mobile-t2-door-7": {
+    "id": "PEK:sim_kiosk:china-mobile-t2-door-7",
+    "airport": "PEK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "China Mobile service hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Level 1, inside door 7 (the page says Gate 7)",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "China Mobile SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "Service Points in Airports in Beijing Home Quick Guide Services PurchasingSIMcards SIMcards Tips Service Points in Airports in Beijing english.beijing.gov.cn 2023-12-19 Beijing Capital International Airport China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across Fr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archived_url": "https://web.archive.org/web/20261202115618/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:48Z",
+        "quote": "Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number.",
+        "quote_lang": "en",
+        "snippet": "A Guide for Purchasing SIM Cards in Beijing A Guide for Purchasing SIM Cards in Beijing Prepare Your Passport Procedure for Applying for a SIM Card step1 Prepare Your Passport Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number. step2 Procedure for Applying for a SIM Card Submit an application online and collect the card offline at the Beijing Capital International Airport and Beijing Daxing International Airport. Locations for Application and Collection: China Unicom Online application： https://img.client.10010.com/fjyyt/",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:sim_kiosk:china-mobile-t3-carousel-38": {
+    "id": "PEK:sim_kiosk:china-mobile-t3-carousel-38",
+    "airport": "PEK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "China Mobile service hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "Terminal 3, international arrivals, baggage carousel 38, before customs",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "China Mobile SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3",
+        "quote_lang": "en",
+        "snippet": "Service Points in Airports in Beijing Home Quick Guide Services PurchasingSIMcards SIMcards Tips Service Points in Airports in Beijing english.beijing.gov.cn 2023-12-19 Beijing Capital International Airport China Mobile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across Fr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archived_url": "https://web.archive.org/web/20261202115618/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:48Z",
+        "quote": "Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number.",
+        "quote_lang": "en",
+        "snippet": "A Guide for Purchasing SIM Cards in Beijing A Guide for Purchasing SIM Cards in Beijing Prepare Your Passport Procedure for Applying for a SIM Card step1 Prepare Your Passport Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number. step2 Procedure for Applying for a SIM Card Submit an application online and collect the card offline at the Beijing Capital International Airport and Beijing Daxing International Airport. Locations for Application and Collection: China Unicom Online application： https://img.client.10010.com/fjyyt/",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  },
+  "PEK:sim_kiosk:china-unicom-t3-baggage-claim": {
+    "id": "PEK:sim_kiosk:china-unicom-t3-baggage-claim",
+    "airport": "PEK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "China Unicom service hall",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "Terminal 3, international baggage claim hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "China Unicom SIM cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "id_needed": {
+        "value": "Passport",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archived_url": "https://web.archive.org/web/20261202115538/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:08:21Z",
+        "quote": "China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3",
+        "quote_lang": "en",
+        "snippet": "ile China Mobile Service Hall Inside Gate 7 on 1F, Terminal 2 Contact Number: +86-13810248813 No.38 Baggage Carousel (before customs), International Arrivals, Terminal 3 Contact Number: +86-13810248813 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 China Unicom China Unicom Service Hall International Baggage Claim Hall in Terminal 3 Contact Number: +86-10-64530101 \"Beijing Service\" airport service counter Across From the International Arrivals Exit, Terminal 3 Beijing Daxing International Airport China Mobile China Mobile Service Hall S-AL03-003, Terminal of Beijing Daxing International Airport (within the airport) Contact Num",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archived_url": "https://web.archive.org/web/20261202115618/https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T12:04:48Z",
+        "quote": "Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number.",
+        "quote_lang": "en",
+        "snippet": "A Guide for Purchasing SIM Cards in Beijing A Guide for Purchasing SIM Cards in Beijing Prepare Your Passport Procedure for Applying for a SIM Card step1 Prepare Your Passport Prepare the mobile card user's passport. Any individual with a valid passport can apply for a maximum of five SIM cards, each with a different phone number. step2 Procedure for Applying for a SIM Card Submit an application online and collect the card offline at the Beijing Capital International Airport and Beijing Daxing International Airport. Locations for Application and Collection: China Unicom Online application： https://img.client.10010.com/fjyyt/",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "hours",
+        "url": "https://english.beijing.gov.cn/quickguideservices/purchasingsimcards/simtips/202312/t20231219_3504037.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:45:00Z"
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "MAN:metro:osm-n6661444856": {
+    "id": "MAN:metro:osm-n6661444856",
+    "airport": "MAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Manchester Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 53.365183,
+        "lon": -2.272038,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-17",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "National Rail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-05-17",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6661444856",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:04.971Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=National Rail; network:wikidata=Q26334; operator=TransPennine Express; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "National Rail",
+        "quote_lang": "en",
+        "snippet": "Q26334; label (en): National Rail",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

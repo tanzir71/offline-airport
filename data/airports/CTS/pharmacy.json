@@ -1,0 +1,122 @@
+{
+  "CTS:pharmacy:ovt-afe6b5a40ba448db": {
+    "id": "CTS:pharmacy:ovt-afe6b5a40ba448db",
+    "airport": "CTS",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "ツルハドラッグ 新千歳空港店"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.787219,
+        "lon": 141.676914,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.787219/141.676914",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "ツルハドラッグ 新千歳空港店",
+        "quote_lang": "ja",
+        "snippet": "name: ツルハドラッグ 新千歳空港店; brand: ツルハ ドラッグ; category: pharmacy; confidence: 0.996; sources: meta; id: afe6b5a4-0ba4-48db-95cb-81077a7f06b3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CTS:pharmacy:ovt-eef6d5ff107b4366": {
+    "id": "CTS:pharmacy:ovt-eef6d5ff107b4366",
+    "airport": "CTS",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Drugstore",
+      "lang": "en",
+      "local": "IOQSショップ ラオックス新千歳空港国際ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.78455,
+        "lon": 141.678493,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Drugstore",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.78455/141.678493",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:24.302Z",
+        "quote": "IOQSショップ ラオックス新千歳空港国際ターミナル",
+        "quote_lang": "ja",
+        "snippet": "name: IOQSショップ ラオックス新千歳空港国際ターミナル; category: drugstore; confidence: 0.85; sources: Microsoft; id: eef6d5ff-107b-4366-a32c-cfd3fdf9513c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

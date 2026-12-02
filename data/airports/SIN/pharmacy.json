@@ -1,0 +1,61 @@
+{
+  "SIN:pharmacy:ovt-3b18ba62193e4560": {
+    "id": "SIN:pharmacy:ovt-3b18ba62193e4560",
+    "airport": "SIN",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Eu Yan Sang Retail Store Changi Airport T3 Land",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.362172,
+        "lon": 103.990051,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/1.362172/103.990051",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "Eu Yan Sang Retail Store Changi Airport T3 Land",
+        "quote_lang": "en",
+        "snippet": "name: Eu Yan Sang Retail Store Changi Airport T3 Land; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 3b18ba62-193e-4560-aae1-406fe34ec3c4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

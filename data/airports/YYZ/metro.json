@@ -1,0 +1,61 @@
+{
+  "YYZ:metro:osm-n3503666885": {
+    "id": "YYZ:metro:osm-n3503666885",
+    "airport": "YYZ",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Toronto Pearson Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 43.683001,
+        "lon": -79.613438,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-04-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "UP Express",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-04-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3503666885",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:47.073Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=UP Express; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

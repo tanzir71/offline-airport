@@ -1,0 +1,121 @@
+{
+  "HND:sim_kiosk:ovt-41987230d9a24ce6": {
+    "id": "HND:sim_kiosk:ovt-41987230d9a24ce6",
+    "airport": "HND",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mobile Center Wi-Ho SIM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.545061,
+        "lon": 139.769023,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.545061/139.769023",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "Mobile Center Wi-Ho SIM",
+        "quote_lang": "en",
+        "snippet": "name: Mobile Center Wi-Ho SIM; category: mobile_phone_store; confidence: 0.632; sources: meta; id: 41987230-d9a2-4ce6-b760-9ede7937258e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:sim_kiosk:ovt-94e52560a79841b5": {
+    "id": "HND:sim_kiosk:ovt-94e52560a79841b5",
+    "airport": "HND",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mobile phone store",
+      "lang": "en",
+      "local": "ドコモショップ羽田空港店"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.549012,
+        "lon": 139.783943,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.549012/139.783943",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "ドコモショップ羽田空港店",
+        "quote_lang": "ja",
+        "snippet": "name: ドコモショップ羽田空港店; brand: ドコモショップ赤坂店; category: mobile_phone_store; confidence: 0.752; sources: meta; id: 94e52560-a798-41b5-8953-4f2fce65bc53",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

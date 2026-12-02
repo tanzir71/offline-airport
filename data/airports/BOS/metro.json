@@ -1,0 +1,161 @@
+{
+  "BOS:metro:osm-n69504387": {
+    "id": "BOS:metro:osm-n69504387",
+    "airport": "BOS",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wood Island",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.379699,
+        "lon": -71.022817,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Massachusetts Bay Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-08-26",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/69504387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.132Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=MBTA; network:wikidata=Q171985; operator=Massachusetts Bay Transportation Authority; operator:wikidata=Q171985; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q171985",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Massachusetts Bay Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q171985; label (en): Massachusetts Bay Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BOS:metro:osm-w95034418": {
+    "id": "BOS:metro:osm-w95034418",
+    "airport": "BOS",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport Station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 42.374253,
+        "lon": -71.030248,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "Mo-Su 04:55-24:00",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Massachusetts Bay Transportation Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/95034418",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:07.132Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=yes; fee=yes; level=0;1; network=MBTA; network:wikidata=Q171985; opening_hours=Mo-Su 04:55-24:00; operator=Massachusetts Bay Transportation Authority; operator:wikidata=Q171985; public_transport=station; station=subway; website=https://www.mbta.com/stops/subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q171985",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Massachusetts Bay Transportation Authority",
+        "quote_lang": "en",
+        "snippet": "Q171985; label (en): Massachusetts Bay Transportation Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

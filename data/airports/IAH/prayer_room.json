@@ -1,0 +1,61 @@
+{
+  "IAH:prayer_room:ovt-f8355d3ed8a6428e": {
+    "id": "IAH:prayer_room:ovt-f8355d3ed8a6428e",
+    "airport": "IAH",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Interfaith Chapel - Terminal D",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.987086,
+        "lon": -95.333275,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/29.987086/-95.333275",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:27:30.177Z",
+        "quote": "Interfaith Chapel - Terminal D",
+        "quote_lang": "en",
+        "snippet": "name: Interfaith Chapel - Terminal D; category: religious_organization; confidence: 0.76; sources: meta; id: f8355d3e-d8a6-428e-b18a-1ea297b3bdf4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

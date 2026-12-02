@@ -1,0 +1,422 @@
+{
+  "HKG:metro:osm-n3961981070": {
+    "id": "HKG:metro:osm-n3961981070",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "T1 Midfield Concourse",
+      "lang": "en",
+      "local": "T1 中場客運廊 T1 Midfield Concourse"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.310002,
+        "lon": 113.917958,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/3961981070",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=permit; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-n5009068588": {
+    "id": "HKG:metro:osm-n5009068588",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "SkyPier",
+      "lang": "en",
+      "local": "海天客運碼頭 SkyPier"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "海天中轉大樓 SkyPier Terminal",
+      "geo": {
+        "lat": 22.318193,
+        "lon": 113.943565,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5009068588",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=permit; level=-1; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-n5009068591": {
+    "id": "HKG:metro:osm-n5009068591",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "T1 East Hall",
+      "lang": "en",
+      "local": "T1 東大堂 T1 East Hall"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L1",
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.314999,
+        "lon": 113.933705,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5009068591",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=permit; level=-2; level:ref=1; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-n5009068597": {
+    "id": "HKG:metro:osm-n5009068597",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 2",
+      "lang": "en",
+      "local": "二號客運大樓 Terminal 2"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.316361,
+        "lon": 113.937924,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5009068597",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=permit; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-n5009068598": {
+    "id": "HKG:metro:osm-n5009068598",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "T1 West Hall",
+      "lang": "en",
+      "local": "T1 西大堂 T1 West Hall"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": "L1",
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.312925,
+        "lon": 113.927144,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5009068598",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; access=permit; level=-2; level:ref=1; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-n738427429": {
+    "id": "HKG:metro:osm-n738427429",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "AsiaWorld-Expo",
+      "lang": "en",
+      "local": "博覽館 AsiaWorld-Expo"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.321988,
+        "lon": 113.942221,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/738427429",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=MTR; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; ref=AWE; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HKG:metro:osm-w28069671": {
+    "id": "HKG:metro:osm-w28069671",
+    "airport": "HKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport",
+      "lang": "en",
+      "local": "機場 Airport"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.315885,
+        "lon": 113.936504,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-25",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/28069671",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:00.902Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=MTR; operator=香港鐵路有限公司 MTR Corporation Limited; operator:en=MTR Corporation Limited; operator:wikidata=Q1479375; public_transport=station; ref=AIR; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

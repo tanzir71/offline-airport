@@ -1,0 +1,61 @@
+{
+  "DEN:currency_exchange:ovt-d2d15dcf69b145d4": {
+    "id": "DEN:currency_exchange:ovt-d2d15dcf69b145d4",
+    "airport": "DEN",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "World Wide Money Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Jeppesen Terminal",
+      "geo": {
+        "lat": 39.849363,
+        "lon": -104.673806,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.849363/-104.673806",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:14.681Z",
+        "quote": "World Wide Money Exchange",
+        "quote_lang": "en",
+        "snippet": "name: World Wide Money Exchange; category: currency_exchange; confidence: 0.92; sources: BrightQuery, Overture-signals; id: d2d15dcf-69b1-45d4-83a8-e861ec8c72b3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

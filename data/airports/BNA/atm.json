@@ -1,0 +1,361 @@
+{
+  "BNA:atm:osm-n11597598447": {
+    "id": "BNA:atm:osm-n11597598447",
+    "airport": "BNA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fifth Third Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C18",
+      "geo": {
+        "lat": 36.12868,
+        "lon": -86.670312,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fifth Third Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-12-28",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11597598447",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:03.418Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Fifth Third Bank; brand:wikidata=Q1411810; level=1; operator=Fifth Third Bank; operator:wikidata=Q1411810",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1411810",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Fifth Third Bank",
+        "quote_lang": "en",
+        "snippet": "Q1411810; label (en): Fifth Third Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BNA:atm:osm-n13398713707": {
+    "id": "BNA:atm:osm-n13398713707",
+    "airport": "BNA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, Fifth Third Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C9",
+      "geo": {
+        "lat": 36.12573,
+        "lon": -86.671182,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fifth Third Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-23",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/13398713707",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:03.418Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; operator=Fifth Third Bank",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BNA:atm:osm-n6547154890": {
+    "id": "BNA:atm:osm-n6547154890",
+    "airport": "BNA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fifth Third Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Nashville International Airport Terminal",
+      "geo": {
+        "lat": 36.131557,
+        "lon": -86.66955,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fifth Third Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6547154890",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:03.418Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Fifth Third Bank; brand:wikidata=Q1411810; operator=Fifth Third Bank; operator:wikidata=Q1411810",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1411810",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Fifth Third Bank",
+        "quote_lang": "en",
+        "snippet": "Q1411810; label (en): Fifth Third Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BNA:atm:osm-n6547175286": {
+    "id": "BNA:atm:osm-n6547175286",
+    "airport": "BNA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fifth Third Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Nashville International Airport Terminal",
+      "geo": {
+        "lat": 36.131227,
+        "lon": -86.6695,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fifth Third Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6547175286",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:03.418Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Fifth Third Bank; brand:wikidata=Q1411810; operator=Fifth Third Bank; operator:wikidata=Q1411810",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1411810",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Fifth Third Bank",
+        "quote_lang": "en",
+        "snippet": "Q1411810; label (en): Fifth Third Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BNA:atm:osm-n6547193587": {
+    "id": "BNA:atm:osm-n6547193587",
+    "airport": "BNA",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fifth Third Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 36.132289,
+        "lon": -86.67018,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Fifth Third Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2022-06-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6547193587",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:03.418Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Fifth Third Bank; brand:wikidata=Q1411810; operator=Fifth Third Bank; operator:wikidata=Q1411810",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1411810",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Fifth Third Bank",
+        "quote_lang": "en",
+        "snippet": "Q1411810; label (en): Fifth Third Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

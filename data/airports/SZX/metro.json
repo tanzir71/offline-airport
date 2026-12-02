@@ -1,0 +1,290 @@
+{
+  "SZX:metro:osm-n6503565373": {
+    "id": "SZX:metro:osm-n6503565373",
+    "airport": "SZX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport",
+      "lang": "en",
+      "local": "机场"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.626387,
+        "lon": 113.808974,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shenzhen Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6503565373",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=深圳地铁; operator=深圳地铁运营集团有限公司; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q867680",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shenzhen Metro",
+        "quote_lang": "en",
+        "snippet": "Q867680; label (en): Shenzhen Metro; label: 深圳地铁",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:metro:osm-n7056577706": {
+    "id": "SZX:metro:osm-n7056577706",
+    "airport": "SZX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shenzhen Airport",
+      "lang": "en",
+      "local": "深圳机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.624301,
+        "lon": 113.805912,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Pearl River Delta Metropolitan Region intercity railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-30",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7056577706",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=珠三角城际; network:wikidata=Q4121252; operator=广东城际铁路运营有限公司; operator:en=Guangdong Intercity Railway Operation Co., Ltd.; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q4121252",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Pearl River Delta Metropolitan Region intercity railway",
+        "quote_lang": "en",
+        "snippet": "Q4121252; label (en): Pearl River Delta Metropolitan Region intercity railway",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:metro:osm-n7063253906": {
+    "id": "SZX:metro:osm-n7063253906",
+    "airport": "SZX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shenzhen Airport North",
+      "lang": "en",
+      "local": "深圳机场北"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.653813,
+        "lon": 113.792616,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7063253906",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=广东城际; network:wikidata=Q104443987; operator=广东城际铁路运营有限公司; operator:en=Guangdong Intercity Railway Operation Co., Ltd.; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q104443987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "quote_lang": "en",
+        "snippet": "Q104443987; label (en): Guangdong Intercity Railway Operation Co., Ltd.",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SZX:metro:osm-n9392555711": {
+    "id": "SZX:metro:osm-n9392555711",
+    "airport": "SZX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport North",
+      "lang": "en",
+      "local": "机场北"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 22.654195,
+        "lon": 113.793243,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shenzhen Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9392555711",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:46.023Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=深圳地铁; network:en=Shenzhen Metro; network:wikidata=Q867680; operator=深圳地铁运营集团有限公司; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

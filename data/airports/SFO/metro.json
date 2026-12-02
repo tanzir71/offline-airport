@@ -1,0 +1,811 @@
+{
+  "SFO:metro:osm-n1087057078": {
+    "id": "SFO:metro:osm-n1087057078",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "West Field Road",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.621699,
+        "lon": -122.399484,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1087057078",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=monorail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n1087090410": {
+    "id": "SFO:metro:osm-n1087090410",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "International Terminal A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.614586,
+        "lon": -122.388802,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1087090410",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=3; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n1087091566": {
+    "id": "SFO:metro:osm-n1087091566",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garage A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.613831,
+        "lon": -122.391905,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1087091566",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n1087092030": {
+    "id": "SFO:metro:osm-n1087092030",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Garage G & BART",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615917,
+        "lon": -122.39275,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1087092030",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n1087092897": {
+    "id": "SFO:metro:osm-n1087092897",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "International Terminal G",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.61663,
+        "lon": -122.389621,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1087092897",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=3; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n6133643372": {
+    "id": "SFO:metro:osm-n6133643372",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "San Francisco International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616224,
+        "lon": -122.391524,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "BART",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-04-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6133643372",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=BART; operator=San Francisco Bay Area Rapid Transit District; public_transport=station; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n6579418970": {
+    "id": "SFO:metro:osm-n6579418970",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.615193,
+        "lon": -122.385673,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6579418970",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n6579418971": {
+    "id": "SFO:metro:osm-n6579418971",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminals 2 and 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.616749,
+        "lon": -122.3846,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6579418971",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n6579418972": {
+    "id": "SFO:metro:osm-n6579418972",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Terminal 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.617523,
+        "lon": -122.386613,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6579418972",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n6579418973": {
+    "id": "SFO:metro:osm-n6579418973",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rental Car Center",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.628183,
+        "lon": -122.401219,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-15",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6579418973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SFO:metro:osm-n7119024966": {
+    "id": "SFO:metro:osm-n7119024966",
+    "airport": "SFO",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Grand Hyatt",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.613459,
+        "lon": -122.393416,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "AirTrain",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7119024966",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:16.551Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=SFO AirTrain; network:wikidata=Q1826452; public_transport=station; station=light_rail; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1826452",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "AirTrain",
+        "quote_lang": "en",
+        "snippet": "Q1826452; label (en): AirTrain",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "DMK:luggage_storage:ovt-4d012cad82a246c9": {
+    "id": "DMK:luggage_storage:ovt-4d012cad82a246c9",
+    "airport": "DMK",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Radical - Luggage Storage Don Mueang International Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.918815,
+        "lon": 100.601601,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Luggage storage",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.918815/100.601601",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "Radical - Luggage Storage Don Mueang International Airport",
+        "quote_lang": "en",
+        "snippet": "name: Radical - Luggage Storage Don Mueang International Airport; category: luggage_storage; confidence: 0.95; sources: Uberall; id: 4d012cad-82a2-46c9-932b-a0a4eaf13f25",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:luggage_storage:ovt-aa16518795344702": {
+    "id": "DMK:luggage_storage:ovt-aa16518795344702",
+    "airport": "DMK",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Radical Storage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.917973,
+        "lon": 100.601212,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Luggage storage",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.917973/100.601212",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "Radical Storage",
+        "quote_lang": "en",
+        "snippet": "name: Radical Storage; category: luggage_storage; confidence: 0.85; sources: Microsoft; id: aa165187-9534-4702-9a6f-1ea526a0f4a1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

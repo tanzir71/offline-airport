@@ -1,0 +1,120 @@
+{
+  "BKK:currency_exchange:ovt-b41e28d1fe6d471b": {
+    "id": "BKK:currency_exchange:ovt-b41e28d1fe6d471b",
+    "airport": "BKK",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "SuperRich",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.693829,
+        "lon": 100.751026,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.693829/100.751026",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "SuperRich",
+        "quote_lang": "en",
+        "snippet": "name: SuperRich; brand: SuperRich Exchange; category: currency_exchange; confidence: 0.965; sources: meta; id: b41e28d1-fe6d-471b-8f83-3733350e2317",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:currency_exchange:ovt-c03e8aa2680544fd": {
+    "id": "BKK:currency_exchange:ovt-c03e8aa2680544fd",
+    "airport": "BKK",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Value Plus Currency Exchange",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Suvarnabhumi Airport Main Passenger Terminal",
+      "geo": {
+        "lat": 13.691417,
+        "lon": 100.751352,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.691417/100.751352",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "Value Plus Currency Exchange",
+        "quote_lang": "en",
+        "snippet": "name: Value Plus Currency Exchange; category: currency_exchange; confidence: 0.6; sources: meta; id: c03e8aa2-6805-44fd-b0cb-720ee749cc22",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+{
+  "NRT:pharmacy:ovt-08ba0f245aff411a": {
+    "id": "NRT:pharmacy:ovt-08ba0f245aff411a",
+    "airport": "NRT",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "マツモトキヨシ 成田国際空港第2ターミナルB1f店"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.772873,
+        "lon": 140.387344,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.772873/140.387344",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "マツモトキヨシ 成田国際空港第2ターミナルB1f店",
+        "quote_lang": "ja",
+        "snippet": "name: マツモトキヨシ 成田国際空港第2ターミナルB1f店; brand: マツキヨココカラ; category: pharmacy; confidence: 0.774; sources: meta; id: 08ba0f24-5aff-411a-a033-43ef43820958",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "NRT:pharmacy:ovt-e8e45e84caf84793": {
+    "id": "NRT:pharmacy:ovt-e8e45e84caf84793",
+    "airport": "NRT",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "テレコムスクエア モバイルセンター成田第二店"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.764883,
+        "lon": 140.38403,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.764883/140.38403",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "テレコムスクエア モバイルセンター成田第二店",
+        "quote_lang": "ja",
+        "snippet": "name: テレコムスクエア モバイルセンター成田第二店; category: pharmacy; confidence: 0.85; sources: Microsoft; id: e8e45e84-caf8-4793-828c-63d1e4763a5b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "AGP:metro:osm-n4343762070": {
+    "id": "AGP:metro:osm-n4343762070",
+    "airport": "AGP",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 36.677749,
+        "lon": -4.490162,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Renfe Operadora",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-01",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4343762070",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:50.344Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=Renfe; operator:wikidata=Q2476154; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2476154",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Renfe Operadora",
+        "quote_lang": "en",
+        "snippet": "Q2476154; label (en): Renfe Operadora",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

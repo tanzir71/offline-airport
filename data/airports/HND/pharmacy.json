@@ -1,0 +1,62 @@
+{
+  "HND:pharmacy:ovt-239dabef41d5440e": {
+    "id": "HND:pharmacy:ovt-239dabef41d5440e",
+    "airport": "HND",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmacy",
+      "lang": "en",
+      "local": "エステプロ・ラボ 羽田東京"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.543536,
+        "lon": 139.769687,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.543536/139.769687",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "エステプロ・ラボ 羽田東京",
+        "quote_lang": "ja",
+        "snippet": "name: エステプロ・ラボ 羽田東京; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 239dabef-41d5-440e-96d9-3712c6939c92",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

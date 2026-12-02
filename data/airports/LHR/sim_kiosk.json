@@ -1,0 +1,534 @@
+{
+  "LHR:sim_kiosk:ovt-a7bb3376fcfc4e2c": {
+    "id": "LHR:sim_kiosk:ovt-a7bb3376fcfc4e2c",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sim Local (Heathrow Terminal 5 Arrivals)",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471685,
+        "lon": -0.486638,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards (nano, micro, standard) for unlocked phones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "hours": {
+        "value": "05:30 to 21:00 daily",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.471685/-0.486638",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Sim Local (Heathrow Terminal 5 Arrivals)",
+        "quote_lang": "en",
+        "snippet": "name: Sim Local (Heathrow Terminal 5 Arrivals); category: mobile_phone_store; confidence: 0.966; sources: Microsoft; id: a7bb3376-fcfc-4e2c-b85c-bb53ae376737",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Sim Local Heathrow Terminal 5 Arrivals Heathrow Airport, Terminal 5 (Ground Floor, Arrivals Concourse",
+        "quote_lang": "en",
+        "snippet": "rsday 06:00 - 23:00 Friday 06:00 - 23:00 Saturday 06:00 - 23:00 Sunday 06:00 - 23:00 Sim Local Heathrow Terminal 4 Post-Passport Control Terminal 4, Nelson Rd, Hounslow TW6 2GW, UK Opening Hours Monday 06:00 - 21:00 Tuesday 06:00 - 21:00 Wednesday 06:00 - 21:00 Thursday 06:00 - 21:00 Friday 06:00 - 21:00 Saturday 06:00 - 21:00 Sunday 06:00 - 21:00 Sim Local Heathrow Terminal 5 Arrivals Heathrow Airport, Terminal 5 (Ground Floor, Arrivals Concourse, Hounslow, OK, TW6 2GA, UK Opening Hours Monday 05:30 - 21:00 Tuesday 05:30 - 21:00 Wednesday 05:30 - 21:00 Thursday 05:30 - 21:00 Friday 05:30 - 21:00 Saturday 05:30 - 21:00 Sunday 05:30 - 21:00 Digital Self-Service Kiosk Heathrow Terminal 5 Baggage Hall Terminal 5, Heathrow, TW6 2GA NEW Digital Store eSIM via self-service Kiosks 24/7. Please Not",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Arrivals Concourse, Hounslow, OK, TW6 2GA, UK Opening Hours Monday 05:30 - 21:00 Tuesday 05:30 - 21:00 Wednesday 05:30 - 21:00 Thursday 05:30 - 21:00 Friday 05:30 - 21:00 Saturday 05:30 - 21:00 Sunday 05:30 - 21:00",
+        "quote_lang": "en",
+        "snippet": "0 Sim Local Heathrow Terminal 4 Post-Passport Control Terminal 4, Nelson Rd, Hounslow TW6 2GW, UK Opening Hours Monday 06:00 - 21:00 Tuesday 06:00 - 21:00 Wednesday 06:00 - 21:00 Thursday 06:00 - 21:00 Friday 06:00 - 21:00 Saturday 06:00 - 21:00 Sunday 06:00 - 21:00 Sim Local Heathrow Terminal 5 Arrivals Heathrow Airport, Terminal 5 (Ground Floor, Arrivals Concourse, Hounslow, OK, TW6 2GA, UK Opening Hours Monday 05:30 - 21:00 Tuesday 05:30 - 21:00 Wednesday 05:30 - 21:00 Thursday 05:30 - 21:00 Friday 05:30 - 21:00 Saturday 05:30 - 21:00 Sunday 05:30 - 21:00 Digital Self-Service Kiosk Heathrow Terminal 5 Baggage Hall Terminal 5, Heathrow, TW6 2GA NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Named Heathrow's Official eSIM",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones.",
+        "quote_lang": "en",
+        "snippet": "e Need an eSIM or SIM Card in Heathrow Airport? Here’s all you need to know Where can I find a Sim Local store in Heathrow Airport? Sim Local have stores, kiosks and vending machines in each terminal at Heathrow Airport so you can easily find us to purchase your SIM Card or eSIM plan. Can I get a SIM Card in Sim Local's stores in Heathrow Airport? Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones. Can I purchase an eSIM plan in Sim Local's Heathrow Airport stores? Yes, Sim Local's Heathrow stores also sells eSIM options compatible with most modern smartphones. Our staff in store will be happy to help you find the perfect eSIM plan in store and also help you to activate your eSIM plan. Check out our quick guides for installing on iOS and And",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "LHR:sim_kiosk:ovt-b8238a4932454509": {
+    "id": "LHR:sim_kiosk:ovt-b8238a4932454509",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "SIM Local",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.470085,
+        "lon": -0.4504,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards (nano, micro, standard) for unlocked phones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "hours": {
+        "value": "06:00 to 22:00 daily",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.470085/-0.4504",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "SIM Local",
+        "quote_lang": "en",
+        "snippet": "name: SIM Local; category: telecommunications_company; confidence: 0.996; sources: meta; id: b8238a49-3245-4509-80ea-b6f488fbd7ae",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Sim Local Heathrow Terminal 2 Arrivals Nelson Rd, Longford, Floor 0, Heathrow Airport",
+        "quote_lang": "en",
+        "snippet": "español (Spanish) Destinations About Us Help Log In Download App Heathrow Sim Local is Heathrow Airport’s official eSIM partner, giving you multiple ways to stay connected the moment you land. With stores and vending machines in every terminal, you can grab a physical SIM or eSIM in seconds. Or buy an eSIM instantly online anytime, from anywhere. Sim Local Heathrow Terminal 2 Arrivals Nelson Rd, Longford, Floor 0, Heathrow Airport, Hounslow, TW6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Sim Local Heathrow Terminal 2 Arrivals Nelson Rd, Longford, Floor 0, Heathrow Airport, Hounslow, TW6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00",
+        "quote_lang": "en",
+        "snippet": "español (Spanish) Destinations About Us Help Log In Download App Heathrow Sim Local is Heathrow Airport’s official eSIM partner, giving you multiple ways to stay connected the moment you land. With stores and vending machines in every terminal, you can grab a physical SIM or eSIM in seconds. Or buy an eSIM instantly online anytime, from anywhere. Sim Local Heathrow Terminal 2 Arrivals Nelson Rd, Longford, Floor 0, Heathrow Airport, Hounslow, TW6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local He",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones.",
+        "quote_lang": "en",
+        "snippet": "e Need an eSIM or SIM Card in Heathrow Airport? Here’s all you need to know Where can I find a Sim Local store in Heathrow Airport? Sim Local have stores, kiosks and vending machines in each terminal at Heathrow Airport so you can easily find us to purchase your SIM Card or eSIM plan. Can I get a SIM Card in Sim Local's stores in Heathrow Airport? Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones. Can I purchase an eSIM plan in Sim Local's Heathrow Airport stores? Yes, Sim Local's Heathrow stores also sells eSIM options compatible with most modern smartphones. Our staff in store will be happy to help you find the perfect eSIM plan in store and also help you to activate your eSIM plan. Check out our quick guides for installing on iOS and And",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "LHR:sim_kiosk:sim-local-esim-kiosk-t2-baggage-hall": {
+    "id": "LHR:sim_kiosk:sim-local-esim-kiosk-t2-baggage-hall",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sim Local eSIM kiosk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "Baggage hall, belt 6",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Self-service eSIM kiosk. For staff help, go to a Sim Local store",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7.",
+        "quote_lang": "en",
+        "snippet": "SIM in seconds. Or buy an eSIM instantly online anytime, from anywhere. Sim Local Heathrow Terminal 2 Arrivals Nelson Rd, Longford, Floor 0, Heathrow Airport, Hounslow, TW6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Heathrow Terminal 3 Arrivals Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:3",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Please Note: If you need staff assistance, kindly visit one of our full-service retail stores.",
+        "quote_lang": "en",
+        "snippet": "6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Heathrow Terminal 3 Arrivals Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "LHR:sim_kiosk:sim-local-esim-kiosk-t5-baggage-hall": {
+    "id": "LHR:sim_kiosk:sim-local-esim-kiosk-t5-baggage-hall",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sim Local eSIM kiosk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": null,
+      "side": "airside",
+      "near": null,
+      "zone_text": "Baggage hall",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Self-service eSIM kiosk. For staff help, go to a Sim Local store",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Digital Self-Service Kiosk Heathrow Terminal 5 Baggage Hall Terminal 5, Heathrow, TW6 2GA NEW Digital Store eSIM via self-service Kiosks 24/7.",
+        "quote_lang": "en",
+        "snippet": "- 21:00 Saturday 06:00 - 21:00 Sunday 06:00 - 21:00 Sim Local Heathrow Terminal 5 Arrivals Heathrow Airport, Terminal 5 (Ground Floor, Arrivals Concourse, Hounslow, OK, TW6 2GA, UK Opening Hours Monday 05:30 - 21:00 Tuesday 05:30 - 21:00 Wednesday 05:30 - 21:00 Thursday 05:30 - 21:00 Friday 05:30 - 21:00 Saturday 05:30 - 21:00 Sunday 05:30 - 21:00 Digital Self-Service Kiosk Heathrow Terminal 5 Baggage Hall Terminal 5, Heathrow, TW6 2GA NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Named Heathrow's Official eSIM Partner Sim Local are proud to be Heathrow's official eSIM partner. Together, we aim to remove the friction of hunting for Wi-Fi or suffering",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Please Note: If you need staff assistance, kindly visit one of our full-service retail stores.",
+        "quote_lang": "en",
+        "snippet": "6 1QG, UK Opening Hours Monday 06:00 - 22:00 Tuesday 06:00 - 22:00 Wednesday 06:00 - 22:00 Thursday 06:00 - 22:00 Friday 06:00 - 22:00 Saturday 06:00 - 22:00 Sunday 06:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Heathrow Terminal 3 Arrivals Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "LHR:sim_kiosk:sim-local-t3-arrivals": {
+    "id": "LHR:sim_kiosk:sim-local-t3-arrivals",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sim Local",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Arrivals, Floor 1",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "05:30 to 23:00 daily",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards (nano, micro, standard) for unlocked phones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Sim Local Heathrow Terminal 3 Arrivals Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:00",
+        "quote_lang": "en",
+        "snippet": "6:00 - 22:00 Digital Self-Service Kiosk Heathrow Terminal 2 Baggage Hall (Belt 6) Inner Ring East, Hounslow, England, TW6 1EW, GB. NEW Digital Store eSIM via self-service Kiosks 24/7. Please Note: If you need staff assistance, kindly visit one of our full-service retail stores. Opening Hours Monday Tuesday Wednesday Thursday Friday Saturday Sunday Sim Local Heathrow Terminal 3 Arrivals Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:00 Sim Local Heathrow Terminal 3 Baggage Hall Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:00 Sim Local Heathrow Terminal 4 Arrivals Terminal 4, Nelson Rd, Ho",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones.",
+        "quote_lang": "en",
+        "snippet": "e Need an eSIM or SIM Card in Heathrow Airport? Here’s all you need to know Where can I find a Sim Local store in Heathrow Airport? Sim Local have stores, kiosks and vending machines in each terminal at Heathrow Airport so you can easily find us to purchase your SIM Card or eSIM plan. Can I get a SIM Card in Sim Local's stores in Heathrow Airport? Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones. Can I purchase an eSIM plan in Sim Local's Heathrow Airport stores? Yes, Sim Local's Heathrow stores also sells eSIM options compatible with most modern smartphones. Our staff in store will be happy to help you find the perfect eSIM plan in store and also help you to activate your eSIM plan. Check out our quick guides for installing on iOS and And",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  },
+  "LHR:sim_kiosk:sim-local-t4-arrivals": {
+    "id": "LHR:sim_kiosk:sim-local-t4-arrivals",
+    "airport": "LHR",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sim Local",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Arrivals",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:00 to 23:00 daily",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "SIM cards (nano, micro, standard) for unlocked phones",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Sim Local Heathrow Terminal 4 Arrivals Terminal 4, Nelson Rd, Hounslow TW6 2GW, UK Opening Hours Monday 06:00 - 23:00 Tuesday 06:00 - 23:00 Wednesday 06:00 - 23:00 Thursday 06:00 - 23:00 Friday 06:00 - 23:00 Saturday 06:00 - 23:00 Sunday 06:00 - 23:00",
+        "quote_lang": "en",
+        "snippet": "Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:00 Sim Local Heathrow Terminal 3 Baggage Hall Inner Ring E, Longford, Floor 1, Heathrow Airport, Hounslow, TW6 1RR, UK Opening Hours Monday 05:30 - 23:00 Tuesday 05:30 - 23:00 Wednesday 05:30 - 23:00 Thursday 05:30 - 23:00 Friday 05:30 - 23:00 Saturday 05:30 - 23:00 Sunday 05:30 - 23:00 Sim Local Heathrow Terminal 4 Arrivals Terminal 4, Nelson Rd, Hounslow TW6 2GW, UK Opening Hours Monday 06:00 - 23:00 Tuesday 06:00 - 23:00 Wednesday 06:00 - 23:00 Thursday 06:00 - 23:00 Friday 06:00 - 23:00 Saturday 06:00 - 23:00 Sunday 06:00 - 23:00 Sim Local Heathrow Terminal 4 Post-Passport Control Terminal 4, Nelson Rd, Hounslow TW6 2GW, UK Opening Hours Monday 06:00 - 21:00 Tuesday 06:00 - 21:00 Wednesday 06:00 - 21:00 Thursday 06:00 - 21:00 Friday 06:00 - 21:00 Saturday 06:00 - 21:00 Sunday 06:00 - 21:00 Sim Local Heathrow Terminal 5 Arrivals Heathrow Airport, Terminal 5 (Ground Floor, A",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.simlocal.com/store-locations/heathrow",
+        "archived_url": "https://web.archive.org/web/20261202105210/https://www.simlocal.com/store-locations/heathrow",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:42:13Z",
+        "quote": "Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones.",
+        "quote_lang": "en",
+        "snippet": "e Need an eSIM or SIM Card in Heathrow Airport? Here’s all you need to know Where can I find a Sim Local store in Heathrow Airport? Sim Local have stores, kiosks and vending machines in each terminal at Heathrow Airport so you can easily find us to purchase your SIM Card or eSIM plan. Can I get a SIM Card in Sim Local's stores in Heathrow Airport? Yes, you can purchase SIM cards in our Heathrow Airport stores. We have SIM Cards in all standard sizes (nano, micro, and standard) which are compatible with unlocked phones. Can I purchase an eSIM plan in Sim Local's Heathrow Airport stores? Yes, Sim Local's Heathrow stores also sells eSIM options compatible with most modern smartphones. Our staff in store will be happy to help you find the perfect eSIM plan in store and also help you to activate your eSIM plan. Check out our quick guides for installing on iOS and And",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

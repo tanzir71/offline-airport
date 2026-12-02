@@ -1,0 +1,61 @@
+{
+  "NRT:prayer_room:ovt-ff32890491034bb8": {
+    "id": "NRT:prayer_room:ovt-ff32890491034bb8",
+    "airport": "NRT",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prayer room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.763943,
+        "lon": 140.384677,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/35.763943/140.384677",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:29:41.537Z",
+        "quote": "Prayer room",
+        "quote_lang": "en",
+        "snippet": "name: Prayer room; category: christian_place_of_worship; confidence: 0.648; sources: meta; id: ff328904-9103-4bb8-b03f-4e6721a60b97",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

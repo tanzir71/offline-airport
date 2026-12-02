@@ -1,0 +1,631 @@
+{
+  "IST:bus:havaist-otogar": {
+    "id": "IST:bus:havaist-otogar",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Havaist Otogar (Esenler) line",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Transportation floor (-2)",
+      "geo": null
+    },
+    "claims": {
+      "payment": {
+        "value": "Credit card on the bus: Visa, Mastercard, Maestro, American Express, Troy, Diners Club, Discover",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5",
+          "ev2"
+        ]
+      },
+      "routes": {
+        "value": "Esenler bus terminal (Otogar), Kiptaş (Venezia AVM), Hoca Ahmet Yesevi, Cebeci Mahallesi, Malkoçoğlu",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      },
+      "fare": {
+        "value": "370 TRY",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      }
+    },
+    "evidence": {
+      "ev2": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2",
+        "quote_lang": "en",
+        "snippet": "VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Urban Transportation Urban Transportation Intercity Transportation Public Transportation Other Havaist İETT Metro Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates 1-2-3-4 for Departures Map To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrob",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://hava.ist/",
+        "archived_url": "https://web.archive.org/web/20261202110749/https://www.hava.ist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:47:41Z",
+        "quote": "Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "quote_lang": "tr",
+        "quote_translation": "Credit cards are valid on its buses: Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "snippet": "e gazinin kendisi Aile ve Sosyal Hizmetler Bakanlığı tarafından verilen ilgili tarihte geçerlilik süresi devam eden 'Ücretsiz Taşıma Kartları' yanında olmak koşuluyla araçlarımızı ücretsiz olarak kullanabilir. Araç içerisinde eşyamı unuttum. Ne yapabilirim? Kayıp eşya için: 0538 231 74 83 arayabilir ya da info@hava.ist adresine mail atabilirsiniz. Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB Duyuru - Soru, Öneri ve Şikayetleriniz için:0850 888 33 34 Hakkımızda Gelen Yolcu -2. Kattayız HAVAİST, son teknoloji ürünleriyle İstanbul Havalimanı ile İstanbul'un bir çok noktası arasında konforlu ve ekonomik yolcu taşımacılığı hizmeti sunmaktadır. HAVAİST, şehir içi bagajlı yolcu taşımacılığı hizmetine uygun araçlarıyla bu operasyonu yürütmekt",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://blog.hava.ist/sultangazi-istanbul-havalimani-havaist/",
+        "archived_url": "https://web.archive.org/web/20261202112937/https://blog.hava.ist/sultangazi-istanbul-havalimani-havaist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:53:38Z",
+        "quote": "Sultangazi’ye hizmet veren Otogar – İstanbul Havalimanı HAVAİST hattında bilet fiyatı 370 TL’dir.",
+        "quote_lang": "tr",
+        "quote_translation": "The ticket price on the Otogar – Istanbul Airport HAVAİST line serving Sultangazi is 370 TL.",
+        "snippet": "na doğrudan ulaşabilirsiniz. Bu sayede farklı toplu taşıma araçları arasında aktarma yapmadan havalimanı yolculuğunuzu gerçekleştirebilirsiniz. Özellikle bagajlı seyahat eden yolcular açısından aktarma ihtiyacının azalması, havalimanına ulaşım sürecinin daha kolay planlanmasına yardımcı oluyor. Sultangazi – İstanbul Havalimanı HAVAİST Bilet Fiyatı Sultangazi’ye hizmet veren Otogar – İstanbul Havalimanı HAVAİST hattında bilet fiyatı 370 TL’dir. Bilet fiyatları ve sefer bilgileri zaman içerisinde güncellenebileceğinden, yolculuk öncesinde HAVAİST web sitesi veya mobil uygulaması üzerinden güncel bilgilerin kontrol edilmesi önerilir. Sultangazi HAVAİST Sefer Saatleri Sultangazi – İstanbul Havalimanı HAVAİST sefer saatleri, Otogar hattının güncel sefer planına göre gerçekleştiriliyor. Uçuş",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://blog.hava.ist/sultangazi-istanbul-havalimani-havaist/",
+        "archived_url": "https://web.archive.org/web/20261202112937/https://blog.hava.ist/sultangazi-istanbul-havalimani-havaist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:53:38Z",
+        "quote": "Sultangazi’den İstanbul Havalimanı’na ulaşım sağlayan HAVAİST hattının güncel güzergâhı şu şekilde: Otogar (Esenler) → Kiptaş (Venezia AVM) İETT Durağı → Hoca Ahmet Yesevi İETT Durağı → Cebeci Mahallesi İETT Durağı → Malkoçoğlu İETT Durağı → İstanbul Havalimanı",
+        "quote_lang": "tr",
+        "quote_translation": "The current route of the HAVAİST line from Sultangazi to Istanbul Airport is: Otogar (Esenler) → Kiptaş (Venezia AVM) İETT stop → Hoca Ahmet Yesevi İETT stop → Cebeci Mahallesi İETT stop → Malkoçoğlu İETT stop → Istanbul Airport",
+        "snippet": "sunuluyor. 27 Ağustos 2026 itibarıyla güncellenen hat kapsamında Kiptaş (Venezia AVM), Hoca Ahmet Yesevi, Cebeci Mahallesi ve Malkoçoğlu durakları güzergâha dahil edildi. Böylece Sultangazi ve çevresinde yaşayan yolcular, HAVAİST ile İstanbul Havalimanı’na konforlu ve kolay bir şekilde ulaşabiliyor. Sultangazi İstanbul Havalimanı HAVAİST Güzergâhı Sultangazi’den İstanbul Havalimanı’na ulaşım sağlayan HAVAİST hattının güncel güzergâhı şu şekilde: Otogar (Esenler) → Kiptaş (Venezia AVM) İETT Durağı → Hoca Ahmet Yesevi İETT Durağı → Cebeci Mahallesi İETT Durağı → Malkoçoğlu İETT Durağı → İstanbul Havalimanı Güzergâha eklenen yeni duraklar sayesinde Sultangazi ve çevresindeki yolcular, Esenler Otogar’a gitmeye gerek kalmadan kendilerine uygun duraktan HAVAİST araçlarına binerek İstanbul Havalimanı yönünde seyahat edebiliyor. Sultangazi HAVAİST Durakları Nerede? Sultangazi İstanbul Havalimanı ulaşımı için HAVAİST güzergâhında bölgeye hizmet veren durak",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      }
+    ]
+  },
+  "IST:bus:havaist-sultanahmet": {
+    "id": "IST:bus:havaist-sultanahmet",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Havaist Sultanahmet line",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Transportation floor (-2)",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev7",
+          "ev2"
+        ]
+      },
+      "routes": {
+        "value": "Çatladıkapı (Sultanahmet), Sirkeci, Şişhane, Türabi Baba Parkı, Hasköy Parkı, Miniatürk",
+        "rank": "preferred",
+        "status": "disputed",
+        "alternates": [
+          {
+            "value": "Çatladıkapı (Sultanahmet), Eminönü Pier, Şişhane, Türabi Baba Park, Hasköy Park, Miniatürk",
+            "rank": "normal",
+            "evidence": [
+              "ev8"
+            ]
+          }
+        ],
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev7"
+        ]
+      },
+      "fare": {
+        "value": "470 TRY",
+        "rank": "preferred",
+        "status": "disputed",
+        "alternates": [
+          {
+            "value": "8 EUR",
+            "rank": "normal",
+            "evidence": [
+              "ev5"
+            ]
+          }
+        ],
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "payment": {
+        "value": "Buy online or in the Havaist app, or pay on the bus with İstanbulkart, credit card or debit card",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev6",
+          "ev3"
+        ]
+      }
+    },
+    "evidence": {
+      "ev2": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2",
+        "quote_lang": "en",
+        "snippet": "VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Urban Transportation Urban Transportation Intercity Transportation Public Transportation Other Havaist İETT Metro Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates 1-2-3-4 for Departures Map To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrob",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://hava.ist/",
+        "archived_url": "https://web.archive.org/web/20261202110749/https://www.hava.ist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:47:41Z",
+        "quote": "Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "quote_lang": "tr",
+        "quote_translation": "Credit cards are valid on its buses: Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "snippet": "e gazinin kendisi Aile ve Sosyal Hizmetler Bakanlığı tarafından verilen ilgili tarihte geçerlilik süresi devam eden 'Ücretsiz Taşıma Kartları' yanında olmak koşuluyla araçlarımızı ücretsiz olarak kullanabilir. Araç içerisinde eşyamı unuttum. Ne yapabilirim? Kayıp eşya için: 0538 231 74 83 arayabilir ya da info@hava.ist adresine mail atabilirsiniz. Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB Duyuru - Soru, Öneri ve Şikayetleriniz için:0850 888 33 34 Hakkımızda Gelen Yolcu -2. Kattayız HAVAİST, son teknoloji ürünleriyle İstanbul Havalimanı ile İstanbul'un bir çok noktası arasında konforlu ve ekonomik yolcu taşımacılığı hizmeti sunmaktadır. HAVAİST, şehir içi bagajlı yolcu taşımacılığı hizmetine uygun araçlarıyla bu operasyonu yürütmekt",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archived_url": "https://web.archive.org/web/20261202112634/https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:53:38Z",
+        "quote": "Sultanahmet hattının güncel bilet ücreti 470 TL olarak belirlenmiştir.",
+        "quote_lang": "tr",
+        "quote_translation": "The current ticket fare of the Sultanahmet line has been set at 470 TL.",
+        "snippet": "önemli noktalarından direkt olarak İstanbul Havalimanı’na ulaşım sağlayabilecek. Güncel Sultanahmet Hattı Güzergâhı Havaist Sultanahmet hattının güncel güzergâhı şu şekildedir: Çatladıkapı Nikah Sarayı Karşısı İETT Durağı (Sultanahmet) Sirkeci Şişhane 6 Türabi Baba Parkı Hasköy Parkı Miniatürk İstanbul Havalimanı Bilet Ücreti ve Ödeme Seçenekleri Sultanahmet hattının güncel bilet ücreti 470 TL olarak belirlenmiştir. Yolcular biletlerini; Havaist resmi internet sitesi, Havaist mobil uygulaması üzerinden satın alabilir ya da araç içerisinde: İstanbulkart, Kredi kartı, Banka kartı ile ödeme gerçekleştirebilir. Turistik Bölgelere Konforlu Ulaşım Özellikle tarihi yarımadayı ziyaret eden yerli ve yabancı turistler için önemli bir ulaşım alternatifi sunan Havaist Su",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+        "archived_url": "https://web.archive.org/web/20261202112723/https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:56:07Z",
+        "quote": "The current ticket fare for the Havaist Sultanahmet – Istanbul Airport route is: 8 Euro",
+        "quote_lang": "en",
+        "snippet": "continues to provide a comfortable and reliable transportation service between Istanbul’s historic city center and Istanbul Airport. With spacious luggage compartments, comfortable seating, and direct airport access, the line remains one of the most convenient options for both domestic and international travelers. Havaist Sultanahmet Ticket Price The current ticket fare for the Havaist Sultanahmet – Istanbul Airport route is: 8 Euro Passengers are advised to check the latest departure schedules before traveling to ensure a smooth journey. Current Route The Havaist Sultanahmet line currently operates on the following route: Çatladıkapı (Sultanahmet) – Eminönü Pier – Şişhane 6 – Türabi Baba Park – Hasköy Park – Miniatürk – Istanbul Airport This route offers easy access to Istan",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archived_url": "https://web.archive.org/web/20261202112634/https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:53:38Z",
+        "quote": "Yolcular biletlerini; Havaist resmi internet sitesi, Havaist mobil uygulaması üzerinden satın alabilir ya da araç içerisinde: İstanbulkart, Kredi kartı, Banka kartı ile ödeme gerçekleştirebilir.",
+        "quote_lang": "tr",
+        "quote_translation": "Passengers can buy their tickets on the official Havaist website or the Havaist mobile app, or pay on board with İstanbulkart, credit card or debit card.",
+        "snippet": "yabilecek. Güncel Sultanahmet Hattı Güzergâhı Havaist Sultanahmet hattının güncel güzergâhı şu şekildedir: Çatladıkapı Nikah Sarayı Karşısı İETT Durağı (Sultanahmet) Sirkeci Şişhane 6 Türabi Baba Parkı Hasköy Parkı Miniatürk İstanbul Havalimanı Bilet Ücreti ve Ödeme Seçenekleri Sultanahmet hattının güncel bilet ücreti 470 TL olarak belirlenmiştir. Yolcular biletlerini; Havaist resmi internet sitesi, Havaist mobil uygulaması üzerinden satın alabilir ya da araç içerisinde: İstanbulkart, Kredi kartı, Banka kartı ile ödeme gerçekleştirebilir. Turistik Bölgelere Konforlu Ulaşım Özellikle tarihi yarımadayı ziyaret eden yerli ve yabancı turistler için önemli bir ulaşım alternatifi sunan Havaist Sultanahmet hattı, İstanbul Havalimanı ile şehir merkezi arasında güvenli ve konforlu bir seyahat deneyimi sağlıyor. Geniş bagaj kapasitesi, modern araç filosu ve düzenli seferleriyle Havaist, İsta",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev7": {
+        "url": "https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archived_url": "https://web.archive.org/web/20261202112634/https://blog.hava.ist/havaist-sultanahmet-hatti-yeniden-hizmette/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:53:38Z",
+        "quote": "Havaist Sultanahmet hattının güncel güzergâhı şu şekildedir: Çatladıkapı Nikah Sarayı Karşısı İETT Durağı (Sultanahmet) Sirkeci Şişhane 6 Türabi Baba Parkı Hasköy Parkı Miniatürk İstanbul Havalimanı",
+        "quote_lang": "tr",
+        "quote_translation": "The current route of the Havaist Sultanahmet line is: Çatladıkapı, İETT stop opposite the wedding hall (Sultanahmet), Sirkeci, Şişhane 6, Türabi Baba Park, Hasköy Park, Miniatürk, Istanbul Airport",
+        "snippet": "lculara konforlu, güvenli ve hızlı ulaşım imkânı sunan Havaist, şehir merkezi ile İstanbul Havalimanı arasındaki bağlantıyı daha erişilebilir hale getiriyor. Yeniden hizmete başlayan Sultanahmet hattı kapsamında yolcular, İstanbul’un önemli noktalarından direkt olarak İstanbul Havalimanı’na ulaşım sağlayabilecek. Güncel Sultanahmet Hattı Güzergâhı Havaist Sultanahmet hattının güncel güzergâhı şu şekildedir: Çatladıkapı Nikah Sarayı Karşısı İETT Durağı (Sultanahmet) Sirkeci Şişhane 6 Türabi Baba Parkı Hasköy Parkı Miniatürk İstanbul Havalimanı Bilet Ücreti ve Ödeme Seçenekleri Sultanahmet hattının güncel bilet ücreti 470 TL olarak belirlenmiştir. Yolcular biletlerini; Havaist resmi internet sitesi, Havaist mobil uygulaması üzerinden satın alabilir ya da araç içerisinde: İstanbulkart, Kredi kartı, Banka kartı ile ödeme gerçekleştirebilir. Turistik Bölgelere Konforlu Ulaşım Özellikle tari",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev8": {
+        "url": "https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+        "archived_url": "https://web.archive.org/web/20261202112723/https://blog.hava.ist/havaist-sultanahmet-line-updated-route-stops-istanbul-airport-transfer-guide-2026/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:56:07Z",
+        "quote": "The Havaist Sultanahmet line currently operates on the following route: Çatladıkapı (Sultanahmet) – Eminönü Pier – Şişhane 6 – Türabi Baba Park – Hasköy Park – Miniatürk – Istanbul Airport",
+        "quote_lang": "en",
+        "snippet": "access, the line remains one of the most convenient options for both domestic and international travelers. Havaist Sultanahmet Ticket Price The current ticket fare for the Havaist Sultanahmet – Istanbul Airport route is: 8 Euro Passengers are advised to check the latest departure schedules before traveling to ensure a smooth journey. Current Route The Havaist Sultanahmet line currently operates on the following route: Çatladıkapı (Sultanahmet) – Eminönü Pier – Şişhane 6 – Türabi Baba Park – Hasköy Park – Miniatürk – Istanbul Airport This route offers easy access to Istanbul Airport from several key locations across the city. Comfortable Airport Transportation Whether you’re traveling for business or leisure, Havaist provides a practical and comfortable alternative to private transportation. The service is designed to accommodate passengers with luggage while offering a direct",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      }
+    ]
+  },
+  "IST:bus:havaist-taksim": {
+    "id": "IST:bus:havaist-taksim",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Havaist Taksim line",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Transportation floor (-2)",
+      "geo": null
+    },
+    "claims": {
+      "payment": {
+        "value": "Credit card on the bus: Visa, Mastercard, Maestro, American Express, Troy, Diners Club, Discover",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4",
+          "ev2"
+        ]
+      },
+      "routes": {
+        "value": "Taksim, Beşiktaş Square, Zincirlikuyu Metrobüs, 4. Levent. Some trips: Taksim Square, Piyalepaşa, Nurtepe Viyadük, then express",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4",
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev2": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2",
+        "quote_lang": "en",
+        "snippet": "VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Urban Transportation Urban Transportation Intercity Transportation Public Transportation Other Havaist İETT Metro Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates 1-2-3-4 for Departures Map To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrob",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://hava.ist/",
+        "archived_url": "https://web.archive.org/web/20261202110749/https://www.hava.ist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:47:41Z",
+        "quote": "Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "quote_lang": "tr",
+        "quote_translation": "Credit cards are valid on its buses: Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "snippet": "e gazinin kendisi Aile ve Sosyal Hizmetler Bakanlığı tarafından verilen ilgili tarihte geçerlilik süresi devam eden 'Ücretsiz Taşıma Kartları' yanında olmak koşuluyla araçlarımızı ücretsiz olarak kullanabilir. Araç içerisinde eşyamı unuttum. Ne yapabilirim? Kayıp eşya için: 0538 231 74 83 arayabilir ya da info@hava.ist adresine mail atabilirsiniz. Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB Duyuru - Soru, Öneri ve Şikayetleriniz için:0850 888 33 34 Hakkımızda Gelen Yolcu -2. Kattayız HAVAİST, son teknoloji ürünleriyle İstanbul Havalimanı ile İstanbul'un bir çok noktası arasında konforlu ve ekonomik yolcu taşımacılığı hizmeti sunmaktadır. HAVAİST, şehir içi bagajlı yolcu taşımacılığı hizmetine uygun araçlarıyla bu operasyonu yürütmekt",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrobus and depart from 4. Levent stops towards Istanbul Airport.",
+        "quote_lang": "en",
+        "snippet": "ortation Intercity Transportation Public Transportation Other Havaist İETT Metro Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates 1-2-3-4 for Departures Map To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrobus and depart from 4. Levent stops towards Istanbul Airport. In the blue-colored schedule, vehicles departing from Taksim Square stop at Piyalepaşa and Nurtepe Viyadük before heading express to Istanbul Airport. - 4.Levent - Istanbul Airport Work Days Saturday Sunday - Istanbul Airport - 4.Levent Work Days Saturday Sunday Contact Information and Services for Disabled Passengers Wheelchair users can make use",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "In the blue-colored schedule, vehicles departing from Taksim Square stop at Piyalepaşa and Nurtepe Viyadük before heading express to Istanbul Airport.",
+        "quote_lang": "en",
+        "snippet": "To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrobus and depart from 4. Levent stops towards Istanbul Airport. In the blue-colored schedule, vehicles departing from Taksim Square stop at Piyalepaşa and Nurtepe Viyadük before heading express to Istanbul Airport. - 4.Levent - Istanbul Airport Work Days Saturday Sunday - Istanbul Airport - 4.Levent Work Days Saturday Sunday Contact Information and Services for Disabled Passengers Wheelchair users can make use of the accessible Havaist midibuses. To avoid extended waiting times, guests wishing to use this service are advised to notify us in advance. Wheelcha",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      }
+    ]
+  },
+  "IST:bus:osm-n7086164837": {
+    "id": "IST:bus:osm-n7086164837",
+    "airport": "IST",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "İstanbul Havalimanı",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.259476,
+        "lon": 28.740567,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-04",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Havaist airport buses board on the transportation floor (-2)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "routes": {
+        "value": "Havaist: 11 routes between the airport and the city centre",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "description": {
+        "value": "İETT city buses run 5 routes between the airport and the city centre. They are wheelchair accessible",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "payment": {
+        "value": "Havaist: Credit card on the bus: Visa, Mastercard, Maestro, American Express, Troy, Diners Club, Discover",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7086164837",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:55.901Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2",
+        "quote_lang": "en",
+        "snippet": "VDGS Procedures Airport Plan NOTAM Airside Snow and Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Urban Transportation Urban Transportation Intercity Transportation Public Transportation Other Havaist İETT Metro Where can I find the pick-up and drop-off points for Havaist? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates 1-2-3-4 for Departures Map To view the Havaist timetable, please select your current location or preferred destination. Timetable List The orange-colored schedule corresponds to the Taksim-Beşiktaş line, where vehicles depart from Taksim and reach Beşiktaş Square within 15 minutes, continuing to Zincirlikuyu Metrob",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "Havaist offers 11 different routes between the airport and the city center.",
+        "quote_lang": "en",
+        "snippet": "referred route. Wheelchair users traveling to the airport from the city center, are advised to submit their requests at least 6 hours in advance through the Havaist communication channels, specifying their preferred route and pick-up point. Email: info@hava.ist Call Center: 0850 888 33 34 View current timetable information for Havaist. Information Havaist offers 11 different routes between the airport and the city center. Where can I find the pick-up and drop-off points for İETT? Boarding Point Transportation floor -2 Map Descent Point Entrance Gates for Departures Map To view the İETT timetable, please select your current location or preferred destination. Timetable List - 4.Levent - Istanbul Airport Work Days Saturday Sunday - Istanbul Airport - 4.Levent Work Day",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "archived_url": "https://web.archive.org/web/20261202110157/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:44:41Z",
+        "quote": "İETT offers 5 different routes between the airport and the city center. İETT buses available at the airport are wheelchair accessible.",
+        "quote_lang": "en",
+        "snippet": "s for Departures Map To view the İETT timetable, please select your current location or preferred destination. Timetable List - 4.Levent - Istanbul Airport Work Days Saturday Sunday - Istanbul Airport - 4.Levent Work Days Saturday Sunday Email: iett@iett.gov.tr Call Center: 0212 372 22 22 View up-to-date timetable information for İETT. Information İETT offers 5 different routes between the airport and the city center. İETT buses available at the airport are wheelchair accessible. Where can I find the pick-up and drop-off points for the Metro? Drop-off and Pick-up Point Map Infant Care Rooms and Toilets The (M11) Gayrettepe - Istanbul Airport metro started operation between Kağıthane and Istanbul Airport on January 22, 2023. On January 29, 2024, the Gayrettepe connection was added, and on March 19, 2024, Taşoluk and Arnavut",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://hava.ist/",
+        "archived_url": "https://web.archive.org/web/20261202110749/https://www.hava.ist/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:47:41Z",
+        "quote": "Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "quote_lang": "tr",
+        "quote_translation": "Credit cards are valid on its buses: Visa Master Maestro American Express Troy Dinerclub Discover JSB",
+        "snippet": "e gazinin kendisi Aile ve Sosyal Hizmetler Bakanlığı tarafından verilen ilgili tarihte geçerlilik süresi devam eden 'Ücretsiz Taşıma Kartları' yanında olmak koşuluyla araçlarımızı ücretsiz olarak kullanabilir. Araç içerisinde eşyamı unuttum. Ne yapabilirim? Kayıp eşya için: 0538 231 74 83 arayabilir ya da info@hava.ist adresine mail atabilirsiniz. Otobüslerinde kredi kartı geçerlidir Visa Master Maestro American Express Troy Dinerclub Discover JSB Duyuru - Soru, Öneri ve Şikayetleriniz için:0850 888 33 34 Hakkımızda Gelen Yolcu -2. Kattayız HAVAİST, son teknoloji ürünleriyle İstanbul Havalimanı ile İstanbul'un bir çok noktası arasında konforlu ve ekonomik yolcu taşımacılığı hizmeti sunmaktadır. HAVAİST, şehir içi bagajlı yolcu taşımacılığı hizmetine uygun araçlarıyla bu operasyonu yürütmekt",
+        "method": "airline_or_operator",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "first_departure",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "fare",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/public-transportation",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:44:41Z"
+      },
+      {
+        "field": "first_departure",
+        "url": "https://hava.ist/sefer-saatleri.php",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:48:09Z"
+      },
+      {
+        "field": "routes",
+        "url": "https://hava.ist/duraklar.php",
+        "outcome": "unreachable",
+        "ts": "2026-12-02T11:28:04Z"
+      }
+    ]
+  }
+}

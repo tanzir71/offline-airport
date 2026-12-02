@@ -1,0 +1,939 @@
+{
+  "DEL:atm:osm-n11545414516": {
+    "id": "DEL:atm:osm-n11545414516",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "SBI ATM State Bank of India",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.554222,
+        "lon": 77.085136,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "State Bank of India",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414516",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=State Bank of India; brand:en=State Bank of India; brand:wikidata=Q1340361; note=Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/02/19); opening_hours=24/7; operator=State Bank of India; operator:en=State Bank of India; operator:wikidata=Q1340361",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414517": {
+    "id": "DEL:atm:osm-n11545414517",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citibank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.55429,
+        "lon": 77.085078,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414517",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414518": {
+    "id": "DEL:atm:osm-n11545414518",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "IndusInd Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.554726,
+        "lon": 77.084583,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "IndusInd Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414518",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=IndusInd Bank; brand:wikidata=Q2040323; operator=IndusInd Bank; operator:wikidata=Q2040323",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2040323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "IndusInd Bank",
+        "quote_lang": "en",
+        "snippet": "Q2040323; label (en): IndusInd Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414519": {
+    "id": "DEL:atm:osm-n11545414519",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "IndusInd Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.555107,
+        "lon": 77.084136,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "IndusInd Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414519",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=IndusInd Bank; brand:wikidata=Q2040323; operator=IndusInd Bank; operator:wikidata=Q2040323",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2040323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "IndusInd Bank",
+        "quote_lang": "en",
+        "snippet": "Q2040323; label (en): IndusInd Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414520": {
+    "id": "DEL:atm:osm-n11545414520",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "IndusInd Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.555036,
+        "lon": 77.084392,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "IndusInd Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414520",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=IndusInd Bank; brand:wikidata=Q2040323; operator=IndusInd Bank; operator:wikidata=Q2040323",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2040323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "IndusInd Bank",
+        "quote_lang": "en",
+        "snippet": "Q2040323; label (en): IndusInd Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414521": {
+    "id": "DEL:atm:osm-n11545414521",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kotak Mahindra Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.555088,
+        "lon": 77.084452,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Kotak Mahindra Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-16",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414521",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Kotak Mahindra Bank; brand:wikidata=Q2040404; operator=Kotak Mahindra Bank; operator:wikidata=Q2040404",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2040404",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Kotak Mahindra Bank",
+        "quote_lang": "en",
+        "snippet": "Q2040404; label (en): Kotak Mahindra Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414522": {
+    "id": "DEL:atm:osm-n11545414522",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "SBI ATM State bank of india",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.562642,
+        "lon": 77.119355,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "State Bank of India",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414522",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=State Bank of India; brand:en=State Bank of India; brand:wikidata=Q1340361; note=Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/02/19); opening_hours=24/7; operator=State Bank of India; operator:en=State Bank of India; operator:wikidata=Q1340361",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414523": {
+    "id": "DEL:atm:osm-n11545414523",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Indusind bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.562498,
+        "lon": 77.119572,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "IndusInd Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-01-24",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414523",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=IndusInd Bank; brand:wikidata=Q2040323; operator=IndusInd Bank; operator:wikidata=Q2040323",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2040323",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "IndusInd Bank",
+        "quote_lang": "en",
+        "snippet": "Q2040323; label (en): IndusInd Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n11545414524": {
+    "id": "DEL:atm:osm-n11545414524",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vijaya bank ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.562713,
+        "lon": 77.119894,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Bank of Baroda",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-02",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11545414524",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Bank of Baroda; brand:wikidata=Q2003797; operator=Bank of Baroda; operator:wikidata=Q2003797",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q2003797",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Bank of Baroda",
+        "quote_lang": "en",
+        "snippet": "Q2003797; label (en): Bank of Baroda",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n1556460104": {
+    "id": "DEL:atm:osm-n1556460104",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Citi",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.556069,
+        "lon": 77.084658,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Citibank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-07-14",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1556460104",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=Citibank; brand:wikidata=Q857063; operator=Citibank; operator:wikidata=Q857063",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q857063",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Citibank",
+        "quote_lang": "en",
+        "snippet": "Q857063; label (en): Citibank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:osm-n4497803089": {
+    "id": "DEL:atm:osm-n4497803089",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ICICI Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.553305,
+        "lon": 77.085181,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ICICI Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4497803089",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=ICICI Bank; brand:en=ICICI Bank; brand:wikidata=Q1653258; note=Contributors are requested to not edit the \"brand\", \"brand:en\", \"brand:wikidata\", \"operator\", \"operator:en\" and \"operator:wikidata\" tags. (2025/02/19); opening_hours=24/7; operator=ICICI Bank; operator:en=ICICI Bank; operator:wikidata=Q1653258",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "existence",
+        "url": "https://www.newdelhiairport.in/services/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:35:04Z"
+      }
+    ]
+  },
+  "DEL:atm:t2-arrival-zone": {
+    "id": "DEL:atm:t2-arrival-zone",
+    "airport": "DEL",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATMs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 2, arrival zone",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/commute-from-t2/",
+        "archived_url": "https://web.archive.org/web/20261202111806/https://www.newdelhiairport.in/commute-from-t2/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:18:06Z",
+        "quote": "Arrival zone has various food stalls, ATMs and travel desks.",
+        "quote_lang": "en",
+        "snippet": "ar, or book OLA /Uber from your smartphone to transit to other terminals. All cabs are equipped with air conditioners, digital cab metres, and credit card/cash payments. The taxi fares vary depending on the time and distance. Transit Offerings Terminal 2 – Domestic Only Arrival Layover Options Aerocity is easily reachable for layovers. Shop & Dine Arrival zone has various food stalls, ATMs and travel desks. Walking Connectivity T2 is within walking distance from T3 and shuttle/cab access is also available. Buggy Service Available on request for senior citizens, pregnant women and travelers with reduced mobility. Departure Check-in & Baggage Services Dedicated counters for domestic airlines. Porters available. Shop & Dine Indulge in delicious offering",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    }
+  }
+}

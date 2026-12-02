@@ -1,0 +1,77 @@
+{
+  "GMP:atm:osm-n11993149470": {
+    "id": "GMP:atm:osm-n11993149470",
+    "airport": "GMP",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shinhan Bank",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.559037,
+        "lon": 126.803193,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Shinhan Bank",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11993149470",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=신한은행; brand:en=Shinhan Bank; brand:wikidata=Q487230; level=0; operator=신한은행; operator:wikidata=Q487230",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q487230",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Shinhan Bank",
+        "quote_lang": "en",
+        "snippet": "Q487230; label (en): Shinhan Bank",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

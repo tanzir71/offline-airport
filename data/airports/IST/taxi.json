@@ -1,0 +1,174 @@
+{
+  "IST:taxi:arrivals-floor-taxi-ranks": {
+    "id": "IST:taxi:arrivals-floor-taxi-ranks",
+    "airport": "IST",
+    "category": "taxi",
+    "lifecycle": "active",
+    "name": {
+      "value": "Taxi ranks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Arrivals floor, exit gates 9 and 13",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev3"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Orange (C), turquoise (D) and black luxury (E) taxis, metered",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1",
+          "ev4"
+        ]
+      },
+      "description": {
+        "value": "Main stands at the domestic and international passenger exits (Plaza section). Taxis also wait on the departures floor (2nd floor)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      },
+      "operator": {
+        "value": "Istanbul Airport Cab Drivers Cooperative",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "fare": {
+        "value": "Taximeter, UKOME tariff, same day and night. Turquoise (D) +15% and black luxury (E) +70% over orange (C). Bridge, motorway and bus-terminal tolls are added",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4",
+          "ev5",
+          "ev6"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "A taxi service is available at Istanbul Airport 24-hours a day, 7-days a week. This service uses three different categories of taxis: the black 'E' type, the turquoise 'D' type, and the orange 'C' type taxis.",
+        "quote_lang": "en",
+        "snippet": "Ice Removal Charges Tariff Sustainability Green Library Sustainability News Discounts & Offers No matches found for the searched word. Please try searching again with different words. Urban Transportation Urban Transportation Intercity Transportation Public Transportation Other Airport Taxi Black Luxury Taxi (E) Turquoise Taxi (D) Orange Taxi (C) A taxi service is available at Istanbul Airport 24-hours a day, 7-days a week. This service uses three different categories of taxis: the black 'E' type, the turquoise 'D' type, and the orange 'C' type taxis. Guests requiring a taxi service can use the main stands at the Domestic and International Passenger exit doors at the Plaza Section, as well as the vehicles on the departure floor (2nd floor). To address the demand for vehicles offering increased trunk space, increased passenger capacity (8+1), expanded seat pitch/legroom, and other similar featur",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "Guests requiring a taxi service can use the main stands at the Domestic and International Passenger exit doors at the Plaza Section, as well as the vehicles on the departure floor (2nd floor).",
+        "quote_lang": "en",
+        "snippet": "an Transportation Intercity Transportation Public Transportation Other Airport Taxi Black Luxury Taxi (E) Turquoise Taxi (D) Orange Taxi (C) A taxi service is available at Istanbul Airport 24-hours a day, 7-days a week. This service uses three different categories of taxis: the black 'E' type, the turquoise 'D' type, and the orange 'C' type taxis. Guests requiring a taxi service can use the main stands at the Domestic and International Passenger exit doors at the Plaza Section, as well as the vehicles on the departure floor (2nd floor). To address the demand for vehicles offering increased trunk space, increased passenger capacity (8+1), expanded seat pitch/legroom, and other similar features, UKOME has established different pricing tariffs for the turquoise and black upper-segment taxis, to improve service quality and promote zero-emission vehicles. In accordance with the UKOME-",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev3": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "Orange Taxi Arrivals Floor 9th Exit Gate Orange Taxi Arrivals Floor 13th Exit Gate",
+        "quote_lang": "en",
+        "snippet": "Where can I find black taxi pick-up and drop-off points? Black Taxi - Arrivals Floor 9th Exit Gate Black Taxi - Arrivals Floor 13th Exit Gate Where can I find turquoise taxi pick-up and drop-off points? Turquoise Taxi Arrivals Floor 9th Exit Gate Turquoise Taxi Arrivals Floor 13th Exit Gate Where can I find orange taxi pick-up and drop-off points? Orange Taxi Arrivals Floor 9th Exit Gate Orange Taxi Arrivals Floor 13th Exit Gate Public Transportation Other Airport Taxi Black Luxury Taxi (E) Turquoise Taxi (D) Orange Taxi (C) A taxi service is available at Istanbul Airport 24-hours a day, 7-days a week. This service uses three different categories of taxis: the black 'E' type, the turquoise 'D' type, and the orange 'C' type taxis. Guests requiring a taxi service can use th",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "Taxis affiliated with the Istanbul Airport Cab Drivers Cooperative adhere to the taximeter tariff regulated by UKOME.",
+        "quote_lang": "en",
+        "snippet": "features, UKOME has established different pricing tariffs for the turquoise and black upper-segment taxis, to improve service quality and promote zero-emission vehicles. In accordance with the UKOME-administered tariff, turquoise taxi fares are 15% higher than orange taxi fares, while black luxury taxi fares are 70% higher than orange taxi fares. Taxis affiliated with the Istanbul Airport Cab Drivers Cooperative adhere to the taximeter tariff regulated by UKOME. Contact Information Email: taxi@havalimanitaksi.com.tr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "In accordance with the UKOME-administered tariff, turquoise taxi fares are 15% higher than orange taxi fares, while black luxury taxi fares are 70% higher than orange taxi fares.",
+        "quote_lang": "en",
+        "snippet": "departure floor (2nd floor). To address the demand for vehicles offering increased trunk space, increased passenger capacity (8+1), expanded seat pitch/legroom, and other similar features, UKOME has established different pricing tariffs for the turquoise and black upper-segment taxis, to improve service quality and promote zero-emission vehicles. In accordance with the UKOME-administered tariff, turquoise taxi fares are 15% higher than orange taxi fares, while black luxury taxi fares are 70% higher than orange taxi fares. Taxis affiliated with the Istanbul Airport Cab Drivers Cooperative adhere to the taximeter tariff regulated by UKOME. Contact Information Email: taxi@havalimanitaksi.com.tr",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev6": {
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "archived_url": "https://web.archive.org/web/20261202110059/https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other?locale=en",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T10:45:36Z",
+        "quote": "The fares displayed in the table below are valid 24-hours a day. The total amounts of any bridge tolls, bus terminal exit fees, or toll road charges will be collected from the customer.",
+        "quote_lang": "en",
+        "snippet": "Switchboard: +90 850 780 7734 Mobile: 0533 315 7133 Information The fares displayed in the table below are valid 24-hours a day. The total amounts of any bridge tolls, bus terminal exit fees, or toll road charges will be collected from the customer. If the passenger wishes to use the Eurasia Tunnel to cross between the Anatolian and European sides of the city, they will need to pay the toll charges for either the 15 July Martyrs Bridge or the Fatih Sultan Mehmet Bridge, to cover the taxi's return trip to the Anatolian side; this is in addition to the toll charges for the Eurasia Tunnel. Where",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "payment",
+        "url": "https://www.istairport.com/en/airport/airport-transportation/urban-transportation/other",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T10:45:36Z"
+      }
+    ]
+  }
+}

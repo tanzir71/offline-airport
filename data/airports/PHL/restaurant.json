@@ -1,0 +1,3247 @@
+{
+  "PHL:restaurant:ovt-01437592608d4d08": {
+    "id": "PHL:restaurant:ovt-01437592608d4d08",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smash Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 39.875953,
+        "lon": -75.243604,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875953/-75.243604",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Smash Burger",
+        "quote_lang": "en",
+        "snippet": "name: Smash Burger; brand: Smashburger; category: burger_restaurant; confidence: 0.918; sources: meta, Overture-signals; id: 01437592-608d-4d08-bfe8-58d5e1c9bafb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-024410d053fa4fb5": {
+    "id": "PHL:restaurant:ovt-024410d053fa4fb5",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Geno's Steaks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876081,
+        "lon": -75.243232,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Steakhouse",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876081/-75.243232",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Geno's Steaks",
+        "quote_lang": "en",
+        "snippet": "name: Geno's Steaks; category: steakhouse; confidence: 0.983; sources: meta, Overture-signals; id: 024410d0-53fa-4fb5-b4d7-649fa3c2cb51",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-03ac02c08b204c96": {
+    "id": "PHL:restaurant:ovt-03ac02c08b204c96",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sbarro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 39.875919,
+        "lon": -75.244003,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875919/-75.244003",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Sbarro",
+        "quote_lang": "en",
+        "snippet": "name: Sbarro; brand: Sbarro; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: 03ac02c0-8b20-4c96-b3ab-7dcd8c0a845d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-0699e57a97a348db": {
+    "id": "PHL:restaurant:ovt-0699e57a97a348db",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D10",
+      "geo": {
+        "lat": 39.875465,
+        "lon": -75.238255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875465/-75.238255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; category: coffee_shop; confidence: 0.966; sources: Microsoft; id: 0699e57a-97a3-48db-801c-ea5a4db07eb5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-07f675c342464268": {
+    "id": "PHL:restaurant:ovt-07f675c342464268",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Colombe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E3",
+      "geo": {
+        "lat": 39.878161,
+        "lon": -75.237825,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.878161/-75.237825",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "La Colombe",
+        "quote_lang": "en",
+        "snippet": "name: La Colombe; brand: La Colombe Korea; category: coffee_shop; confidence: 0.972; sources: meta, Overture-signals; id: 07f675c3-4246-4268-9065-209fbd3458b5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-1727fc89b6204aa5": {
+    "id": "PHL:restaurant:ovt-1727fc89b6204aa5",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C25",
+      "geo": {
+        "lat": 39.874666,
+        "lon": -75.240812,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874666/-75.240812",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.991; sources: meta, Overture-signals; id: 1727fc89-b620-4aa5-9b5f-f50bdeaabae7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-1d8f35b02e9148dc": {
+    "id": "PHL:restaurant:ovt-1d8f35b02e9148dc",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gachi Sushi and Noodles",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A18",
+      "geo": {
+        "lat": 39.874144,
+        "lon": -75.251363,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874144/-75.251363",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Gachi Sushi and Noodles",
+        "quote_lang": "en",
+        "snippet": "name: Gachi Sushi and Noodles; brand: Gachi House of Sushi; category: sushi_restaurant; confidence: 0.977; sources: meta, Overture-signals; id: 1d8f35b0-2e91-48dc-9728-1405dadc984d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-28b63118ad5f4cab": {
+    "id": "PHL:restaurant:ovt-28b63118ad5f4cab",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currito Burrito",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 39.874555,
+        "lon": -75.247093,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874555/-75.247093",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Currito Burrito",
+        "quote_lang": "en",
+        "snippet": "name: Currito Burrito; brand: Currito; category: mexican_restaurant; confidence: 0.986; sources: meta, Overture-signals; id: 28b63118-ad5f-4cab-974f-c2d7b9f2757f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-2b326d2d9116459e": {
+    "id": "PHL:restaurant:ovt-2b326d2d9116459e",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Green Leaf's - Remodeling",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D12",
+      "geo": {
+        "lat": 39.875305,
+        "lon": -75.238382,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875305/-75.238382",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Green Leaf's - Remodeling",
+        "quote_lang": "en",
+        "snippet": "name: Green Leaf's - Remodeling; category: restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 2b326d2d-9116-459e-8278-fb26d0f3ec07",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-31c0f9d363bd494f": {
+    "id": "PHL:restaurant:ovt-31c0f9d363bd494f",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jim's South Street Famous Cheesesteaks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C23",
+      "geo": {
+        "lat": 39.875022,
+        "lon": -75.241277,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875022/-75.241277",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Jim's South Street Famous Cheesesteaks",
+        "quote_lang": "en",
+        "snippet": "name: Jim's South Street Famous Cheesesteaks; category: sandwich_shop; confidence: 0.981; sources: meta, Overture-signals; id: 31c0f9d3-63bd-494f-b4bd-1018aaf816b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-3775913347fa4cc8": {
+    "id": "PHL:restaurant:ovt-3775913347fa4cc8",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Legal Sea Foods",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C18",
+      "geo": {
+        "lat": 39.876174,
+        "lon": -75.242603,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876174/-75.242603",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Legal Sea Foods",
+        "quote_lang": "en",
+        "snippet": "name: Legal Sea Foods; category: breakfast_and_brunch_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 37759133-47fa-4cc8-9428-a1c471e19345",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-38ba68e483d74f50": {
+    "id": "PHL:restaurant:ovt-38ba68e483d74f50",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Auntie Anne's Pretzels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 39.875338,
+        "lon": -75.243948,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875338/-75.243948",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Auntie Anne's Pretzels",
+        "quote_lang": "en",
+        "snippet": "name: Auntie Anne's Pretzels; brand: Auntie Anne's; category: bakery; confidence: 0.966; sources: meta, Overture-signals; id: 38ba68e4-83d7-4f50-b62f-dd0776de8385",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-442c79591e054460": {
+    "id": "PHL:restaurant:ovt-442c79591e054460",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pinkberry Philadelphia Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876064,
+        "lon": -75.243065,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ice cream shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876064/-75.243065",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Pinkberry Philadelphia Airport",
+        "quote_lang": "en",
+        "snippet": "name: Pinkberry Philadelphia Airport; category: ice_cream_shop; confidence: 0.986; sources: Microsoft; id: 442c7959-1e05-4460-acef-be2e4e37d064",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-4a32fcb745314f69": {
+    "id": "PHL:restaurant:ovt-4a32fcb745314f69",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Marketplace Food Court",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876195,
+        "lon": -75.243051,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876195/-75.243051",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Marketplace Food Court",
+        "quote_lang": "en",
+        "snippet": "name: Marketplace Food Court; category: fast_food_restaurant; confidence: 0.947; sources: meta, Overture-signals; id: 4a32fcb7-4531-4f69-be28-792399bb9b69",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-4abb0588c8cd4f14": {
+    "id": "PHL:restaurant:ovt-4abb0588c8cd4f14",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bruegger's Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C26",
+      "geo": {
+        "lat": 39.874775,
+        "lon": -75.241378,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874775/-75.241378",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Bruegger's Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Bruegger's Bagels; category: bagel_shop; confidence: 0.85; sources: Microsoft, Overture-signals; id: 4abb0588-c8cd-4f14-9065-0a96f6b09ccc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-4e4ff516995e4f56": {
+    "id": "PHL:restaurant:ovt-4e4ff516995e4f56",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aldo Lamberti Trattoria",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C23",
+      "geo": {
+        "lat": 39.874953,
+        "lon": -75.241241,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874953/-75.241241",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Aldo Lamberti Trattoria",
+        "quote_lang": "en",
+        "snippet": "name: Aldo Lamberti Trattoria; category: italian_restaurant; confidence: 0.965; sources: meta, Overture-signals; id: 4e4ff516-995e-4f56-adcd-033c40ce8a47",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-4ed58394e31a43b5": {
+    "id": "PHL:restaurant:ovt-4ed58394e31a43b5",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sbarro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F7",
+      "geo": {
+        "lat": 39.880635,
+        "lon": -75.238388,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880635/-75.238388",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Sbarro",
+        "quote_lang": "en",
+        "snippet": "name: Sbarro; brand: Sbarro; category: pizza_restaurant; confidence: 0.999; sources: meta, Overture-signals; id: 4ed58394-e31a-43b5-8416-65e0ed8f135f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-5002a77afe6346bc": {
+    "id": "PHL:restaurant:ovt-5002a77afe6346bc",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tony Luke's PHL Terminal F",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 39.8747,
+        "lon": -75.24356,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.8747/-75.24356",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Tony Luke's PHL Terminal F",
+        "quote_lang": "en",
+        "snippet": "name: Tony Luke's PHL Terminal F; brand: Tony Luke's; category: sandwich_shop; confidence: 0.973; sources: meta, Overture-signals; id: 5002a77a-fe63-46bc-b7c1-3728a459ba47",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-509c82819aa24b6b": {
+    "id": "PHL:restaurant:ovt-509c82819aa24b6b",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Auntie Anne's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F7",
+      "geo": {
+        "lat": 39.880631,
+        "lon": -75.238348,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880631/-75.238348",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Auntie Anne's",
+        "quote_lang": "en",
+        "snippet": "name: Auntie Anne's; brand: Auntie Anne's; category: bakery; confidence: 0.965; sources: meta, Overture-signals; id: 509c8281-9aa2-4b6b-8a87-3f47059f1167",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-529ebf9c33e14693": {
+    "id": "PHL:restaurant:ovt-529ebf9c33e14693",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sbarro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D4",
+      "geo": {
+        "lat": 39.876454,
+        "lon": -75.239559,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876454/-75.239559",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Sbarro",
+        "quote_lang": "en",
+        "snippet": "name: Sbarro; brand: Sbarro; category: italian_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 529ebf9c-33e1-4693-b846-1cd9d2138efc",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-56f8968e7fa84ee9": {
+    "id": "PHL:restaurant:ovt-56f8968e7fa84ee9",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mo' Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.877293,
+        "lon": -75.240803,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.877293/-75.240803",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Mo' Burger",
+        "quote_lang": "en",
+        "snippet": "name: Mo' Burger; category: burger_restaurant; confidence: 0.962; sources: Microsoft, Overture-signals; id: 56f8968e-7fa8-4ee9-8c47-d8d8085c9aef",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-59109eb883ac4db2": {
+    "id": "PHL:restaurant:ovt-59109eb883ac4db2",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chick-fil-A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.87618,
+        "lon": -75.243255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87618/-75.243255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Chick-fil-A",
+        "quote_lang": "en",
+        "snippet": "name: Chick-fil-A; brand: Chick-fil-A; category: fast_food_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 59109eb8-83ac-4db2-8aae-f4cc4f575c0f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-5a47383d53084fe9": {
+    "id": "PHL:restaurant:ovt-5a47383d53084fe9",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Tapenade",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A19",
+      "geo": {
+        "lat": 39.873835,
+        "lon": -75.251458,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.873835/-75.251458",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "La Tapenade",
+        "quote_lang": "en",
+        "snippet": "name: La Tapenade; category: mediterranean_restaurant; confidence: 0.975; sources: meta, Overture-signals; id: 5a47383d-5308-4fe9-a306-613893f5013f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-5fc86fea450049a5": {
+    "id": "PHL:restaurant:ovt-5fc86fea450049a5",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boule Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B10",
+      "geo": {
+        "lat": 39.87398,
+        "lon": -75.244213,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87398/-75.244213",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Boule Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Boule Cafe; category: cafe; confidence: 0.92; sources: meta, Overture-signals; id: 5fc86fea-4500-49a5-994c-9edce1698fee",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-6971c8ca47c64041": {
+    "id": "PHL:restaurant:ovt-6971c8ca47c64041",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smashburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A15",
+      "geo": {
+        "lat": 39.874619,
+        "lon": -75.248642,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874619/-75.248642",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Smashburger",
+        "quote_lang": "en",
+        "snippet": "name: Smashburger; category: breakfast_and_brunch_restaurant; confidence: 0.85; sources: Microsoft; id: 6971c8ca-47c6-4041-9896-b02cd03122e4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-6d056788d7904056": {
+    "id": "PHL:restaurant:ovt-6d056788d7904056",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Balducci's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B2",
+      "geo": {
+        "lat": 39.875816,
+        "lon": -75.243831,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875816/-75.243831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Balducci's",
+        "quote_lang": "en",
+        "snippet": "name: Balducci's; category: restaurant; confidence: 0.939; sources: meta, Overture-signals; id: 6d056788-d790-4056-aff3-bc1fd7f97db7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-7bfb1d506a10438a": {
+    "id": "PHL:restaurant:ovt-7bfb1d506a10438a",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cco Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876334,
+        "lon": -75.244975,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876334/-75.244975",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Cco Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Cco Pizza; category: pizza_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 7bfb1d50-6a10-438a-b90c-171850f910e4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-7cd4bf9827f04280": {
+    "id": "PHL:restaurant:ovt-7cd4bf9827f04280",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Popeyes® Louisiana Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C31",
+      "geo": {
+        "lat": 39.874652,
+        "lon": -75.240885,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874652/-75.240885",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Popeyes® Louisiana Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: Popeyes® Louisiana Kitchen; brand: Popeyes Louisiana Kitchen; category: chicken_restaurant; confidence: 0.963; sources: meta, Overture-signals; id: 7cd4bf98-27f0-4280-9d52-5dbca304fe19",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-8cab4d3ff4924edd": {
+    "id": "PHL:restaurant:ovt-8cab4d3ff4924edd",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Smashburger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.87293,
+        "lon": -75.24367,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87293/-75.24367",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Smashburger",
+        "quote_lang": "en",
+        "snippet": "name: Smashburger; category: breakfast_and_brunch_restaurant; confidence: 0.85; sources: Microsoft; id: 8cab4d3f-f492-4edd-b81c-9d329c2e1723",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-8fe2f789fe5a4b9e": {
+    "id": "PHL:restaurant:ovt-8fe2f789fe5a4b9e",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tagliare",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876126,
+        "lon": -75.242927,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876126/-75.242927",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Tagliare",
+        "quote_lang": "en",
+        "snippet": "name: Tagliare; category: breakfast_and_brunch_restaurant; confidence: 0.85; sources: Microsoft; id: 8fe2f789-fe5a-4b9e-a611-12fc51dee7f3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-9200071353454b30": {
+    "id": "PHL:restaurant:ovt-9200071353454b30",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.877299,
+        "lon": -75.240694,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.877299/-75.240694",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: coffee_shop; confidence: 0.999; sources: meta; id: 92000713-5345-4b30-a652-f1a39521fb11",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-95b2330c34b0477b": {
+    "id": "PHL:restaurant:ovt-95b2330c34b0477b",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baba Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B13",
+      "geo": {
+        "lat": 39.8738,
+        "lon": -75.24387,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mediterranean restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.8738/-75.24387",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Baba Bar",
+        "quote_lang": "en",
+        "snippet": "name: Baba Bar; category: mediterranean_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 95b2330c-34b0-477b-8ba9-ad09072068d7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-978dacdbdc954b8f": {
+    "id": "PHL:restaurant:ovt-978dacdbdc954b8f",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jim's Philly Cheesesteak South St",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F6",
+      "geo": {
+        "lat": 39.880549,
+        "lon": -75.238544,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880549/-75.238544",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Jim's Philly Cheesesteak South St",
+        "quote_lang": "en",
+        "snippet": "name: Jim's Philly Cheesesteak South St; category: fast_food_restaurant; confidence: 0.726; sources: meta, Overture-signals; id: 978dacdb-dc95-4b8f-8c99-3f1c5164b020",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-9a75db604c424fc6": {
+    "id": "PHL:restaurant:ovt-9a75db604c424fc6",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paris Baguette",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C23",
+      "geo": {
+        "lat": 39.875,
+        "lon": -75.241,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875/-75.241",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Paris Baguette",
+        "quote_lang": "en",
+        "snippet": "name: Paris Baguette; brand: Paris Baguette; category: bakery; confidence: 0.8; sources: AllThePlaces, Overture-signals; id: 9a75db60-4c42-4fc6-aefb-abe66fbbc624",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-a13f8d4c903c4c9e": {
+    "id": "PHL:restaurant:ovt-a13f8d4c903c4c9e",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bruegger's Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A17",
+      "geo": {
+        "lat": 39.874513,
+        "lon": -75.251076,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874513/-75.251076",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Bruegger's Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Bruegger's Bagels; brand: Bruegger's Bagels; category: bagel_shop; confidence: 0.896; sources: meta, Overture-signals; id: a13f8d4c-903c-4c9e-96b9-f2fe387eb39e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-a19ecac18f174655": {
+    "id": "PHL:restaurant:ovt-a19ecac18f174655",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cibo Bistro and Wine Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B4",
+      "geo": {
+        "lat": 39.875053,
+        "lon": -75.243828,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875053/-75.243828",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Cibo Bistro and Wine Bar",
+        "quote_lang": "en",
+        "snippet": "name: Cibo Bistro and Wine Bar; category: italian_restaurant; confidence: 0.979; sources: meta, Overture-signals; id: a19ecac1-8f17-4655-b67c-6daa62411322",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-a64c44b713894dcb": {
+    "id": "PHL:restaurant:ovt-a64c44b713894dcb",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bud & Marilyn's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C18",
+      "geo": {
+        "lat": 39.876282,
+        "lon": -75.24189,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876282/-75.24189",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Bud & Marilyn's",
+        "quote_lang": "en",
+        "snippet": "name: Bud & Marilyn's; category: american_restaurant; confidence: 0.949; sources: meta, Overture-signals; id: a64c44b7-1389-4dcb-b260-ad46ddb1cbf6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-ae405cf2157e4119": {
+    "id": "PHL:restaurant:ovt-ae405cf2157e4119",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 39.878239,
+        "lon": -75.239364,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.878239/-75.239364",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: coffee_shop; confidence: 0.991; sources: meta; id: ae405cf2-157e-4119-9e6c-52fdb50cd691",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-b594813e6a424214": {
+    "id": "PHL:restaurant:ovt-b594813e6a424214",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Love Grille",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 39.875217,
+        "lon": -75.243725,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875217/-75.243725",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Love Grille",
+        "quote_lang": "en",
+        "snippet": "name: Love Grille; category: american_restaurant; confidence: 0.969; sources: meta, Overture-signals; id: b594813e-6a42-4214-bbd0-319a006e8e46",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-ba0d1cc866b649b2": {
+    "id": "PHL:restaurant:ovt-ba0d1cc866b649b2",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gachi Sushi & Noodles",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E6",
+      "geo": {
+        "lat": 39.878034,
+        "lon": -75.237954,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.878034/-75.237954",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Gachi Sushi & Noodles",
+        "quote_lang": "en",
+        "snippet": "name: Gachi Sushi & Noodles; brand: Gachi House of Sushi; category: sushi_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: ba0d1cc8-66b6-49b2-a307-4a60dc4e35cb",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-bc3690fed5e24179": {
+    "id": "PHL:restaurant:ovt-bc3690fed5e24179",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Philly Pretzel Factory",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F8",
+      "geo": {
+        "lat": 39.880544,
+        "lon": -75.237744,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880544/-75.237744",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Philly Pretzel Factory",
+        "quote_lang": "en",
+        "snippet": "name: Philly Pretzel Factory; brand: Philly Pretzel Factory; category: bakery; confidence: 0.963; sources: meta, Overture-signals; id: bc3690fe-d5e2-4179-8728-fa33fc13cf6e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-c06d8a2ed4bf409d": {
+    "id": "PHL:restaurant:ovt-c06d8a2ed4bf409d",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tony Luke's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate F10",
+      "geo": {
+        "lat": 39.880359,
+        "lon": -75.237293,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.880359/-75.237293",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Tony Luke's",
+        "quote_lang": "en",
+        "snippet": "name: Tony Luke's; brand: Tony Luke's; category: sandwich_shop; confidence: 0.975; sources: meta, Overture-signals; id: c06d8a2e-d4bf-409d-b53f-2cedf2f9a43c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-c109016763cb4519": {
+    "id": "PHL:restaurant:ovt-c109016763cb4519",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Farmer's Fridge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A18",
+      "geo": {
+        "lat": 39.87458,
+        "lon": -75.25197,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87458/-75.25197",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Farmer's Fridge",
+        "quote_lang": "en",
+        "snippet": "name: Farmer's Fridge; brand: Farmer's Fridge; category: american_restaurant; confidence: 0.761; sources: meta, Overture-signals; id: c1090167-63cb-4519-9940-9a6e1114d0fa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-c44855e3b6c74fab": {
+    "id": "PHL:restaurant:ovt-c44855e3b6c74fab",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currito Philadelphia International Airport, Terminal D",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal D",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.87854,
+        "lon": -75.24121,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87854/-75.24121",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Currito Philadelphia International Airport, Terminal D",
+        "quote_lang": "en",
+        "snippet": "name: Currito Philadelphia International Airport, Terminal D; category: restaurant; confidence: 0.85; sources: Microsoft; id: c44855e3-b6c7-4fab-9d42-c3d8c8a89602",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-c63381c144af4d4a": {
+    "id": "PHL:restaurant:ovt-c63381c144af4d4a",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Passyunk Steaks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876135,
+        "lon": -75.242809,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cheesesteak restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876135/-75.242809",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Passyunk Steaks",
+        "quote_lang": "en",
+        "snippet": "name: Passyunk Steaks; category: cheesesteak_restaurant; confidence: 0.85; sources: Microsoft, Overture-signals; id: c63381c1-44af-4d4a-9637-2f8d96534372",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-cb30784903744d53": {
+    "id": "PHL:restaurant:ovt-cb30784903744d53",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E3",
+      "geo": {
+        "lat": 39.878099,
+        "lon": -75.237926,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.878099/-75.237926",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; category: burger_restaurant; confidence: 0.931; sources: Microsoft, Overture-signals; id: cb307849-0374-4d53-9c93-2b18acc1a323",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-d287aa849ac44b08": {
+    "id": "PHL:restaurant:ovt-d287aa849ac44b08",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C19",
+      "geo": {
+        "lat": 39.8754,
+        "lon": -75.241479,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Donut shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.8754/-75.241479",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: donut_shop; confidence: 0.994; sources: meta; id: d287aa84-9ac4-4b08-8a8c-7baaeeebd9c1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-d6ef7796760343ad": {
+    "id": "PHL:restaurant:ovt-d6ef7796760343ad",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chick-fil-A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal E",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E5",
+      "geo": {
+        "lat": 39.87802,
+        "lon": -75.237505,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.87802/-75.237505",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Chick-fil-A",
+        "quote_lang": "en",
+        "snippet": "name: Chick-fil-A; category: fast_food_restaurant; confidence: 0.972; sources: Microsoft, Overture-signals; id: d6ef7796-7603-43ad-9809-d3550be6e531",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-dd793db1995145f6": {
+    "id": "PHL:restaurant:ovt-dd793db1995145f6",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sabrina's Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal C",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C17",
+      "geo": {
+        "lat": 39.875801,
+        "lon": -75.241658,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875801/-75.241658",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Sabrina's Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Sabrina's Cafe; brand: Sabrina's Café; category: breakfast_and_brunch_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: dd793db1-9951-45f6-9a62-a05d6745d60e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-e700370e21a64b17": {
+    "id": "PHL:restaurant:ovt-e700370e21a64b17",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Noobar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 39.874747,
+        "lon": -75.243613,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874747/-75.243613",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Noobar",
+        "quote_lang": "en",
+        "snippet": "name: Noobar; category: japanese_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: e700370e-21a6-4b17-b72c-78ffac842718",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-ea84f0350863419a": {
+    "id": "PHL:restaurant:ovt-ea84f0350863419a",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin Donuts",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal A",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A16",
+      "geo": {
+        "lat": 39.874674,
+        "lon": -75.250382,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Donut shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874674/-75.250382",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Dunkin Donuts",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin Donuts; brand: Dunkin'; category: donut_shop; confidence: 0.774; sources: meta; id: ea84f035-0863-419a-9ed3-622782c60c99",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-ef74ccdfeae44aba": {
+    "id": "PHL:restaurant:ovt-ef74ccdfeae44aba",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mezzogiorno",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B10",
+      "geo": {
+        "lat": 39.874028,
+        "lon": -75.244011,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874028/-75.244011",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Mezzogiorno",
+        "quote_lang": "en",
+        "snippet": "name: Mezzogiorno; category: italian_restaurant; confidence: 0.939; sources: Foursquare, Overture-signals; id: ef74ccdf-eae4-4aba-9acd-68f521cbcfb2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-f311b99e94a44515": {
+    "id": "PHL:restaurant:ovt-f311b99e94a44515",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Independence Prime",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 39.874566,
+        "lon": -75.243757,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Steakhouse",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.874566/-75.243757",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Independence Prime",
+        "quote_lang": "en",
+        "snippet": "name: Independence Prime; category: steakhouse; confidence: 0.92; sources: meta, Overture-signals; id: f311b99e-94a4-4515-97cf-6cf91b7dbed3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-f51cf868ea464a16": {
+    "id": "PHL:restaurant:ovt-f51cf868ea464a16",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Gachi Sushi & Noodles",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 39.876159,
+        "lon": -75.243291,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.876159/-75.243291",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Gachi Sushi & Noodles",
+        "quote_lang": "en",
+        "snippet": "name: Gachi Sushi & Noodles; category: sushi_restaurant; confidence: 0.77; sources: Foursquare, Overture-signals; id: f51cf868-ea46-4a16-b19c-abdbddfe3a53",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "PHL:restaurant:ovt-fd51ef7850e2434e": {
+    "id": "PHL:restaurant:ovt-fd51ef7850e2434e",
+    "airport": "PHL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Qdoba",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B1",
+      "geo": {
+        "lat": 39.875959,
+        "lon": -75.243606,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/39.875959/-75.243606",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:51.244Z",
+        "quote": "Qdoba",
+        "quote_lang": "en",
+        "snippet": "name: Qdoba; brand: Qdoba; category: fast_food_restaurant; confidence: 0.92; sources: AllThePlaces, Overture-signals; id: fd51ef78-50e2-434e-a45e-ea5655cd0fb2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

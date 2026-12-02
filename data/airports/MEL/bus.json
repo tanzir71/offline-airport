@@ -1,0 +1,61 @@
+{
+  "MEL:bus:osm-w646153318": {
+    "id": "MEL:bus:osm-w646153318",
+    "airport": "MEL",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Melbourne Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -37.674458,
+        "lon": 144.850251,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "PTV",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-02-12",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/646153318",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:31.641Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=0; network=PTV; operator=Transdev;Tullamarine;V/Line; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

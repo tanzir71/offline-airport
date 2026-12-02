@@ -1,0 +1,947 @@
+{
+  "ATH:restaurant:ovt-118b13d7e51a4f82": {
+    "id": "ATH:restaurant:ovt-118b13d7e51a4f82",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger Athens Airport Landside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.93625,
+        "lon": 23.947111,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.93625/23.947111",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Pret A Manger Athens Airport Landside",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger Athens Airport Landside; category: sandwich_shop; confidence: 0.992; sources: Uberall; id: 118b13d7-e51a-4f82-bb92-1e4284889c4c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-14c9f527611e43cb": {
+    "id": "ATH:restaurant:ovt-14c9f527611e43cb",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Pasteria",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 37.936414,
+        "lon": 23.947611,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.936414/23.947611",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "La Pasteria",
+        "quote_lang": "en",
+        "snippet": "name: La Pasteria; category: italian_restaurant; confidence: 0.953; sources: meta; id: 14c9f527-611e-43cb-9d95-547a2b5b663e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-30abf2e1c8174d7a": {
+    "id": "ATH:restaurant:ovt-30abf2e1c8174d7a",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lefkosoikos",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.936233,
+        "lon": 23.946973,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Greek restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.936233/23.946973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Lefkosoikos",
+        "quote_lang": "en",
+        "snippet": "name: Lefkosoikos; category: greek_restaurant; confidence: 0.624; sources: meta; id: 30abf2e1-c817-4d7a-b821-e8b17814f51d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-49cb11025393480f": {
+    "id": "ATH:restaurant:ovt-49cb11025393480f",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Athens Airport Airside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.935589,
+        "lon": 23.946281,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.935589/23.946281",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Athens Airport Airside",
+        "quote_lang": "en",
+        "snippet": "name: Athens Airport Airside; category: sandwich_shop; confidence: 0.95; sources: Uberall; id: 49cb1102-5393-480f-a9cb-a15f1182bd0f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-628c74e2767f4ed2": {
+    "id": "ATH:restaurant:ovt-628c74e2767f4ed2",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Air Canteen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A20",
+      "geo": {
+        "lat": 37.934345,
+        "lon": 23.946015,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.934345/23.946015",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Air Canteen",
+        "quote_lang": "en",
+        "snippet": "name: Air Canteen; category: coffee_shop; confidence: 0.835; sources: meta; id: 628c74e2-767f-4ed2-afcc-bcedf36d24af",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-64ce16a900814d7e": {
+    "id": "ATH:restaurant:ovt-64ce16a900814d7e",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lufthansa Business Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B27",
+      "geo": {
+        "lat": 37.938211,
+        "lon": 23.949774,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ice cream shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.938211/23.949774",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Lufthansa Business Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Lufthansa Business Lounge; category: ice_cream_shop; confidence: 0.85; sources: Microsoft; id: 64ce16a9-0081-4d7e-9ac2-00a0ebbfc68a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-6a1cb767b57b419b": {
+    "id": "ATH:restaurant:ovt-6a1cb767b57b419b",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Star Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A22",
+      "geo": {
+        "lat": 37.934192,
+        "lon": 23.945767,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.934192/23.945767",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Star Bar",
+        "quote_lang": "en",
+        "snippet": "name: Star Bar; brand: Kir-Yianni; category: restaurant; confidence: 0.928; sources: meta; id: 6a1cb767-b57b-419b-b6f1-20856a671cc8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-84c0c4230f6f4e0f": {
+    "id": "ATH:restaurant:ovt-84c0c4230f6f4e0f",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Eat Greek",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B20",
+      "geo": {
+        "lat": 37.937551,
+        "lon": 23.948872,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Greek restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.937551/23.948872",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Eat Greek",
+        "quote_lang": "en",
+        "snippet": "name: Eat Greek; category: greek_restaurant; confidence: 0.884; sources: meta; id: 84c0c423-0f6f-4e0f-af4c-484a71fcc271",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-8cc85f4b031a475b": {
+    "id": "ATH:restaurant:ovt-8cc85f4b031a475b",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Illy Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 37.934238,
+        "lon": 23.945839,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.934238/23.945839",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Illy Bar",
+        "quote_lang": "en",
+        "snippet": "name: Illy Bar; category: coffee_shop; confidence: 0.727; sources: meta; id: 8cc85f4b-031a-475b-9fbd-4a59451fc0ff",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-ad3a9d1fef1243c9": {
+    "id": "ATH:restaurant:ovt-ad3a9d1fef1243c9",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airth",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B7",
+      "geo": {
+        "lat": 37.937146,
+        "lon": 23.94842,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.937146/23.94842",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Airth",
+        "quote_lang": "en",
+        "snippet": "name: Airth; category: coffee_shop; confidence: 0.804; sources: meta; id: ad3a9d1f-ef12-43c9-aa8e-da1313a0da23",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-b364c1dd85854e7d": {
+    "id": "ATH:restaurant:ovt-b364c1dd85854e7d",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B3",
+      "geo": {
+        "lat": 37.936069,
+        "lon": 23.947589,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.936069/23.947589",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.99; sources: meta; id: b364c1dd-8585-4e7d-a5c6-49fff6518932",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-cf73340a4f6d4a23": {
+    "id": "ATH:restaurant:ovt-cf73340a4f6d4a23",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffeeright",
+      "lang": "en",
+      "local": "Γρηγόρης & Coffeeright"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 37.936228,
+        "lon": 23.947279,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Food and drink",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.936228/23.947279",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Γρηγόρης & Coffeeright",
+        "quote_lang": "el",
+        "snippet": "name: Γρηγόρης & Coffeeright; category: food_and_drink; confidence: 0.947; sources: meta; id: cf73340a-4f6d-4a23-b000-426274fc45a6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-cf92f7ae471d49d7": {
+    "id": "ATH:restaurant:ovt-cf92f7ae471d49d7",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Flocafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A20",
+      "geo": {
+        "lat": 37.934331,
+        "lon": 23.945823,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.934331/23.945823",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Flocafe",
+        "quote_lang": "en",
+        "snippet": "name: Flocafe; brand: FLOCAFE; category: coffee_shop; confidence: 0.97; sources: meta; id: cf92f7ae-471d-49d7-afcd-738fca494d13",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-d6fa16d2a96249cd": {
+    "id": "ATH:restaurant:ovt-d6fa16d2a96249cd",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A8",
+      "geo": {
+        "lat": 37.933943,
+        "lon": 23.945444,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.933943/23.945444",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.998; sources: meta; id: d6fa16d2-a962-49cd-bee3-12b765199ea2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-e32eea706a9d4c09": {
+    "id": "ATH:restaurant:ovt-e32eea706a9d4c09",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bufala Gelato",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A20",
+      "geo": {
+        "lat": 37.934391,
+        "lon": 23.946079,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Ice cream shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.934391/23.946079",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Bufala Gelato",
+        "quote_lang": "en",
+        "snippet": "name: Bufala Gelato; brand: Bufala Gelato; category: ice_cream_shop; confidence: 0.982; sources: meta; id: e32eea70-6a9d-4c09-afa7-67dd633ec229",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ATH:restaurant:ovt-f150604c04f2404f": {
+    "id": "ATH:restaurant:ovt-f150604c04f2404f",
+    "airport": "ATH",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Camden Food Co",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C36",
+      "geo": {
+        "lat": 37.931232,
+        "lon": 23.943006,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.931232/23.943006",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:44.169Z",
+        "quote": "Camden Food Co",
+        "quote_lang": "en",
+        "snippet": "name: Camden Food Co; category: restaurant; confidence: 0.814; sources: meta; id: f150604c-04f2-404f-994f-9a728b415c11",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

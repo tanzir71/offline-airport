@@ -1,0 +1,275 @@
+{
+  "DEL:taxi:t1-arrivals-prepaid-taxi": {
+    "id": "DEL:taxi:t1-arrivals-prepaid-taxi",
+    "airport": "DEL",
+    "category": "taxi",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prepaid and fixed-rate taxis",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Outside Arrivals Zone",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid and fixed-rate taxis, app-based cabs (Uber, Ola, Rapido), car rentals",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals",
+        "quote_lang": "en",
+        "snippet": "to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates. You’ll find it all here — just step out, choose your ride, and you’re good to go Find your Terminal Explore the best transport options for a seamless airport journey Search Terminal Pickup Area Available Services T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website • Rapido - IOS Android Visit website T2 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website T3 (International & Domestic) Multi-Level Car Park (Level 0) App-",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates.",
+        "quote_lang": "en",
+        "snippet": "Cab or Taxi Taxis & App-Based Cabs Taxis & App-Based Cabs Get where you need to go — quickly, comfortably and on your terms. Once you exit the terminal, a wide range of cabs are ready to take you to your destination from all the three terminal: T1, T2 & T3. Whether you're arriving in Delhi or heading out, the airport makes it easy to book a ride. From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates. You’ll find it all here — just step out, choose your ride, and you’re good to go Find your Terminal Explore the best transport options for a seamless airport journey Search Terminal Pickup Area Available Services T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Androi",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      }
+    ]
+  },
+  "DEL:taxi:t2-arrivals-prepaid-taxi": {
+    "id": "DEL:taxi:t2-arrivals-prepaid-taxi",
+    "airport": "DEL",
+    "category": "taxi",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prepaid and fixed-rate taxis",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Terminal 2, outside Arrivals Zone",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid and fixed-rate taxis, app-based cabs (Uber, Ola), car rentals",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "T2 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals",
+        "quote_lang": "en",
+        "snippet": "your Terminal Explore the best transport options for a seamless airport journey Search Terminal Pickup Area Available Services T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website • Rapido - IOS Android Visit website T2 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website T3 (International & Domestic) Multi-Level Car Park (Level 0) App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals• Electric cabs (Evera EV) • Uber - IOS Android Visit website • Ola - IOS Android Visit website • Evera EV - IOS Android Visit website Shop Explore More",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates.",
+        "quote_lang": "en",
+        "snippet": "Cab or Taxi Taxis & App-Based Cabs Taxis & App-Based Cabs Get where you need to go — quickly, comfortably and on your terms. Once you exit the terminal, a wide range of cabs are ready to take you to your destination from all the three terminal: T1, T2 & T3. Whether you're arriving in Delhi or heading out, the airport makes it easy to book a ride. From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates. You’ll find it all here — just step out, choose your ride, and you’re good to go Find your Terminal Explore the best transport options for a seamless airport journey Search Terminal Pickup Area Available Services T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Androi",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      }
+    ]
+  },
+  "DEL:taxi:t3-mlcp-prepaid-taxi": {
+    "id": "DEL:taxi:t3-mlcp-prepaid-taxi",
+    "airport": "DEL",
+    "category": "taxi",
+    "lifecycle": "active",
+    "name": {
+      "value": "Prepaid and fixed-rate taxis",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": "landside",
+      "near": null,
+      "zone_text": "Multi-Level Car Park, Level 0",
+      "geo": null
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Prepaid and fixed-rate taxis, app-based cabs (Uber, Ola), car rentals, Evera electric cabs",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "T3 (International & Domestic) Multi-Level Car Park (Level 0) App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals• Electric cabs (Evera EV)",
+        "quote_lang": "en",
+        "snippet": "cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website • Rapido - IOS Android Visit website T2 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Android Visit website • Ola - IOS Android Visit website T3 (International & Domestic) Multi-Level Car Park (Level 0) App-based cabs (Uber, Ola)• Prepaid & fixed-rate taxis• Car rentals• Electric cabs (Evera EV) • Uber - IOS Android Visit website • Ola - IOS Android Visit website • Evera EV - IOS Android Visit website Shop Explore More Dine Explore More Services Explore More Passenger Educational Videos Access informative videos designed to guide passengers through airport processes, services, and travel guidelines for a smooth and stress-free journey. Vi",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev2": {
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archived_url": "https://web.archive.org/web/20261202110833/https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T11:08:33Z",
+        "quote": "From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates.",
+        "quote_lang": "en",
+        "snippet": "Cab or Taxi Taxis & App-Based Cabs Taxis & App-Based Cabs Get where you need to go — quickly, comfortably and on your terms. Once you exit the terminal, a wide range of cabs are ready to take you to your destination from all the three terminal: T1, T2 & T3. Whether you're arriving in Delhi or heading out, the airport makes it easy to book a ride. From trusted prepaid taxis to app-based cab services, passengers at all terminals (T1, T2, and T3) have access to 24/7 cab options right outside the arrival gates. You’ll find it all here — just step out, choose your ride, and you’re good to go Find your Terminal Explore the best transport options for a seamless airport journey Search Terminal Pickup Area Available Services T1 (Domestic Only) Outside Arrivals Zone App-based cabs (Uber, Ola, Rapido)• Prepaid & fixed-rate taxis• Car rentals • Uber - IOS Androi",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      },
+      {
+        "field": "payment",
+        "url": "https://www.newdelhiairport.in/to-and-from-airport/cab-or-taxi/",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T11:08:33Z"
+      }
+    ]
+  }
+}

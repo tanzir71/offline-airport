@@ -1,0 +1,238 @@
+{
+  "LHR:pharmacy:ovt-037740dcb74c4a48": {
+    "id": "LHR:pharmacy:ovt-037740dcb74c4a48",
+    "airport": "LHR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boots",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471471,
+        "lon": -0.487887,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.471471/-0.487887",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Boots",
+        "quote_lang": "en",
+        "snippet": "name: Boots; category: pharmacy; confidence: 1; sources: DAC; id: 037740dc-b74c-4a48-9eb7-c106b24c1320",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LHR:pharmacy:ovt-25e923fe474e4485": {
+    "id": "LHR:pharmacy:ovt-25e923fe474e4485",
+    "airport": "LHR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Well Pharmacy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 51.468977,
+        "lon": -0.448375,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.468977/-0.448375",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Well Pharmacy",
+        "quote_lang": "en",
+        "snippet": "name: Well Pharmacy; brand: Well Pharmacy; category: pharmacy; confidence: 0.887; sources: meta; id: 25e923fe-474e-4485-993d-39fbfcda004f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LHR:pharmacy:ovt-880eb571d6e941f8": {
+    "id": "LHR:pharmacy:ovt-880eb571d6e941f8",
+    "airport": "LHR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boots",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.469579,
+        "lon": -0.449509,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.469579/-0.449509",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Boots",
+        "quote_lang": "en",
+        "snippet": "name: Boots; brand: Boots UK; category: pharmacy; confidence: 0.986; sources: meta; id: 880eb571-d6e9-41f8-af25-6b4dece4a6e3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LHR:pharmacy:ovt-f04df6cb36194fe8": {
+    "id": "LHR:pharmacy:ovt-f04df6cb36194fe8",
+    "airport": "LHR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boots",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.45926,
+        "lon": -0.447718,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/51.45926/-0.447718",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "Boots",
+        "quote_lang": "en",
+        "snippet": "name: Boots; brand: Boots UK; category: pharmacy; confidence: 0.995; sources: meta; id: f04df6cb-3619-4fe8-aee9-1feee79373f2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

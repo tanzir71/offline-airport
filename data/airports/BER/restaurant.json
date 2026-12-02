@@ -1,0 +1,533 @@
+{
+  "BER:restaurant:ovt-46cbc86becfa4a61": {
+    "id": "BER:restaurant:ovt-46cbc86becfa4a61",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "EsS-Bahn Imbiss Flughafen Berlin Brandenburg",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364231,
+        "lon": 13.508932,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.364231/13.508932",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "EsS-Bahn Imbiss Flughafen Berlin Brandenburg",
+        "quote_lang": "en",
+        "snippet": "name: EsS-Bahn Imbiss Flughafen Berlin Brandenburg; category: fast_food_restaurant; confidence: 0.95; sources: Uberall; id: 46cbc86b-ecfa-4a61-a8c0-61fccfc7f9be",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-abf617302ea44f42": {
+    "id": "BER:restaurant:ovt-abf617302ea44f42",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Berliner Kaffeerösterei Flughafen Berlin Brandenburg",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.36438,
+        "lon": 13.508915,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.36438/13.508915",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Berliner Kaffeerösterei Flughafen Berlin Brandenburg",
+        "quote_lang": "en",
+        "snippet": "name: Berliner Kaffeerösterei Flughafen Berlin Brandenburg; category: coffee_shop; confidence: 0.998; sources: Uberall; id: abf61730-2ea4-4f42-8b6d-e46fb6db9863",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-b5fe75456a794b95": {
+    "id": "BER:restaurant:ovt-b5fe75456a794b95",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "mövenpick",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.363839,
+        "lon": 13.50842,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.363839/13.50842",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "mövenpick",
+        "quote_lang": "en",
+        "snippet": "name: mövenpick; category: cafe; confidence: 0.966; sources: Microsoft; id: b5fe7545-6a79-4b95-97d5-09511e71e1fe",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-c04e26522b9c4b12": {
+    "id": "BER:restaurant:ovt-c04e26522b9c4b12",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Marché Café Flughafen Berlin Brandenburg",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.363839,
+        "lon": 13.50842,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.363839/13.50842",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Marché Café Flughafen Berlin Brandenburg",
+        "quote_lang": "en",
+        "snippet": "name: Marché Café Flughafen Berlin Brandenburg; category: cafe; confidence: 0.95; sources: Uberall; id: c04e2652-2b9c-4b12-b6b7-3cbbf434391b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-d58ce73999fa4e89": {
+    "id": "BER:restaurant:ovt-d58ce73999fa4e89",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364066,
+        "lon": 13.508668,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.364066/13.508668",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.999; sources: meta; id: d58ce739-99fa-4e89-80fa-ef3239764c7b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-dc17f779ab2d4459": {
+    "id": "BER:restaurant:ovt-dc17f779ab2d4459",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Marche Natur-Baeckerei Airport Berlin Schoenefeld",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.363792,
+        "lon": 13.509893,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.363792/13.509893",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Marche Natur-Baeckerei Airport Berlin Schoenefeld",
+        "quote_lang": "en",
+        "snippet": "name: Marche Natur-Baeckerei Airport Berlin Schoenefeld; brand: Marché Deutschland; category: bakery; confidence: 0.747; sources: meta; id: dc17f779-ab2d-4459-82c0-fcc8d653c781",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-e0989ff8d0794858": {
+    "id": "BER:restaurant:ovt-e0989ff8d0794858",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King BER Landside",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364875,
+        "lon": 13.508785,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.364875/13.508785",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Burger King BER Landside",
+        "quote_lang": "en",
+        "snippet": "name: Burger King BER Landside; category: fast_food_restaurant; confidence: 0.999; sources: Uberall; id: e0989ff8-d079-4858-9626-60bf32a9ced4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-f8fccd8dfb5142ba": {
+    "id": "BER:restaurant:ovt-f8fccd8dfb5142ba",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ständige Vertretung Flughafen Berlin Brandenburg",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.364275,
+        "lon": 13.508995,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.364275/13.508995",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Ständige Vertretung Flughafen Berlin Brandenburg",
+        "quote_lang": "en",
+        "snippet": "name: Ständige Vertretung Flughafen Berlin Brandenburg; category: restaurant; confidence: 1; sources: Uberall; id: f8fccd8d-fb51-42ba-804e-507ab9b2c0bf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BER:restaurant:ovt-fc1416e8bac34b9f": {
+    "id": "BER:restaurant:ovt-fc1416e8bac34b9f",
+    "airport": "BER",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Marché Sandwich Manufaktur Flughafen Berlin Brandenburg",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 52.363839,
+        "lon": 13.50842,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/52.363839/13.50842",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:08.483Z",
+        "quote": "Marché Sandwich Manufaktur Flughafen Berlin Brandenburg",
+        "quote_lang": "en",
+        "snippet": "name: Marché Sandwich Manufaktur Flughafen Berlin Brandenburg; category: restaurant; confidence: 0.95; sources: Uberall; id: fc1416e8-bac3-4b9f-90b1-7b805a534e7a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

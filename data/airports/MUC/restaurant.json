@@ -1,0 +1,1654 @@
+{
+  "MUC:restaurant:ovt-20b6fb9737304bb7": {
+    "id": "MUC:restaurant:ovt-20b6fb9737304bb7",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Schuhbecks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate K13",
+      "geo": {
+        "lat": 48.355078,
+        "lon": 11.797166,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.355078/11.797166",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Schuhbecks",
+        "quote_lang": "en",
+        "snippet": "name: Schuhbecks; category: restaurant; confidence: 0.85; sources: Microsoft; id: 20b6fb97-3730-4bb7-862d-e1857e715235",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-2818011e8f0140c0": {
+    "id": "MUC:restaurant:ovt-2818011e8f0140c0",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sunshine Gate",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C5",
+      "geo": {
+        "lat": 48.352809,
+        "lon": 11.784075,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.352809/11.784075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Sunshine Gate",
+        "quote_lang": "en",
+        "snippet": "name: Sunshine Gate; category: coffee_shop; confidence: 0.823; sources: meta; id: 2818011e-8f01-40c0-88d4-a5dbbb1007fd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-3bf0a3e7ed214b85": {
+    "id": "MUC:restaurant:ovt-3bf0a3e7ed214b85",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bruschetteria",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.357992,
+        "lon": 11.783395,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.357992/11.783395",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Bruschetteria",
+        "quote_lang": "en",
+        "snippet": "name: Bruschetteria; category: italian_restaurant; confidence: 0.836; sources: meta; id: 3bf0a3e7-ed21-4b85-81de-2f8a97682f16",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-488221829488466b": {
+    "id": "MUC:restaurant:ovt-488221829488466b",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hofbräuhaus im Flughafen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.353152,
+        "lon": 11.792125,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.353152/11.792125",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Hofbräuhaus im Flughafen",
+        "quote_lang": "en",
+        "snippet": "name: Hofbräuhaus im Flughafen; category: restaurant; confidence: 0.823; sources: meta; id: 48822182-9488-466b-977a-6e9774d9ae94",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-51325bb941f94e4c": {
+    "id": "MUC:restaurant:ovt-51325bb941f94e4c",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Confiserie Sprüngli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A40",
+      "geo": {
+        "lat": 48.355287,
+        "lon": 11.78246,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chocolatier",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.355287/11.78246",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Confiserie Sprüngli",
+        "quote_lang": "en",
+        "snippet": "name: Confiserie Sprüngli; category: chocolatier; confidence: 0.9; sources: PinMeTo; id: 51325bb9-41f9-4e4c-9e4f-2a6bdc3a52c5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-51e70ecc55254869": {
+    "id": "MUC:restaurant:ovt-51e70ecc55254869",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "4 Urbs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354835,
+        "lon": 11.791625,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354835/11.791625",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "4 Urbs",
+        "quote_lang": "en",
+        "snippet": "name: 4 Urbs; category: restaurant; confidence: 0.998; sources: meta; id: 51e70ecc-5525-4869-89fd-7fa333a63aa2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-64acdd6aa3bd4649": {
+    "id": "MUC:restaurant:ovt-64acdd6aa3bd4649",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hans im Gluck",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J01",
+      "geo": {
+        "lat": 48.354687,
+        "lon": 11.799252,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354687/11.799252",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Hans im Gluck",
+        "quote_lang": "en",
+        "snippet": "name: Hans im Gluck; brand: HANS IM GLÜCK - Burgergrill & Bar; category: burger_restaurant; confidence: 0.999; sources: meta; id: 64acdd6a-a3bd-4649-9e29-ad93f4d2f12f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-69480f4379da4379": {
+    "id": "MUC:restaurant:ovt-69480f4379da4379",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Confiserie Sprüngli",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354465,
+        "lon": 11.791744,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354465/11.791744",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Confiserie Sprüngli",
+        "quote_lang": "en",
+        "snippet": "name: Confiserie Sprüngli; category: candy_store; confidence: 0.985; sources: PinMeTo; id: 69480f43-79da-4379-9551-0f05de1abd73",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-76506331648142c5": {
+    "id": "MUC:restaurant:ovt-76506331648142c5",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hans im Glück",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal F",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.358101,
+        "lon": 11.790255,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.358101/11.790255",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Hans im Glück",
+        "quote_lang": "en",
+        "snippet": "name: Hans im Glück; category: burger_restaurant; confidence: 0.85; sources: Microsoft; id: 76506331-6481-42c5-aebe-7458bc1effb1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-777734b810704a48": {
+    "id": "MUC:restaurant:ovt-777734b810704a48",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Selmans Restaurant & Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354072,
+        "lon": 11.791543,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354072/11.791543",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Selmans Restaurant & Bar",
+        "quote_lang": "en",
+        "snippet": "name: Selmans Restaurant & Bar; category: restaurant; confidence: 0.996; sources: meta; id: 777734b8-1070-4a48-b1b0-8f8bbbaffbac",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-77cbeb9009d1435b": {
+    "id": "MUC:restaurant:ovt-77cbeb9009d1435b",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Subway Deutschland",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.35406,
+        "lon": 11.7908,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.35406/11.7908",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Subway Deutschland",
+        "quote_lang": "en",
+        "snippet": "name: Subway Deutschland; brand: Subway; category: sandwich_shop; confidence: 0.705; sources: meta; id: 77cbeb90-09d1-435b-986c-c71c6461c3a2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-7f61207bf3904c87": {
+    "id": "MUC:restaurant:ovt-7f61207bf3904c87",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mangostin",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.353996,
+        "lon": 11.79009,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Thai restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.353996/11.79009",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Mangostin",
+        "quote_lang": "en",
+        "snippet": "name: Mangostin; category: thai_restaurant; confidence: 0.942; sources: meta; id: 7f61207b-f390-4c87-b2ad-f786dce39840",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-7feb640769d44910": {
+    "id": "MUC:restaurant:ovt-7feb640769d44910",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Backstube Wünsche",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354034,
+        "lon": 11.790075,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354034/11.790075",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Backstube Wünsche",
+        "quote_lang": "en",
+        "snippet": "name: Backstube Wünsche; brand: Backstube Wünsche; category: bakery; confidence: 0.9; sources: meta; id: 7feb6407-69d4-4910-8cc8-207a265fa0a1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-80d29882798a42d7": {
+    "id": "MUC:restaurant:ovt-80d29882798a42d7",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Oliva Ora",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354039,
+        "lon": 11.789796,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354039/11.789796",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Oliva Ora",
+        "quote_lang": "en",
+        "snippet": "name: Oliva Ora; category: fast_food_restaurant; confidence: 0.77; sources: meta; id: 80d29882-798a-42d7-bc89-0774e78a0b95",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-877f692dd2d440ad": {
+    "id": "MUC:restaurant:ovt-877f692dd2d440ad",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Erdinger Bar & Biergarten",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.35269,
+        "lon": 11.785265,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Colombian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.35269/11.785265",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Erdinger Bar & Biergarten",
+        "quote_lang": "en",
+        "snippet": "name: Erdinger Bar & Biergarten; category: colombian_restaurant; confidence: 0.966; sources: Microsoft; id: 877f692d-d2d4-40ad-8297-fda3f2f838ea",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-9683d66635254950": {
+    "id": "MUC:restaurant:ovt-9683d66635254950",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cloud 7",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354024,
+        "lon": 11.79213,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354024/11.79213",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Cloud 7",
+        "quote_lang": "en",
+        "snippet": "name: Cloud 7; category: cafe; confidence: 0.909; sources: meta; id: 9683d666-3525-4950-918b-43796f654065",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-a35be07ecd664158": {
+    "id": "MUC:restaurant:ovt-a35be07ecd664158",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Amo Café Bar & Ristorante",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate J01",
+      "geo": {
+        "lat": 48.354795,
+        "lon": 11.799499,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Italian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354795/11.799499",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Amo Café Bar & Ristorante",
+        "quote_lang": "en",
+        "snippet": "name: Amo Café Bar & Ristorante; category: italian_restaurant; confidence: 0.822; sources: meta; id: a35be07e-cd66-4158-a428-96b0b9a53df8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-a7b29229cde14238": {
+    "id": "MUC:restaurant:ovt-a7b29229cde14238",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Boconero Café Restaurant",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354392,
+        "lon": 11.791284,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354392/11.791284",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Boconero Café Restaurant",
+        "quote_lang": "en",
+        "snippet": "name: Boconero Café Restaurant; category: cafe; confidence: 0.874; sources: meta; id: a7b29229-cde1-4238-84ca-f54c371cc569",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-beee72a56c3e4241": {
+    "id": "MUC:restaurant:ovt-beee72a56c3e4241",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dallmayr Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354239,
+        "lon": 11.7912,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "German restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354239/11.7912",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Dallmayr Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Dallmayr Bistro; category: german_restaurant; confidence: 0.998; sources: meta; id: beee72a5-6c3e-4241-8361-69cc9322ab02",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-c597c8a0eec54541": {
+    "id": "MUC:restaurant:ovt-c597c8a0eec54541",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seafood Sylt",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.353647,
+        "lon": 11.792026,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.353647/11.792026",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Seafood Sylt",
+        "quote_lang": "en",
+        "snippet": "name: Seafood Sylt; category: seafood_restaurant; confidence: 0.992; sources: meta; id: c597c8a0-eec5-4541-876f-f4969576c100",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-d1509fbceed94d89": {
+    "id": "MUC:restaurant:ovt-d1509fbceed94d89",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Senator Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.35375,
+        "lon": 11.792103,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.35375/11.792103",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Senator Café",
+        "quote_lang": "en",
+        "snippet": "name: Senator Café; category: cafe; confidence: 0.746; sources: meta; id: d1509fbc-eed9-4d89-905f-b759c0947579",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-e00aaf37297848af": {
+    "id": "MUC:restaurant:ovt-e00aaf37297848af",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.354359,
+        "lon": 11.790054,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354359/11.790054",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.999; sources: meta; id: e00aaf37-2978-48af-a516-d2c4ee571511",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-e31b42e69d1048dc": {
+    "id": "MUC:restaurant:ovt-e31b42e69d1048dc",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pommesfreunde",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.35418,
+        "lon": 11.791431,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.35418/11.791431",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Pommesfreunde",
+        "quote_lang": "en",
+        "snippet": "name: Pommesfreunde; brand: Pommesfreunde; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: e31b42e6-9d10-48dc-9b3d-58653aa9ad17",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-f182736d3d1c4541": {
+    "id": "MUC:restaurant:ovt-f182736d3d1c4541",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Paulaner Bar & Biergarten",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A28",
+      "geo": {
+        "lat": 48.356449,
+        "lon": 11.784297,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.356449/11.784297",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Paulaner Bar & Biergarten",
+        "quote_lang": "en",
+        "snippet": "name: Paulaner Bar & Biergarten; category: coffee_shop; confidence: 0.85; sources: Microsoft; id: f182736d-3d1c-4541-97c8-fe3841b04976",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-f52d7f68ae2f435f": {
+    "id": "MUC:restaurant:ovt-f52d7f68ae2f435f",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Coffee Fellows – Kaffee, Bagels, Frühstück",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B11",
+      "geo": {
+        "lat": 48.354515,
+        "lon": 11.783885,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.354515/11.783885",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Coffee Fellows – Kaffee, Bagels, Frühstück",
+        "quote_lang": "en",
+        "snippet": "name: Coffee Fellows – Kaffee, Bagels, Frühstück; category: cafe; confidence: 1; sources: Uberall; id: f52d7f68-ae2f-435f-9205-15814a75a330",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-f75135da2bdb407d": {
+    "id": "MUC:restaurant:ovt-f75135da2bdb407d",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bamee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C5",
+      "geo": {
+        "lat": 48.353097,
+        "lon": 11.784728,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Thai restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.353097/11.784728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Bamee",
+        "quote_lang": "en",
+        "snippet": "name: Bamee; category: thai_restaurant; confidence: 0.999; sources: meta; id: f75135da-2bdb-407d-ab15-90efe410069a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-f9fabe68f7a84ba2": {
+    "id": "MUC:restaurant:ovt-f9fabe68f7a84ba2",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Käfer Bistro",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.355276,
+        "lon": 11.791317,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "German restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.355276/11.791317",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Käfer Bistro",
+        "quote_lang": "en",
+        "snippet": "name: Käfer Bistro; category: german_restaurant; confidence: 0.974; sources: meta; id: f9fabe68-f7a8-4ba2-a8ac-63d8825835bd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "MUC:restaurant:ovt-fd3a101a95fc4de1": {
+    "id": "MUC:restaurant:ovt-fd3a101a95fc4de1",
+    "airport": "MUC",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bagutta Pizza Culture",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.35399,
+        "lon": 11.790098,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.35399/11.790098",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Bagutta Pizza Culture",
+        "quote_lang": "en",
+        "snippet": "name: Bagutta Pizza Culture; category: pizza_restaurant; confidence: 0.893; sources: meta; id: fd3a101a-95fc-4de1-876e-d46023cc600e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

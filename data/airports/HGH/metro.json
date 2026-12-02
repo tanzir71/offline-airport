@@ -1,0 +1,87 @@
+{
+  "HGH:metro:osm-w970535894": {
+    "id": "HGH:metro:osm-w970535894",
+    "airport": "HGH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Xiaoshan International Airport",
+      "lang": "en",
+      "local": "萧山国际机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 30.238174,
+        "lon": 120.429707,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "06:09-23:49",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Hangzhou MTR Corporation Limited",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/970535894",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:24.903Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-2; opening_hours=06:09-23:49; operator=杭州杭港地铁有限公司、杭州地铁运营有限公司; public_transport=station; ref=1,7,19; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q11102555",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Hangzhou MTR Corporation Limited",
+        "quote_lang": "en",
+        "snippet": "Q11102555; label (en): Hangzhou MTR Corporation Limited; label: 杭州杭港地铁有限公司",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

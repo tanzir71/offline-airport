@@ -1,0 +1,61 @@
+{
+  "MUC:prayer_room:ovt-d3df19d78e684d0d": {
+    "id": "MUC:prayer_room:ovt-d3df19d78e684d0d",
+    "airport": "MUC",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Meditation and Prayer Room",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 48.355758,
+        "lon": 11.791831,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Christian place of worship",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/48.355758/11.791831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:52.202Z",
+        "quote": "Meditation and Prayer Room",
+        "quote_lang": "en",
+        "snippet": "name: Meditation and Prayer Room; category: christian_place_of_worship; confidence: 0.716; sources: meta; id: d3df19d7-8e68-4d0d-96f3-7e7c41b28f73",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

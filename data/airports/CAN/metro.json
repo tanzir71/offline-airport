@@ -1,0 +1,350 @@
+{
+  "CAN:metro:osm-n4740080193": {
+    "id": "CAN:metro:osm-n4740080193",
+    "airport": "CAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baiyun Airport South",
+      "lang": "en",
+      "local": "白云机场南"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.385764,
+        "lon": 113.298076,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4740080193",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=广东城际铁路运营有限公司; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q104443987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "quote_lang": "en",
+        "snippet": "Q104443987; label (en): Guangdong Intercity Railway Operation Co., Ltd.; label: 广东城际铁路运营有限公司",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:metro:osm-n4740080195": {
+    "id": "CAN:metro:osm-n4740080195",
+    "airport": "CAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Baiyun Airport East",
+      "lang": "en",
+      "local": "白云机场东"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.367124,
+        "lon": 113.314714,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-31",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4740080195",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; int_name=Baiyunjichangdong; operator=广东城际铁路运营有限公司; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q104443987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "quote_lang": "en",
+        "snippet": "Q104443987; label (en): Guangdong Intercity Railway Operation Co., Ltd.; label: 广东城际铁路运营有限公司",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:metro:osm-n5444544490": {
+    "id": "CAN:metro:osm-n5444544490",
+    "airport": "CAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport South",
+      "lang": "en",
+      "local": "机场南"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.388708,
+        "lon": 113.297575,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "广州地铁运营集团有限公司",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5444544490",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=广州地铁运营集团有限公司; public_transport=station; ref=329; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:metro:osm-n5594592286": {
+    "id": "CAN:metro:osm-n5594592286",
+    "airport": "CAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport North",
+      "lang": "en",
+      "local": "机场北"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.397973,
+        "lon": 113.299657,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "广州地铁运营集团有限公司",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-31",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/5594592286",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=广州地铁运营集团有限公司; public_transport=station; ref=330; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CAN:metro:osm-n9198249305": {
+    "id": "CAN:metro:osm-n9198249305",
+    "airport": "CAN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Station, Guangdong Intercity Railway Operation Co., Ltd.",
+      "lang": "en",
+      "local": "白云机场北"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 23.397556,
+        "lon": 113.300523,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-08",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/9198249305",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:49.162Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=广东城际铁路运营有限公司; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q104443987",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Guangdong Intercity Railway Operation Co., Ltd.",
+        "quote_lang": "en",
+        "snippet": "Q104443987; label (en): Guangdong Intercity Railway Operation Co., Ltd.; label: 广东城际铁路运营有限公司",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

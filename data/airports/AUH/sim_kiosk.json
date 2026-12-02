@@ -1,0 +1,120 @@
+{
+  "AUH:sim_kiosk:ovt-176ae2a3da254b1c": {
+    "id": "AUH:sim_kiosk:ovt-176ae2a3da254b1c",
+    "airport": "AUH",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "du",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.448183,
+        "lon": 54.64307,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.448183/54.64307",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "du",
+        "quote_lang": "en",
+        "snippet": "name: du; brand: du; category: telecommunications_company; confidence: 0.655; sources: meta; id: 176ae2a3-da25-4b1c-be40-9546ea473d47",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AUH:sim_kiosk:ovt-abbbc99fc75c4c76": {
+    "id": "AUH:sim_kiosk:ovt-abbbc99fc75c4c76",
+    "airport": "AUH",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "Etisalat UAE",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 24.427476,
+        "lon": 54.645471,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/24.427476/54.645471",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:02.584Z",
+        "quote": "Etisalat UAE",
+        "quote_lang": "en",
+        "snippet": "name: Etisalat UAE; brand: etisalatUAE; category: telecommunications_company; confidence: 0.968; sources: meta; id: abbbc99f-c75c-4c76-9868-b31059217882",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

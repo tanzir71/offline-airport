@@ -1,0 +1,163 @@
+{
+  "SIN:metro:osm-w231290543": {
+    "id": "SIN:metro:osm-w231290543",
+    "airport": "SIN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Changi Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 1.357522,
+        "lon": 103.988528,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-10",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Mass Rapid Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-10",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      },
+      "first_departure": {
+        "value": "05:31 Mon–Sat, 05:59 Sun and public holidays",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "last_departure": {
+        "value": "23:18",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev3"
+        ]
+      },
+      "routes": {
+        "value": "To the city: CG2 to Tanah Merah (EW4), then the East West Line towards Tuas Link (EW33)",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev4"
+        ]
+      },
+      "payment": {
+        "value": "Contactless Mastercard, Visa or NETS card, mobile wallet, EZ-Link or NETS FlashPay card, Singapore Tourist Pass. Admin fee on foreign-issued cards",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-12-02",
+        "evidence": [
+          "ev5"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/231290543",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:22.364Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Mass Rapid Transit; network:wikidata=Q40176; operator=SMRT; public_transport=station; ref=CG2; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q40176",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Mass Rapid Transit",
+        "quote_lang": "en",
+        "snippet": "Q40176; label (en): Mass Rapid Transit",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev3": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily",
+        "quote_lang": "en",
+        "snippet": "tion (CG1/DT35), then transfer to the Downtown Line towards Bukit Panjang MRT Station (BP6/DT1). To get to Pasir Ris, take the train from Changi Airport MRT Station to Tanah Merah MRT Station, then take the East West Line towards Pasir Ris MRT Station (EW1). Get detailed train timings on the SMRT Journey Planner. Train Route First Train Last Train From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev4": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "To get to the city, take the train from Changi Airport MRT Station (CG2) to Tanah Merah MRT Station (EW4), then transfer to the East West Line towards Tuas Link MRT Station (EW33).",
+        "quote_lang": "en",
+        "snippet": "ntended bus service before travelling. If public transport services have ended, taxis and private hire cars remain available 24 hours a day from all terminals. For bus service information, including first and last bus timings, please refer to the bus information boards located at the airport bus stops or visit the LTA/MyTransport.SG website. TRAIN To get to the city, take the train from Changi Airport MRT Station (CG2) to Tanah Merah MRT Station (EW4), then transfer to the East West Line towards Tuas Link MRT Station (EW33). Alternatively, take the train from Changi Airport MRT Station to Expo MRT Station (CG1/DT35), then transfer to the Downtown Line towards Bukit Panjang MRT Station (BP6/DT1). To get to Pasir Ris, take the train from Changi Airport MRT Station to Tanah Merah MRT Station, then take the East West Line towards Pasir Ris MRT Station (EW1). Get detailed",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      },
+      "ev5": {
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archived_url": "https://web.archive.org/web/20261202100419/https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "archive_status": "ok",
+        "retrieved_at": "2026-12-02T09:59:21Z",
+        "quote": "Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards.",
+        "quote_lang": "en",
+        "snippet": "East West Line towards Pasir Ris MRT Station (EW1). Get detailed train timings on the SMRT Journey Planner. Train Route First Train Last Train From Changi Airport MRT Station to Tanah Merah MRT Station: Monday to Saturday: 5:31 AM Sunday and public holidays: 5:59 AM Connecting to Tuas Link: 11:18 PM, daily Connecting to Pasir Ris: 12:06 AM, daily Payment options for public transport include contactless Mastercard/Visa/NETS bank cards, mobile wallets, stored-value EZ-Link/NETS FlashPay cards, and Singapore Tourist Pass. Do note that admin fees apply for payments with foreign-issued bank cards. Stored-value EZ-Link cards can be purchased from any Changi Recommends store, and at the Passenger Service Centre or TransitLink Ticket Office at Changi Airport Station. Click here for more information on the payment options for public transport. TAXI Taxis are available for hire at the taxi stands in the Arrival areas of Terminals 1, 2, 3 and 4.",
+        "method": "official_site",
+        "verifier": {
+          "kind": "agent",
+          "name": "claude-verify"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "fare",
+        "url": "https://www.changiairport.com/en/at-changi/transport-and-directions/leaving-the-airport.html",
+        "outcome": "no_information_found",
+        "ts": "2026-12-02T09:59:21Z"
+      }
+    ]
+  }
+}

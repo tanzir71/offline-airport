@@ -1,0 +1,116 @@
+{
+  "LHR:bus:osm-n12379246728": {
+    "id": "LHR:bus:osm-n12379246728",
+    "airport": "LHR",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Airport Terminal 5",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471537,
+        "lon": -0.489903,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-24",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12379246728",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; level=0; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LHR:bus:osm-n1645567973": {
+    "id": "LHR:bus:osm-n1645567973",
+    "airport": "LHR",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Heathrow Central bus station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.471246,
+        "lon": -0.453453,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-01-18",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1645567973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:18.735Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    },
+    "attempts": [
+      {
+        "field": "routes",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      },
+      {
+        "field": "last_departure",
+        "url": "https://tfl.gov.uk/robots.txt",
+        "outcome": "bot_protection",
+        "ts": "2026-12-02T10:28:09Z"
+      }
+    ]
+  }
+}

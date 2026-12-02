@@ -1,0 +1,125 @@
+{
+  "iata": "IST",
+  "name": "İstanbul Airport",
+  "short_name": "İstanbul",
+  "city": "Istanbul",
+  "country": "TR",
+  "tz": "Europe/Istanbul",
+  "terminals": [
+    "Main"
+  ],
+  "levels": [],
+  "gates": [
+    "A2-A11",
+    "B1-B18",
+    "C1-C4",
+    "D1-D17",
+    "E1-E4",
+    "F1-F19",
+    "G2-G11"
+  ],
+  "bbox": [
+    28.7001,
+    41.2483,
+    28.8041,
+    41.3022
+  ],
+  "same_city": [
+    {
+      "iata": "SAW",
+      "name": "Istanbul Sabiha Gökçen"
+    }
+  ],
+  "arrival_card": {
+    "subtitle": "Arrivals floor",
+    "steps": [
+      {
+        "kind": "connect",
+        "title": "Free Wi-Fi: iGA WiFi",
+        "text": "Free and unlimited. Get a code by SMS, or scan your passport at a Wi-Fi kiosk if you have no Turkish number.",
+        "text_wide": "Code by SMS, or scan your passport at a Wi-Fi kiosk.",
+        "short": "SMS or passport kiosk",
+        "where": "Whole airport · Wi-Fi kiosks",
+        "where_wide": "Whole airport",
+        "warning": "The airport spells the network iGA WiFi, IGA WiFi and İGA WiFi. SIM desks on the arrivals floor are open 24 h.",
+        "warning_short": "Spelled iGA, IGA or İGA WiFi.",
+        "disputed_label": "Network name disputed",
+        "refs": [
+          {
+            "record_id": "IST:wifi_network:iga-wifi",
+            "field": "ssid"
+          },
+          {
+            "record_id": "IST:wifi_network:iga-wifi",
+            "field": "access_methods"
+          },
+          {
+            "record_id": "IST:sim_kiosk:turkcell-arrivals-floor-landside",
+            "field": "hours"
+          }
+        ]
+      },
+      {
+        "kind": "pay",
+        "title": "Cash: ATMs on the arrivals floor",
+        "title_wide": "ATMs on the arrivals floor",
+        "text": "Bank ATMs at Gate 4 (international) and Gate 8 (domestic) on the arrivals floor. Global Exchange is next to exit gate 13.",
+        "text_wide": "ATMs at Gates 4 and 8. Global Exchange by exit gate 13.",
+        "short": "ATMs at Gates 4 and 8",
+        "where": "Arrivals floor · Landside · Gates 4 and 8",
+        "where_wide": "Arrivals · Gates 4 and 8",
+        "warning": "Nobody has checked the ATM and exchange hours yet. Havaist buses take credit cards on board.",
+        "warning_short": "ATM hours not checked yet.",
+        "refs": [
+          {
+            "record_id": "IST:atm:arrivals-floor-international-landside",
+            "field": "existence"
+          },
+          {
+            "record_id": "IST:atm:arrivals-floor-domestic-landside",
+            "field": "existence"
+          },
+          {
+            "record_id": "IST:currency_exchange:global-exchange-arrivals-floor",
+            "field": "existence"
+          }
+        ]
+      },
+      {
+        "kind": "ride",
+        "title": "Havaist bus, M11 metro or taxi",
+        "title_wide": "Bus, metro or taxi",
+        "text": "Havaist buses run 11 routes from floor -2; pay by card on board. M11 metro to Gayrettepe. Taxis wait at exit gates 9 and 13, 24 h, metered.",
+        "text_wide": "Havaist from floor -2, M11 metro, or a metered taxi at gates 9 and 13.",
+        "short": "Bus, metro or taxi",
+        "where": "Floor -2 for Havaist · Exit gates 9 and 13 for taxis",
+        "where_wide": "Floor -2 · Gates 9 and 13",
+        "warning": "Metro times and fares are not checked yet. Bridge and motorway tolls are added to the taxi meter.",
+        "warning_short": "Metro times not checked yet.",
+        "refs": [
+          {
+            "record_id": "IST:bus:osm-n7086164837",
+            "field": "routes"
+          },
+          {
+            "record_id": "IST:metro:osm-n7246055799",
+            "field": "routes"
+          },
+          {
+            "record_id": "IST:taxi:arrivals-floor-taxi-ranks",
+            "field": "fare"
+          }
+        ]
+      }
+    ]
+  },
+  "nearest": [
+    "IST:wifi_network:iga-wifi",
+    "IST:atm:arrivals-floor-international-landside",
+    "IST:currency_exchange:global-exchange-arrivals-floor",
+    "IST:sim_kiosk:wifist-vodafone-arrivals-international-landside",
+    "IST:taxi:arrivals-floor-taxi-ranks",
+    "IST:luggage_storage:left-luggage-arrivals-floor",
+    "IST:restaurant:simit-sarayi-arrivals-floor-landside"
+  ]
+}

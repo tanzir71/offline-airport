@@ -1,0 +1,61 @@
+{
+  "MIA:metro:osm-n6612114228": {
+    "id": "MIA:metro:osm-n6612114228",
+    "airport": "MIA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "MIA Station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 25.795126,
+        "lon": -80.276977,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "MIA Mover",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-07-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6612114228",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:05.829Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=MIA Mover; public_transport=station; ref=MIA",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

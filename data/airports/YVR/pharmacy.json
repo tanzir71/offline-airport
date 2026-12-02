@@ -1,0 +1,61 @@
+{
+  "YVR:pharmacy:ovt-7ae9b78c76514e56": {
+    "id": "YVR:pharmacy:ovt-7ae9b78c76514e56",
+    "airport": "YVR",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pharmasave Vancouver Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 49.194589,
+        "lon": -123.174944,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/49.194589/-123.174944",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:35:19.099Z",
+        "quote": "Pharmasave Vancouver Airport",
+        "quote_lang": "en",
+        "snippet": "name: Pharmasave Vancouver Airport; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 7ae9b78c-7651-4e56-ad02-9fddd295d278",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

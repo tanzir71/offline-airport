@@ -1,0 +1,161 @@
+{
+  "ORD:metro:osm-n2408099411": {
+    "id": "ORD:metro:osm-n2408099411",
+    "airport": "ORD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Rosemont",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.97558,
+        "lon": -87.873769,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Metra",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-01-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2408099411",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.608Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Metra; network:wikidata=Q1814208; operator=Metra; public_transport=station; website=https://metra.com/train-lines/stations/rosemont",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q1814208",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Metra",
+        "quote_lang": "en",
+        "snippet": "Q1814208; label (en): Metra",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ORD:metro:osm-w674766913": {
+    "id": "ORD:metro:osm-w674766913",
+    "airport": "ORD",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "O'Hare",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.978539,
+        "lon": -87.902397,
+        "precision_m": 25
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-05",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "hours": {
+        "value": "24 h",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-05",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chicago Transit Authority",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-05-05",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/way/674766913",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:19:28.608Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-2; network=CTA; network:wikidata=Q117309; opening_hours=24/7; operator=Chicago Transit Authority; public_transport=station; station=subway; website=https://www.transitchicago.com/station/ord/; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q117309",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Chicago Transit Authority",
+        "quote_lang": "en",
+        "snippet": "Q117309; label (en): Chicago Transit Authority",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

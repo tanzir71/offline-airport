@@ -1,0 +1,61 @@
+{
+  "BKK:sim_kiosk:ovt-6968be6c2fef45e9": {
+    "id": "BKK:sim_kiosk:ovt-6968be6c2fef45e9",
+    "airport": "BKK",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "dtac",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.695833,
+        "lon": 100.751944,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Telecommunications company",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.695833/100.751944",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "dtac",
+        "quote_lang": "en",
+        "snippet": "name: dtac; brand: dtac; category: telecommunications_company; confidence: 0.955; sources: meta; id: 6968be6c-2fef-45e9-943c-240c4aa0dbea",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

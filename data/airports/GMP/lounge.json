@@ -1,0 +1,61 @@
+{
+  "GMP:lounge:ovt-28bab8d52cf645c4": {
+    "id": "GMP:lounge:ovt-28bab8d52cf645c4",
+    "airport": "GMP",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Korean Air Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Domestic",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 10",
+      "geo": {
+        "lat": 37.55837,
+        "lon": 126.803442,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/37.55837/126.803442",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:09.837Z",
+        "quote": "Korean Air Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Korean Air Lounge; category: airport_lounge; confidence: 0.857; sources: meta; id: 28bab8d5-2cf6-45c4-98fb-3e23d96f16af",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

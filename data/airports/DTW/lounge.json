@@ -1,0 +1,179 @@
+{
+  "DTW:lounge:ovt-47a4bb1ca8b14cc6": {
+    "id": "DTW:lounge:ovt-47a4bb1ca8b14cc6",
+    "airport": "DTW",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Delta Sky Club",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A18",
+      "geo": {
+        "lat": 42.204042,
+        "lon": -83.36124,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.204042/-83.36124",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "Delta Sky Club",
+        "quote_lang": "en",
+        "snippet": "name: Delta Sky Club; category: airport_lounge; confidence: 0.972; sources: meta, Overture-signals; id: 47a4bb1c-a8b1-4cc6-b2ed-783d3d07560c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:lounge:ovt-96afeff05e9c46c1": {
+    "id": "DTW:lounge:ovt-96afeff05e9c46c1",
+    "airport": "DTW",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "DTW Delta Sky Club, Terminal A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B5",
+      "geo": {
+        "lat": 42.208736,
+        "lon": -83.362126,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.208736/-83.362126",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "DTW Delta Sky Club, Terminal A",
+        "quote_lang": "en",
+        "snippet": "name: DTW Delta Sky Club, Terminal A; category: airport_lounge; confidence: 0.763; sources: meta; id: 96afeff0-5e9c-46c1-8378-3dd1496a3786",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:lounge:ovt-e7a5e13148654dd5": {
+    "id": "DTW:lounge:ovt-e7a5e13148654dd5",
+    "airport": "DTW",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lufthansa Group Lounge",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D6",
+      "geo": {
+        "lat": 42.223051,
+        "lon": -83.350675,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/42.223051/-83.350675",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "Lufthansa Group Lounge",
+        "quote_lang": "en",
+        "snippet": "name: Lufthansa Group Lounge; category: airport_lounge; confidence: 0.99; sources: meta, Overture-signals; id: e7a5e131-4865-4dd5-9193-effe9699a09d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

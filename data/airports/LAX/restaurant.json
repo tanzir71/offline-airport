@@ -1,0 +1,4073 @@
+{
+  "LAX:restaurant:ovt-0a4535c9156f438e": {
+    "id": "LAX:restaurant:ovt-0a4535c9156f438e",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chaya Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943619,
+        "lon": -118.410677,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sushi restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943619/-118.410677",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Chaya Bar",
+        "quote_lang": "en",
+        "snippet": "name: Chaya Bar; category: sushi_restaurant; confidence: 0.957; sources: meta, Overture-signals; id: 0a4535c9-156f-438e-b018-917e5c7174e3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-0c7773f5987e4b9a": {
+    "id": "LAX:restaurant:ovt-0c7773f5987e4b9a",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Umami Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 42A",
+      "geo": {
+        "lat": 33.941267,
+        "lon": -118.407032,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941267/-118.407032",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Umami Burger",
+        "quote_lang": "en",
+        "snippet": "name: Umami Burger; category: burger_restaurant; confidence: 0.984; sources: Microsoft, Overture-signals; id: 0c7773f5-987e-4b9a-920e-003fbb5d7276",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-0d467f7cac5b453c": {
+    "id": "LAX:restaurant:ovt-0d467f7cac5b453c",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Alfred Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 33",
+      "geo": {
+        "lat": 33.946382,
+        "lon": -118.40729,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946382/-118.40729",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Alfred Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Alfred Coffee; category: coffee_shop; confidence: 0.92; sources: meta, Overture-signals; id: 0d467f7c-ac5b-453c-95ce-42e9a2d26b35",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-11de5a13e82b49dc": {
+    "id": "LAX:restaurant:ovt-11de5a13e82b49dc",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks Coffee Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 150",
+      "geo": {
+        "lat": 33.942521,
+        "lon": -118.410432,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942521/-118.410432",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Starbucks Coffee Company",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks Coffee Company; category: coffee_shop; confidence: 0.999; sources: Uberall, Overture-signals; id: 11de5a13-e82b-49dc-a247-b5fe4f1aeae7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-14e6e7e9ab404a8d": {
+    "id": "LAX:restaurant:ovt-14e6e7e9ab404a8d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Urth Caffe and Bar - LAX",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11A",
+      "geo": {
+        "lat": 33.945897,
+        "lon": -118.400751,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.945897/-118.400751",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Urth Caffe and Bar - LAX",
+        "quote_lang": "en",
+        "snippet": "name: Urth Caffe and Bar - LAX; brand: Urth Caffé - DTLA; category: cafe; confidence: 1; sources: meta, Overture-signals; id: 14e6e7e9-ab40-4a8d-a38a-90d415d576b5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-15ea3c72d2004af4": {
+    "id": "LAX:restaurant:ovt-15ea3c72d2004af4",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cassells Hamburgers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946163,
+        "lon": -118.401135,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946163/-118.401135",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Cassells Hamburgers",
+        "quote_lang": "en",
+        "snippet": "name: Cassells Hamburgers; category: burger_restaurant; confidence: 0.972; sources: meta, Overture-signals; id: 15ea3c72-d200-4af4-8eba-a306158158da",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-1647dfc83a174114": {
+    "id": "LAX:restaurant:ovt-1647dfc83a174114",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jersey Mike's Subs",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 33.946377,
+        "lon": -118.404098,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946377/-118.404098",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Jersey Mike's Subs",
+        "quote_lang": "en",
+        "snippet": "name: Jersey Mike's Subs; brand: Jersey Mike's Subs; category: sandwich_shop; confidence: 0.934; sources: meta, Overture-signals; id: 1647dfc8-3a17-4114-9cd5-6010a36a2e3f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-18124ea6ea9c418e": {
+    "id": "LAX:restaurant:ovt-18124ea6ea9c418e",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Redondo Beach Brewing",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 60",
+      "geo": {
+        "lat": 33.942313,
+        "lon": -118.40224,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942313/-118.40224",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Redondo Beach Brewing",
+        "quote_lang": "en",
+        "snippet": "name: Redondo Beach Brewing; category: restaurant; confidence: 0.95; sources: BrightQuery, Overture-signals; id: 18124ea6-ea9c-418e-8078-b0b0ccb22357",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-1ed52bdf604f4709": {
+    "id": "LAX:restaurant:ovt-1ed52bdf604f4709",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Border Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943609,
+        "lon": -118.41043,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943609/-118.41043",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Border Grill",
+        "quote_lang": "en",
+        "snippet": "name: Border Grill; category: mexican_restaurant; confidence: 0.991; sources: meta, Overture-signals; id: 1ed52bdf-604f-4709-ae1f-9f8adbf8273a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-224a57839fd249d5": {
+    "id": "LAX:restaurant:ovt-224a57839fd249d5",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Natural Break",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 52E",
+      "geo": {
+        "lat": 33.941884,
+        "lon": -118.394089,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941884/-118.394089",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Natural Break",
+        "quote_lang": "en",
+        "snippet": "name: Natural Break; category: restaurant; confidence: 0.623; sources: meta; id: 224a5783-9fd2-49d5-8bc7-553c119e6536",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-22643bae7d3e4e10": {
+    "id": "LAX:restaurant:ovt-22643bae7d3e4e10",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Border Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 46B",
+      "geo": {
+        "lat": 33.940403,
+        "lon": -118.406721,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.940403/-118.406721",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Border Grill",
+        "quote_lang": "en",
+        "snippet": "name: Border Grill; category: mexican_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 22643bae-7d3e-4e10-a381-92809a6ebb06",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-25d7504d52054c30": {
+    "id": "LAX:restaurant:ovt-25d7504d52054c30",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Kitchen by Wolfgang Puck",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 62",
+      "geo": {
+        "lat": 33.941707,
+        "lon": -118.401834,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941707/-118.401834",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Kitchen by Wolfgang Puck",
+        "quote_lang": "en",
+        "snippet": "name: The Kitchen by Wolfgang Puck; category: american_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 25d7504d-5205-4c30-ab8f-56995b993c05",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-25fedc97622544b8": {
+    "id": "LAX:restaurant:ovt-25fedc97622544b8",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 201A",
+      "geo": {
+        "lat": 33.942382,
+        "lon": -118.414641,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942382/-118.414641",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; category: fast_food_restaurant; confidence: 0.77; sources: Foursquare, Overture-signals; id: 25fedc97-6225-44b8-b9e3-b834bd27271e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-2b8385d53a1a4bfc": {
+    "id": "LAX:restaurant:ovt-2b8385d53a1a4bfc",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Betcha Burgers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946108,
+        "lon": -118.40114,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946108/-118.40114",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Betcha Burgers",
+        "quote_lang": "en",
+        "snippet": "name: Betcha Burgers; category: burger_restaurant; confidence: 0.956; sources: meta, Overture-signals; id: 2b8385d5-3a1a-4bfc-bebd-27267530c4ea",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-32b54c1239744680": {
+    "id": "LAX:restaurant:ovt-32b54c1239744680",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Slapfish",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 23A",
+      "geo": {
+        "lat": 33.9463,
+        "lon": -118.403936,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.9463/-118.403936",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Slapfish",
+        "quote_lang": "en",
+        "snippet": "name: Slapfish; category: seafood_restaurant; confidence: 0.955; sources: meta, Overture-signals; id: 32b54c12-3974-4680-9cdd-3f0eda69cc37",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-3404b60426924fcc": {
+    "id": "LAX:restaurant:ovt-3404b60426924fcc",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Klatch Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 71B",
+      "geo": {
+        "lat": 33.942191,
+        "lon": -118.39985,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942191/-118.39985",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Klatch Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Klatch Coffee; brand: Klatch Coffee; category: coffee_shop; confidence: 0.978; sources: meta, Overture-signals; id: 3404b604-2692-4fcc-a0c6-54c3a400a16c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-3db89113267d4de1": {
+    "id": "LAX:restaurant:ovt-3db89113267d4de1",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Engine Co No 28",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T8",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 82",
+      "geo": {
+        "lat": 33.942148,
+        "lon": -118.397491,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942148/-118.397491",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Engine Co No 28",
+        "quote_lang": "en",
+        "snippet": "name: Engine Co No 28; brand: Engine Co. No. 28; category: american_restaurant; confidence: 0.985; sources: meta, Overture-signals; id: 3db89113-267d-4de1-a905-4d4165d459d5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-42daa650f3d8440d": {
+    "id": "LAX:restaurant:ovt-42daa650f3d8440d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "KFC",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943921,
+        "lon": -118.410382,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943921/-118.410382",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "KFC",
+        "quote_lang": "en",
+        "snippet": "name: KFC; brand: KFC; category: fast_food_restaurant; confidence: 0.971; sources: meta, Overture-signals; id: 42daa650-f3d8-440d-86f9-841fdcf50579",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-432715905f9e4138": {
+    "id": "LAX:restaurant:ovt-432715905f9e4138",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wpizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 63B",
+      "geo": {
+        "lat": 33.941625,
+        "lon": -118.402209,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941625/-118.402209",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Wpizza",
+        "quote_lang": "en",
+        "snippet": "name: Wpizza; category: pizza_restaurant; confidence: 0.964; sources: meta; id: 43271590-5f9e-4138-a9d3-3370c43eebe4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-49754768793c4639": {
+    "id": "LAX:restaurant:ovt-49754768793c4639",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "BLD",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 72B",
+      "geo": {
+        "lat": 33.941378,
+        "lon": -118.3994,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Breakfast and brunch restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941378/-118.3994",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "BLD",
+        "quote_lang": "en",
+        "snippet": "name: BLD; category: breakfast_and_brunch_restaurant; confidence: 0.956; sources: meta, Overture-signals; id: 49754768-793c-4639-bb49-7a5603a8cc8c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-49a7b43d55c94964": {
+    "id": "LAX:restaurant:ovt-49a7b43d55c94964",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wahoo's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 65B",
+      "geo": {
+        "lat": 33.940872,
+        "lon": -118.40204,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Taco restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.940872/-118.40204",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Wahoo's",
+        "quote_lang": "en",
+        "snippet": "name: Wahoo's; brand: Wahoo's Fish Taco; category: taco_restaurant; confidence: 0.956; sources: meta; id: 49a7b43d-55c9-4964-be29-8e138cf87aaf",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-4f99159ea95142b6": {
+    "id": "LAX:restaurant:ovt-4f99159ea95142b6",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fresh Brothers Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 33.946227,
+        "lon": -118.404188,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946227/-118.404188",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Fresh Brothers Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Fresh Brothers Pizza; category: pizza_restaurant; confidence: 0.978; sources: meta, Overture-signals; id: 4f99159e-a951-42b6-80cc-b5805c6783a5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-51fc24495300460c": {
+    "id": "LAX:restaurant:ovt-51fc24495300460c",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Torn Basil",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946075,
+        "lon": -118.40122,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946075/-118.40122",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Torn Basil",
+        "quote_lang": "en",
+        "snippet": "name: Torn Basil; category: pizza_restaurant; confidence: 0.92; sources: Foursquare, Overture-signals; id: 51fc2449-5300-460c-b609-2da5c63f0fad",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-5ad0989395df475d": {
+    "id": "LAX:restaurant:ovt-5ad0989395df475d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chick-fil-A",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946034,
+        "lon": -118.40134,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946034/-118.40134",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Chick-fil-A",
+        "quote_lang": "en",
+        "snippet": "name: Chick-fil-A; brand: Chick-fil-A; category: fast_food_restaurant; confidence: 0.99; sources: meta, Overture-signals; id: 5ad09893-95df-475d-9d16-dfe2b26fab3d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-5b01479185ae4885": {
+    "id": "LAX:restaurant:ovt-5b01479185ae4885",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "California Pizza Kitchen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12B",
+      "geo": {
+        "lat": 33.94652,
+        "lon": -118.401242,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94652/-118.401242",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "California Pizza Kitchen",
+        "quote_lang": "en",
+        "snippet": "name: California Pizza Kitchen; brand: California Pizza Kitchen; category: pizza_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: 5b014791-85ae-4885-a675-aa346d396b6d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-5c1075dd9e0e4421": {
+    "id": "LAX:restaurant:ovt-5c1075dd9e0e4421",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Skewers by Morimoto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 135",
+      "geo": {
+        "lat": 33.946072,
+        "lon": -118.410257,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946072/-118.410257",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Skewers by Morimoto",
+        "quote_lang": "en",
+        "snippet": "name: Skewers by Morimoto; category: asian_restaurant; confidence: 0.739; sources: meta; id: 5c1075dd-9e0e-4421-b4e8-070f3762269c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-5cd89d6591114c4f": {
+    "id": "LAX:restaurant:ovt-5cd89d6591114c4f",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Carl's Jr.",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T8",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 81",
+      "geo": {
+        "lat": 33.942558,
+        "lon": -118.397399,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942558/-118.397399",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Carl's Jr.",
+        "quote_lang": "en",
+        "snippet": "name: Carl's Jr.; category: fast_food_restaurant; confidence: 0.967; sources: Foursquare, Overture-signals; id: 5cd89d65-9111-4c4f-913d-8c1a6929e647",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-5e59a57465c1447a": {
+    "id": "LAX:restaurant:ovt-5e59a57465c1447a",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "See's Candies",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946031,
+        "lon": -118.401022,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946031/-118.401022",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "See's Candies",
+        "quote_lang": "en",
+        "snippet": "name: See's Candies; category: candy_store; confidence: 0.992; sources: meta, BrightQuery; id: 5e59a574-65c1-447a-9dec-95a6cb2fd06a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-6c09429720dc4769": {
+    "id": "LAX:restaurant:ovt-6c09429720dc4769",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Counter",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 72B",
+      "geo": {
+        "lat": 33.941394,
+        "lon": -118.399501,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941394/-118.399501",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Counter",
+        "quote_lang": "en",
+        "snippet": "name: The Counter; brand: The Counter Custom Burgers; category: burger_restaurant; confidence: 0.967; sources: meta, Overture-signals; id: 6c094297-20dc-4769-a4bd-dd0915d7ef2d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-6d2fa474121d44e9": {
+    "id": "LAX:restaurant:ovt-6d2fa474121d44e9",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Homeboy Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 40",
+      "geo": {
+        "lat": 33.941935,
+        "lon": -118.406899,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941935/-118.406899",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Homeboy Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Homeboy Cafe; brand: Homeboy Industries; category: cafe; confidence: 0.965; sources: meta; id: 6d2fa474-121d-44e9-bec9-3ebaabffe5d9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-757073e015c44efb": {
+    "id": "LAX:restaurant:ovt-757073e015c44efb",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Loteria Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 72B",
+      "geo": {
+        "lat": 33.941384,
+        "lon": -118.399481,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mexican restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941384/-118.399481",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Loteria Grill",
+        "quote_lang": "en",
+        "snippet": "name: Loteria Grill; category: mexican_restaurant; confidence: 0.975; sources: meta, Overture-signals; id: 757073e0-15c4-4efb-8bbf-c89c55c12fc6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-768896251e0a404c": {
+    "id": "LAX:restaurant:ovt-768896251e0a404c",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Marketplace",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 63B",
+      "geo": {
+        "lat": 33.941722,
+        "lon": -118.402179,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941722/-118.402179",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Marketplace",
+        "quote_lang": "en",
+        "snippet": "name: Marketplace; category: restaurant; confidence: 0.92; sources: meta, Overture-signals; id: 76889625-1e0a-404c-8477-7ad5ef720d14",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-76ae976d72344b48": {
+    "id": "LAX:restaurant:ovt-76ae976d72344b48",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "See's Candies Airport Kiosk",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 133",
+      "geo": {
+        "lat": 33.945133,
+        "lon": -118.410776,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.945133/-118.410776",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "See's Candies Airport Kiosk",
+        "quote_lang": "en",
+        "snippet": "name: See's Candies Airport Kiosk; brand: See's Candies; category: candy_store; confidence: 0.8; sources: AllThePlaces; id: 76ae976d-7234-4b48-b0d0-9802de366a82",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-7d3a8a0a301843c0": {
+    "id": "LAX:restaurant:ovt-7d3a8a0a301843c0",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Habit Burger Grill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 64B",
+      "geo": {
+        "lat": 33.940951,
+        "lon": -118.401926,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.940951/-118.401926",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Habit Burger Grill",
+        "quote_lang": "en",
+        "snippet": "name: The Habit Burger Grill; brand: The Habit Burger Grill; category: burger_restaurant; confidence: 0.985; sources: meta, Overture-signals; id: 7d3a8a0a-3018-43c0-9a0e-6a6ffa37b442",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-85b2f91dd15541ad": {
+    "id": "LAX:restaurant:ovt-85b2f91dd15541ad",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "III Forks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.94336,
+        "lon": -118.409082,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94336/-118.409082",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "III Forks",
+        "quote_lang": "en",
+        "snippet": "name: III Forks; category: seafood_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 85b2f91d-d155-41ad-9d5a-88e18ead578f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-88676cfe0d4a4b4d": {
+    "id": "LAX:restaurant:ovt-88676cfe0d4a4b4d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pei Wei",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946018,
+        "lon": -118.401259,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pan asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946018/-118.401259",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Pei Wei",
+        "quote_lang": "en",
+        "snippet": "name: Pei Wei; category: pan_asian_restaurant; confidence: 0.92; sources: Microsoft, Overture-signals; id: 88676cfe-0d4a-4b4d-846a-773d8e54c2ba",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-8ecc830d2c08461b": {
+    "id": "LAX:restaurant:ovt-8ecc830d2c08461b",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Engine Co 28",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.946067,
+        "lon": -118.401107,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946067/-118.401107",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Engine Co 28",
+        "quote_lang": "en",
+        "snippet": "name: Engine Co 28; category: american_restaurant; confidence: 0.813; sources: meta, Overture-signals; id: 8ecc830d-2c08-461b-97f7-33828f799ada",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-94f97d3d606d4833": {
+    "id": "LAX:restaurant:ovt-94f97d3d606d4833",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LAX Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 46B",
+      "geo": {
+        "lat": 33.94028,
+        "lon": -118.40675,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94028/-118.40675",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "LAX Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: LAX Starbucks; category: coffee_shop; confidence: 0.939; sources: meta; id: 94f97d3d-606d-4833-9277-7ac3725b1b57",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-9503925581bf495d": {
+    "id": "LAX:restaurant:ovt-9503925581bf495d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Chicken Guy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 201A",
+      "geo": {
+        "lat": 33.942415,
+        "lon": -118.41456,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chicken restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942415/-118.41456",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Chicken Guy",
+        "quote_lang": "en",
+        "snippet": "name: Chicken Guy; category: chicken_restaurant; confidence: 0.976; sources: Foursquare, Overture-signals; id: 95039255-81bf-495d-b3f3-c74d4a27d09d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-98ae08775ab24f7d": {
+    "id": "LAX:restaurant:ovt-98ae08775ab24f7d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Campanile",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 42A",
+      "geo": {
+        "lat": 33.940721,
+        "lon": -118.406709,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.940721/-118.406709",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Campanile",
+        "quote_lang": "en",
+        "snippet": "name: Campanile; category: american_restaurant; confidence: 0.963; sources: Foursquare, Overture-signals; id: 98ae0877-5ab2-4f7d-9fea-d9bde72daed4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-a04d22ebed544380": {
+    "id": "LAX:restaurant:ovt-a04d22ebed544380",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Vanilla Bake Shop",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 150",
+      "geo": {
+        "lat": 33.942433,
+        "lon": -118.410309,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942433/-118.410309",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Vanilla Bake Shop",
+        "quote_lang": "en",
+        "snippet": "name: Vanilla Bake Shop; category: bakery; confidence: 0.963; sources: meta, Overture-signals; id: a04d22eb-ed54-4380-b864-dcb1d6bd9af8",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-a189869f89934281": {
+    "id": "LAX:restaurant:ovt-a189869f89934281",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Einstein Bros. Bagels",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.9458,
+        "lon": -118.401015,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bagel shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.9458/-118.401015",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Einstein Bros. Bagels",
+        "quote_lang": "en",
+        "snippet": "name: Einstein Bros. Bagels; brand: Einstein Bros. Bagels; category: bagel_shop; confidence: 0.948; sources: meta, Overture-signals; id: a189869f-8993-4281-8640-a31af7cb3b02",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-a4d9f2de0f2e4e7a": {
+    "id": "LAX:restaurant:ovt-a4d9f2de0f2e4e7a",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panda Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.94603,
+        "lon": -118.401038,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94603/-118.401038",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Panda Express",
+        "quote_lang": "en",
+        "snippet": "name: Panda Express; brand: Panda Express México; category: chinese_restaurant; confidence: 0.982; sources: meta, Overture-signals; id: a4d9f2de-0f2e-4e7a-9909-f9e70bd8c30d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-a5d529835cd84f92": {
+    "id": "LAX:restaurant:ovt-a5d529835cd84f92",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Point the Way Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 65B",
+      "geo": {
+        "lat": 33.941092,
+        "lon": -118.402225,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Gastropub",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941092/-118.402225",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Point the Way Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Point the Way Cafe; category: gastropub; confidence: 0.992; sources: meta, Overture-signals; id: a5d52983-5cd8-4f92-b3f8-d565c4efe60a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-a949ac71e321467f": {
+    "id": "LAX:restaurant:ovt-a949ac71e321467f",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "P.F. Chang's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.94389,
+        "lon": -118.410277,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian fusion restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94389/-118.410277",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "P.F. Chang's",
+        "quote_lang": "en",
+        "snippet": "name: P.F. Chang's; brand: P.F. Chang's; category: asian_fusion_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: a949ac71-e321-467f-8148-94571ba2169e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-ac0776e15f214f31": {
+    "id": "LAX:restaurant:ovt-ac0776e15f214f31",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Umami Burger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943891,
+        "lon": -118.410123,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943891/-118.410123",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Umami Burger",
+        "quote_lang": "en",
+        "snippet": "name: Umami Burger; brand: Umami Burger; category: burger_restaurant; confidence: 0.972; sources: meta, Overture-signals; id: ac0776e1-5f21-4f31-81c8-41636d1cb1f1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b3c019cc60ec41d7": {
+    "id": "LAX:restaurant:ovt-b3c019cc60ec41d7",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wolfgang Puck Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 63B",
+      "geo": {
+        "lat": 33.941596,
+        "lon": -118.402227,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941596/-118.402227",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Wolfgang Puck Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Wolfgang Puck Pizza; category: pizza_restaurant; confidence: 0.928; sources: meta; id: b3c019cc-60ec-41d7-ba76-5c1bdb99e5c3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b546cceb509d4c4d": {
+    "id": "LAX:restaurant:ovt-b546cceb509d4c4d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lamill Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 134",
+      "geo": {
+        "lat": 33.945228,
+        "lon": -118.410905,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.945228/-118.410905",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Lamill Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Lamill Coffee; category: coffee_shop; confidence: 0.92; sources: Microsoft, Overture-signals; id: b546cceb-509d-4c4d-a58e-7fcdb9a99cde",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b73eaca2a7fa45a4": {
+    "id": "LAX:restaurant:ovt-b73eaca2a7fa45a4",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Skewers by Morimoto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T5",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.940622,
+        "lon": -118.404267,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.940622/-118.404267",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Skewers by Morimoto",
+        "quote_lang": "en",
+        "snippet": "name: Skewers by Morimoto; category: asian_restaurant; confidence: 0.739; sources: meta; id: b73eaca2-a7fa-45a4-a4f1-2f15392d3f1c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b7bad2e9f6c64431": {
+    "id": "LAX:restaurant:ovt-b7bad2e9f6c64431",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Earl Of Sandwich",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943547,
+        "lon": -118.408473,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943547/-118.408473",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Earl Of Sandwich",
+        "quote_lang": "en",
+        "snippet": "name: Earl Of Sandwich; category: sandwich_shop; confidence: 0.634; sources: BrightQuery, Overture-signals; id: b7bad2e9-f6c6-4431-9860-2cc3a99650b5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b7de2459a57b442a": {
+    "id": "LAX:restaurant:ovt-b7de2459a57b442a",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Built Custom Burgers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 33.946238,
+        "lon": -118.404203,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946238/-118.404203",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Built Custom Burgers",
+        "quote_lang": "en",
+        "snippet": "name: Built Custom Burgers; brand: Built Custom Burgers; category: burger_restaurant; confidence: 0.934; sources: meta, Overture-signals; id: b7de2459-a57b-442a-86bd-8914584a83a0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-b87c33bb795d48f0": {
+    "id": "LAX:restaurant:ovt-b87c33bb795d48f0",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pick Up Stix",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 22",
+      "geo": {
+        "lat": 33.946175,
+        "lon": -118.404211,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946175/-118.404211",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Pick Up Stix",
+        "quote_lang": "en",
+        "snippet": "name: Pick Up Stix; category: fast_food_restaurant; confidence: 0.983; sources: meta, Overture-signals; id: b87c33bb-795d-48f0-a76e-a865226e534e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-bc5b04e80a364058": {
+    "id": "LAX:restaurant:ovt-bc5b04e80a364058",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wolfgang Puck",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T7",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 75A",
+      "geo": {
+        "lat": 33.941326,
+        "lon": -118.399798,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941326/-118.399798",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Wolfgang Puck",
+        "quote_lang": "en",
+        "snippet": "name: Wolfgang Puck; category: pizza_restaurant; confidence: 0.984; sources: meta, Overture-signals; id: bc5b04e8-0a36-4058-bb25-90437dc4eb9f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-bd7e15d21ec24953": {
+    "id": "LAX:restaurant:ovt-bd7e15d21ec24953",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12A",
+      "geo": {
+        "lat": 33.945971,
+        "lon": -118.400995,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.945971/-118.400995",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: burger_restaurant; confidence: 0.92; sources: meta, Overture-signals; id: bd7e15d2-1ec2-4953-807a-99516a91dd00",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-c00527eb788b42f0": {
+    "id": "LAX:restaurant:ovt-c00527eb788b42f0",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Coffee Bean & Tea Leaf",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943547,
+        "lon": -118.408473,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943547/-118.408473",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Coffee Bean & Tea Leaf",
+        "quote_lang": "en",
+        "snippet": "name: The Coffee Bean & Tea Leaf; category: coffee_shop; confidence: 0.919; sources: BrightQuery, Overture-signals; id: c00527eb-788b-42f0-a742-85799ad98640",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-c74b8dcee37d4d1e": {
+    "id": "LAX:restaurant:ovt-c74b8dcee37d4d1e",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Panda express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943881,
+        "lon": -118.410407,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Chinese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943881/-118.410407",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Panda express",
+        "quote_lang": "en",
+        "snippet": "name: Panda express; brand: Panda Express México; category: chinese_restaurant; confidence: 0.992; sources: meta, Overture-signals; id: c74b8dce-e37d-4d1e-b9dc-610c6653ca41",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-c99ba5f484d04a40": {
+    "id": "LAX:restaurant:ovt-c99ba5f484d04a40",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Illy Coffee Express",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 20",
+      "geo": {
+        "lat": 33.945657,
+        "lon": -118.4042,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.945657/-118.4042",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Illy Coffee Express",
+        "quote_lang": "en",
+        "snippet": "name: Illy Coffee Express; category: coffee_shop; confidence: 0.608; sources: meta; id: c99ba5f4-84d0-4a40-af7d-465f34e178c9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-cd9889163f2d48e6": {
+    "id": "LAX:restaurant:ovt-cd9889163f2d48e6",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peet's Coffee",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 64A",
+      "geo": {
+        "lat": 33.941148,
+        "lon": -118.401861,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941148/-118.401861",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Peet's Coffee",
+        "quote_lang": "en",
+        "snippet": "name: Peet's Coffee; brand: Peet's Coffee; category: coffee_shop; confidence: 0.995; sources: meta; id: cd988916-3f2d-48e6-9806-39426f1bfbad",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d27060313ed6405e": {
+    "id": "LAX:restaurant:ovt-d27060313ed6405e",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Larder at LAX",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 41",
+      "geo": {
+        "lat": 33.941954,
+        "lon": -118.407302,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941954/-118.407302",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Larder at LAX",
+        "quote_lang": "en",
+        "snippet": "name: The Larder at LAX; category: sandwich_shop; confidence: 0.92; sources: meta, Overture-signals; id: d2706031-3ed6-405e-b795-1744a9b6e286",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d2adff00b05f46bc": {
+    "id": "LAX:restaurant:ovt-d2adff00b05f46bc",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ashland Hill",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 33",
+      "geo": {
+        "lat": 33.946269,
+        "lon": -118.407321,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946269/-118.407321",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Ashland Hill",
+        "quote_lang": "en",
+        "snippet": "name: Ashland Hill; category: fast_food_restaurant; confidence: 0.613; sources: meta; id: d2adff00-b05f-46bc-b0a0-4132d26a5f69",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d560b6e05d9f4eb5": {
+    "id": "LAX:restaurant:ovt-d560b6e05d9f4eb5",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sees Candies",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943547,
+        "lon": -118.408473,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943547/-118.408473",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Sees Candies",
+        "quote_lang": "en",
+        "snippet": "name: Sees Candies; category: candy_store; confidence: 0.65; sources: BrightQuery, Overture-signals; id: d560b6e0-5d9f-4eb5-bee3-f2ec4a132587",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d5a63273df3a4a93": {
+    "id": "LAX:restaurant:ovt-d5a63273df3a4a93",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Pret A Manger",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943983,
+        "lon": -118.410551,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943983/-118.410551",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Pret A Manger",
+        "quote_lang": "en",
+        "snippet": "name: Pret A Manger; brand: Pret A Manger; category: sandwich_shop; confidence: 0.92; sources: meta, Overture-signals; id: d5a63273-df3a-4a93-bd24-6f748d52414f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d62356c9996f4614": {
+    "id": "LAX:restaurant:ovt-d62356c9996f4614",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T6",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 60",
+      "geo": {
+        "lat": 33.942307,
+        "lon": -118.402037,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942307/-118.402037",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; category: coffee_shop; confidence: 0.92; sources: Microsoft, Overture-signals; id: d62356c9-996f-4614-aae3-445b0b734106",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d741b487d756429d": {
+    "id": "LAX:restaurant:ovt-d741b487d756429d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Homeboy Café",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 30B",
+      "geo": {
+        "lat": 33.94609,
+        "lon": -118.407527,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Food truck stand",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.94609/-118.407527",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Homeboy Café",
+        "quote_lang": "en",
+        "snippet": "name: Homeboy Café; category: food_truck_stand; confidence: 0.96; sources: Microsoft, Overture-signals; id: d741b487-d756-429d-8131-55f84339f59c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-d80923cc7f87475d": {
+    "id": "LAX:restaurant:ovt-d80923cc7f87475d",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sammy's Woodfired Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 40",
+      "geo": {
+        "lat": 33.941407,
+        "lon": -118.406761,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.941407/-118.406761",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Sammy's Woodfired Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Sammy's Woodfired Pizza; brand: Sammy's Woodfired Pizza; category: pizza_restaurant; confidence: 0.979; sources: meta, Overture-signals; id: d80923cc-7f87-475d-b2a1-de1989addade",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-dec182fc7cb84842": {
+    "id": "LAX:restaurant:ovt-dec182fc7cb84842",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Coffee Bean & Tea Leaf",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T8",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 80",
+      "geo": {
+        "lat": 33.942994,
+        "lon": -118.397416,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.942994/-118.397416",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "The Coffee Bean & Tea Leaf",
+        "quote_lang": "en",
+        "snippet": "name: The Coffee Bean & Tea Leaf; brand: The Coffee Bean & Tea Leaf; category: coffee_shop; confidence: 0.988; sources: AllThePlaces, Overture-signals; id: dec182fc-7cb8-4842-bd32-1b7d4b65e0e4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-e330adb259e6400a": {
+    "id": "LAX:restaurant:ovt-e330adb259e6400a",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Wpizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.943148,
+        "lon": -118.408973,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.943148/-118.408973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Wpizza",
+        "quote_lang": "en",
+        "snippet": "name: Wpizza; category: restaurant; confidence: 0.972; sources: meta, Overture-signals; id: e330adb2-59e6-400a-b8c7-9809e46ce5c2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-eb2cb6df81d94339": {
+    "id": "LAX:restaurant:ovt-eb2cb6df81d94339",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "LAX - Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 11A",
+      "geo": {
+        "lat": 33.946093,
+        "lon": -118.400564,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.946093/-118.400564",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "LAX - Terminal 1",
+        "quote_lang": "en",
+        "snippet": "name: LAX - Terminal 1; brand: Wetzel's Pretzels; category: fast_food_restaurant; confidence: 0.995; sources: AllThePlaces, Overture-signals; id: eb2cb6df-81d9-4339-9b78-c41a0787ddef",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "LAX:restaurant:ovt-fe64749ef20d4960": {
+    "id": "LAX:restaurant:ovt-fe64749ef20d4960",
+    "airport": "LAX",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Treat Me Sweet",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 15",
+      "geo": {
+        "lat": 33.947477,
+        "lon": -118.401124,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Candy store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.947477/-118.401124",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:16.214Z",
+        "quote": "Treat Me Sweet",
+        "quote_lang": "en",
+        "snippet": "name: Treat Me Sweet; brand: See's Candies; category: candy_store; confidence: 0.954; sources: AllThePlaces; id: fe64749e-f20d-4960-8557-71c4bb73f1b4",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

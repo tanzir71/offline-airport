@@ -1,0 +1,227 @@
+{
+  "DCA:metro:osm-n7003431047": {
+    "id": "DCA:metro:osm-n7003431047",
+    "airport": "DCA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Crystal City",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.859221,
+        "lon": -77.048369,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-13",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Virginia Railway Express",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-06-13",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7003431047",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:47.668Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=Virginia Railway Express; network:wikidata=Q170781; operator=Virginia Railway Express; operator:wikidata=Q664399; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q170781",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Virginia Railway Express",
+        "quote_lang": "en",
+        "snippet": "Q170781; label (en): Virginia Railway Express",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DCA:metro:osm-n738189355": {
+    "id": "DCA:metro:osm-n738189355",
+    "airport": "DCA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Crystal City",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.857904,
+        "lon": -77.05029,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-12",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Washington Metro",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-06-12",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/738189355",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:47.668Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-3; network=Washington Metro; network:wikidata=Q171221; operator=Washington Metropolitan Area Transit Authority; operator:wikidata=Q7972051; public_transport=station; station=subway; website=https://wmata.com/rider-guide/stations/crystal-city.cfm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q171221",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Washington Metro",
+        "quote_lang": "en",
+        "snippet": "Q171221; label (en): Washington Metro",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DCA:metro:osm-n738189386": {
+    "id": "DCA:metro:osm-n738189386",
+    "airport": "DCA",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ronald Reagan Washington National Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 38.853416,
+        "lon": -77.044042,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-27",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "WMATA",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2023-02-27",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/738189386",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:47.668Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=1; network=Washington Metro; operator=Washington Metropolitan Area Transit Authority; operator:wikidata=Q7972051; public_transport=station; station=subway; website=https://www.wmata.com/rider-guide/stations/national-airport.cfm",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q7972051",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "WMATA",
+        "quote_lang": "en",
+        "snippet": "Q7972051; label (en): WMATA",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

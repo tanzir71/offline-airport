@@ -1,0 +1,61 @@
+{
+  "MNL:sim_kiosk:ovt-c9088390c3a34485": {
+    "id": "MNL:sim_kiosk:ovt-c9088390c3a34485",
+    "airport": "MNL",
+    "category": "sim_kiosk",
+    "lifecycle": "active",
+    "name": {
+      "value": "globe center at T1 Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 14.505363,
+        "lon": 121.00594,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Mobile phone store",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/14.505363/121.00594",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:26:15.814Z",
+        "quote": "globe center at T1 Airport",
+        "quote_lang": "en",
+        "snippet": "name: globe center at T1 Airport; category: mobile_phone_store; confidence: 0.905; sources: meta; id: c9088390-c3a3-4485-9e2f-33526912f754",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

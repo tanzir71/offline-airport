@@ -1,0 +1,61 @@
+{
+  "LGA:currency_exchange:ovt-659272f9cbb1425e": {
+    "id": "LGA:currency_exchange:ovt-659272f9cbb1425e",
+    "airport": "LGA",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex ATM",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 40.76914,
+        "lon": -73.862339,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/40.76914/-73.862339",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:32.451Z",
+        "quote": "Travelex ATM",
+        "quote_lang": "en",
+        "snippet": "name: Travelex ATM; category: currency_exchange; confidence: 0.607; sources: meta; id: 659272f9-cbb1-425e-9f12-cf0e25d14fad",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

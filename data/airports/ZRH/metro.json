@@ -1,0 +1,111 @@
+{
+  "ZRH:metro:osm-n1191403583": {
+    "id": "ZRH:metro:osm-n1191403583",
+    "airport": "ZRH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dock E",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 47.461158,
+        "lon": 8.55505,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1191403583",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:04.790Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-1; public_transport=station; station=funicular; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "ZRH:metro:osm-n1240260092": {
+    "id": "ZRH:metro:osm-n1240260092",
+    "airport": "ZRH",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Zürich Flughafen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 47.450098,
+        "lon": 8.561898,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "ZVV",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1240260092",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:32:04.790Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=-2; network=ZVV; operator=SBB; public_transport=station; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

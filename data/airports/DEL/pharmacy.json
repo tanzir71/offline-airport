@@ -1,0 +1,120 @@
+{
+  "DEL:pharmacy:ovt-7e020912a5b24328": {
+    "id": "DEL:pharmacy:ovt-7e020912a5b24328",
+    "airport": "DEL",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Apollo Pharmacy IGI Acb Terminal 3",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.555099,
+        "lon": 77.082243,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.555099/77.082243",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "Apollo Pharmacy IGI Acb Terminal 3",
+        "quote_lang": "en",
+        "snippet": "name: Apollo Pharmacy IGI Acb Terminal 3; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 7e020912-a5b2-4328-88f8-a7fe4965b43f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DEL:pharmacy:ovt-8b5e9891dbd54641": {
+    "id": "DEL:pharmacy:ovt-8b5e9891dbd54641",
+    "airport": "DEL",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Apollo Pharmacy T3 Domestic Arrivals IGI Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.555028,
+        "lon": 77.08441,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.555028/77.08441",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:20:33.106Z",
+        "quote": "Apollo Pharmacy T3 Domestic Arrivals IGI Airport",
+        "quote_lang": "en",
+        "snippet": "name: Apollo Pharmacy T3 Domestic Arrivals IGI Airport; category: pharmacy; confidence: 0.85; sources: Microsoft; id: 8b5e9891-dbd5-4641-a974-abeb85a3d529",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

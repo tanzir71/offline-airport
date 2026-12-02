@@ -1,0 +1,92 @@
+{
+  "iso2": "RU",
+  "name": "Russia",
+  "demonym": "Russian",
+  "currency": "RUB",
+  "language": {
+    "code": "ru",
+    "name": "Russian",
+    "dir": "ltr"
+  },
+  "essentials": "112, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "112",
+          "for": "emergency"
+        },
+        {
+          "number": "03",
+          "for": "ambulance"
+        },
+        {
+          "number": "103",
+          "for": "ambulance"
+        },
+        {
+          "number": "02",
+          "for": "police"
+        },
+        {
+          "number": "102",
+          "for": "police"
+        },
+        {
+          "number": "01",
+          "for": "fire"
+        },
+        {
+          "number": "101",
+          "for": "fire"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type C, Type F, 220 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q159",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 112 (emergency); 03 (ambulance); 103 (ambulance); 02 (police); 102 (police); 01 (fire); 101 (fire)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 112 (emergency); 03 (ambulance); 103 (ambulance); 02 (police); 102 (police); 01 (fire); 101 (fire)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q159",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type C, Type F",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type C, Type F; mains voltage: 220 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "STN:metro:osm-n6137852415": {
+    "id": "STN:metro:osm-n6137852415",
+    "airport": "STN",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Stansted Airport",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 51.88926,
+        "lon": 0.262154,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-23",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "National Rail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-04-23",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6137852415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:38:52.869Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=National Rail; network:wikidata=Q26334; operator=Greater Anglia; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q26334",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "National Rail",
+        "quote_lang": "en",
+        "snippet": "Q26334; label (en): National Rail",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

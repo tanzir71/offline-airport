@@ -1,0 +1,61 @@
+{
+  "PHX:prayer_room:ovt-34520912910f4538": {
+    "id": "PHX:prayer_room:ovt-34520912910f4538",
+    "airport": "PHX",
+    "category": "prayer_room",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sky Harbor Interfaith Chaplaincy",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T4",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C13",
+      "geo": {
+        "lat": 33.434186,
+        "lon": -111.994394,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Religious organization",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.434186/-111.994394",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:25:39.566Z",
+        "quote": "Sky Harbor Interfaith Chaplaincy",
+        "quote_lang": "en",
+        "snippet": "name: Sky Harbor Interfaith Chaplaincy; category: religious_organization; confidence: 0.886; sources: meta, Overture-signals; id: 34520912-910f-4538-982e-222ec3dda371",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

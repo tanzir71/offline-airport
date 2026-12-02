@@ -1,0 +1,102 @@
+{
+  "DTW:metro:osm-n1216900828": {
+    "id": "DTW:metro:osm-n1216900828",
+    "airport": "DTW",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "South Station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "A Concourse",
+      "geo": {
+        "lat": 42.204028,
+        "lon": -83.361015,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2018-07-11",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1216900828",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DTW:metro:osm-n1216900843": {
+    "id": "DTW:metro:osm-n1216900843",
+    "airport": "DTW",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "North Station",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "A Concourse",
+      "geo": {
+        "lat": 42.213409,
+        "lon": -83.354122,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2019-09-17",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1216900843",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:31:21.019Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

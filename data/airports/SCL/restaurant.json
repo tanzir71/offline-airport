@@ -1,0 +1,1418 @@
+{
+  "SCL:restaurant:ovt-0b9e537b00ac43ea": {
+    "id": "SCL:restaurant:ovt-0b9e537b00ac43ea",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ruby Tuesday",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396924,
+        "lon": -70.796134,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "American restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396924/-70.796134",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Ruby Tuesday",
+        "quote_lang": "en",
+        "snippet": "name: Ruby Tuesday; brand: Ruby Tuesday; category: american_restaurant; confidence: 0.967; sources: meta; id: 0b9e537b-00ac-43ea-b8e2-e2d211b557d0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-208c5dc808654845": {
+    "id": "SCL:restaurant:ovt-208c5dc808654845",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tamarugo",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B01",
+      "geo": {
+        "lat": -33.396292,
+        "lon": -70.791748,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396292/-70.791748",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Tamarugo",
+        "quote_lang": "en",
+        "snippet": "name: Tamarugo; category: restaurant; confidence: 0.961; sources: meta; id: 208c5dc8-0865-4845-8ce2-93d2999f0162",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-250ba7268e3347a4": {
+    "id": "SCL:restaurant:ovt-250ba7268e3347a4",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Briciole Bar",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T2",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.400291,
+        "lon": -70.792871,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.400291/-70.792871",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Briciole Bar",
+        "quote_lang": "en",
+        "snippet": "name: Briciole Bar; category: cafe; confidence: 0.769; sources: meta; id: 250ba726-8e33-47a4-8f82-cc39280fd539",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-26aacfb640704143": {
+    "id": "SCL:restaurant:ovt-26aacfb640704143",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Cervecería Del Norte Burgers and Beers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.397095,
+        "lon": -70.793751,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.397095/-70.793751",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Cervecería Del Norte Burgers and Beers",
+        "quote_lang": "en",
+        "snippet": "name: Cervecería Del Norte Burgers and Beers; category: restaurant; confidence: 0.841; sources: meta; id: 26aacfb6-4070-4143-b1e7-5aa2a4256a25",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-3b615b43e35c40b7": {
+    "id": "SCL:restaurant:ovt-3b615b43e35c40b7",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A17",
+      "geo": {
+        "lat": -33.397645,
+        "lon": -70.796229,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.397645/-70.796229",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: coffee_shop; confidence: 0.981; sources: meta; id: 3b615b43-e35c-40b7-8bf8-8ed94de4fdaa",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-4043a6e12de94a3b": {
+    "id": "SCL:restaurant:ovt-4043a6e12de94a3b",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B09",
+      "geo": {
+        "lat": -33.396391,
+        "lon": -70.789766,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396391/-70.789766",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 0.997; sources: meta; id: 4043a6e1-2de9-4a3b-9c10-1b368a29527c",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-4ce425da7ca94a26": {
+    "id": "SCL:restaurant:ovt-4ce425da7ca94a26",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto Nacional Small",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A03",
+      "geo": {
+        "lat": -33.396418,
+        "lon": -70.793257,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396418/-70.793257",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Aeropuerto Nacional Small",
+        "quote_lang": "en",
+        "snippet": "name: Aeropuerto Nacional Small; brand: Starbucks; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 4ce425da-7ca9-4a26-822c-85a7b99b58a5",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-56c90878af24434a": {
+    "id": "SCL:restaurant:ovt-56c90878af24434a",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bakery and Co",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A08",
+      "geo": {
+        "lat": -33.396464,
+        "lon": -70.79533,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396464/-70.79533",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Bakery and Co",
+        "quote_lang": "en",
+        "snippet": "name: Bakery and Co; category: restaurant; confidence: 0.938; sources: meta; id: 56c90878-af24-434a-8f7b-b0f77449bc60",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-57ad38bf3ff64d87": {
+    "id": "SCL:restaurant:ovt-57ad38bf3ff64d87",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto Nacional Core",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A03",
+      "geo": {
+        "lat": -33.396418,
+        "lon": -70.793257,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396418/-70.793257",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Aeropuerto Nacional Core",
+        "quote_lang": "en",
+        "snippet": "name: Aeropuerto Nacional Core; brand: Starbucks; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 57ad38bf-3ff6-4d87-9b5a-7be0962ea107",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-59feb11f63ec4b86": {
+    "id": "SCL:restaurant:ovt-59feb11f63ec4b86",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Le Fournil",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396741,
+        "lon": -70.794494,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396741/-70.794494",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Le Fournil",
+        "quote_lang": "en",
+        "snippet": "name: Le Fournil; category: restaurant; confidence: 0.978; sources: meta; id: 59feb11f-63ec-4b86-998d-885ab9d8233e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-6eecd45863fe4e24": {
+    "id": "SCL:restaurant:ovt-6eecd45863fe4e24",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Patagonia Cafe",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A08",
+      "geo": {
+        "lat": -33.396518,
+        "lon": -70.795847,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396518/-70.795847",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Patagonia Cafe",
+        "quote_lang": "en",
+        "snippet": "name: Patagonia Cafe; category: coffee_shop; confidence: 0.73; sources: meta; id: 6eecd458-63fe-4e24-be7d-f25d7d886d34",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-87edc2d10dd044c5": {
+    "id": "SCL:restaurant:ovt-87edc2d10dd044c5",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto Internacional Llegadas",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396931,
+        "lon": -70.79619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396931/-70.79619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Aeropuerto Internacional Llegadas",
+        "quote_lang": "en",
+        "snippet": "name: Aeropuerto Internacional Llegadas; brand: Starbucks; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: 87edc2d1-0dd0-44c5-8756-a7fd75f9cd58",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-885f541ba19f4b3e": {
+    "id": "SCL:restaurant:ovt-885f541ba19f4b3e",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Brioche Dorée",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396765,
+        "lon": -70.792017,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396765/-70.792017",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Brioche Dorée",
+        "quote_lang": "en",
+        "snippet": "name: Brioche Dorée; brand: Brioche Dorée Romania; category: bakery; confidence: 0.796; sources: meta; id: 885f541b-a19f-4b3e-b4c3-643a2c556675",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-8b96b0505add4232": {
+    "id": "SCL:restaurant:ovt-8b96b0505add4232",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Fritz",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A03",
+      "geo": {
+        "lat": -33.396482,
+        "lon": -70.793516,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396482/-70.793516",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Fritz",
+        "quote_lang": "en",
+        "snippet": "name: Fritz; category: restaurant; confidence: 0.99; sources: meta; id: 8b96b050-5add-4232-9a18-8cd1a164775d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-9424b084e0ce4290": {
+    "id": "SCL:restaurant:ovt-9424b084e0ce4290",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dominó",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D1",
+      "geo": {
+        "lat": -33.399721,
+        "lon": -70.791246,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.399721/-70.791246",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Dominó",
+        "quote_lang": "en",
+        "snippet": "name: Dominó; category: restaurant; confidence: 0.85; sources: Microsoft; id: 9424b084-e0ce-4290-b3ff-c19b127740ae",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-a55616738ffb48b1": {
+    "id": "SCL:restaurant:ovt-a55616738ffb48b1",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dunkin'",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B01",
+      "geo": {
+        "lat": -33.396711,
+        "lon": -70.791849,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Donut shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396711/-70.791849",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Dunkin'",
+        "quote_lang": "en",
+        "snippet": "name: Dunkin'; brand: Dunkin'; category: donut_shop; confidence: 0.764; sources: meta; id: a5561673-8ffb-48b1-8925-16b357a52b38",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-b212c067a52f4836": {
+    "id": "SCL:restaurant:ovt-b212c067a52f4836",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto Nacional",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": -33.396387,
+        "lon": -70.790015,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396387/-70.790015",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Aeropuerto Nacional",
+        "quote_lang": "en",
+        "snippet": "name: Aeropuerto Nacional; brand: McDonald's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: b212c067-a52f-4836-9c85-e2584b989450",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-bcea786bcc48467a": {
+    "id": "SCL:restaurant:ovt-bcea786bcc48467a",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "McDonald's",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": -33.396382,
+        "lon": -70.79001,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396382/-70.79001",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "McDonald's",
+        "quote_lang": "en",
+        "snippet": "name: McDonald's; brand: McDonald's; category: fast_food_restaurant; confidence: 0.995; sources: meta; id: bcea786b-cc48-467a-9461-1e36bc0a0f0e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-c5884b9f7df5431b": {
+    "id": "SCL:restaurant:ovt-c5884b9f7df5431b",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Restaurant ARS",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396743,
+        "lon": -70.791616,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Sandwich shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396743/-70.791616",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Restaurant ARS",
+        "quote_lang": "en",
+        "snippet": "name: Restaurant ARS; category: sandwich_shop; confidence: 0.782; sources: meta; id: c5884b9f-7df5-431b-94db-6b12ada1a0f0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-cb1893bcb03b4d68": {
+    "id": "SCL:restaurant:ovt-cb1893bcb03b4d68",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Johnny Rockets",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.397004,
+        "lon": -70.795831,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Burger restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.397004/-70.795831",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Johnny Rockets",
+        "quote_lang": "en",
+        "snippet": "name: Johnny Rockets; category: burger_restaurant; confidence: 0.895; sources: meta; id: cb1893bc-b03b-4d68-a219-79206ddb81e7",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-cbaafb49e7ef4b14": {
+    "id": "SCL:restaurant:ovt-cbaafb49e7ef4b14",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Aeropuerto Internacional Salidas",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396931,
+        "lon": -70.79619,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396931/-70.79619",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Aeropuerto Internacional Salidas",
+        "quote_lang": "en",
+        "snippet": "name: Aeropuerto Internacional Salidas; brand: Starbucks; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: cbaafb49-e7ef-4b14-9465-e755bdf003c1",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-d10f80477f1e4f65": {
+    "id": "SCL:restaurant:ovt-d10f80477f1e4f65",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Dominó",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396691,
+        "lon": -70.79445,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396691/-70.79445",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "Dominó",
+        "quote_lang": "en",
+        "snippet": "name: Dominó; category: restaurant; confidence: 0.85; sources: Microsoft; id: d10f8047-7f1e-4f65-a222-ef03e454c3ab",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-d2ec82a7da01467e": {
+    "id": "SCL:restaurant:ovt-d2ec82a7da01467e",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Pausa",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": -33.396958,
+        "lon": -70.7933,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396958/-70.7933",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "La Pausa",
+        "quote_lang": "en",
+        "snippet": "name: La Pausa; category: pizza_restaurant; confidence: 0.895; sources: meta; id: d2ec82a7-da01-467e-98df-d8784ac734a3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "SCL:restaurant:ovt-f595f939411542df": {
+    "id": "SCL:restaurant:ovt-f595f939411542df",
+    "airport": "SCL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "ANP - AEROPUERTO NUEVO PUDAHUEL",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate B17",
+      "geo": {
+        "lat": -33.396387,
+        "lon": -70.790015,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/-33.396387/-70.790015",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:37:23.605Z",
+        "quote": "ANP - AEROPUERTO NUEVO PUDAHUEL",
+        "quote_lang": "en",
+        "snippet": "name: ANP - AEROPUERTO NUEVO PUDAHUEL; brand: McDonald's; category: fast_food_restaurant; confidence: 0.8; sources: AllThePlaces; id: f595f939-4115-42df-b4e6-736b6e7cf10f",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

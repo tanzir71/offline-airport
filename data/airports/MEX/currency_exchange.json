@@ -1,0 +1,61 @@
+{
+  "MEX:currency_exchange:ovt-57adf1afe07f4aa5": {
+    "id": "MEX:currency_exchange:ovt-57adf1afe07f4aa5",
+    "airport": "MEX",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "AMLC Money Exchange Aeropuerto",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 19.435096,
+        "lon": -99.082855,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/19.435096/-99.082855",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:28:06.241Z",
+        "quote": "AMLC Money Exchange Aeropuerto",
+        "quote_lang": "en",
+        "snippet": "name: AMLC Money Exchange Aeropuerto; brand: AMLC Money Exchange Pachuca; category: currency_exchange; confidence: 0.688; sources: meta; id: 57adf1af-e07f-4aa5-905a-a85d0465b536",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

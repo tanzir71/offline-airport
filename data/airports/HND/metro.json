@@ -1,0 +1,638 @@
+{
+  "HND:metro:osm-n2206530973": {
+    "id": "HND:metro:osm-n2206530973",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haneda Airport Terminal 1",
+      "lang": "en",
+      "local": "羽田空港第1ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.549158,
+        "lon": 139.784553,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2206530973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東京モノレール; public_transport=station; ref=MO10",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n2206531138": {
+    "id": "HND:metro:osm-n2206531138",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haneda Airport Terminal 2",
+      "lang": "en",
+      "local": "羽田空港第2ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.550821,
+        "lon": 139.788266,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2206531138",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東京モノレール; public_transport=station; ref=MO11; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n2206531158": {
+    "id": "HND:metro:osm-n2206531158",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Shinseibijo",
+      "lang": "en",
+      "local": "新整備場"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.542821,
+        "lon": 139.786834,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2206531158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東京モノレール; public_transport=station; ref=MO09",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n2496988966": {
+    "id": "HND:metro:osm-n2496988966",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haneda Airport Terminal 3",
+      "lang": "en",
+      "local": "羽田空港第3ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.543887,
+        "lon": 139.768652,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2496988966",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=東京モノレール; operator=東京モノレール株式会社; public_transport=station; ref=MO08",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n4406782069": {
+    "id": "HND:metro:osm-n4406782069",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tenkubashi",
+      "lang": "en",
+      "local": "天空橋"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.548969,
+        "lon": 139.754377,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4406782069",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東京モノレール; public_transport=station; ref=MO07",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n4406782070": {
+    "id": "HND:metro:osm-n4406782070",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seibijo",
+      "lang": "en",
+      "local": "整備場"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.55528,
+        "lon": 139.753682,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Tokyo Monorail",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-12-11",
+        "evidence": [
+          "ev1",
+          "ev2"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/4406782070",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=東京モノレール; public_transport=station; ref=MO06",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      },
+      "ev2": {
+        "url": "https://www.wikidata.org/wiki/Q788158",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:47:37Z",
+        "quote": "Tokyo Monorail",
+        "quote_lang": "en",
+        "snippet": "Q788158; label (en): Tokyo Monorail; label: 東京モノレール",
+        "method": "wikidata",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n7834298285": {
+    "id": "HND:metro:osm-n7834298285",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haneda Airport Terminal 3",
+      "lang": "en",
+      "local": "羽田空港第3ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.545012,
+        "lon": 139.767039,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keikyu Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7834298285",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; operator=京浜急行電鉄; operator:en=Keikyu Corporation; public_transport=station; ref=KK16; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n7834562506": {
+    "id": "HND:metro:osm-n7834562506",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Tenkubashi",
+      "lang": "en",
+      "local": "天空橋"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.548113,
+        "lon": 139.754688,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-30",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keikyu Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-08-30",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7834562506",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; operator=京浜急行電鉄 (Keikyu Corporation); operator:en=Keikyu Corporation; public_transport=station; ref=KK15",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "HND:metro:osm-n7834562508": {
+    "id": "HND:metro:osm-n7834562508",
+    "airport": "HND",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Haneda Airport Terminal 1・2",
+      "lang": "ja",
+      "local": "羽田空港第1・第2ターミナル"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 35.549849,
+        "lon": 139.786092,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Keikyu Corporation",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7834562508",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:18:44.663Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; operator=京浜急行電鉄; operator:en=Keikyu Corporation; public_transport=station; ref=KK17; station=subway; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

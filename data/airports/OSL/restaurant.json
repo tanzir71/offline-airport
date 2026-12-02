@@ -1,0 +1,946 @@
+{
+  "OSL:restaurant:ovt-0e8f44dd34264c4b": {
+    "id": "OSL:restaurant:ovt-0e8f44dd34264c4b",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "La Baguette",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.19755,
+        "lon": 11.100415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.19755/11.100415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "La Baguette",
+        "quote_lang": "en",
+        "snippet": "name: La Baguette; brand: La Baguette; category: coffee_shop; confidence: 0.888; sources: meta; id: 0e8f44dd-3426-4c4b-9451-ffababdea5b0",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-0f201db5bf8d4167": {
+    "id": "OSL:restaurant:ovt-0f201db5bf8d4167",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Oslo Food Hub",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.194277,
+        "lon": 11.097219,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194277/11.097219",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Oslo Food Hub",
+        "quote_lang": "en",
+        "snippet": "name: Oslo Food Hub; category: bakery; confidence: 0.9; sources: PinMeTo; id: 0f201db5-bf8d-4167-91c4-f9082428ebae",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-484638e2e0d14f8c": {
+    "id": "OSL:restaurant:ovt-484638e2e0d14f8c",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Le Grand Comptoir",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.194032,
+        "lon": 11.100241,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "French restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194032/11.100241",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Le Grand Comptoir",
+        "quote_lang": "en",
+        "snippet": "name: Le Grand Comptoir; category: french_restaurant; confidence: 0.764; sources: meta; id: 484638e2-e0d1-4f8c-b4d9-a9f60966e645",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-525122d4712a4409": {
+    "id": "OSL:restaurant:ovt-525122d4712a4409",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Journey",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A10",
+      "geo": {
+        "lat": 60.195294,
+        "lon": 11.095149,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.195294/11.095149",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Journey",
+        "quote_lang": "en",
+        "snippet": "name: Journey; category: bakery; confidence: 0.9; sources: PinMeTo; id: 525122d4-712a-4409-bfea-452141aea5a9",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-5475907f21454bd7": {
+    "id": "OSL:restaurant:ovt-5475907f21454bd7",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Two Tigers",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A12",
+      "geo": {
+        "lat": 60.195205,
+        "lon": 11.094566,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Japanese restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.195205/11.094566",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Two Tigers",
+        "quote_lang": "en",
+        "snippet": "name: Two Tigers; category: japanese_restaurant; confidence: 0.995; sources: meta, PinMeTo; id: 5475907f-2145-4bd7-a275-3a6a59484725",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-64a43f849753466c": {
+    "id": "OSL:restaurant:ovt-64a43f849753466c",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Piqniq",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A21",
+      "geo": {
+        "lat": 60.19538,
+        "lon": 11.092376,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.19538/11.092376",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Piqniq",
+        "quote_lang": "en",
+        "snippet": "name: Piqniq; category: bakery; confidence: 0.9; sources: PinMeTo; id: 64a43f84-9753-466c-9405-1c567c69a56b",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-893aede585b84ff6": {
+    "id": "OSL:restaurant:ovt-893aede585b84ff6",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.19755,
+        "lon": 11.100415,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.19755/11.100415",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; brand: Burger King; category: fast_food_restaurant; confidence: 0.992; sources: meta; id: 893aede5-85b8-4ff6-9952-de37596fc7b6",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-8f35be1bd5e5405d": {
+    "id": "OSL:restaurant:ovt-8f35be1bd5e5405d",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Starbucks",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.193964,
+        "lon": 11.096672,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.193964/11.096672",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Starbucks",
+        "quote_lang": "en",
+        "snippet": "name: Starbucks; brand: Starbucks; category: coffee_shop; confidence: 1; sources: meta, PinMeTo; id: 8f35be1b-d5e5-405d-813e-667df1800bfd",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-8fdc1de01dd9436b": {
+    "id": "OSL:restaurant:ovt-8fdc1de01dd9436b",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burger King",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.194209,
+        "lon": 11.097181,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Fast food restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194209/11.097181",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Burger King",
+        "quote_lang": "en",
+        "snippet": "name: Burger King; category: fast_food_restaurant; confidence: 0.993; sources: Microsoft; id: 8fdc1de0-1dd9-436b-a0c7-b2007b173d07",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-91b3e5393e4f46e3": {
+    "id": "OSL:restaurant:ovt-91b3e5393e4f46e3",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Peppes Pizza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.193427,
+        "lon": 11.09928,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pizza restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.193427/11.09928",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Peppes Pizza",
+        "quote_lang": "en",
+        "snippet": "name: Peppes Pizza; brand: Peppes Pizza; category: pizza_restaurant; confidence: 1; sources: meta, PinMeTo; id: 91b3e539-3e4f-46e3-92c5-48f390828456",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-952aa64e508b4790": {
+    "id": "OSL:restaurant:ovt-952aa64e508b4790",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Ritazza",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A2",
+      "geo": {
+        "lat": 60.194711,
+        "lon": 11.098566,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194711/11.098566",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Ritazza",
+        "quote_lang": "en",
+        "snippet": "name: Ritazza; category: coffee_shop; confidence: 0.95; sources: meta; id: 952aa64e-508b-4790-b021-2f5846c4c085",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-96a950d4d7414117": {
+    "id": "OSL:restaurant:ovt-96a950d4d7414117",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Asia Street Cooking",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate E2",
+      "geo": {
+        "lat": 60.194276,
+        "lon": 11.101493,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Asian restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194276/11.101493",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Asia Street Cooking",
+        "quote_lang": "en",
+        "snippet": "name: Asia Street Cooking; category: asian_restaurant; confidence: 0.9; sources: PinMeTo; id: 96a950d4-d741-4117-bc30-a593ddce0d52",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-abdee2ab0f774570": {
+    "id": "OSL:restaurant:ovt-abdee2ab0f774570",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Mel - Norwegian Bakery",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.194363,
+        "lon": 11.099427,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Bakery",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.194363/11.099427",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Mel - Norwegian Bakery",
+        "quote_lang": "en",
+        "snippet": "name: Mel - Norwegian Bakery; category: bakery; confidence: 0.9; sources: PinMeTo; id: abdee2ab-0f77-4570-8070-a74f89735f9a",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-bec3d311ab584b7b": {
+    "id": "OSL:restaurant:ovt-bec3d311ab584b7b",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "W.B. Samson - Oslo Lufthavn Gardermoen, Avgang",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.19373,
+        "lon": 11.099028,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Cafe",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.19373/11.099028",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "W.B. Samson - Oslo Lufthavn Gardermoen, Avgang",
+        "quote_lang": "en",
+        "snippet": "name: W.B. Samson - Oslo Lufthavn Gardermoen, Avgang; category: cafe; confidence: 0.966; sources: Microsoft; id: bec3d311-ab58-4b7b-9890-caa66bad616e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-bf3039ba138e446a": {
+    "id": "OSL:restaurant:ovt-bf3039ba138e446a",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Joe & The Juice",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.197845,
+        "lon": 11.09637,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Coffee shop",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.197845/11.09637",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Joe & The Juice",
+        "quote_lang": "en",
+        "snippet": "name: Joe & The Juice; brand: Joe & The Juice; category: coffee_shop; confidence: 0.8; sources: AllThePlaces; id: bf3039ba-138e-446a-b596-9f56b583b74e",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "OSL:restaurant:ovt-ccf069435df646f5": {
+    "id": "OSL:restaurant:ovt-ccf069435df646f5",
+    "airport": "OSL",
+    "category": "restaurant",
+    "lifecycle": "active",
+    "name": {
+      "value": "Seafood-baren på Gardermoen",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 60.193788,
+        "lon": 11.099174,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Seafood restaurant",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/60.193788/11.099174",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:39:27.647Z",
+        "quote": "Seafood-baren på Gardermoen",
+        "quote_lang": "en",
+        "snippet": "name: Seafood-baren på Gardermoen; category: seafood_restaurant; confidence: 0.944; sources: meta; id: ccf06943-5df6-46f5-8de4-5fbcbcc604a2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

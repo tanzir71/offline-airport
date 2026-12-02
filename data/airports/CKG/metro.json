@@ -1,0 +1,293 @@
+{
+  "CKG:metro:osm-n10176244480": {
+    "id": "CKG:metro:osm-n10176244480",
+    "airport": "CKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Bijin",
+      "lang": "en",
+      "local": "碧津"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.713932,
+        "lon": 106.628795,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chongqing Rail Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/10176244480",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=重庆轨道交通; network:en=Chongqing Rail Transit; network:wikidata=Q1190894; operator=重庆轨道交通运营; operator:wikidata=Q136485962; public_transport=station; station=monorail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:metro:osm-n11357632967": {
+    "id": "CKG:metro:osm-n11357632967",
+    "airport": "CKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Station",
+      "lang": "en",
+      "local": "江北机场"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.709573,
+        "lon": 106.651792,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-09-13",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11357632967",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; public_transport=station",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:metro:osm-n1855304381": {
+    "id": "CKG:metro:osm-n1855304381",
+    "airport": "CKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Jiangbei Airport T2",
+      "lang": "en",
+      "local": "江北机场T2航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.721406,
+        "lon": 106.635162,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chongqing Rail Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/1855304381",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=重庆轨道交通; network:en=Chongqing Rail Transit; network:wikidata=Q1190894; operator=重庆轨道交通运营; operator:wikidata=Q136485962; public_transport=station; station=monorail",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:metro:osm-n7165568412": {
+    "id": "CKG:metro:osm-n7165568412",
+    "airport": "CKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Station, Chongqing Rail Transit",
+      "lang": "en",
+      "local": "江北机场T2航站楼"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.719687,
+        "lon": 106.63272,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chongqing Rail Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7165568412",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=重庆轨道交通; network:en=Chongqing Rail Transit; network:wikidata=Q1190894; operator=重庆轨道交通运营; operator:wikidata=Q136485962; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "CKG:metro:osm-n7165568413": {
+    "id": "CKG:metro:osm-n7165568413",
+    "airport": "CKG",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Station, Chongqing Rail Transit",
+      "lang": "en",
+      "local": "江北机场T3航站楼"
+    },
+    "location": {
+      "terminal": "T3",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 29.71045,
+        "lon": 106.651092,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Chongqing Rail Transit",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-07-02",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/7165568413",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:40:24.543Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; network=重庆轨道交通; network:en=Chongqing Rail Transit; network:wikidata=Q1190894; operator=重庆轨道交通运营; operator:wikidata=Q136485962; public_transport=station; station=subway",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

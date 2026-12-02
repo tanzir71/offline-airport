@@ -1,0 +1,61 @@
+{
+  "CPH:pharmacy:ovt-7941a422b6f64a47": {
+    "id": "CPH:pharmacy:ovt-7941a422b6f64a47",
+    "airport": "CPH",
+    "category": "pharmacy",
+    "lifecycle": "active",
+    "name": {
+      "value": "Lufthavns Apotek København",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate A20",
+      "geo": {
+        "lat": 55.629164,
+        "lon": 12.639906,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Pharmacy",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/55.629164/12.639906",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:33:36.957Z",
+        "quote": "Lufthavns Apotek København",
+        "quote_lang": "en",
+        "snippet": "name: Lufthavns Apotek København; category: pharmacy; confidence: 0.925; sources: meta; id: 7941a422-b6f6-4a47-a085-cf8ef1186dd2",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

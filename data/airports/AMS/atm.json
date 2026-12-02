@@ -1,0 +1,120 @@
+{
+  "AMS:atm:osm-n11594664937": {
+    "id": "AMS:atm:osm-n11594664937",
+    "airport": "AMS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, GWK Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate D60",
+      "geo": {
+        "lat": 52.308739,
+        "lon": 4.765605,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "GWK Travelex",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-03-14",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/11594664937",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:47.484Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; brand=GWK Travelex; cash_in=no; level=1; operator=GWK Travelex",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "AMS:atm:osm-n14321303125": {
+    "id": "AMS:atm:osm-n14321303125",
+    "airport": "AMS",
+    "category": "atm",
+    "lifecycle": "active",
+    "name": {
+      "value": "ATM, GWK Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate C4",
+      "geo": {
+        "lat": 52.306769,
+        "lon": 4.764828,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "GWK Travelex",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2026-10-26",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/14321303125",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:21:47.484Z",
+        "quote": "amenity=atm",
+        "quote_lang": "en",
+        "snippet": "amenity=atm; level=1; operator=GWK Travelex",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

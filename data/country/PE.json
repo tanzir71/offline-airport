@@ -1,0 +1,88 @@
+{
+  "iso2": "PE",
+  "name": "Peru",
+  "demonym": "Peruvian",
+  "currency": "PEN",
+  "language": {
+    "code": "es",
+    "name": "Spanish",
+    "dir": "ltr"
+  },
+  "essentials": "911, plugs",
+  "claims": {
+    "emergency": {
+      "value": [
+        {
+          "number": "911",
+          "for": "emergency"
+        },
+        {
+          "number": "106",
+          "for": "ambulance"
+        },
+        {
+          "number": "117",
+          "for": "ambulance"
+        },
+        {
+          "number": "105",
+          "for": "police"
+        },
+        {
+          "number": "116",
+          "for": "fire"
+        },
+        {
+          "number": "111",
+          "for": "emergency"
+        }
+      ],
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev1"
+      ]
+    },
+    "plugs": {
+      "value": "Type A, Type B, Type C, 220 V",
+      "rank": "preferred",
+      "status": "verified",
+      "check_date": "2026-12-02",
+      "evidence": [
+        "ev2"
+      ]
+    }
+  },
+  "phrases": [],
+  "evidence": {
+    "ev1": {
+      "url": "https://www.wikidata.org/wiki/Q419",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "emergency phone number: 911 (emergency); 106 (ambulance); 117 (ambulance); 105 (police); 116 (fire); 111 (emergency)",
+      "quote_lang": "en",
+      "snippet": "emergency phone number: 911 (emergency); 106 (ambulance); 117 (ambulance); 105 (police); 116 (fire); 111 (emergency)",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    },
+    "ev2": {
+      "url": "https://www.wikidata.org/wiki/Q419",
+      "archived_url": null,
+      "archive_status": "not_archived",
+      "retrieved_at": "2026-12-02T09:47:24.281Z",
+      "quote": "electrical plug type: Type A, Type B, Type C",
+      "quote_lang": "en",
+      "snippet": "electrical plug type: Type A, Type B, Type C; mains voltage: 220 V",
+      "method": "wikidata",
+      "verifier": {
+        "kind": "agent",
+        "name": "wikidata-extract"
+      }
+    }
+  }
+}

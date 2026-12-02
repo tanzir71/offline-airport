@@ -1,0 +1,121 @@
+{
+  "FUK:currency_exchange:ovt-909e8332f4d74f70": {
+    "id": "FUK:currency_exchange:ovt-909e8332f4d74f70",
+    "airport": "FUK",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Travelex",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.584676,
+        "lon": 130.444973,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.584676/130.444973",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "Travelex",
+        "quote_lang": "en",
+        "snippet": "name: Travelex; brand: Travelex; category: currency_exchange; confidence: 0.971; sources: meta; id: 909e8332-f4d7-4f70-8481-b9534a604d50",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "FUK:currency_exchange:ovt-b616c3c8e14d4364": {
+    "id": "FUK:currency_exchange:ovt-b616c3c8e14d4364",
+    "airport": "FUK",
+    "category": "currency_exchange",
+    "lifecycle": "active",
+    "name": {
+      "value": "Currency exchange",
+      "lang": "en",
+      "local": "外貨両替専門店 トラベレックス 福岡空港国際線到着ロビー店"
+    },
+    "location": {
+      "terminal": "International",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 33.584483,
+        "lon": 130.444009,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Currency exchange",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/33.584483/130.444009",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:36:01.123Z",
+        "quote": "外貨両替専門店 トラベレックス 福岡空港国際線到着ロビー店",
+        "quote_lang": "ja",
+        "snippet": "name: 外貨両替専門店 トラベレックス 福岡空港国際線到着ロビー店; category: currency_exchange; confidence: 0.85; sources: Microsoft; id: b616c3c8-e14d-4364-a689-02da23d5cf1d",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

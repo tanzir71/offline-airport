@@ -1,0 +1,61 @@
+{
+  "BCN:lounge:ovt-c43d448745a64422": {
+    "id": "BCN:lounge:ovt-c43d448745a64422",
+    "airport": "BCN",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Sala VIP Spanair - Aeropuerto de Barcelona",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 41.290151,
+        "lon": 2.077862,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/41.290151/2.077862",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:24:13.744Z",
+        "quote": "Sala VIP Spanair - Aeropuerto de Barcelona",
+        "quote_lang": "en",
+        "snippet": "name: Sala VIP Spanair - Aeropuerto de Barcelona; category: airport_lounge; confidence: 0.772; sources: meta; id: c43d4487-45a6-4422-ab8e-9a5a1cb80d70",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

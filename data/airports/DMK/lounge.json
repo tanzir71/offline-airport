@@ -1,0 +1,121 @@
+{
+  "DMK:lounge:ovt-091c53c23f0b4f0a": {
+    "id": "DMK:lounge:ovt-091c53c23f0b4f0a",
+    "airport": "DMK",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "Airport lounge",
+      "lang": "en",
+      "local": "ห้องรับรองพิเศษ Vip ท่าอากาศยานดอนเมือง"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Near gate 12",
+      "geo": {
+        "lat": 13.923686,
+        "lon": 100.604781,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.923686/100.604781",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "ห้องรับรองพิเศษ Vip ท่าอากาศยานดอนเมือง",
+        "quote_lang": "th",
+        "snippet": "name: ห้องรับรองพิเศษ Vip ท่าอากาศยานดอนเมือง; category: airport_lounge; confidence: 0.709; sources: meta; id: 091c53c2-3f0b-4f0a-983a-2bf9a959ab09",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "DMK:lounge:ovt-c259020ece2f492f": {
+    "id": "DMK:lounge:ovt-c259020ece2f492f",
+    "airport": "DMK",
+    "category": "lounge",
+    "lifecycle": "active",
+    "name": {
+      "value": "The Coral Executive Lounge Terminal 1",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "T1",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.919548,
+        "lon": 100.602863,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Airport lounge",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/13.919548/100.602863",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:14.659Z",
+        "quote": "The Coral Executive Lounge Terminal 1",
+        "quote_lang": "en",
+        "snippet": "name: The Coral Executive Lounge Terminal 1; brand: The Coral Executive Lounge Don Mueang Airport; category: airport_lounge; confidence: 0.957; sources: meta; id: c259020e-ce2f-492f-8e43-7de53fd5bdd3",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "MCO:luggage_storage:ovt-dd6223335fcf4e88": {
+    "id": "MCO:luggage_storage:ovt-dd6223335fcf4e88",
+    "airport": "MCO",
+    "category": "luggage_storage",
+    "lifecycle": "active",
+    "name": {
+      "value": "Hold My Luggage",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": "Terminal B",
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 28.430988,
+        "lon": -81.305939,
+        "precision_m": 50
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "summary": {
+        "value": "Luggage storage",
+        "rank": "preferred",
+        "status": "unverified",
+        "check_date": null,
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://explore.overturemaps.org/#18/28.430988/-81.305939",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:23:13.388Z",
+        "quote": "Hold My Luggage",
+        "quote_lang": "en",
+        "snippet": "name: Hold My Luggage; category: luggage_storage; confidence: 0.99; sources: BrightQuery, Overture-signals; id: dd622333-5fcf-4e88-bdbf-a4718409f934",
+        "method": "overture",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "BKK:bus:osm-n2214834032": {
+    "id": "BKK:bus:osm-n2214834032",
+    "airport": "BKK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Suvarnabhumi Bus Terminal",
+      "lang": "en",
+      "local": "สนามบินสุวรรณภูมิ (ศูนย์การขนส่งสาธารณะ)"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": "Public Bus Terminal",
+      "geo": {
+        "lat": 13.710762,
+        "lon": 100.769012,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-04-29",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/2214834032",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station; wheelchair=limited",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "BKK:bus:osm-n6746035908": {
+    "id": "BKK:bus:osm-n6746035908",
+    "airport": "BKK",
+    "category": "bus",
+    "lifecycle": "active",
+    "name": {
+      "value": "Burapha Bus Company",
+      "lang": "en"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 13.696898,
+        "lon": 100.751348,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2020-04-28",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6746035908",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:22:38.410Z",
+        "quote": "amenity=bus_station",
+        "quote_lang": "en",
+        "snippet": "amenity=bus_station; public_transport=station; website=https://www.bussuvarnabhumikohchang.com/",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}

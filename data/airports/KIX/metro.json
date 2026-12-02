@@ -1,0 +1,122 @@
+{
+  "KIX:metro:osm-n12149865448": {
+    "id": "KIX:metro:osm-n12149865448",
+    "airport": "KIX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kansai Airport",
+      "lang": "en",
+      "local": "関西空港"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.435797,
+        "lon": 135.243541,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "Nankai Electric Railway",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2025-02-08",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/12149865448",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; level=0;1; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; operator=南海電気鉄道; operator:en=Nankai Electric Railway; public_transport=station; ref=NK32; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  },
+  "KIX:metro:osm-n6468743342": {
+    "id": "KIX:metro:osm-n6468743342",
+    "airport": "KIX",
+    "category": "metro",
+    "lifecycle": "active",
+    "name": {
+      "value": "Kansai Airport",
+      "lang": "en",
+      "local": "関西空港"
+    },
+    "location": {
+      "terminal": null,
+      "level": null,
+      "side": null,
+      "near": null,
+      "zone_text": null,
+      "geo": {
+        "lat": 34.435926,
+        "lon": 135.243413,
+        "precision_m": 10
+      }
+    },
+    "claims": {
+      "existence": {
+        "value": true,
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-01",
+        "evidence": [
+          "ev1"
+        ]
+      },
+      "operator": {
+        "value": "West Japan Railway Company",
+        "rank": "preferred",
+        "status": "verified",
+        "check_date": "2024-09-01",
+        "evidence": [
+          "ev1"
+        ]
+      }
+    },
+    "evidence": {
+      "ev1": {
+        "url": "https://www.openstreetmap.org/node/6468743342",
+        "archived_url": null,
+        "archive_status": "not_archived",
+        "retrieved_at": "2026-12-02T12:34:12.320Z",
+        "quote": "railway=station",
+        "quote_lang": "en",
+        "snippet": "railway=station; note=National-Land Numerical Information (Railway) 2007, MLIT Japan; operator=西日本旅客鉄道; operator:en=West Japan Railway Company; public_transport=station; ref=S47; wheelchair=yes",
+        "method": "osm",
+        "verifier": {
+          "kind": "agent",
+          "name": "overture-extract",
+          "run": "overture-2026-11-18.0"
+        }
+      }
+    }
+  }
+}
