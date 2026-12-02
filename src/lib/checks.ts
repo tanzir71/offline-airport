@@ -15,6 +15,8 @@ const HIDDEN = /[\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f-\u009f\u00ad\u061c
 const TAG = /<\/?[a-z!][^>]*>/gi;
 
 export function hasHidden(s: string): boolean { HIDDEN.lastIndex = 0; return HIDDEN.test(s); }
+/** Drops the characters hasHidden flags, such as the bidi isolates some map names carry. */
+export function stripHidden(s: string): string { return s.replace(HIDDEN, ''); }
 export function hasHtml(s: string): boolean { TAG.lastIndex = 0; return TAG.test(s); }
 export function cleanText(s: string): string { return s.replace(HIDDEN, '').replace(TAG, ''); }
 export function cleanDeep<T>(v: T): T {

@@ -33,7 +33,7 @@ export function EvidenceCard({ ev, ttl, now }: { ev: Evidence; ttl: number; now:
   const onSite = ev.method === 'on_site_observation' || ev.url === ON_SITE;
   const found = quoteFound(ev);
   const c = confidence(ev, ttl, now);
-  const who = ev.verifier.kind === 'agent' ? `Checked by agent ${ev.verifier.name}${ev.verifier.run ? ` · ${ev.verifier.run.startsWith('gh-actions/') ? 'Actions run' : ev.verifier.run}` : ''}` : ev.verifier.kind === 'crowd' ? `Seen by ${ev.verifier.name}` : `Reported by a ${ev.verifier.name}`;
+  const who = ev.verifier.kind === 'agent' && (ev.method === 'osm' || ev.method === 'overture') ? `Copied from the map by ${ev.verifier.name}` : ev.verifier.kind === 'agent' ? `Checked by agent ${ev.verifier.name}${ev.verifier.run ? ` · ${ev.verifier.run.startsWith('gh-actions/') ? 'Actions run' : ev.verifier.run}` : ''}` : ev.verifier.kind === 'crowd' ? `Seen by ${ev.verifier.name}` : `Reported by a ${ev.verifier.name}`;
   return (
     <article class="card pad14">
       <div class="split">

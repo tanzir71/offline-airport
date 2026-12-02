@@ -75,6 +75,9 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm test
-      - run: npm run build
+      - name: Build the real data
+        run: npm run build
+      - name: Build again on the sample data the browser tests expect
+        run: npm run build:fixtures
       - run: npx playwright install --with-deps chromium
       - run: npm run e2e

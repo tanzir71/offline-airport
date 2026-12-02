@@ -14,7 +14,8 @@ export interface BackupSettings { theme: 'auto' | 'day' | 'night'; airport: stri
 export interface Backup {
   schema: 'oa-backup/v1';
   created: string;
-  sample: true;
+  /** True when any saved pack holds sample data. */
+  sample: boolean;
   settings: BackupSettings;
   trips: Trip[];
   overlay: OverlayEdit[];
@@ -40,7 +41,7 @@ export async function makeBackup(s: Local, now: Date): Promise<Backup> {
   }
   const { theme, airport, deviceName } = s.settings;
   return {
-    schema: 'oa-backup/v1', created: now.toISOString(), sample: true, settings: { theme, airport, deviceName },
+    schema: 'oa-backup/v1', created: now.toISOString(), sample: Object.values(s.packs).some((p) => p.meta.sample), settings: { theme, airport, deviceName },
     trips: s.trips, overlay: s.overlay, outbox: s.outbox.map(({ local: _l, ...d }) => d), packs, countries: s.countries, fx: s.fx,
   };
 }

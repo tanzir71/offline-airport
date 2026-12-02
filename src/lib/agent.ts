@@ -39,7 +39,7 @@ export function buildTask(meta: AirportMeta, base: Record<string, MergedRecord>,
   }));
   const bundle = {
     schema: 'oa-agent-bundle/v1', airport: { iata: meta.iata, name: meta.name, terminals: meta.terminals, levels: meta.levels, gates: meta.gates },
-    generated: now.toISOString().slice(0, 10), sample_data: true,
+    generated: now.toISOString().slice(0, 10), sample_data: !!meta.sample,
     due: pick.map((d) => ({ record_id: d.record_id, field: d.field, why: d.status })),
     overlay: overlay.filter((e) => e.airport === meta.iata && e.op.field !== 'password' && e.op.op !== 'add_record').map((e) => ({ record_id: e.record_id, field: e.field, op: e.op.op, value: e.op.value })),
     records,

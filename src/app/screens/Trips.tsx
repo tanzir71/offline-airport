@@ -62,7 +62,7 @@ export function Trips() {
   const iata = next?.iata ?? currentAirport(s, now);
   const p = iata ? s.packs[iata] : undefined;
   const train = iata ? lastTrain(s, iata) : null;
-  const steps = p?.meta.arrival_card.steps ?? [];
+  const steps = p?.meta.arrival_card?.steps ?? [];
   const checks = next ? checklist(s, next, now) : [];
   const left = HOME.map((id) => checks.find((c) => c.id === id)!).filter((c) => c && !c.done).slice(0, 2);
   const others = Object.values(s.packs).filter((x) => x.iata !== iata);

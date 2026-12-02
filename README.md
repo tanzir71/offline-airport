@@ -2,7 +2,7 @@
 
 What you need after landing, with no signal: cash, a SIM, Wi-Fi, the way into town, and where to wait if the last train has gone. A web app that works offline, a dataset of plain JSON files, and rules that let any agent help keep it fresh.
 
-**Everything in `data/` is sample data for now.** Do not travel on it.
+**The data covers 99 of the world's busiest airports.** Places come from OpenStreetMap and Overture Maps. Names are in English where the map or Wikidata has one. Where neither has one, the app says what the place is ("Japanese restaurant", "Station, Tokyo Monorail"). The local name is always kept as the sign shows it. Nothing is machine-translated. Wi-Fi, fares, last trains, SIM desks and cash are checked against official pages for Singapore, Istanbul, London Heathrow, Delhi and Beijing Capital so far. Where an official site blocks automated reading, the app says the fact is not checked yet. Every fact says where it came from and when it was checked. Signs on site come first.
 
 - **No account, no server, no tracking.** Static files on GitHub Pages. What you save stays on your device.
 - **Every fact has a date and a quote.** It turns from verified to aging to stale on its own.
@@ -42,6 +42,21 @@ Run the agent that browses without any tokens. Its only output is a file.
 | Publish | `pages.yml` applies the change set, rebuilds the packs, deploys, then runs the offline test on the live site |
 
 Pull requests made from issues are opened by a bot, so GitHub holds the checks until a maintainer approves them on the pull request. The change set was already validated before the pull request was made.
+
+## Where the places come from
+| Command | What it does |
+|---|---|
+| `npm run extract:airports` | Ranks airports by their latest Wikidata passenger count, joins OurAirports, writes `data/tier1.json` |
+| `npm run extract:countries` | Country defaults from Wikidata |
+| `npm run extract:overture` | Reads each airport from Overture's public GeoParquet files (range reads, no bulk download) into `.cache/` |
+| `npm run extract:labels` | English Wikidata labels for the networks, operators and brands the map names: by Wikidata id, or by the one organisation or transport system labelled exactly as the sign ("東京モノレール" → Tokyo Monorail). The record cites Wikidata as a second source |
+| `npm run extract:build` | Records and `_meta.json`. An id that exists is never touched |
+
+Gaps:
+- **Lima is missing.** Overture release 2026-11-18.0 has no outline for Jorge Chávez.
+- **Not ranked:** Mumbai, Jeddah, Riyadh, Hanoi and Bali have no passenger count on Wikidata.
+- **Not used:** places that only Foursquare supplies to Overture.
+- **Signed only:** three operator names have no English source and stay as written: Guangzhou Metro's operating company and two banks at Moscow Sheremetyevo.
 
 ## Layout
 | Path | |

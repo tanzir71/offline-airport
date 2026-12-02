@@ -92,7 +92,15 @@ export function Meter({ done, of }: { done: boolean[]; of?: number }) {
   const n = done.filter(Boolean).length;
   return <div class="meter6" role="img" aria-label={`${n} of ${of ?? done.length} done`}>{done.map((_, i) => <i key={i} data-on={i < n || undefined} />)}</div>;
 }
-export const SampleNote = ({ center }: { center?: boolean }) => <p class={`t-mono-s c3 ${center ? 'center' : ''}`}>Sample data for design. Do not travel on it.</p>;
+/** A place's own name when it differs from the English one: what the sign says, and what to show a driver or a guard. */
+export function LocalName({ text }: { text: string }) {
+  return <div class="col g2"><span class="t-overline c3">Local name</span><span class="t-h3 wrap-any">{text}</span></div>;
+}
+/** Says where the data comes from: sample data while the dataset is a sample, open data otherwise. */
+export function SampleNote({ center }: { center?: boolean }) {
+  const sample = useStore((s) => s.index?.sample ?? Object.values(s.packs).some((p) => p.meta.sample));
+  return <p class={`t-mono-s c3 ${center ? 'center' : ''}`}>{sample ? 'Sample data for design. Do not travel on it.' : 'Open data, checked where it says so. Signs on site come first.'}</p>;
+}
 
 export function packState(s: State): { state: DataState; label: string } {
   const packs = Object.values(s.packs);

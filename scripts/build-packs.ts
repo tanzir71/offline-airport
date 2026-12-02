@@ -17,9 +17,11 @@ function write(path: string, body: unknown): ManifestFile {
   writeFileSync(file, buf);
   return { path, sha256: createHash('sha256').update(buf).digest('hex'), bytes: buf.length };
 }
-const manifest: Manifest = { schema: 'oa-manifest/v1', generated: new Date().toISOString().slice(0, 10), sample: true, airports: {}, countries: {}, reference: {} };
-const index: AirportIndex = { schema: 'oa-index/v1', sample: true, airports: [], ttl };
 const nations = Object.fromEntries(countries().map((c) => [c.iso2, c]));
+/** Sample data says so all the way to the app. Real data does not. */
+const sample = Object.values(nations).some((c) => c.sample) || airports().some((iata) => metaOf(iata).sample || Object.values(recordsOf(iata)).some((r) => r.sample));
+const manifest: Manifest = { schema: 'oa-manifest/v1', generated: new Date().toISOString().slice(0, 10), sample, airports: {}, countries: {}, reference: {} };
+const index: AirportIndex = { schema: 'oa-index/v1', sample, airports: [], ttl };
 
 for (const iata of airports()) {
   const meta = metaOf(iata);
@@ -37,6 +39,7 @@ for (const c of Object.values(nations)) manifest.countries[c.iso2] = write(`coun
 for (const f of list('data/reference')) manifest.reference[f.replace('.json', '')] = write(`reference/${f}`, json(`data/reference/${f}`));
 write('index.json', index);
 const { due } = queue(new Date());
-write('stale.json', { sample: true, generated: manifest.generated, due });
+/** The ranking an agent works through, cut to the first 1,000 fields; tasks/queue.json has the rest. */
+write('stale.json', { sample, generated: manifest.generated, total: due.length, due: due.slice(0, 1000) });
 write('manifest.json', manifest);
 console.log(`packs: ${index.airports.map((a) => `${a.iata} ${a.places} places ${(a.bytes / 1024).toFixed(0)} KB`).join(', ')}; ${due.length} claims due`);

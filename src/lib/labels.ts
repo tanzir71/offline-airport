@@ -60,5 +60,5 @@ export function signText(r: AirportRecord): string {
 
 export const METHOD: Record<EvidenceMethod, string> = {
   on_site_observation: 'Seen on site', official_site: 'Official site', official_app: 'Official app', airline_or_operator: 'Operator', osm: 'OpenStreetMap',
-  user_report: 'Traveller report', third_party_review: 'Traveller guide', forum_or_social: 'Forum post',
+  overture: 'Overture Maps', wikidata: 'Wikidata', user_report: 'Traveller report', third_party_review: 'Traveller guide', forum_or_social: 'Forum post',
 };

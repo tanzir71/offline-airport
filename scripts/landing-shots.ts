@@ -12,10 +12,11 @@ mkdirSync(OUT, { recursive: true });
 const browser = await chromium.launch();
 const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, deviceScaleFactor: 2, timezoneId: 'Europe/Istanbul', serviceWorkers: 'block', reducedMotion: 'reduce', colorScheme: 'light' });
 const page = await ctx.newPage();
-await page.clock.setFixedTime(new Date('2026-12-01T07:12:00Z'));
+await page.clock.setFixedTime(new Date('2026-12-02T07:12:00Z'));
 await page.goto(`${APP}#/pick`);
 await page.getByRole('checkbox').first().waitFor();
-for (const n of ['Istanbul Airport', 'Singapore Changi', 'London Heathrow']) await page.getByRole('checkbox', { name: n }).first().check();
+// Real names, not the sample ones: İstanbul is spelled with a dotted capital.
+for (const n of [/^.stanbul Airport$/, /Singapore Changi/, /London Heathrow/]) await page.getByRole('checkbox', { name: n }).first().check();
 await page.getByRole('button', { name: 'Download', exact: true }).click();
 await page.waitForTimeout(1500);
 await page.evaluate(async () => {

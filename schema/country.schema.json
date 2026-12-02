@@ -68,10 +68,7 @@
       "type": "object",
       "required": [
         "emergency",
-        "plugs",
-        "sim_rules",
-        "ride_hailing",
-        "tipping"
+        "plugs"
       ],
       "additionalProperties": {
         "$ref": "#/$defs/claim"
@@ -179,6 +176,8 @@
             "official_app",
             "airline_or_operator",
             "osm",
+            "overture",
+            "wikidata",
             "user_report",
             "third_party_review",
             "forum_or_social"

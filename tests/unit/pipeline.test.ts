@@ -118,6 +118,12 @@ describe('apply', () => {
     expect(r.records[lounge.id]!.claims).toEqual(base[lounge.id]!.claims);
     expect(r.skipped).toHaveLength(2);
   });
+  it('logs a search for something not in the data yet against the airport', () => {
+    const r = applySet(set([], { attempts: [{ field: 'existence', url: 'https://www.istairport.com/en/', outcome: 'no_information_found', ts: '2026-12-14T18:00:00Z' }] }), 'p.json', meta, base, now);
+    expect(r.skipped).toEqual([]);
+    expect(r.log).toEqual([expect.objectContaining({ record_id: 'IST', op: 'attempt', note: 'no_information_found' })]);
+    expect(r.records).toEqual(base);
+  });
   it('keeps a posted password out of the record file and out of the changelog', async () => {
     const d = draft({ airport: 'IST', category: 'wifi_network', title: 'Corner Cafe', note: '', where: { level: 'L3', side: 'airside', near: 'Gate F4', terminal: 'main' }, wifi: { ssid: 'Corner Cafe', password: 'sample-pass', sharing: 'posted' } }, base, now, '11111111-1111-4111-8111-111111111111');
     const r = applySet(set([d.op!], { author: { kind: 'person', name: 'test' } }), 'p.json', meta, base, now);

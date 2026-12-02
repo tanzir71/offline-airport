@@ -10,9 +10,9 @@ import { airportNow } from '../../lib/time';
 import type { AirportRecord, Category, Claim } from '../../lib/types';
 import { dropEdit, report, toast } from '../act';
 import { go } from '../router';
-import { active, claimFresh, currentAirport, FILTERS, metaOf, openEvidence, passes, pill, placeFresh, summaryOf, type Filter } from '../select';
+import { active, claimFresh, currentAirport, FILTERS, metaOf, openEvidence, passes, pill, placeFresh, rowMeta, summaryOf, type Filter } from '../select';
 import { saveSettings, useNow, useStore } from '../state';
-import { Box, Head, Over, SampleNote, Screen, StatusPill, TopBar } from '../ui';
+import { Box, Head, LocalName, Over, SampleNote, Screen, StatusPill, TopBar } from '../ui';
 
 interface Tile { id: string; label: string; icon: IconName; match: (r: AirportRecord) => boolean }
 const cat = (c: Category): Tile => ({ id: c, label: CATEGORY[c].short, icon: CATEGORY[c].icon, match: (r) => r.category === c });
@@ -51,7 +51,8 @@ export function Find({ at, catId }: { at: string | null; catId: string | null })
   const saved = Object.keys(s.packs).sort();
   const list: MergedRecord[] = q.trim() ? ids.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active' && passes(r, filter, minutes))
     : tile ? shown.filter(tile.match)
-    : meta.nearest.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active' && passes(r, filter, minutes));
+    : meta.nearest?.length ? meta.nearest.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active' && passes(r, filter, minutes))
+    : shown;
   return (
     <Screen tab="find">
       {tile && !q.trim() ? <TopBar to="/find" title={tile.label} code={iata} /> : (
@@ -71,9 +72,9 @@ export function Find({ at, catId }: { at: string | null; catId: string | null })
           <a href="#/find?cat=more"><Icon name="plus" size={24} /><span class="t-label-s">More</span></a>
         </nav>
       )}
-      {q.trim() ? <Over>{`${list.length} ${list.length === 1 ? 'match' : 'matches'}`}</Over> : !tile && <Over>Nearest to the arrivals exit</Over>}
+      {q.trim() ? <Over>{`${list.length} ${list.length === 1 ? 'match' : 'matches'}`}</Over> : !tile && <Over>{meta.nearest?.length ? 'Nearest to the arrivals exit' : `All places · ${list.length}`}</Over>}
       <div class="card list" data-testid="results">
-        {list.map((r) => <PlaceRow key={r.id} icon={CATEGORY[r.category].icon} title={r.name.value} where={signText(r)} fresh={pill(placeFresh(r, now))} meta={summaryOf(r)} href={`#/place/${r.id}`} />)}
+        {list.map((r) => <PlaceRow key={r.id} icon={CATEGORY[r.category].icon} title={r.name.value} where={signText(r)} fresh={pill(placeFresh(r, now))} meta={rowMeta(r)} href={`#/place/${r.id}`} />)}
         {!list.length && <p class="t-body-m c2" style={{ padding: '16px' }}>{q.trim() ? `Nothing on this phone matches “${q.trim()}”.` : 'Nothing here with this filter.'}</p>}
       </div>
       <SampleNote center />
@@ -89,7 +90,7 @@ export function fieldRows(r: MergedRecord): [string, Claim][] {
 }
 export function disputes(r: MergedRecord): { field: string; title: string; text: string }[] {
   return Object.entries(r.claims).filter(([, c]) => c.alternates?.some((a) => a.rank !== 'deprecated')).map(([field, c]) => {
-    const who = (keys: string[]) => { const e = r.evidence[keys[0] ?? '']; return e ? ({ official_site: 'The airport site', official_app: 'The airport app', airline_or_operator: 'The operator', osm: 'OpenStreetMap', third_party_review: 'A traveller guide', on_site_observation: 'A traveller on site', user_report: 'A traveller', forum_or_social: 'A forum post' })[e.method] ?? METHOD[e.method] : 'Another source'; };
+    const who = (keys: string[]) => { const e = r.evidence[keys[0] ?? '']; return e ? ({ official_site: 'The airport site', official_app: 'The airport app', airline_or_operator: 'The operator', osm: 'OpenStreetMap', overture: 'Overture Maps', wikidata: 'Wikidata', third_party_review: 'A traveller guide', on_site_observation: 'A traveller on site', user_report: 'A traveller', forum_or_social: 'A forum post' })[e.method] ?? METHOD[e.method] : 'Another source'; };
     const alt = c.alternates!.find((a) => a.rank !== 'deprecated')!;
     return { field, title: field === 'ssid' ? 'Network name disputed' : `${fieldLabel(field)} disputed`, text: `${who(c.evidence)} says “${valueText(field, c.value)}”. ${who(alt.evidence)} says “${valueText(field, alt.value)}”.${field === 'ssid' ? ' Match the sign before you join.' : ''}` };
   });
@@ -114,8 +115,9 @@ export function Place({ id }: { id: string }) {
       <TopBar to={`/find?cat=${r.category}`} title={CATEGORY[r.category].one} code={iata} />
       <div class="row" style={{ gap: '14px' }}>
         <IconTile icon={CATEGORY[r.category].icon} tone="sign" />
-        <div class="col grow g2"><h1 class="t-h1 wrap-any">{r.name.value}</h1><p class="t-body-s c2">{summaryOf(r)}</p></div>
+        <div class="col grow g2"><h1 class="t-h1 wrap-any">{r.name.value}</h1>{summaryOf(r) !== r.name.value && <p class="t-body-s c2">{summaryOf(r)}</p>}</div>
       </div>
+      {r.name.local && <LocalName text={r.name.local} />}
       {!wifi && <div class="row" style={{ flexWrap: 'wrap' }}>{signText(r) && <LocationSign where={signText(r)} />}<Freshness {...(pill(claimFresh(r, 'existence', now)) ?? { status: 'unverified', label: 'Unverified' })} about={r.name.value} /></div>}
       {r.lifecycle !== 'active' && <Box tone="stale" icon="warning" title={r.lifecycle === 'closed' ? 'Marked closed' : 'Moved'}>{r.edits?.['@lifecycle'] ? 'You marked it on this phone.' : 'The shared data says so.'}</Box>}
       {disputes(r).map((d) => <Box key={d.field} tone="disputed" icon="warning" title={d.title}>{d.text}</Box>)}

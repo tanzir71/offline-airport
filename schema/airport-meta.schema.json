@@ -15,10 +15,7 @@
     "levels",
     "gates",
     "bbox",
-    "same_city",
-    "arrival_card",
-    "night_plan",
-    "nearest"
+    "same_city"
   ],
   "properties": {
     "iata": {
@@ -64,7 +61,8 @@
         "minLength": 1,
         "pattern": "^L-?\\d+$"
       },
-      "minItems": 1
+      "minItems": 0,
+      "description": "Levels as the signs name them. Empty when no source gives signed levels."
     },
     "gates": {
       "type": "array",

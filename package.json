@@ -13,9 +13,11 @@
     "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
+    "@duckdb/node-api": "2.0.1-r.1",
     "@fontsource/albert-sans": "^5.3.0",
     "@fontsource/geist-mono": "^5.3.0",
     "@phosphor-icons/core": "^2.1.1",
+    "@photostructure/tz-lookup": "11.8.0",
     "@playwright/test": "^1.65.1",
     "@preact/preset-vite": "^2.10.6",
     "@types/node": "^26.6.11",
@@ -34,8 +36,9 @@
   "scripts": {
     "dev": "tsx scripts/build-packs.ts && tsx scripts/build-agent-docs.ts && vite",
     "build": "tsx scripts/build-packs.ts && tsx scripts/build-agent-docs.ts && tsc && vite build",
+    "build:fixtures": "node scripts/fixtures.mjs npm run build",
     "preview": "vite preview --port 4173 --strictPort",
-    "pretest": "tsx scripts/build-packs.ts",
+    "pretest": "node scripts/fixtures.mjs tsx scripts/build-packs.ts",
     "test": "vitest run",
     "e2e": "playwright test",
     "validate": "tsx scripts/validate.ts",
@@ -44,6 +47,11 @@
     "queue": "tsx scripts/queue.ts",
     "tokens": "tsx scripts/build-tokens.ts",
     "icons": "tsx scripts/build-icons.ts",
-    "shots": "tsx scripts/landing-shots.ts"
+    "shots": "tsx scripts/landing-shots.ts",
+    "extract:airports": "tsx scripts/extract/airports.ts",
+    "extract:overture": "tsx scripts/extract/overture.ts",
+    "extract:countries": "tsx scripts/extract/countries.ts",
+    "extract:labels": "tsx scripts/extract/labels.ts",
+    "extract:build": "tsx scripts/extract/build.ts"
   }
 }

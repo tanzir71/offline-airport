@@ -28,6 +28,12 @@ export function placeFresh(r: AirportRecord, now: Date): FieldFresh | null {
   return claimFresh(r, r.claims.summary ? 'summary' : r.category === 'wifi_network' ? 'ssid' : 'existence', now);
 }
 export const summaryOf = (r: AirportRecord): string => (typeof r.claims.summary?.value === 'string' ? r.claims.summary.value : typeof r.claims.hours?.value === 'string' ? `Open ${r.claims.hours.value}` : '');
+/** The line under a place's name in a list: the local name first ("江北机场 · Open 24 h"), since that is what the sign says.
+    With no summary, who runs it tells two stations of one name apart ("London Underground", "National Rail"). */
+export const rowMeta = (r: AirportRecord): string => {
+  const s = summaryOf(r), op = typeof r.claims.operator?.value === 'string' ? r.claims.operator.value : '';
+  return [r.name.local, s ? (s === r.name.value ? '' : s) : r.name.value.includes(op) ? '' : op].filter(Boolean).join(' · ');
+};
 export const refFresh = (s: State, refs: FieldRef[], now: Date, label?: string): FieldFresh | null => worst(refs.map((f) => claimFresh(s.records[f.record_id.slice(0, 3)]?.[f.record_id], f.field, now, label)));
 export const stepFresh = (s: State, step: ArrivalStep, now: Date) => refFresh(s, step.refs, now, step.disputed_label);
 export const valueOf = (s: State, ref: FieldRef): Claim | undefined => s.records[ref.record_id.slice(0, 3)]?.[ref.record_id]?.claims[ref.field];
@@ -69,7 +75,7 @@ export function currentAirport(s: State, now: Date): string | null {
 }
 
 export function lastTrain(s: State, iata: string): { hm: string; line: string; allow: number; ref: FieldRef } | null {
-  const lt = metaOf(s, iata)?.night_plan.last_train;
+  const lt = metaOf(s, iata)?.night_plan?.last_train;
   const v = lt && valueOf(s, lt.ref)?.value;
   return lt && typeof v === 'string' && /^\d{2}:\d{2}$/.test(v) ? { hm: v, line: lt.line, allow: lt.allow_minutes, ref: lt.ref } : null;
 }

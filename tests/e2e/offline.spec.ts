@@ -21,10 +21,11 @@ test('download IST, go offline, reload, search', async ({ page, context }) => {
   await context.setOffline(true);
   await page.goto('./app/#/find');
   await page.reload();
-  await page.getByRole('searchbox').fill('water');
-  await expect(page.getByTestId('results').getByText('Drinking water', { exact: true })).toBeVisible();
+  // Works on the sample data and on the live site's real data alike: every pack has toilets.
+  await page.getByRole('searchbox').fill('toilets');
+  await expect(page.getByTestId('results').getByText(/toilet/i).first()).toBeVisible();
   await page.getByRole('searchbox').fill('restroom');
-  await expect(page.getByTestId('results').getByText('Toilets, step-free')).toBeVisible();
+  await expect(page.getByTestId('results').getByText(/toilet/i).first()).toBeVisible();
 });
 
 test('a login page answering for the manifest changes nothing', async ({ page }) => {
@@ -44,8 +45,8 @@ test('a login page answering for the manifest changes nothing', async ({ page })
   expect(await packs(page)).toEqual(before);
   await page.unroute('**/data/**');
   await page.goto('./app/#/find');
-  await page.getByRole('searchbox').fill('water');
-  await expect(page.getByTestId('results').getByText('Drinking water', { exact: true })).toBeVisible();
+  await page.getByRole('searchbox').fill('toilets');
+  await expect(page.getByTestId('results').getByText(/toilet/i).first()).toBeVisible();
 });
 
 test('a shard with the wrong bytes is refused and the old pack stays', async ({ page }) => {

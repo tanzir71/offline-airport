@@ -2,7 +2,7 @@
 
 You do not edit this folder. Change sets in `patches/` are folded into it by `npm run apply`. The normative format is in `schema/`.
 
-Everything here today is **sample data**: the places, prices, times and quotes are made up to build and test with. Records that are samples carry `"sample": true`, and the app says so.
+The places were read from OpenStreetMap and Overture Maps (`scripts/extract/`). A fact from OpenStreetMap is dated by the last edit of the map object; a place from Overture Places is `unverified` until someone checks it. `tier1.json` lists the airports and how they were picked. The made-up sample data the tests use lives in `tests/fixtures/data/`, and every sample record carries `"sample": true`.
 
 ## A record
 One place, keyed by `<IATA>:<category>:<slug>`. The id never changes and is never removed.
@@ -10,7 +10,7 @@ One place, keyed by `<IATA>:<category>:<slug>`. The id never changes and is neve
 | Key | Meaning |
 |---|---|
 | `lifecycle` | `active`, `closed` or `moved`. A closed place stays in the file. |
-| `name` | The name in English, its `lang`, and `local` when the sign is in another language |
+| `name` | The name in English, its `lang`, and `local` when the sign is in another language. With no English name from a source, `value` says what the place is ("Station, Chongqing Rail Transit") and `local` holds the name as signed. Never translate a name yourself: copy an English name from a source, or leave it to `local`. |
 | `location` | `terminal`, `level`, `side` (`airside`, `landside`, `both`), `near` (a gate or landmark), `zone_text`, `geo` with its precision |
 | `claims` | One entry per fact |
 | `evidence` | What the claims rest on, keyed `ev1`, `ev2` |
@@ -67,6 +67,7 @@ Use the fields a record already has. Confirming a field the record does not have
 | `official_app` | 0.85 |
 | `airline_or_operator` | 0.80 |
 | `osm` | 0.70 |
+| `overture`, `wikidata` | 0.60 |
 | `user_report`, `third_party_review` | 0.50 |
 | `forum_or_social` | 0.30. A lead, never enough on its own. |
 

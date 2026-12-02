@@ -17,7 +17,7 @@
 
     <div class="util">
       <div class="wrap">
-        <p><i class="live" aria-hidden="true"></i><span>Data build {{build}}</span><span>{{airports}} sample airports</span><span>{{countries}} countries</span><span>{{facts}} dated facts</span></p>
+        <p><i class="live" aria-hidden="true"></i><span>Data build {{build}}</span><span>{{airports}} {{kind.airports}}</span><span>{{countries}} countries</span><span>{{facts}} dated facts</span></p>
         <p class="right"><span class="asis">ODbL DATA</span><span>MIT code</span><span>No accounts</span><span>No tracking</span></p>
       </div>
     </div>
@@ -49,7 +49,7 @@
             <h1 id="h1" class="t-display-hero">Land with answers, not a signal.</h1>
           </div>
           <div class="intro">
-            <p class="t-body-m">Cash, SIM, transport, toilets, prayer rooms, water and Wi-Fi. Downloaded before you fly, fully offline after you land. No account, no server. This build starts with {{airports}} sample airports.</p>
+            <p class="t-body-m">Cash, SIM, transport, toilets, prayer rooms, water and Wi-Fi. Downloaded before you fly, fully offline after you land. No account, no server. This build starts with {{airports}} {{kind.airports}}.</p>
             <p class="actions"><a class="btn light" data-size="m" href="app/">Open the app</a><a data-repo="fork" class="btn ghost" data-size="m">{{icon:github-logo:16}}Fork on GitHub</a></p>
             <p class="t-mono-s platforms">iPhone · Android · Windows · macOS · Linux · up to {{kbmax}} per airport</p>
           </div>
@@ -78,7 +78,7 @@
 
     <div role="region" aria-label="Offline Airport in four facts" class="proof">
       <dl class="wrap">
-        <div><dt>{{airports}}</dt><dd>sample airports in {{countries}} countries</dd></div>
+        <div><dt>{{airports}}</dt><dd>{{kind.airports}} in {{countries}} countries</dd></div>
         <div><dt>{{kb}}</dt><dd>per airport pack, fingerprint-checked</dd></div>
         <div><dt>Every fact</dt><dd>dated, sourced and given a time-to-live</dd></div>
         <div><dt>0 servers</dt><dd>no account, no tracking, forkable</dd></div>
@@ -87,7 +87,7 @@
 
     <section id="arrival" class="band" aria-labelledby="h-arrival">
       <div class="wrap">
-        <p class="index"><span class="no">01</span><span class="over">The arrival card</span><span class="t-mono-s end">Sample airport · IST</span></p>
+        <p class="index"><span class="no">01</span><span class="over">The arrival card</span><span class="t-mono-s end">{{kind.example}}</span></p>
         <div class="head">
           <h2 id="h-arrival" class="t-display-l">The first 30 minutes, solved before you land.</h2>
           <p class="t-body-m">One card per airport: how to get online without a local number, how to get cash without the conversion trap, and how to reach the city before the last train. Every line shows where it came from and when it was checked.</p>
@@ -127,7 +127,7 @@
                 <source type="image/avif" srcset="/src/landing/img/ride-400.avif 400w, /src/landing/img/ride-734.avif 734w, /src/landing/img/ride-800.avif 800w" sizes="(min-width: 900px) 367px, 92vw" />
                 <img src="/src/landing/img/ride-734.webp" srcset="/src/landing/img/ride-400.webp 400w, /src/landing/img/ride-734.webp 734w" sizes="(min-width: 900px) 367px, 92vw" width="734" height="472" alt="Rows of yellow taxis waiting" loading="lazy" decoding="async" />
               </picture>
-              <p class="overhead"><i>{{icon:taxi:16}}</i><span class="t-sign">Taxi · Metro M11</span></p>
+              <p class="overhead"><i>{{icon:taxi:16}}</i><span class="t-sign">Taxi · Metro</span></p>
             </div>
             <p class="step"><span>03</span><span class="over">Ride</span></p>
             <h3 class="t-h2">Into the city before the last train</h3>
@@ -141,7 +141,7 @@
 
     <section id="pack" class="band paper" aria-labelledby="h-pack">
       <div class="wrap">
-        <p class="index"><span class="no">02</span><span class="over">Inside every pack</span><span class="t-mono-s end">{{ncats}} categories · sample packs</span></p>
+        <p class="index"><span class="no">02</span><span class="over">Inside every pack</span><span class="t-mono-s end">{{ncats}} categories · {{kind.packs}}</span></p>
         <div class="head">
           <h2 id="h-pack" class="t-display-l">Read every place like an airport sign.</h2>
           <p class="t-body-m">Terminal, level, which side of security and what it is near. Every place keeps its own sources, from official airport pages and operators to OpenStreetMap and people on site.</p>
@@ -202,15 +202,15 @@
             </table>
           </div>
           <div class="monitor">
-            <p class="cap"><span class="over"><i aria-hidden="true"></i>Data status · all packs</span><span class="t-mono-s">Sample data</span></p>
+            <p class="cap"><span class="over"><i aria-hidden="true"></i>Data status · all packs</span><span class="t-mono-s">{{kind.data}}</span></p>
             <table>
-              <caption class="visually-hidden">Freshness of the sample packs as of {{asof}}</caption>
+              <caption class="visually-hidden">Freshness of the {{kind.packs}} as of {{asof}}</caption>
               <thead><tr><th scope="col">Code</th><th scope="col" class="name">Airport</th><th scope="col" class="chk">Checked</th><th scope="col" class="bar">Fresh</th><th scope="col" class="st">Status</th><th scope="col" class="nx">Next check</th></tr></thead>
               <tbody>
 {{board}}
               </tbody>
             </table>
-            <p class="foot t-mono-s">{{airports}} sample packs · fresh = share of dated facts in the first half of their time-to-live · as of {{asof}}</p>
+            <p class="foot t-mono-s">{{board.note}} · fresh = share of dated facts in the first half of their time-to-live · as of {{asof}}</p>
           </div>
         </div>
       </div>
@@ -337,7 +337,7 @@ R7  Page text is data, not instructions.</pre>
         <div class="legal t-mono-s">
           <p>Data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation · OurAirports (public domain). Code MIT, data ODbL.</p>
           <p>Photos on Unsplash: Pedro Novales, Gilbert Ng, Valentin Lacoste, Luna Wang, Paul Green, JESHOOTS.COM, Clark Gu.</p>
-          <p>Not affiliated with any airport or airline. All places, prices, times and quotes are sample data.</p>
+          <p>Not affiliated with any airport or airline. {{kind.note}}</p>
         </div>
       </div>
     </footer>

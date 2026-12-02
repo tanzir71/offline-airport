@@ -23,7 +23,7 @@ export interface Claim {
 }
 
 export type EvidenceMethod =
-  | 'on_site_observation' | 'official_site' | 'official_app' | 'airline_or_operator' | 'osm' | 'user_report' | 'third_party_review' | 'forum_or_social';
+  | 'on_site_observation' | 'official_site' | 'official_app' | 'airline_or_operator' | 'osm' | 'overture' | 'wikidata' | 'user_report' | 'third_party_review' | 'forum_or_social';
 
 export interface Evidence {
   url: string;
@@ -102,15 +102,16 @@ export interface AirportMeta {
   gates: string[];
   bbox: [number, number, number, number];
   same_city: { iata: string; name: string }[];
-  arrival_card: { subtitle: string; steps: ArrivalStep[] };
-  night_plan: {
+  /** Only for airports whose arrival facts someone has checked. */
+  arrival_card?: { subtitle: string; steps: ArrivalStep[] };
+  night_plan?: {
     after: string;
     headline: string;
     last_train: { line: string; ref: FieldRef; allow_minutes: number } | null;
     alternatives: { record_id: string; title: string; text: string }[];
     open_all_night: string[];
   };
-  nearest: string[];
+  nearest?: string[];
 }
 
 export interface CountryPack {
@@ -132,7 +133,7 @@ export interface ManifestFile { path: string; sha256: string; bytes: number }
 export interface Manifest {
   schema: 'oa-manifest/v1';
   generated: string;
-  sample: true;
+  sample: boolean;
   airports: Record<string, ManifestFile & { records: number; country: string }>;
   countries: Record<string, ManifestFile>;
   reference: Record<string, ManifestFile>;
@@ -141,7 +142,7 @@ export interface IndexAirport {
   iata: string; name: string; short_name: string; city: string; country: string; country_name: string; tz: string;
   places: number; bytes: number; same_city: { iata: string; name: string }[];
 }
-export interface AirportIndex { schema: 'oa-index/v1'; sample: true; airports: IndexAirport[]; ttl: TtlTable }
+export interface AirportIndex { schema: 'oa-index/v1'; sample: boolean; airports: IndexAirport[]; ttl: TtlTable }
 export type TtlTable = Record<string, Record<string, number>>;
 export interface FxSnapshot { sample: true; base: string; date: string; rates: Record<string, number> }
 
@@ -166,5 +167,6 @@ export interface ChangeSet {
   base?: string;
   still_due?: number;
   ops: ChangeOp[];
-  attempts?: (Attempt & { record_id: string })[];
+  /** Without a record id, an attempt is about the airport: a page searched for something not in the data yet. */
+  attempts?: (Attempt & { record_id?: string })[];
 }

@@ -90,7 +90,7 @@ export function freshShare(records: Iterable<AirportRecord>, ttl: TtlTable, now:
 }
 
 const BASE: Record<EvidenceMethod, number> = {
-  on_site_observation: 0.9, official_site: 0.9, official_app: 0.85, airline_or_operator: 0.8, osm: 0.7,
+  on_site_observation: 0.9, official_site: 0.9, official_app: 0.85, airline_or_operator: 0.8, osm: 0.7, overture: 0.6, wikidata: 0.6,
   user_report: 0.5, third_party_review: 0.5, forum_or_social: 0.3,
 };
 

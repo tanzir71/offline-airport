@@ -6,7 +6,7 @@ import { readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { CATEGORIES, type AirportRecord, type ChangeSet } from '../src/lib/types';
 import { changeSetNotices, evidenceNotices, parseChangeSet, recordNotices, textNotices, type Notice } from '../src/lib/checks';
-import { airports, categoryFiles, countries, exists, format, json, list, metaOf, read, recordsOf, ROOT, secretsOf, secretsPath } from './data';
+import { airports, categoryFiles, countries, DATA, exists, format, json, list, metaOf, read, recordsOf, ROOT, secretsOf, secretsPath } from './data';
 
 const arg = (name: string) => { const i = process.argv.indexOf(name); return i > 0 ? process.argv[i + 1] : undefined; };
 const notices: Notice[] = [];
@@ -25,7 +25,7 @@ function canonical(path: string): void {
 
 let places = 0;
 for (const iata of airports()) {
-  const dir = `data/airports/${iata}`;
+  const dir = `${DATA}/airports/${iata}`;
   const meta = metaOf(iata);
   canonical(`${dir}/_meta.json`);
   schema('airport-meta', meta, `${dir}/_meta.json`);
@@ -56,7 +56,9 @@ for (const iata of airports()) {
       if (`${r.category}.json` !== f) err('E_CATEGORY_FILE', id, `Belongs in ${r.category}.json`);
       if (Object.keys(r.claims).length) notices.push(...recordNotices(r, meta));
       const l = r.location;
-      const key = `${r.name.value.toLowerCase()}|${l.terminal}|${l.level}|${l.near ?? l.zone_text}`;
+      // Coordinates, when known, tell two unnamed toilets in one terminal apart (to about 11 m), and the sign text two
+      // food-court stalls that are both a "Japanese restaurant" in English.
+      const key = `${r.name.value.toLowerCase()}|${r.name.local ?? ''}|${l.terminal}|${l.level}|${l.near ?? l.zone_text}|${l.geo ? `${l.geo.lat.toFixed(4)},${l.geo.lon.toFixed(4)}` : ''}`;
       if (names.has(key)) notices.push({ code: 'W_DUPLICATE', level: 'warning', where: id, message: `Looks the same as ${names.get(key)}` });
       names.set(key, id);
     }
@@ -66,10 +68,10 @@ for (const iata of airports()) {
     if (!recs[id]) err('E_REF', where, `${id} does not exist`);
     else if (field && !recs[id]!.claims[field]) err('E_REF', where, `${id} has no ${field}`);
   };
-  for (const s of meta.arrival_card.steps) for (const r of s.refs) ref(r.record_id, r.field, `${dir} arrival ${s.kind}`);
-  if (meta.night_plan.last_train) ref(meta.night_plan.last_train.ref.record_id, meta.night_plan.last_train.ref.field, `${dir} night`);
-  for (const a of meta.night_plan.alternatives) ref(a.record_id, null, `${dir} night`);
-  for (const id of [...meta.night_plan.open_all_night, ...meta.nearest]) ref(id, null, dir);
+  for (const s of meta.arrival_card?.steps ?? []) for (const r of s.refs) ref(r.record_id, r.field, `${dir} arrival ${s.kind}`);
+  if (meta.night_plan?.last_train) ref(meta.night_plan.last_train.ref.record_id, meta.night_plan.last_train.ref.field, `${dir} night`);
+  for (const a of meta.night_plan?.alternatives ?? []) ref(a.record_id, null, `${dir} night`);
+  for (const id of [...(meta.night_plan?.open_all_night ?? []), ...(meta.nearest ?? [])]) ref(id, null, dir);
   const base = arg('--base-ref');
   if (base) for (const f of files) {
     let old: string;
@@ -78,7 +80,7 @@ for (const iata of airports()) {
   }
 }
 for (const c of countries()) {
-  const path = `data/country/${c.iso2}.json`;
+  const path = `${DATA}/country/${c.iso2}.json`;
   canonical(path);
   schema('country', c, path);
   notices.push(...textNotices(path, c));
@@ -87,11 +89,11 @@ for (const c of countries()) {
 }
 for (const iata of airports()) {
   const iso = metaOf(iata).country;
-  if (!countries().some((c) => c.iso2 === iso)) err('E_REF', iata, `No data/country/${iso}.json`);
+  if (!countries().some((c) => c.iso2 === iso)) err('E_REF', iata, `No ${DATA}/country/${iso}.json`);
 }
 const baseRef = arg('--base-ref');
 if (baseRef) {
-  const was = execFileSync('git', ['ls-tree', '-d', '--name-only', baseRef, 'data/airports/'], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter(Boolean);
+  const was = execFileSync('git', ['ls-tree', '-d', '--name-only', baseRef, `${DATA}/airports/`], { cwd: ROOT, encoding: 'utf8' }).split('\n').filter(Boolean);
   for (const d of was) if (!exists(d)) err('E_ID_DELETED', d, 'An airport is never deleted');
 }
 let sets = 0;

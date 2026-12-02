@@ -21,7 +21,7 @@ import { changed, get, recheckAll, remove, requestPersist, saveSettings, TTL, us
 import { eraseFork, getFork, saveFork, syncFork } from '../sync';
 import { Box, Field, Head, Item, Over, pickedFile, Screen, Segment, Text, TopBar } from '../ui';
 
-export const CREDIT = 'Data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation · OurAirports. Design sample data.';
+export const CREDIT = 'Data © OpenStreetMap contributors (ODbL) · Overture Maps Foundation (CDLA Permissive 2.0, ODbL) · OurAirports · Wikidata (CC0).';
 
 /* ---- M15 ---- */
 export async function exportBackup(): Promise<void> {

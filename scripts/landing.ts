@@ -68,8 +68,10 @@ export function boardRows(ttl: TtlTable, now: Date) {
   }).sort((a, b) => a.pct - b.pct);
 }
 
-function board(ttl: TtlTable, now: Date): string {
-  return boardRows(ttl, now).map((r) => {
+/** The data board shows this many packs; the note under it says how many there are. */
+const BOARD_ROWS = 12;
+function board(rows: ReturnType<typeof boardRows>): string {
+  return rows.map((r) => {
     const on = Math.round(r.pct / 10);
     const bars = Array.from({ length: 10 }, (_, i) => `<i${i < on ? '' : ' data-off'}></i>`).join('');
     return `<tr data-tone="${TONE[r.status]}"><th scope="row">${r.iata}</th><td class="name">${esc(r.name)}</td><td class="chk">${day(r.checked).toUpperCase().padStart(6, '0')}</td><td class="bar"><span class="bars" aria-hidden="true">${bars}</span><span class="pct">${r.pct}%</span></td><td class="st">${r.status.toUpperCase()}</td><td class="nx">${r.next}</td></tr>`;
@@ -108,24 +110,33 @@ function categories(all: AirportRecord[], ttl: TtlTable, now: Date): { html: str
   return { html: rows.join('\n'), count: rows.length };
 }
 
-/** "IST · official site · sample · checked 1 Dec" */
-function source(record: string, field: string): string {
-  const iata = record.slice(0, 3);
-  const r = recordsOf(iata)[record];
-  const c = r?.claims[field];
-  if (!r || !c?.check_date) throw new Error(`landing: ${record}.${field} is gone`);
-  const m = r.evidence[c.evidence?.[0] ?? '']?.method;
-  return `${iata} · ${m ? METHOD[m] : 'Sample'} · sample · checked ${day(c.check_date)}`;
+const OFFICIAL = new Set(['official_site', 'official_app', 'airline_or_operator']);
+/** "IST · official site · checked 1 Dec": the first airport, pilots first, where someone checked this from an official source. */
+function source(categories: Category[], fields: string[]): string {
+  const all = airports();
+  for (const iata of [...new Set(['IST', 'SIN', 'LHR', 'DEL', 'PEK', ...all])].filter((a) => all.includes(a))) {
+    for (const r of Object.values(recordsOf(iata))) {
+      if (!categories.includes(r.category)) continue;
+      for (const f of fields) {
+        const c = r.claims[f];
+        const m = c?.check_date && c.status === 'verified' ? r.evidence[c.evidence[0] ?? '']?.method : undefined;
+        if (c?.check_date && m && OFFICIAL.has(m)) return `${iata} · ${METHOD[m]} · ${r.sample ? 'sample · ' : ''}checked ${day(c.check_date)}`;
+      }
+    }
+  }
+  return 'Not checked yet';
 }
 
 export function fillLanding(html: string, opts: { repo: string | null; now?: Date }): string {
   const now = opts.now ?? new Date();
-  const index = json<{ airports: { bytes: number }[] }>('public/data/index.json');
+  const index = json<{ sample: boolean; airports: { bytes: number }[] }>('public/data/index.json');
   const ttl = json<{ ttl: TtlTable }>('data/ttl.json').ttl;
   const all = airports().flatMap((a) => Object.values(recordsOf(a)));
   const kb = index.airports.map((a) => Math.round(a.bytes / 1024)).sort((a, b) => a - b);
   const cats = categories(all, ttl, now);
   const facts = all.reduce((n, r) => n + Object.keys(r.claims).length, 0);
+  const sample = index.sample;
+  const rows = boardRows(ttl, now);
   const repoUrl = opts.repo ? `https://github.com/${opts.repo}` : null;
   const [owner, name] = (opts.repo ?? 'OWNER/offline-airport').split('/');
   const slots: Record<string, string> = {
@@ -136,12 +147,18 @@ export function fillLanding(html: string, opts: { repo: string | null; now?: Dat
     facts: facts.toLocaleString('en'),
     kb: `${kb[0]}–${kb.at(-1)} KB`,
     kbmax: `${kb.at(-1)} KB`,
-    board: board(ttl, now),
+    board: board(rows.slice(0, BOARD_ROWS)),
     cats: cats.html,
     ncats: String(cats.count),
-    'src.connect': source('IST:wifi_network:iga-wifi', 'auth_type'),
-    'src.pay': source('IST:atm:arrivals-exits', 'existence'),
-    'src.ride': source('IST:metro:m11', 'last_departure'),
+    'src.connect': source(['wifi_network'], ['auth_type', 'ssid']),
+    'src.pay': source(['atm', 'currency_exchange'], ['existence', 'hours']),
+    'src.ride': source(['metro', 'bus'], ['last_departure']),
+    'kind.airports': sample ? 'sample airports' : 'airports',
+    'kind.packs': sample ? 'sample packs' : 'airport packs',
+    'kind.data': sample ? 'Sample data' : 'Open data',
+    'kind.example': sample ? 'Sample airport · IST' : 'Example · IST',
+    'kind.note': sample ? 'All places, prices, times and quotes are sample data.' : 'Places from OpenStreetMap and Overture Maps. Every fact shows its source and the day it was checked.',
+    'board.note': `${Math.min(rows.length, BOARD_ROWS)}${rows.length > BOARD_ROWS ? ` of ${rows.length}` : ''} ${sample ? 'sample packs' : 'packs'}${rows.length > BOARD_ROWS ? ', least fresh first' : ''}`,
     'ttl.password': span(ttlFor(ttl, 'wifi_network', 'password')),
     'ttl.price': span(ttlFor(ttl, 'taxi', 'fare')),
     'ttl.shop': span(ttlFor(ttl, 'restaurant', 'existence')),

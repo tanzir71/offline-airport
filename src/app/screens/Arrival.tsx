@@ -7,7 +7,7 @@ import { freshness, ttlFor } from '../../lib/freshness';
 import { CATEGORY, fieldLabel, signText, valueText } from '../../lib/labels';
 import { airportNow, dayMonth, minutesUntil, toMin } from '../../lib/time';
 import type { ArrivalStep, CountryPack, FxSnapshot } from '../../lib/types';
-import { claimFresh, inWords, lastTrain, metaOf, pill, placeFresh, stepFresh, summaryOf, tripFor } from '../select';
+import { claimFresh, inWords, lastTrain, metaOf, pill, placeFresh, rowMeta, stepFresh, summaryOf, tripFor } from '../select';
 import { TTL, useNow, useStore } from '../state';
 import { Box, Head, Item, Over, SampleNote, Screen, TopBar } from '../ui';
 
@@ -36,8 +36,9 @@ export function Arrival({ iata }: { iata: string }) {
   return (
     <Screen tab="arrive">
       <TopBar to="/trips" title={meta.name} code={iata} />
-      <Head tight over="First 30 minutes" title="Connect, pay, ride" small text={`${meta.arrival_card.subtitle} · pack verified ${dayMonth(p.verified_at)}`} />
-      {meta.arrival_card.steps.map((st, i) => (
+      <Head tight over="First 30 minutes" title="Connect, pay, ride" small text={meta.arrival_card ? `${meta.arrival_card.subtitle} · pack verified ${dayMonth(p.verified_at)}` : `Pack verified ${dayMonth(p.verified_at)}`} />
+      {!meta.arrival_card && <NotChecked iata={iata} />}
+      {meta.arrival_card?.steps.map((st, i) => (
         <section key={st.kind} class="card pad" aria-label={st.title}>
           <div class="row g12" style={{ gap: '12px' }}>
             <IconTile icon={STEP_ICON[st.kind]} tone="sign" />
@@ -61,6 +62,17 @@ export function Arrival({ iata }: { iata: string }) {
       {country && <Essentials c={country} fx={s.fx} now={now} />}
       <SampleNote center />
     </Screen>
+  );
+}
+
+/** An airport whose Wi-Fi, fares and trains nobody has checked yet: say so rather than guess. */
+export function NotChecked({ iata }: { iata: string }) {
+  return (
+    <section class="card pad" aria-label="Not checked yet">
+      <Box tone="stale" icon="warning" size="s">Nobody has checked the Wi-Fi, fares or trains here yet.</Box>
+      <p class="t-body-m">The places in this pack come from OpenStreetMap and Overture Maps. Follow the signs on site, and add what you find.</p>
+      <div class="row"><Button kind="secondary" size="field" icon="magnifying-glass" href={`#/find?at=${iata}`}>Find places</Button></div>
+    </section>
   );
 }
 
@@ -100,12 +112,21 @@ export function Night({ iata }: { iata: string }) {
   const left = train ? minutesUntil(train.hm, local.minutes) : 0;
   const gone = left <= 0 && left > -300;
   const recs = s.records[iata] ?? {};
-  const alts = meta.night_plan.alternatives.filter((a) => recs[a.record_id]?.lifecycle === 'active');
-  const open = meta.night_plan.open_all_night.map((id) => recs[id]).filter((r) => r?.lifecycle === 'active');
+  const plan = meta.night_plan;
+  const alts = (plan?.alternatives ?? []).filter((a) => recs[a.record_id]?.lifecycle === 'active');
+  const open = (plan?.open_all_night ?? []).map((id) => recs[id]).filter((r) => r?.lifecycle === 'active');
+  if (!plan) return (
+    <Screen tab="arrive" night>
+      <TopBar to={`/airport/${iata}`} title={`Night plan · ${iata}`} right={<span style={{ color: 'var(--sign-fg)' }}><Icon name="moon" size={22} fill /></span>} />
+      <Head tight over="Landing late" title="Not checked yet" text="Nobody has checked the last trains and night buses here yet." />
+      <NotChecked iata={iata} />
+      <SampleNote center />
+    </Screen>
+  );
   return (
     <Screen tab="arrive" night>
       <TopBar to={`/airport/${iata}`} title={`Night plan · ${iata}`} right={<span style={{ color: 'var(--sign-fg)' }}><Icon name="moon" size={22} fill /></span>} />
-      <Head tight over={`Landing after ${meta.night_plan.after}`} title={train && gone ? 'The last train has left' : train ? meta.night_plan.headline : 'No train at night'} />
+      <Head tight over={`Landing after ${plan.after}`} title={train && gone ? 'The last train has left' : train ? plan.headline : 'No train at night'} />
       {train && (
         <section class="night-block" aria-label={`Last ${train.line}`}>
           <p class="t-overline">Last {train.line}</p>
@@ -122,7 +143,7 @@ export function Night({ iata }: { iata: string }) {
       </div>
       <Over>Open all night</Over>
       <div class="card list">
-        {open.map((r) => <PlaceRow key={r!.id} icon={CATEGORY[r!.category].icon} title={r!.name.value} where={signText(r!)} fresh={pill(r!.claims.hours ? claimFresh(r, 'hours', now) : placeFresh(r!, now))} meta={summaryOf(r!)} href={`#/place/${r!.id}`} />)}
+        {open.map((r) => <PlaceRow key={r!.id} icon={CATEGORY[r!.category].icon} title={r!.name.value} where={signText(r!)} fresh={pill(r!.claims.hours ? claimFresh(r, 'hours', now) : placeFresh(r!, now))} meta={rowMeta(r!)} href={`#/place/${r!.id}`} />)}
       </div>
       <SampleNote center />
     </Screen>
@@ -147,6 +168,7 @@ export function Driver({ iata }: { iata: string }) {
         <p class="t-overline c3" {...l}>{c.language.name}</p>
         {take && <p class="t-display-m" {...l}>{take.text}</p>}
         {take && take.text !== take.en && <p class="t-body-m c2">{take.en}</p>}
+        {!take && <p class="t-body-m c2">Nobody has checked a phrase in {c.language.name} yet. Show the address below.</p>}
         <hr />
         {trip?.address ? (
           <>

@@ -6,7 +6,7 @@ import { pathToFileURL } from 'node:url';
 import { applyOp } from '../src/lib/overlay';
 import { reviewChangeSet } from '../src/lib/review';
 import type { AirportMeta, AirportRecord, Attempt, ChangeOp, ChangeSet, Json } from '../src/lib/types';
-import { airports, format, json, list, metaOf, recordsOf, ROOT, secretsPath, splitSecrets } from './data';
+import { airports, DATA, format, json, list, metaOf, recordsOf, ROOT, secretsPath, splitSecrets } from './data';
 
 const OUTCOMES = new Set(['unreachable', 'robots_disallow', 'bot_protection', 'paywalled', 'older_than_current', 'ambiguous_location', 'no_information_found', 'suspected_injection']);
 const KEEP = 10;
@@ -39,11 +39,11 @@ export function applySet(cs: unknown, patch: string, meta: AirportMeta, base: Re
     out.log.push(line);
   }
   for (const a of (cs as ChangeSet).attempts ?? []) {
-    const r = records[a?.record_id];
-    if (!r || typeof a.field !== 'string' || !/^https?:\/\//.test(a.url) || !OUTCOMES.has(a.outcome) || Number.isNaN(Date.parse(a.ts))) { out.skipped.push({ index: -1, why: 'An attempt that is not readable' }); continue; }
-    const at: Attempt = { field: a.field, url: a.url, outcome: a.outcome, ts: a.ts };
-    r.attempts = [...(r.attempts ?? []), at].slice(-KEEP);
-    out.log.push({ at: now.toISOString().slice(0, 10), patch, record_id: r.id, op: 'attempt', field: a.field, url: a.url, note: a.outcome });
+    const r = a?.record_id ? records[a.record_id] : undefined;
+    if ((a?.record_id && !r) || typeof a.field !== 'string' || !/^https?:\/\//.test(a.url) || !OUTCOMES.has(a.outcome) || Number.isNaN(Date.parse(a.ts))) { out.skipped.push({ index: -1, why: 'An attempt that is not readable' }); continue; }
+    // A search for something not in the data yet ("is there a prayer room page?") belongs to the airport: the changelog keeps it.
+    if (r) r.attempts = [...(r.attempts ?? []), { field: a.field, url: a.url, outcome: a.outcome, ts: a.ts } satisfies Attempt].slice(-KEEP);
+    out.log.push({ at: now.toISOString().slice(0, 10), patch, record_id: r?.id ?? (cs as ChangeSet).airport, op: 'attempt', field: a.field, url: a.url, note: a.outcome });
   }
   return out;
 }
@@ -56,13 +56,13 @@ function main(): void {
     const done = applySet(json(path), path, metaOf(iata), recordsOf(iata), now);
     const { records, secrets } = splitSecrets(done.records);
     for (const s of done.skipped) { left++; console.log(`left out  ${path}/ops/${s.index}  ${s.why}`); }
-    const touched = new Set(done.log.filter((l) => l.op !== 'report_failure').map((l) => l.record_id.split(':')[1]!));
+    const touched = new Set(done.log.filter((l) => l.op !== 'report_failure' && l.record_id.includes(':')).map((l) => l.record_id.split(':')[1]!));
     for (const c of touched) {
       const ids = Object.keys(records).filter((id) => id.split(':')[1] === c).sort();
-      writeFileSync(resolve(ROOT, `data/airports/${iata}/${c}.json`), format(Object.fromEntries(ids.map((id) => [id, records[id]]))));
+      writeFileSync(resolve(ROOT, `${DATA}/airports/${iata}/${c}.json`), format(Object.fromEntries(ids.map((id) => [id, records[id]]))));
     }
     if (touched.has('wifi_network') && Object.keys(secrets).length) {
-      mkdirSync(resolve(ROOT, 'data/secrets'), { recursive: true });
+      mkdirSync(resolve(ROOT, `${DATA}/secrets`), { recursive: true });
       writeFileSync(resolve(ROOT, secretsPath(iata)), format(secrets));
     }
     if (done.log.length) {

@@ -17,9 +17,9 @@ import { airportNow, bytes, dayMonth, dayMonthTime, tripDate, ymdShort } from '.
 import { ttlFor } from '../../lib/freshness';
 import { report, toast } from '../act';
 import { go } from '../router';
-import { active, claimFresh, currentAirport, factsFresh, FILTERS, lastTrain, packHealth, passes, pill, placeFresh, stepFresh, summaryOf, tripFor, type Filter } from '../select';
+import { active, claimFresh, currentAirport, factsFresh, FILTERS, lastTrain, packHealth, passes, pill, placeFresh, rowMeta, stepFresh, summaryOf, tripFor, type Filter } from '../select';
 import { set, TTL, useNow, useStore } from '../state';
-import { packState, SampleNote } from '../ui';
+import { LocalName, packState, SampleNote } from '../ui';
 import { Essentials, NotSaved, STEP_ICON } from './Arrival';
 import { useReview } from './Data';
 import { disputes, Fields, TILES, tileFor } from './Find';
@@ -101,7 +101,8 @@ export function Workspace({ iata, tab, placeId, catId, nav }: { iata: string; ta
   const country = s.countries[meta.country];
   const trip = tripFor(s, iata, now);
   const h = packHealth(s, p, now);
-  const near = meta.nearest.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active');
+  // Nobody has picked the places by arrivals yet: list the ways out instead, and say so in the heading.
+  const near = meta.nearest ? meta.nearest.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active') : all.filter((r) => r.category === 'taxi' || r.category === 'metro' || r.category === 'bus');
   const minutes = airportNow(meta.tz, now).minutes;
   const tile = catId ? tileFor(catId) : null;
   const list = tab === 'arrival' ? near : (q.trim() ? ids.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active') : all.filter((r) => !tile || tile.match(r))).filter((r) => passes(r, filter, minutes));
@@ -133,7 +134,8 @@ export function Workspace({ iata, tab, placeId, catId, nav }: { iata: string; ta
           <>
             <h2 class="t-overline c2">First 30 minutes</h2>
             <div class="steps">
-              {meta.arrival_card.steps.map((st, i) => {
+              {!meta.arrival_card && <section class="step"><div class="box" data-tone="stale" data-size="xs"><Icon name="warning" size={16} /><span class="t-body-s grow">Nobody has checked the Wi-Fi, fares or trains here yet.</span></div><p class="t-body-s c2">The places come from OpenStreetMap and Overture Maps. Follow the signs on site.</p></section>}
+              {meta.arrival_card?.steps.map((st, i) => {
                 const f = stepFresh(s, st, now);
                 return (
                   <section key={st.kind} class="step">
@@ -161,13 +163,13 @@ export function Workspace({ iata, tab, placeId, catId, nav }: { iata: string; ta
         )}
         {(tab === 'arrival' || tab === 'places') && (
           <>
-            <div class="split"><h2 class="t-overline c2">{tab === 'arrival' ? 'Places near arrivals' : q.trim() ? 'Matches' : tile?.label ?? 'All places'}</h2><span class="t-mono-s c3">Showing {list.length} of {all.length}</span></div>
+            <div class="split"><h2 class="t-overline c2">{tab === 'arrival' ? (meta.nearest ? 'Places near arrivals' : 'Taxis, trains and buses') : q.trim() ? 'Matches' : tile?.label ?? 'All places'}</h2><span class="t-mono-s c3">Showing {list.length} of {all.length}</span></div>
             <div class="table places" data-testid="results">
               <div class="tr th" aria-hidden="true"><span /><span>Place</span><span>Where</span><span>Freshness</span><span /></div>
               {list.map((r) => (
                 <div key={r.id} class="tr" aria-current={r.id === selected?.id ? 'true' : undefined}>
                   <IconTile icon={CATEGORY[r.category].icon} />
-                  <span class="col name"><a class="t-label-m" href={rowHref(r.id)}>{r.name.value}</a><span class="t-body-s c2">{[summaryOf(r), r.category === 'prayer_room' && typeof r.claims.hours?.value === 'string' ? r.claims.hours.value : ''].filter(Boolean).join(' · ')}</span></span>
+                  <span class="col name"><a class="t-label-m" href={rowHref(r.id)}>{r.name.value}</a><span class="t-body-s c2">{[rowMeta(r), r.category === 'prayer_room' && typeof r.claims.hours?.value === 'string' ? r.claims.hours.value : ''].filter(Boolean).join(' · ')}</span></span>
                   <span class="where">{signText(r) && <LocationSign where={signText(r)} />}</span>
                   <span class="fr">{pill(placeFresh(r, now)) && <Freshness {...pill(placeFresh(r, now))!} about={r.name.value} />}</span>
                   <Icon name="caret-right" size={18} />
@@ -220,6 +222,7 @@ function Detail({ r }: { r: MergedRecord }) {
   return (
     <>
       <div class="row" style={{ gap: '10px' }}><IconTile icon={CATEGORY[r.category].icon} tone="sign" /><div class="col grow g2"><p class="t-overline c3">{CATEGORY[r.category].one}</p><h2 class="t-h2 wrap-any">{r.name.value}</h2></div></div>
+      {r.name.local && <LocalName text={r.name.local} />}
       {signText(r) && <div class="row"><LocationSign where={signText(r)} /></div>}
       {typeof desc === 'string' ? <p class="t-body-m">{desc}</p> : summaryOf(r) && <p class="t-body-m">{summaryOf(r)}</p>}
       {disputes(r).map((d) => <div key={d.field} class="box" data-tone="disputed"><Icon name="warning" size={20} /><div class="col grow g2"><span class="t-label-s tone">{d.title}</span><span class="t-body-s">{d.text}</span></div></div>)}
@@ -232,7 +235,7 @@ function Detail({ r }: { r: MergedRecord }) {
           <div class="ev-mini">
             <p class="t-label-s">{ev.method === 'on_site_observation' ? 'On site' : hostOf(ev.url)} · {METHOD[ev.method].toLowerCase()}</p>
             {ev.quote && <blockquote class="quote sm">{ev.quote}</blockquote>}
-            <p class="t-body-s c2">{ev.verifier.kind === 'crowd' ? `Confirmed on site by ${ev.verifier.name}` : `Checked ${dayMonth(ev.retrieved_at)} by ${ev.verifier.name}`}{ev.sample ? ' · sample evidence' : ''}</p>
+            <p class="t-body-s c2">{ev.verifier.kind === 'crowd' ? `Confirmed on site by ${ev.verifier.name}` : ev.method === 'osm' || ev.method === 'overture' ? `Copied from the map ${dayMonth(ev.retrieved_at)} by ${ev.verifier.name}` : `Checked ${dayMonth(ev.retrieved_at)} by ${ev.verifier.name}`}{ev.sample ? ' · sample evidence' : ''}</p>
             {keys.length > 1 && <button type="button" class="link" style={{ alignSelf: 'flex-start' }} onClick={() => set({ sheet: { kind: 'evidence', id: r.id, field: main } })}>View all {keys.length} sources</button>}
           </div>
         </>

@@ -90,7 +90,7 @@ export function AddDiscovery({ kind }: { kind: string | null }) {
             <div class="row" style={{ flexWrap: 'wrap' }}>{sign && <LocationSign where={sign} />}<button type="button" class="link" aria-expanded={editing} onClick={() => setEditing(!editing)}>{editing ? 'Done' : 'Edit'}</button></div>
             {editing && (
               <div class="grid2" style={{ paddingTop: '6px' }}>
-                <span class="input"><select aria-label="Level" value={where.level ?? ''} onChange={(e) => setWhere({ ...where, level: e.currentTarget.value || null })}><option value="">Level</option>{meta.levels.map((l) => <option key={l}>{l}</option>)}</select></span>
+                {meta.levels.length > 0 && <span class="input"><select aria-label="Level" value={where.level ?? ''} onChange={(e) => setWhere({ ...where, level: e.currentTarget.value || null })}><option value="">Level</option>{meta.levels.map((l) => <option key={l}>{l}</option>)}</select></span>}
                 <span class="input"><select aria-label="Side" value={where.side ?? ''} onChange={(e) => setWhere({ ...where, side: (e.currentTarget.value || null) as DiscoveryWhere['side'] })}><option value="">Side</option><option value="landside">Landside</option><option value="airside">Airside</option></select></span>
                 <span class="input" style={{ gridColumn: '1 / -1' }}><input aria-label="Near" placeholder="Near: Gate F4, Exit 13" maxLength={40} value={where.near ?? ''} onInput={(e) => { const near = e.currentTarget.value || null; setWhere({ ...where, near, side: near && /^gate /i.test(near) ? 'airside' : where.side }); }} /></span>
               </div>

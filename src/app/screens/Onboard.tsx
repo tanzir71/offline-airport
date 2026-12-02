@@ -18,7 +18,7 @@ export function Welcome() {
   const countries = new Set(list.map((a) => a.country)).size;
   const steps: [string, string][] = [
     ['Add to Home Screen', 'iPhone keeps an installed app’s data. A browser tab can be wiped after 7 days unused.'],
-    ['Pick your airports', list.length ? `${list.length} sample airports in ${countries} countries.` : 'Five sample airports in this version.'],
+    ['Pick your airports', list.length ? `${list.length} ${s.index?.sample ? 'sample ' : ''}airports in ${countries} countries.` : 'The busiest airports, one pack each.'],
     ['Download and verify', 'Every file is fingerprint-checked before it replaces the old one.'],
   ];
   const next = () => { void saveSettings({ onboarded: true }); go('/pick'); };
@@ -83,8 +83,10 @@ export function Pick() {
   const toggle = (iata: string) => set({ pick: sel.includes(iata) ? sel.filter((x) => x !== iata) : [...sel, iata] });
   const all = s.index?.airports ?? [];
   const chosen = sel.map((i) => all.find((a) => a.iata === i)).filter((a): a is IndexAirport => !!a);
-  const needle = q.trim().toLowerCase();
-  const rest = all.filter((a) => !sel.includes(a.iata) && (!needle || `${a.iata} ${a.name} ${a.city} ${a.country_name}`.toLowerCase().includes(needle)));
+  // "istanbul airport" finds "İstanbul Airport", and "london heathrow" finds "Heathrow, London".
+  const fold = (t: string) => t.normalize('NFKD').replace(/\p{M}/gu, '').replace(/ı/g, 'i').toLowerCase();
+  const words = fold(q).split(/[\s,]+/).filter(Boolean);
+  const rest = all.filter((a) => { const hay = fold(`${a.iata} ${a.name} ${a.city} ${a.country_name}`); return !sel.includes(a.iata) && words.every((w) => hay.includes(w)); });
   const sameCity = chosen.flatMap((a) => a.same_city.map((c) => ({ ...c, country: a.country_name }))).filter((c) => !all.some((a) => a.iata === c.iata));
   const total = chosen.reduce((n, a) => n + a.bytes, 0);
   const codes = [...new Set(chosen.map((a) => a.country))];
@@ -107,7 +109,7 @@ export function Pick() {
         ))}
         {rest.length > 0 && <Over>{chosen.length ? 'Other airports' : 'Airports'}</Over>}
         {rest.map((a) => <AirportCard key={a.iata} a={a} on={false} onToggle={() => toggle(a.iata)} s={s} />)}
-        {!rest.length && needle && <p class="t-body-m c2">Nothing matches “{q}”. This version holds {all.length} sample airports.</p>}
+        {!rest.length && words.length > 0 && <p class="t-body-m c2">Nothing matches “{q}”. This version holds {all.length} {s.index?.sample ? 'sample ' : ''}airports.</p>}
         {!all.length && <p class="t-body-m c2">{s.conn === 'offline' ? 'The airport list needs internet once. Connect, then come back.' : 'Loading the airport list.'}</p>}
         <div class="card pick">
           <span class="col grow g2"><span class="t-label-m">Offline map tiles</span><span class="t-body-s c2">Not in this version. Lists and directions work without them.</span></span>

@@ -45,17 +45,22 @@ export function tasksFrom(iata: string, due: DueField[]): Task[] {
   if (cur.length) out.push({ id: '', airport: iata, fields: cur });
   return out.map((t, i) => ({ ...t, id: `${iata}-${i + 1}` }));
 }
-export function queue(now: Date): { tasks: Task[]; due: DueField[] } {
+/** perAirport keeps only each airport's most urgent tasks, so the queue stays a file people can read. The rest come back once those are done. */
+export function queue(now: Date, perAirport = Infinity): { tasks: Task[]; due: DueField[]; held: number } {
   const ttl = json<{ ttl: TtlTable }>('data/ttl.json').ttl;
   const per = airports().map((iata) => ({ iata, due: dueOf(recordsOf(iata), ttl, now) }));
-  const tasks = per.flatMap((p) => tasksFrom(p.iata, p.due)).sort((a, b) => rank(a.fields[0]!, b.fields[0]!));
-  return { tasks, due: per.flatMap((p) => p.due).sort(rank) };
+  const all = per.map((p) => tasksFrom(p.iata, p.due));
+  const tasks = all.flatMap((t) => t.slice(0, perAirport)).sort((a, b) => rank(a.fields[0]!, b.fields[0]!));
+  return { tasks, due: per.flatMap((p) => p.due).sort(rank), held: all.reduce((n, t) => n + Math.max(0, t.length - perAirport), 0) };
 }
+
+/** Tasks per airport in tasks/queue.json. */
+export const QUEUE_PER_AIRPORT = 2;
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   const now = new Date();
-  const { tasks, due } = queue(now);
+  const { tasks, due, held } = queue(now, QUEUE_PER_AIRPORT);
   mkdirSync(resolve(ROOT, 'tasks'), { recursive: true });
-  writeFileSync(resolve(ROOT, 'tasks/queue.json'), format({ schema: 'oa-queue/v1', sample: true, generated: now.toISOString().slice(0, 10), tasks }));
-  console.log(`${tasks.length} tasks, ${due.length} fields due`);
+  writeFileSync(resolve(ROOT, 'tasks/queue.json'), format({ schema: 'oa-queue/v1', sample: airports().some((iata) => Object.values(recordsOf(iata)).some((r) => r.sample)), generated: now.toISOString().slice(0, 10), held_back: held, tasks }));
+  console.log(`${tasks.length} tasks (${held} more held back, at most ${QUEUE_PER_AIRPORT} per airport), ${due.length} fields due`);
 }
