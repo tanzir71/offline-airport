@@ -1,6 +1,8 @@
 import { expect, test, type Page } from '@playwright/test';
 
-const pick = async (page: Page, name: string) => { await page.goto('./app/#/pick'); await page.getByRole('checkbox', { name }).check(); await page.getByRole('button', { name: 'Download', exact: true }).click(); };
+// The sample data says Istanbul, the real data İstanbul: the live site runs this file too.
+const IST = /^.stanbul Airport$/;
+const pick = async (page: Page, name: string | RegExp) => { await page.goto('./app/#/pick'); await page.getByRole('checkbox', { name }).check(); await page.getByRole('button', { name: 'Download', exact: true }).click(); };
 const packs = (page: Page) => page.evaluate(async () => {
   const d = await new Promise<IDBDatabase>((res, rej) => { const r = indexedDB.open('offline-airport'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
   const all = <T>(store: string, key?: string) => new Promise<T>((res) => { const t = d.transaction(store).objectStore(store); const q = key ? t.get(key) : t.count(); q.onsuccess = () => res(q.result as T); });
@@ -12,7 +14,7 @@ const packs = (page: Page) => page.evaluate(async () => {
 const swReady = (page: Page) => page.evaluate(async () => { await navigator.serviceWorker.ready; if (!navigator.serviceWorker.controller) await new Promise((r) => navigator.serviceWorker.addEventListener('controllerchange', r, { once: true })); });
 
 test('download IST, go offline, reload, search', async ({ page, context }) => {
-  await pick(page, 'Istanbul Airport');
+  await pick(page, IST);
   await expect(page.getByText('Verified').first()).toBeVisible();
   await swReady(page);
   const saved = await packs(page);
@@ -29,7 +31,7 @@ test('download IST, go offline, reload, search', async ({ page, context }) => {
 });
 
 test('a login page answering for the manifest changes nothing', async ({ page }) => {
-  await pick(page, 'Istanbul Airport');
+  await pick(page, IST);
   await expect(page.getByText('Verified').first()).toBeVisible();
   await swReady(page);
   const before = await packs(page);
@@ -38,7 +40,7 @@ test('a login page answering for the manifest changes nothing', async ({ page })
   await page.reload();
   await expect(page.getByText('Wi-Fi login page detected')).toBeVisible();
   await page.evaluate(() => { location.hash = '#/pick'; });
-  const box = page.getByRole('checkbox', { name: 'Istanbul Airport' });
+  const box = page.getByRole('checkbox', { name: IST });
   await box.check();
   await page.getByRole('button', { name: 'Download', exact: true }).click();
   await expect(page.getByText('login page answered instead')).toBeVisible();
@@ -50,14 +52,14 @@ test('a login page answering for the manifest changes nothing', async ({ page })
 });
 
 test('a shard with the wrong bytes is refused and the old pack stays', async ({ page }) => {
-  await pick(page, 'Istanbul Airport');
+  await pick(page, IST);
   await expect(page.getByText('Verified').first()).toBeVisible();
   await swReady(page);
   const before = await packs(page);
   await page.route('**/data/airports/IST.*.json', (r) => r.fulfill({ status: 200, contentType: 'application/json', body: '{"schema":"airport-pack/v1","meta":{"iata":"IST"},"records":{}}' }));
   await page.goto('./app/#/pick');
   await page.reload();
-  await page.getByRole('checkbox', { name: 'Istanbul Airport' }).check();
+  await page.getByRole('checkbox', { name: IST }).check();
   await page.getByRole('button', { name: 'Download', exact: true }).click();
   await expect(page.getByText('did not match its fingerprint')).toBeVisible();
   expect(await packs(page)).toEqual(before);
