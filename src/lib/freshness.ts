@@ -24,16 +24,17 @@ export function isDisputed(claim: Claim): boolean {
 
 /**
  * status = f(check_date, ttl[category][field], disputes).
- * Returns null for not_applicable claims, which carry no freshness.
+ * Returns null for not_applicable claims, which carry no freshness. A fact copied from the map says when it was mapped,
+ * since nobody here checked it: "Mapped 2 y ago", not "Checked 2 y ago".
  */
-export function freshness(claim: Claim, ttlDays: number, now: Date, disputedLabel = 'Sources disagree'): Fresh | null {
+export function freshness(claim: Claim, ttlDays: number, now: Date, disputedLabel = 'Sources disagree', verb: Verb = 'Checked'): Fresh | null {
   if (claim.status === 'not_applicable') return null;
   const ageDays = claim.check_date ? ageInDays(claim.check_date, now) : null;
   const base = { ageDays, ttl: ttlDays };
   if (isDisputed(claim)) return { ...base, status: 'disputed', label: disputedLabel };
   if (ageDays === null || claim.status === 'unverified') return { ...base, status: 'unverified', label: 'Unverified' };
-  if (ageDays > ttlDays) return { ...base, status: 'stale', label: `Stale · ${span(ageDays)}` };
-  return { ...base, status: ageDays > ttlDays / 2 ? 'aging' : 'verified', label: checkedLabel(ageDays) };
+  if (ageDays > ttlDays) return { ...base, status: 'stale', label: verb === 'Mapped' ? `Stale · mapped ${span(ageDays)} ago` : `Stale · ${span(ageDays)}` };
+  return { ...base, status: ageDays > ttlDays / 2 ? 'aging' : 'verified', label: checkedLabel(ageDays, verb) };
 }
 
 function span(days: number): string {
@@ -41,10 +42,13 @@ function span(days: number): string {
   if (days < 730) return `${Math.round(days / 30.4)} mo`;
   return `${Math.round(days / 365)} y`;
 }
-function checkedLabel(days: number): string {
-  if (days === 0) return 'Checked today';
-  if (days > 365) return `Checked ${span(days)} ago`;
-  return `Checked ${days} d ago`;
+export type Verb = 'Checked' | 'Mapped';
+/** Whether a claim rests on a copy of the map rather than on someone checking it. */
+export const verbFor = (r: Pick<AirportRecord, 'evidence'>, claim: Claim): Verb => (['osm', 'overture'].includes(r.evidence[claim.evidence[0] ?? '']?.method ?? '') ? 'Mapped' : 'Checked');
+function checkedLabel(days: number, verb: Verb): string {
+  if (days === 0) return `${verb} today`;
+  if (days > 365) return `${verb} ${span(days)} ago`;
+  return `${verb} ${days} d ago`;
 }
 
 const WORST: FreshStatus[] = ['verified', 'aging', 'unverified', 'stale', 'disputed'];
@@ -69,7 +73,7 @@ export function recordFreshness(r: AirportRecord, ttl: TtlTable, now: Date): (Fr
   const field = r.claims[KEY_FIELD[r.category] ?? 'existence'] ? KEY_FIELD[r.category]! : Object.keys(r.claims)[0];
   const claim = field ? r.claims[field] : undefined;
   if (!field || !claim) return null;
-  const f = freshness(claim, ttlFor(ttl, r.category, field), now);
+  const f = freshness(claim, ttlFor(ttl, r.category, field), now, undefined, verbFor(r, claim));
   return f && { ...f, field };
 }
 

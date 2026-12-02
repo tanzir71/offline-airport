@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ageInDays, confidence, freshness, freshShare, packStatus, recordFreshness, shareStatus, ttlFor, worst } from '../../src/lib/freshness';
+import { ageInDays, confidence, freshness, freshShare, packStatus, recordFreshness, shareStatus, ttlFor, verbFor, worst } from '../../src/lib/freshness';
 import type { AirportRecord, Claim, Evidence, TtlTable } from '../../src/lib/types';
 import { json, recordsOf } from '../../scripts/data';
 
@@ -95,5 +95,18 @@ describe('packStatus', () => {
   });
   it('colours the share of fresh facts by the same cut-offs', () => {
     expect([shareStatus(80), shareStatus(50), shareStatus(12)]).toEqual(['verified', 'aging', 'stale']);
+  });
+});
+
+describe('map facts', () => {
+  it('say when they were mapped, not checked', () => {
+    const c = claim({ check_date: day(40) });
+    const onMap = { evidence: { ev1: { method: 'osm' } as Evidence } };
+    const checked = { evidence: { ev1: { method: 'official_site' } as Evidence } };
+    expect(verbFor(onMap, c)).toBe('Mapped');
+    expect(verbFor(checked, c)).toBe('Checked');
+    expect(freshness(c, 365, NOW, undefined, 'Mapped')!.label).toBe('Mapped 40 d ago');
+    expect(freshness(claim({ check_date: day(800) }), 365, NOW, undefined, 'Mapped')!.label).toBe('Stale · mapped 2 y ago');
+    expect(freshness(c, 365, NOW)!.label).toBe('Checked 40 d ago');
   });
 });

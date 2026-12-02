@@ -1,5 +1,5 @@
 /* Questions the screens ask of the store. */
-import { freshness, packStatus, ttlFor, type Fresh, type PackHealth } from '../lib/freshness';
+import { freshness, packStatus, ttlFor, verbFor, type Fresh, type PackHealth } from '../lib/freshness';
 import type { MergedRecord } from '../lib/overlay';
 import type { SavedPack, Trip } from '../lib/db';
 import { airportNow, openAt, span } from '../lib/time';
@@ -14,7 +14,7 @@ export interface FieldFresh extends Fresh { id: string; field: string }
 export function claimFresh(r: AirportRecord | undefined, field: string, now: Date, label?: string): FieldFresh | null {
   const c = r?.claims[field];
   if (!r || !c) return null;
-  const f = freshness(c, ttlFor(TTL, r.category, field), now, label);
+  const f = freshness(c, ttlFor(TTL, r.category, field), now, label, verbFor(r, c));
   return f && { ...f, id: r.id, field };
 }
 export const worst = (list: (FieldFresh | null)[]): FieldFresh | null => list.filter((f): f is FieldFresh => !!f).sort((a, b) => ORDER[a.status] - ORDER[b.status])[0] ?? null;

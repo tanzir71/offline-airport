@@ -142,6 +142,20 @@ export function notAWayOut(cat: Category, name: string | null, t: Record<string,
 const tagsOf = (p: Poi) => Object.fromEntries(p.tags.map((t) => [t.key, t.value]));
 const osmUrl = (rid: string) => { const m = /^([nwr])(\d+)/.exec(rid); return m ? `https://www.openstreetmap.org/${({ n: 'node', w: 'way', r: 'relation' } as const)[m[1] as 'n' | 'w' | 'r']}/${m[2]}` : null; };
 const day = (iso: string | null | undefined) => (iso && /^\d{4}-\d{2}-\d{2}/.test(iso) ? iso.slice(0, 10) : null);
+/** OSM tags in which a mapper records the day they confirmed a place on the ground. */
+export const SURVEY_TAGS = ['check_date', 'survey:date', 'survey_date'] as const;
+/**
+ * A mapper's survey date ("check_date=2025-06-14", "survey:date=2024-03") as YYYY-MM-DD, or null.
+ * A bare month counts as its first day, so it never looks newer than it is. A future or malformed date counts as nothing.
+ */
+export function surveyDay(v: string | null | undefined, today: string): string | null {
+  const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec((v ?? '').trim());
+  if (!m || Number(m[2]) < 1 || Number(m[2]) > 12 || (m[3] !== undefined && (Number(m[3]) < 1 || Number(m[3]) > 31))) return null;
+  const d = `${m[1]}-${m[2]}-${m[3] ?? '01'}`;
+  return d >= '2004-08-01' && d <= today ? d : null; // OSM began in August 2004
+}
+/** The latest of some YYYY-MM-DD dates. */
+export const newest = (...dates: (string | null)[]) => dates.filter((d): d is string => !!d).sort().at(-1) ?? null;
 const cut = (raw: string, n = 80) => { const s = stripHidden(raw).trim(); return s.length > n ? `${s.slice(0, n - 1).trimEnd()}…` : s; };
 const words = (c: string) => c.replace(/_/g, ' ').replace(/^./, (x) => x.toUpperCase());
 const DEFAULT_NAME: Record<Category, string> = {
@@ -266,9 +280,11 @@ export function buildAirport(a: Tier1Airport, x: Extract, langCode: string, tier
     const url = osmUrl(p.rid);
     const defining = ['amenity', 'railway', 'public_transport', 'station', 'highway', 'aeroway'].find((k) => t[k]);
     if (!url || !defining) continue;
-    const date = day(p.updated);
+    // A fact is as fresh as the last time a mapper touched it or, when newer, the day one confirmed it on the ground.
+    const today = x.extracted.slice(0, 10);
+    const date = newest(day(p.updated), ...SURVEY_TAGS.map((k) => surveyDay(t[k], today)));
     const claims: Record<string, Claim> = { existence: claim(true, date) };
-    if (t.opening_hours) claims.hours = claim(t.opening_hours === '24/7' ? '24 h' : cut(t.opening_hours, 120), date);
+    if (t.opening_hours) claims.hours = claim(t.opening_hours === '24/7' ? '24 h' : cut(t.opening_hours, 120), newest(date, surveyDay(t['check_date:opening_hours'], today)));
     // A station is known by its network ("London Underground"), not by whoever owns the building ("Heathrow Airport Holdings").
     // In English when OSM or Wikidata has it ("广州地铁" → "Guangzhou Metro"), else as tagged.
     // An English name from Wikidata cites Wikidata as a second source, so the value can be traced past the OSM tag.
@@ -286,7 +302,9 @@ export function buildAirport(a: Tier1Airport, x: Extract, langCode: string, tier
     // The tag that makes it a station or a toilet goes first, so the quote is inside the snippet however long the tags run.
     // Two nodes for one place (the men's and the women's toilets, both "Toilets") show as one.
     if (twin(cat, nm, p)) continue;
-    const snippet = [`${defining}=${t[defining]}`, ...Object.entries(t).filter(([k]) => k !== defining).sort(([k1], [k2]) => k1.localeCompare(k2)).map(([k, v]) => `${k}=${v}`)].join('; ');
+    // The survey dates come next, so the date a fact carries can always be read in its snippet.
+    const first = [defining, ...SURVEY_TAGS, 'check_date:opening_hours'].filter((k) => t[k]);
+    const snippet = [...first.map((k) => `${k}=${t[k]}`), ...Object.entries(t).filter(([k]) => !first.includes(k)).sort(([k1], [k2]) => k1.localeCompare(k2)).map(([k, v]) => `${k}=${v}`)].join('; ');
     const ev: Evidence = { url, archived_url: null, archive_status: 'not_archived', retrieved_at: x.extracted, quote: cut(`${defining}=${t[defining]}`, 300), quote_lang: 'en', snippet: cut(snippet, 600), method: 'osm', verifier: VERIFIER };
     recs.push(record(a.iata, cat, `osm-${p.rid.split('@')[0]!.toLowerCase()}`, { value: cut(nm.value), lang: lang(nm.value), ...(nm.local ? { local: cut(nm.local) } : {}) },
       { terminal, level: levelLabel(t['level:ref']), side: null, near: null, zone_text: zoneOf(p, cat), geo: { lat: p.lat, lon: p.lon, precision_m: p.rid.startsWith('n') ? 10 : 25 } }, claims, ev, more));

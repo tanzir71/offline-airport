@@ -24,7 +24,9 @@ const TAGS = ['name', 'name:en', 'ref', 'level', 'level:ref', 'opening_hours', '
   'changing_table', 'diaper', 'unisex', 'female', 'male', 'description', 'note', 'cash_in', 'currency:others', 'drinking_water', 'bottle',
   'aeroway', 'amenity', 'railway', 'station', 'public_transport', 'highway', 'terminal', 'iata', 'icao', 'religion', 'socket', 'fee:amount', 'charge', 'website',
   // English for names written in another script: the mapper's own English, or a Wikidata item whose English label we look up.
-  'int_name', 'official_name:en', 'network:en', 'operator:en', 'brand:en', 'network:wikidata', 'operator:wikidata', 'brand:wikidata', 'cuisine'];
+  'int_name', 'official_name:en', 'network:en', 'operator:en', 'brand:en', 'network:wikidata', 'operator:wikidata', 'brand:wikidata', 'cuisine',
+  // The day a mapper confirmed the place on the ground, which can be newer than the last edit.
+  'check_date', 'survey:date', 'survey_date', 'check_date:opening_hours'];
 
 interface Row { [k: string]: unknown }
 const PROFILE = !!process.env.OA_PROFILE;

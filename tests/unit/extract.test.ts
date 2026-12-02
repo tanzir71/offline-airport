@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { displayName, foreignScript, gateRanges, latinPart, inside, levelLabel, notAWayOut, placeCategory, rings, shortName, terminalLabel, terminalShapes } from '../../scripts/extract/build';
+import { displayName, foreignScript, gateRanges, latinPart, inside, levelLabel, newest, notAWayOut, placeCategory, rings, shortName, surveyDay, terminalLabel, terminalShapes } from '../../scripts/extract/build';
 
 describe('extract helpers', () => {
   it('names terminals the way _meta.json does', () => {
@@ -120,6 +120,19 @@ describe('extract helpers', () => {
     expect(latinPart('Jalファーストクラスラウンジ')).toBeNull();
     expect(latinPart('セブン銀行ATM 東京国際空港(羽田) 第2旅客ターミナル')).toBeNull();
     expect(displayName('Lanzhou Beef Noodle (兰州拉面)', [null], ['Chinese restaurant'])).toEqual({ value: 'Lanzhou Beef Noodle', local: 'Lanzhou Beef Noodle (兰州拉面)' });
+  });
+
+  it('dates a fact by the newest edit or survey on the map', () => {
+    const today = '2026-12-02';
+    expect(surveyDay('2025-06-14', today)).toBe('2025-06-14');
+    expect(surveyDay(' 2024-03 ', today)).toBe('2024-03-01');
+    expect(surveyDay('2027-01-01', today)).toBeNull();
+    expect(surveyDay('2025-13-01', today)).toBeNull();
+    expect(surveyDay('June 2025', today)).toBeNull();
+    expect(surveyDay('1999-01-01', today)).toBeNull();
+    expect(surveyDay(undefined, today)).toBeNull();
+    expect(newest('2023-04-01', null, '2025-06-14', '2024-01-01')).toBe('2025-06-14');
+    expect(newest(null, null)).toBeNull();
   });
 
   it('shortens airport names', () => {
