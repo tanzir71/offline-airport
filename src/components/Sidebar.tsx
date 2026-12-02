@@ -6,7 +6,7 @@ import { DataStatus, type DataState } from './bits';
 
 export interface SidebarProps {
   active: Tab;
-  status: { state: DataState; label: string };
+  status: { state: DataState; label: string; onClick?: () => void };
   airports: { iata: string; name: string; status: FreshStatus; label: string; href: string; current?: boolean }[];
   storage: { title: string; detail: string };
 }
@@ -15,7 +15,7 @@ export function Sidebar({ active, status, airports, storage }: SidebarProps) {
   return (
     <aside class="sidebar">
       <a href="#/trips"><Logo /></a>
-      <DataStatus state={status.state}>{status.label}</DataStatus>
+      <DataStatus state={status.state} onClick={status.onClick}>{status.label}</DataStatus>
       <nav aria-label="Main">
         {TABS.map((t) => (
           <a key={t.id} href={t.href} aria-current={t.id === active ? 'page' : undefined}>
@@ -33,6 +33,7 @@ export function Sidebar({ active, status, airports, storage }: SidebarProps) {
             <Freshness status={a.status} label={a.label} />
           </a>
         ))}
+        {airports.length > 0 && <a class="manage" href="#/data">Update or remove airports</a>}
       </div>
       <div class="spacer" />
       <div class="storage"><b>{storage.title}</b><span>{storage.detail}</span></div>

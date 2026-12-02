@@ -64,3 +64,29 @@ test('a shard with the wrong bytes is refused and the old pack stays', async ({ 
   await expect(page.getByText('did not match its fingerprint')).toBeVisible();
   expect(await packs(page)).toEqual(before);
 });
+
+test('a changed pack can be updated, and an airport removed, from Your data', async ({ page }) => {
+  await pick(page, IST);
+  await expect(page.getByText('Verified').first()).toBeVisible();
+  await swReady(page);
+  const before = await packs(page);
+  // Pretend the published data moved on: the saved fingerprint no longer matches the manifest.
+  await page.evaluate(async () => {
+    const d = await new Promise<IDBDatabase>((res, rej) => { const r = indexedDB.open('offline-airport'); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); });
+    const t = d.transaction('settings', 'readwrite');
+    const st = t.objectStore('settings');
+    const p = await new Promise<{ sha256: string }>((res) => { const q = st.get('pack:IST'); q.onsuccess = () => res(q.result); });
+    st.put({ ...p, sha256: '0'.repeat(64) }, 'pack:IST');
+    await new Promise((res) => { t.oncomplete = res; });
+    d.close();
+  });
+  await page.goto('./app/#/data');
+  await page.reload();
+  await page.getByRole('button', { name: /^Update .stanbul Airport$/ }).click();
+  await expect(page.getByText('IST updated.')).toBeVisible();
+  expect((await packs(page)).ist?.sha256).toBe(before.ist?.sha256);
+  await page.getByRole('button', { name: /^Remove .stanbul Airport$/ }).click();
+  await page.getByRole('button', { name: 'Remove IST' }).click();
+  await expect(page.getByText('IST removed. Your edits stay.')).toBeVisible();
+  expect((await packs(page)).ist).toBeUndefined();
+});

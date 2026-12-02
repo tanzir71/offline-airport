@@ -22,16 +22,18 @@ export interface ButtonProps {
   onClick?: (e: TargetedMouseEvent<HTMLElement>) => void;
   children: ComponentChildren;
   class?: string;
+  /** The accessible name, when the visible text alone does not say which one ("Remove" in a list of airports). */
+  label?: string;
 }
 
-export function Button({ kind = 'primary', size = 'l', icon, block, href, external, disabled, type = 'button', onClick, children, class: cls = '' }: ButtonProps) {
+export function Button({ kind = 'primary', size = 'l', icon, block, href, external, disabled, type = 'button', onClick, children, class: cls = '', label }: ButtonProps) {
   const inner = (
     <>
       {icon && <Icon name={icon} size={size === 'm' ? 14 : 16} />}
       {children}
     </>
   );
-  const common = { class: `btn ${cls}`, 'data-kind': kind, 'data-size': size, 'data-block': block || undefined };
+  const common = { class: `btn ${cls}`, 'data-kind': kind, 'data-size': size, 'data-block': block || undefined, 'aria-label': label };
   if (href) {
     return <a {...common} href={href} onClick={onClick} {...(external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{inner}</a>;
   }
@@ -45,13 +47,12 @@ export function Chip({ on, onClick, children }: { on?: boolean; onClick?: () => 
 const STATUS_ICON = { ready: 'shield-check', portal: 'warning', updating: 'download-simple', online: 'check', none: 'info' } as const;
 export type DataState = keyof typeof STATUS_ICON;
 
-export function DataStatus({ state, children }: { state: DataState; children: ComponentChildren }) {
-  return (
-    <span class="status" data-state={state} role="status">
-      <Icon name={STATUS_ICON[state]} size={14} />
-      <span>{children}</span>
-    </span>
-  );
+/** With onClick, the pill is the action it names ("Update ready · SIN" downloads the update). */
+export function DataStatus({ state, children, onClick }: { state: DataState; children: ComponentChildren; onClick?: () => void }) {
+  const inner = <><Icon name={STATUS_ICON[state]} size={14} /><span>{children}</span></>;
+  return onClick
+    ? <button type="button" class="status" data-state={state} onClick={onClick}>{inner}</button>
+    : <span class="status" data-state={state} role="status">{inner}</span>;
 }
 
 export function CheckRow({ done, title, sub, onToggle }: { done: boolean; title: string; sub?: string; onToggle?: () => void }) {

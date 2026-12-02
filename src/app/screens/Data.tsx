@@ -5,19 +5,19 @@ import { Icon } from '../../components/Icon';
 import { Button, IconTile } from '../../components/bits';
 import { buildTask, dueFields, dueLabel, exportChangeSet, extractJson } from '../../lib/agent';
 import { applyBackup, BackupError, diffBackup, makeBackup, readBackup, type Backup, type DiffRow } from '../../lib/backup';
-import { delSetting, getSetting, setSetting } from '../../lib/db';
+import { delSetting, getSetting, setSetting, type SavedPack } from '../../lib/db';
 import { deviceFile, ForkError, type ForkConfig } from '../../lib/fork';
 import { CATEGORY, fieldLabel, valueText } from '../../lib/labels';
 import type { OverlayEdit } from '../../lib/overlay';
 import { REPO_URL, validRepo } from '../../lib/repo';
 import { accepted, defaultTake, editsFrom, rejectText, reviewChangeSet, type Review } from '../../lib/review';
 import { copyText, saveFile } from '../../lib/share';
-import { bytes, dayMonthTime } from '../../lib/time';
+import { bytes, dayMonth, dayMonthTime } from '../../lib/time';
 import type { ChangeSet } from '../../lib/types';
-import { dropEdit, putEdits, toast } from '../act';
+import { checkUpdates, dropEdit, putEdits, toast } from '../act';
 import { go } from '../router';
 import { currentAirport, metaOf, openEvidence } from '../select';
-import { changed, get, recheckAll, remove, requestPersist, saveSettings, TTL, useNow, useStore } from '../state';
+import { changed, download, get, remove, requestPersist, saveSettings, TTL, updatesDue, useNow, useStore } from '../state';
 import { eraseFork, getFork, saveFork, syncFork } from '../sync';
 import { Box, Field, Head, Item, Over, pickedFile, Screen, Segment, Text, TopBar } from '../ui';
 
@@ -47,16 +47,21 @@ export function Data() {
   const total = packs.reduce((n, p) => n + p.bytes, 0);
   const last = packs.map((p) => p.verified_at).sort().at(-1);
   const airports = [...new Set(s.overlay.map((e) => e.airport))];
-  const check = async () => {
-    setBusy(true);
-    const r = await recheckAll();
-    setBusy(false);
-    toast(r.bad.length && r.conn !== 'online' ? `${r.bad.join(', ')} did not match its fingerprint. Go online and download again.` : r.updated.length ? `Updated ${r.updated.join(', ')}.` : r.conn === 'online' ? 'Every pack is intact and current.' : 'Every pack is intact. No internet to look for updates.');
-  };
+  const due = updatesDue(s);
+  const check = async () => { setBusy(true); await checkUpdates(); setBusy(false); };
   return (
     <Screen tab="data">
       <h1 class="t-h1">Your data</h1>
-      {s.update && <Box tone="fresh" icon="arrow-clockwise" title="A new version is ready" right={<Button size="m" onClick={s.update}>Reload</Button>}>Your packs and edits stay as they are.</Box>}
+      {s.update && <Box tone="fresh" icon="arrow-clockwise" title="A new version of the app is ready" right={<Button size="m" onClick={s.update}>Reload</Button>}>Your packs and edits stay as they are.</Box>}
+      <Over>Airports on this phone</Over>
+      <div class="card list">
+        {packs.map((p) => <PackRow key={p.iata} p={p} due={due.includes(p.iata)} busy={busy} />)}
+        <Item tight icon="plus" tile title="Add an airport" href="#/pick" />
+      </div>
+      <Button kind={due.length ? 'primary' : 'secondary'} size="field" block icon="arrow-clockwise" disabled={busy || !packs.length} onClick={() => void check()}>
+        {busy ? 'Checking' : due.length ? `Update ${due.join(', ')}` : 'Check for updates'}
+      </Button>
+      <p class="t-body-s c3">Downloads what changed in the published data, and re-checks every pack against its fingerprint. Your edits stay.</p>
       <section class="card pad" style={{ gap: '10px' }} aria-label="Storage">
         <div class="row" style={{ gap: '10px' }}><Icon name="shield-check" size={22} class="c-fresh" /><h2 class="t-label-m">Stored on this phone</h2></div>
         <dl class="col g10">
@@ -64,7 +69,6 @@ export function Data() {
           <div class="split"><dt class="t-body-s c2">Packs</dt><dd class="t-mono-s">{packs.length ? `${packs.map((p) => p.iata).join(', ')} · ${bytes(total)}` : 'none'}</dd></div>
           <div class="split"><dt class="t-body-s c2">Last verified</dt><dd class="t-mono-s">{last ? dayMonthTime(last) : 'never'}</dd></div>
         </dl>
-        <Button kind="secondary" size="field" block disabled={busy || !packs.length} onClick={() => void check()}>{busy ? 'Checking' : 'Re-check now'}</Button>
       </section>
       <Over>Your corrections</Over>
       <section class="card pad" style={{ gap: '10px' }}>
@@ -82,15 +86,41 @@ export function Data() {
         <Item tight tile icon="github-logo" title="Sync with your fork" text="Commit edits to your own repo." href="#/data/fork" />
       </div>
       <p class="t-body-s c3">{CREDIT}</p>
-      <Over>Airports on this phone</Over>
-      <div class="card list">
-        {packs.map((p) => <div key={p.iata} class="item" data-tight><span class="code-box">{p.iata}</span><span class="col grow g2"><span class="t-label-m">{p.meta.name}</span><span class="t-mono-s c3">{bytes(p.bytes)} · sha256 {p.sha256.slice(0, 8)}</span></span><button type="button" class="link" aria-label={`Remove ${p.meta.name}`} onClick={() => void remove(p.iata).then(() => toast(`${p.iata} removed. Your edits stay.`))}>Remove</button></div>)}
-        <Item tight icon="plus" tile title="Add an airport" href="#/pick" />
-      </div>
       <Over>Appearance</Over>
       <Segment label="Appearance" size="s" value={s.settings.theme} options={[['auto', 'Automatic'], ['day', 'Day'], ['night', 'Night']]} onPick={(theme) => void saveSettings({ theme })} />
       {REPO_URL && <p class="t-body-s c3"><a class="link" href={REPO_URL} target="_blank" rel="noopener noreferrer">Source code and data</a></p>}
     </Screen>
+  );
+}
+
+/** One saved airport: update it when the published data changed, or take it off this phone after one more tap. */
+function PackRow({ p, due, busy }: { p: SavedPack; due: boolean; busy: boolean }) {
+  const [sure, setSure] = useState(false);
+  const [working, setWorking] = useState(false);
+  const update = async () => { setWorking(true); const ok = await download([p.iata]); setWorking(false); toast(ok ? `${p.iata} updated.` : `${p.iata} did not download. Try again online.`); };
+  return (
+    <div class="item" data-tight>
+      <span class="code-box">{p.iata}</span>
+      <span class="col grow g6">
+        <span class="col g2">
+          <span class="t-label-m">{p.meta.name}</span>
+          <span class="t-mono-s c3">{sure ? 'Remove from this phone? Your edits stay.' : `${bytes(p.bytes)} · saved ${dayMonth(p.saved_at)}${due ? ' · update ready' : ''}`}</span>
+        </span>
+        <span class="row g6">
+          {sure ? (
+            <>
+              <Button kind="danger" size="m" icon="trash" onClick={() => void remove(p.iata).then(() => toast(`${p.iata} removed. Your edits stay.`))}>{`Remove ${p.iata}`}</Button>
+              <Button kind="secondary" size="m" label={`Keep ${p.meta.name}`} onClick={() => setSure(false)}>Keep</Button>
+            </>
+          ) : (
+            <>
+              {due && <Button kind="primary" size="m" icon="arrow-clockwise" label={`Update ${p.meta.name}`} disabled={busy || working} onClick={() => void update()}>{working ? 'Updating' : 'Update'}</Button>}
+              <Button kind="secondary" size="m" icon="trash" label={`Remove ${p.meta.name}`} onClick={() => setSure(true)}>Remove</Button>
+            </>
+          )}
+        </span>
+      </span>
+    </div>
   );
 }
 

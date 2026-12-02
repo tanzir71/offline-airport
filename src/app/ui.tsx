@@ -5,6 +5,7 @@ import { DataStatus, IconTile, type DataState } from '../components/bits';
 import { TabBar, type Tab } from '../components/TabBar';
 import { dayMonth } from '../lib/time';
 import { back } from './router';
+import { checkUpdates } from './act';
 import { updatesDue, useStore, type State } from './state';
 
 export function Screen({ tab, gap, bare, night, children }: { tab?: Tab; gap?: 16 | 20; bare?: boolean; night?: boolean; children: ComponentChildren }) {
@@ -102,18 +103,19 @@ export function SampleNote({ center }: { center?: boolean }) {
   return <p class={`t-mono-s c3 ${center ? 'center' : ''}`}>{sample ? 'Sample data for design. Do not travel on it.' : 'Open data, checked where it says so. Signs on site come first.'}</p>;
 }
 
-export function packState(s: State): { state: DataState; label: string } {
+export function packState(s: State): { state: DataState; label: string; onClick?: () => void } {
   const packs = Object.values(s.packs);
   if (s.conn === 'portal') return { state: 'portal', label: 'Wi-Fi login page detected' };
   if (!packs.length) return { state: 'none', label: 'No airports saved yet' };
+  if (Object.values(s.downloads).some((d) => d.state === 'waiting' || d.state === 'running')) return { state: 'updating', label: 'Downloading…' };
   const due = updatesDue(s);
-  if (due.length) return { state: 'updating', label: `Update ready · ${due.join(', ')}` };
+  if (due.length) return { state: 'updating', label: `Update ready · ${due.join(', ')}`, onClick: () => void checkUpdates() };
   return { state: 'ready', label: `Offline-ready · verified ${dayMonth(packs.map((p) => p.verified_at).sort()[0]!)}` };
 }
 export function StatusPill() {
   const s = useStore((x) => x);
   const p = packState(s);
-  return <div class="row"><DataStatus state={p.state}>{p.label}</DataStatus></div>;
+  return <div class="row"><DataStatus state={p.state} onClick={p.onClick}>{p.label}</DataStatus></div>;
 }
 
 /** Bottom sheet: focus moves in, Escape and the scrim close it, focus goes back. */
