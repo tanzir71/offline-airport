@@ -8,11 +8,10 @@ import type { Trip } from '../../lib/db';
 import { airportNow, bytes, dayMonth, daysUntil, tripDate } from '../../lib/time';
 import { deleteTrip, saveTrip, toast, uuid } from '../act';
 import { back, go } from '../router';
-import { airportName, currentAirport, lastTrain, metaOf, packHealth, tripFor, tzOf, upcoming } from '../select';
+import { airportName, BOARD_TONE, currentAirport, lastTrain, metaOf, packHealth, tripFor, tzOf, upcoming } from '../select';
 import { get, recheckAll, useNow, useStore, type State } from '../state';
 import { Field, Head, Meter, Over, SampleNote, Screen, StatusPill, Text, TopBar } from '../ui';
 
-const TONE = { verified: 'green', aging: 'amber', stale: 'red' } as const;
 
 const listAnd = (l: string[]) => (l.length < 2 ? l.join('') : `${l.slice(0, -1).join(', ')} and ${l.at(-1)}`);
 export interface Check { id: string; title: string; sub: string; done: boolean; auto?: boolean; href?: string }
@@ -47,7 +46,7 @@ export function boardRows(s: State, now: Date): BoardColumn[][] {
   const row = (time: string, iata: string): BoardColumn[] => {
     const p = s.packs[iata];
     const h = p ? packHealth(s, p, now) : null;
-    return [{ text: time, width: 5 }, { text: iata, width: 3 }, { text: h?.word ?? 'NOT SAVED', width: 8, tone: h ? TONE[h.status] : 'red' }];
+    return [{ text: time, width: 5 }, { text: iata, width: 3 }, { text: h?.word ?? 'NO PACK', width: 8, tone: h ? BOARD_TONE[h.status] : 'red' }];
   };
   const trips = upcoming(s, now).slice(0, 3);
   const rest = Object.keys(s.packs).filter((i) => !trips.some((t) => t.iata === i)).sort();

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { ageInDays, confidence, freshness, freshShare, recordFreshness, ttlFor, worst } from '../../src/lib/freshness';
+import { ageInDays, confidence, freshness, freshShare, packStatus, recordFreshness, shareStatus, ttlFor, worst } from '../../src/lib/freshness';
 import type { AirportRecord, Claim, Evidence, TtlTable } from '../../src/lib/types';
 import { json, recordsOf } from '../../scripts/data';
 
@@ -72,5 +72,28 @@ describe('summaries', () => {
   it('halves confidence at one TTL', () => {
     const ev = { method: 'official_site', retrieved_at: `${day(100)}T00:00:00Z` } as Evidence;
     expect(confidence(ev, 100, NOW)).toBeCloseTo(0.45, 5);
+  });
+});
+
+describe('packStatus', () => {
+  const fact = (o: Partial<Claim> = {}, t = 180) => ({ claim: claim(o), ttl: t });
+  it('judges the arrival card, not every place in the pack', () => {
+    expect(packStatus([fact(), fact({ check_date: day(30) })], 0, NOW)).toEqual({ status: 'verified', word: 'VERIFIED', label: 'Arrival card checked 30 d ago' });
+    expect(packStatus([fact(), fact({ check_date: day(100) })], 0, NOW)).toMatchObject({ status: 'aging', word: 'AGING' });
+    expect(packStatus([fact(), fact({ check_date: day(200) })], 0, NOW)).toMatchObject({ status: 'stale', word: 'STALE' });
+  });
+  it('says map only when nobody has checked the arrival card', () => {
+    expect(packStatus([], 0, NOW)).toEqual({ status: 'unverified', word: 'MAP ONLY', label: 'Arrival card not checked yet' });
+  });
+  it('lets a dispute show on its step, not on the board', () => {
+    expect(packStatus([fact({ status: 'disputed' })], 0, NOW)).toMatchObject({ status: 'verified', label: 'Arrival card checked today' });
+  });
+  it('ages a card that is partly unchecked, and a pack nobody refreshed', () => {
+    expect(packStatus([fact(), fact({ status: 'unverified', check_date: null })], 0, NOW)).toMatchObject({ status: 'aging', label: 'Arrival card partly checked' });
+    expect(packStatus([fact()], 30, NOW)).toMatchObject({ status: 'aging', label: 'Pack checked 30 d ago' });
+    expect(packStatus([], 61, NOW)).toMatchObject({ status: 'stale', label: 'Pack checked 61 d ago' });
+  });
+  it('colours the share of fresh facts by the same cut-offs', () => {
+    expect([shareStatus(80), shareStatus(50), shareStatus(12)]).toEqual(['verified', 'aging', 'stale']);
   });
 });

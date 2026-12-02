@@ -1,9 +1,10 @@
 /* Questions the screens ask of the store. */
-import { freshness, ttlFor, type Fresh } from '../lib/freshness';
+import { freshness, packStatus, ttlFor, type Fresh, type PackHealth } from '../lib/freshness';
 import type { MergedRecord } from '../lib/overlay';
 import type { SavedPack, Trip } from '../lib/db';
 import { airportNow, openAt, span } from '../lib/time';
 import type { AirportRecord, ArrivalStep, Claim, FieldRef } from '../lib/types';
+import type { FlapTone } from '../components/Board';
 import type { FreshnessProps, FreshStatus } from '../components/Freshness';
 import { set, TTL, type State } from './state';
 
@@ -49,13 +50,19 @@ export function factsFresh(s: State, iata: string, now: Date): number {
   }
   return n ? Math.round((ok / n) * 100) : 0;
 }
-/** A pack is as good as its facts, and no better than its last check. */
-export function packHealth(s: State, p: SavedPack, now: Date): { status: 'verified' | 'aging' | 'stale'; word: string; label: string } {
+/** The facts the arrival card rests on: every step's refs, and the last train the board counts down to. */
+export function cardFacts(s: State, iata: string): FieldRef[] {
+  const m = metaOf(s, iata);
+  return m?.arrival_card ? [...m.arrival_card.steps.flatMap((st) => st.refs), ...(m.night_plan?.last_train ? [m.night_plan.last_train.ref] : [])] : [];
+}
+/** The arrival board's word for a pack: as good as its arrival card, and no better than its last check. */
+export function packHealth(s: State, p: SavedPack, now: Date): PackHealth {
   const days = Math.floor((now.getTime() - Date.parse(p.verified_at)) / 86_400_000);
-  const pct = factsFresh(s, p.iata, now);
-  if (days > 60 || pct < 40) return { status: 'stale', word: 'STALE', label: days > 60 ? `Checked ${days} d ago` : `${pct}% of facts fresh` };
-  if (days > 21 || pct < 75) return { status: 'aging', word: 'AGING', label: days > 21 ? `Checked ${days} d ago` : `${pct}% of facts fresh` };
-  return { status: 'verified', word: 'VERIFIED', label: days === 0 ? 'Verified today' : `Verified ${days} d ago` };
+  const card = cardFacts(s, p.iata).flatMap((f) => {
+    const r = s.records[p.iata]?.[f.record_id], claim = r?.claims[f.field];
+    return r && claim ? [{ claim, ttl: ttlFor(TTL, r.category, f.field) }] : [];
+  });
+  return packStatus(card, days, now);
 }
 
 export function metaOf(s: State, iata: string | null | undefined) { return iata ? s.packs[iata]?.meta ?? null : null; }
@@ -91,3 +98,6 @@ export function passes(r: AirportRecord, f: Filter, minutes: number): boolean {
   if (f === 'stepfree') { const v = r.claims.step_free?.value; return typeof v === 'string' ? /^yes/i.test(v) : v === true; }
   return true;
 }
+
+/** The colour of a pack's word on the split-flap board. A pack with places from the map only is dim, not red. */
+export const BOARD_TONE: Record<PackHealth['status'], FlapTone> = { verified: 'green', aging: 'amber', stale: 'red', unverified: 'dim' };

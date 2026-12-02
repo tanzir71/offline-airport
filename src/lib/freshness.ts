@@ -73,6 +73,31 @@ export function recordFreshness(r: AirportRecord, ttl: TtlTable, now: Date): (Fr
   return f && { ...f, field };
 }
 
+export type PackStatus = 'verified' | 'aging' | 'stale' | 'unverified';
+export interface PackHealth { status: PackStatus; word: string; label: string }
+const WORDS: Record<PackStatus, string> = { verified: 'VERIFIED', aging: 'AGING', stale: 'STALE', unverified: 'MAP ONLY' };
+
+/**
+ * What the arrival board says about a pack. It judges the facts the arrival card rests on, not every place in the pack:
+ * a restaurant last mapped two years ago says nothing about tonight's last train. A dispute shows on its own step, so only
+ * age counts here. A pack with no checked card has places from the map only. A pack not refreshed for weeks ages on its own.
+ */
+export function packStatus(card: { claim: Claim; ttl: number }[], packDays: number, now: Date): PackHealth {
+  const out = (status: PackStatus, label: string): PackHealth => ({ status, word: WORDS[status], label });
+  if (packDays > 60) return out('stale', `Pack checked ${packDays} d ago`);
+  if (!card.length) return out('unverified', 'Arrival card not checked yet');
+  const ages = card.map(({ claim, ttl }) => ({ ttl, age: claim.check_date && claim.status !== 'unverified' ? ageInDays(claim.check_date, now) : null }));
+  const oldest = Math.max(...ages.map((a) => a.age ?? 0));
+  const said = ages.some((a) => a.age === null) ? 'Arrival card partly checked' : oldest === 0 ? 'Arrival card checked today' : `Arrival card checked ${span(oldest)} ago`;
+  if (ages.some((a) => a.age !== null && a.age > a.ttl)) return out('stale', said);
+  if (packDays > 21) return out('aging', `Pack checked ${packDays} d ago`);
+  if (ages.some((a) => a.age === null || a.age > a.ttl / 2)) return out('aging', said);
+  return out('verified', said);
+}
+
+/** The colour for "61% of facts fresh": the same cut-offs the whole pack was judged by. */
+export const shareStatus = (pct: number): FreshStatus => (pct >= 75 ? 'verified' : pct >= 40 ? 'aging' : 'stale');
+
 /** Share of dated facts still within their TTL, for "88% of key facts fresh". */
 export function freshShare(records: Iterable<AirportRecord>, ttl: TtlTable, now: Date): { pct: number; status: FreshStatus } {
   let fresh = 0, total = 0;

@@ -1,7 +1,7 @@
 /* Desktop, from 1024 px: the shell with the sidebar, D01 airport workspace and D02 change-set review. */
 import type { ComponentChildren } from 'preact';
 import { useEffect, useMemo, useState } from 'preact/hooks';
-import { Flaps } from '../../components/Board';
+import { Flaps, type FlapTone } from '../../components/Board';
 import { Freshness } from '../../components/Freshness';
 import { Icon } from '../../components/Icon';
 import { Sidebar } from '../../components/Sidebar';
@@ -14,10 +14,10 @@ import { accepted, type Review, type ReviewItem } from '../../lib/review';
 import { search } from '../../lib/search';
 import { copyText } from '../../lib/share';
 import { airportNow, bytes, dayMonth, dayMonthTime, tripDate, ymdShort } from '../../lib/time';
-import { ttlFor } from '../../lib/freshness';
+import { shareStatus, ttlFor } from '../../lib/freshness';
 import { report, toast } from '../act';
 import { go } from '../router';
-import { active, claimFresh, currentAirport, factsFresh, FILTERS, lastTrain, packHealth, passes, pill, placeFresh, rowMeta, stepFresh, summaryOf, tripFor, type Filter } from '../select';
+import { active, BOARD_TONE, claimFresh, currentAirport, factsFresh, FILTERS, lastTrain, packHealth, passes, pill, placeFresh, rowMeta, stepFresh, summaryOf, tripFor, type Filter } from '../select';
 import { set, TTL, useNow, useStore } from '../state';
 import { LocalName, packState, SampleNote } from '../ui';
 import { Essentials, NotSaved, STEP_ICON } from './Arrival';
@@ -49,7 +49,7 @@ export function Shell({ tab, iata, children }: { tab: Tab; iata: string | null; 
       <Sidebar
         active={tab}
         status={p}
-        airports={packs.map((x) => { const h = packHealth(s, x, now); return { iata: x.iata, name: x.meta.short_name, status: h.status, label: `${factsFresh(s, x.iata, now)}%`, href: `#/airport/${x.iata}`, current: tab === 'arrive' && x.iata === iata }; })}
+        airports={packs.map((x) => { const pct = factsFresh(s, x.iata, now); return { iata: x.iata, name: x.meta.short_name, status: shareStatus(pct), label: `${pct}%`, href: `#/airport/${x.iata}`, current: tab === 'arrive' && x.iata === iata }; })}
         storage={{ title: packs.length ? `${bytes(total)} on this device` : 'Nothing saved yet', detail: `${s.storage?.persisted ? 'Persistent' : 'Not persistent'}${last ? ` · verified ${dayMonth(last)}` : ''}` }}
       />
       <div class="shell-main">{children}</div>
@@ -66,12 +66,12 @@ function ArrivalStrip({ iata }: { iata: string }) {
   const train = lastTrain(s, iata);
   const p = s.packs[iata]!;
   const h = packHealth(s, p, now);
-  const groups: { text: string; tone?: 'amber' | 'green' | 'red'; width?: number }[] = [
+  const groups: { text: string; tone?: FlapTone; width?: number }[] = [
     { text: iata },
     { text: trip ? ymdShort(trip.date).toUpperCase().padStart(6, '0') : '-- ---' },
     { text: trip?.time ?? '--:--' },
     ...(train ? [{ text: `${train.line.replace(/^Metro /, '').slice(0, 3)} ${train.hm}`, tone: 'amber' as const }] : []),
-    { text: h.word, tone: h.status === 'verified' ? ('green' as const) : h.status === 'aging' ? ('amber' as const) : ('red' as const), width: 8 },
+    { text: h.word, tone: BOARD_TONE[h.status], width: 8 },
   ];
   let at = 0;
   return (
@@ -100,7 +100,7 @@ export function Workspace({ iata, tab, placeId, catId, nav }: { iata: string; ta
   const all = active(s, iata);
   const country = s.countries[meta.country];
   const trip = tripFor(s, iata, now);
-  const h = packHealth(s, p, now);
+  const pct = factsFresh(s, iata, now);
   // Nobody has picked the places by arrivals yet: list the ways out instead, and say so in the heading.
   const near = meta.nearest ? meta.nearest.map((id) => s.records[iata]?.[id]).filter((r): r is MergedRecord => !!r && r.lifecycle === 'active') : all.filter((r) => r.category === 'taxi' || r.category === 'metro' || r.category === 'bus');
   const minutes = airportNow(meta.tz, now).minutes;
@@ -118,7 +118,7 @@ export function Workspace({ iata, tab, placeId, catId, nav }: { iata: string; ta
             <h1 class="t-h1">{meta.name}</h1>
             <p class="t-body-s c2">{country?.name ?? meta.country} · {offset(meta.tz, now)}{trip ? <> · <a href={`#/trip/${trip.id}`}>you arrive {tripDate(trip.date)}, {trip.time}</a></> : <> · <a class="link" href={`#/trip/new?iata=${iata}`}>Add landing time</a></>}</p>
           </div>
-          <Freshness status={h.status} label={`${factsFresh(s, iata, now)}% of facts fresh`} />
+          <Freshness status={shareStatus(pct)} label={`${pct}% of facts fresh`} />
           <Button kind="secondary" size="field" icon="terminal-window" href={`#/data/agent?iata=${iata}`}>Hand to my agent</Button>
         </header>
         <ArrivalStrip iata={iata} />
